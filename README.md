@@ -109,3 +109,4 @@ Edit in place, never re-upload the same file. Change title and thumbnail togethe
 ## Creator portrait on thumbnails (28 Nov 2026)
 - Keep the creator's EXACT outfit from the outfit reference (creator's choice), but remove the clip-on microphone and any glasses glare.
 - Rebuild lighting, framing and expression cinematically: tight 3/4 close-up, Rembrandt/split light with ~60% of the face in shadow, red rim light from the divider, cool backlight, no toothy smile, same smoke/embers/grade/grain as the story side. Must look like the lead actor on an HBO/Netflix poster, never a webcam/YouTuber shot.
+- 28 Nov 2026: Becket "RID ME OF / THIS PRIEST." prompt approved as the MASTER thumbnail template (templates/thumbnail-master-prompt.md).
