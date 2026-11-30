@@ -111,3 +111,6 @@ Edit in place, never re-upload the same file. Change title and thumbnail togethe
 - Rebuild lighting, framing and expression cinematically: tight 3/4 close-up, Rembrandt/split light with ~60% of the face in shadow, red rim light from the divider, cool backlight, no toothy smile, same smoke/embers/grade/grain as the story side. Must look like the lead actor on an HBO/Netflix poster, never a webcam/YouTuber shot.
 - 28 Nov 2026: Becket "RID ME OF / THIS PRIEST." prompt approved as the MASTER thumbnail template (templates/thumbnail-master-prompt.md).
 - STANDING RULE (28 Nov 2026): every thumbnail plays on emotion (fear for innocents, injustice, betrayal, grief) with a true emotional second layer. See templates/thumbnail-master-prompt.md.
+
+## Video edit standards (PRIORITY)
+See templates/video-edit-standards.md — read before any video task.
