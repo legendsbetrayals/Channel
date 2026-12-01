@@ -36,3 +36,7 @@ Every frame should feel like a Netflix show / fast-paced Hollywood film. 100% re
 - Pinpoint fixes: re-render only affected chunks. Save project (clips, chunks, scripts) to the video's folder on the Mac.
 - Raw footage: clean wrong pronunciations, pauses, retakes from word-level transcript.
 - Optional deep QA pass (frame grids, caption timing vs transcript, audio levels), fix only affected chunks.
+
+## Thumbnail rule (always)
+- Before writing prompts, run a self-questioning pass: What is the single most shocking true moment? What does a viewer understand in 0.5s at phone size? Does the text contradict or extend the title? Is any quote invented or any claim false? Could text be covered by a head? Which past failures apply (green beard, wound reads as an eye, head covering letters, missing props)?
+- Always deliver 3 FULL prompts with 3 DIFFERENT stories and 3 DIFFERENT texts, ready for YouTube Test & Compare (A/B/C).
