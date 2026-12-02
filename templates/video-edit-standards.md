@@ -40,3 +40,27 @@ Every frame should feel like a Netflix show / fast-paced Hollywood film. 100% re
 ## Thumbnail rule (always)
 - Before writing prompts, run a self-questioning pass: What is the single most shocking true moment? What does a viewer understand in 0.5s at phone size? Does the text contradict or extend the title? Is any quote invented or any claim false? Could text be covered by a head? Which past failures apply (green beard, wound reads as an eye, head covering letters, missing props)?
 - Always deliver 3 FULL prompts with 3 DIFFERENT stories and 3 DIFFERENT texts, ready for YouTube Test & Compare (A/B/C).
+
+## Edit blueprint v2 (from analysis of 10 finished videos, Dec 2026)
+Findings in the old videos:
+- dull, grey grade
+- shots held 6–8s mid-video, repeated frames, black gaps
+- master too loud and squashed (−8 LUFS, LRA ~3)
+- static maps and archive cards
+- small, inconsistent captions
+
+The new standard:
+- PACING: hook (0:00–0:45) cut every 1–2s, cold open on the most shocking moment. Body max 2–3s per shot. A pattern interrupt every 20–30s (map / document / counter / face punch-in). Every shot moves (parallax, push, drift). Never a black gap.
+- CAPTIONS:
+  - RUNNING captions are always on: 2–4 words, word-synced, fixed position in the bottom bar, heavy white sans, one keyword coloured by emotion. Red = danger, death or betrayal. Gold = power or money. Cyan = secrets or cold. Acid green = poison.
+  - BIG statement captions are rare: about 1 every 30–60s, 12–20 per 12 min, 1–2s each with an SFX hit. Styles:
+    - video-fill knockout text (footage inside the letters, bright outline, glow, light sweep, readable on phones)
+    - or neon on key dramatic words
+  - Running captions hide while a big caption shows. On face shots, big words go beside the face, never over it.
+- GRADE: rich, high-contrast teal and amber, deep blacks, saturated highlights. The face stays natural and true-coloured.
+- MAPS: dark satellite-relief base, glowing neon country borders (cyan ally, red enemy) with a pulse, a 3D camera tilt and fly-throughs, light-trail routes with character tokens and whooshes, glowing army fronts, missiles, jets, ships.
+- ARCHIVE: real public-domain photos, newspapers and documents (Wikimedia Commons, Library of Congress, national archives) as paper cards with an animated highlighter sweep and marker SFX, a red circle being drawn, zoom to the key line, 3D tilt. Real photo match-cuts to the AI recreation.
+- COUNTERS: numbers roll up with a mechanical tick SFX, land with a bass impact, a flash and a small shake.
+- FACE: original framing, smooth push-ins on emotional lines, a +15% snap punch-in on reveals, a dark, premium, story-matched set, sharpening only.
+- SOUND: a trailer-style score that changes per chapter, risers into reveals, sub-drops and braams on titles, whooshes on transitions, scene foley, music ducked under the voice. Master about −12 LUFS with real dynamics (not −8).
+- STRUCTURE: cold open, title stinger, open loops before chapters, animated chapter cards with SFX.
