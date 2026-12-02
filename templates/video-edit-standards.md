@@ -129,3 +129,16 @@ Workflow rules:
 - Never cut text with a per-frame person mask: the AI cut-out jitters every frame, so moving hands and hair make letters flicker and get clipped.
 - Place each big caption fully in the clear space beside the subject (find the subject once per caption; leave 80 px of gap; scale down to fit, minimum 45%). Text never covers the face or subject and is never covered by it.
 - Keep a 60 px safe margin from the frame edges, so no letter is cut off.
+
+### v5 standards (Mata Hari ch1-2, user-directed)
+- MAPS: real terrain base from the Natural Earth NE1_HR_LC_SR_W raster (github nvkelso/natural-earth-raster), graded cinematic: deep teal ocean, rich brown and green land, shaded mountains, vignette, 3D tilt and haze. Neon glowing borders and fill on the key countries, a glowing light-trail route, pins. Never flat colour maps.
+- MAP SOUND: a long cinematic whoosh for the whole length of the route, a ping on each pin, and a data whoosh as the map enters.
+- BIG CAPTIONS: as many as possible (37 in 101 s). The animation is chosen by content, and each has its own sound:
+  - names → shutter flash + camera shutter
+  - dates and numbers → slam zoom + shake + whoosh-to-impact
+  - red emotional words → punch + red flash + cinematic hit
+  - places / cyan words → RGB glitch + glitch sound
+  - long phrases → typewriter + typing sound
+  - everything else → whip slide + swish
+  - every exit gets a soft slide.
+- SFX are normalized and placed peak-to-frame, loud: −2 to −5 dB under the voice, never −17.

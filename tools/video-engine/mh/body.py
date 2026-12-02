@@ -1,3 +1,4 @@
+import os
 import json, math, sys, os, subprocess, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFilter
 import render as R
@@ -57,15 +58,40 @@ for g in TOPO['objects']['countries']['geometries']:
     n = g['properties'].get('name'); ps = [g['arcs']] if g['type'] == 'Polygon' else g['arcs'] if g['type'] == 'MultiPolygon' else []
     COUNTRIES[n] = [[ring(r) for r in p] for p in ps]
 MAPC = {}
+REL = None
+def relief():
+    global REL
+    if REL is None:
+        p = '/home/claude/mh/geo/relief_graded.png'
+        if not os.path.exists(p): build_relief(p)
+        REL = cv2.cvtColor(cv2.imread(p), cv2.COLOR_BGR2RGB)
+    return REL
+def build_relief(p):
+    src = cv2.cvtColor(cv2.imread('/home/claude/mh/geo/relief.png'), cv2.COLOR_BGR2RGB); out = np.zeros_like(src)
+    for y0 in range(0, src.shape[0], 400):
+        y1 = min(src.shape[0], y0 + 400); a0 = max(0, y0 - 30); a1 = min(src.shape[0], y1 + 30)
+        r = src[a0:a1].astype(np.float32)
+        R_, G_, B_ = r[..., 0], r[..., 1], r[..., 2]
+        water = cv2.GaussianBlur(np.clip((B_ - R_ - 18) / 25, 0, 1), (0, 0), 1.2)[..., None]
+        hsv = cv2.cvtColor(r.astype(np.uint8), cv2.COLOR_RGB2HSV).astype(np.float32)
+        hsv[..., 1] = np.clip(hsv[..., 1] * 1.4 + 12, 0, 255); hsv[..., 2] = np.clip(hsv[..., 2] * 0.70, 0, 255)
+        land = cv2.cvtColor(hsv.astype(np.uint8), cv2.COLOR_HSV2RGB).astype(np.float32) * np.array([1.06, 1.0, 0.86], np.float32)
+        lum = r.mean(-1, keepdims=True); land += (lum - cv2.GaussianBlur(lum, (0, 0), 6)[..., None]) * 0.9
+        d = lum / 255.0; ocean = np.concatenate([8 + 30 * d, 32 + 70 * d, 58 + 95 * d], -1)
+        out[y0:y1] = np.clip(land * (1 - water) + ocean * water, 0, 255).astype(np.uint8)[y0 - a0:y0 - a0 + (y1 - y0)]
+    cv2.imwrite(p, cv2.cvtColor(out, cv2.COLOR_RGB2BGR))
 def mapbase(key_, ext, hi):
     if key_ in MAPC: return MAPC[key_]
-    lon0, lon1, lat0, lat1 = ext; MW = 3200; MH = int(MW * (lat1 - lat0) / (lon1 - lon0) * 1.25)
+    lon0, lon1, lat0, lat1 = ext; MW = 4400; MH = int(MW * (lat1 - lat0) / (lon1 - lon0) * 1.25)
     def P(lo, la): return ((lo - lon0) / (lon1 - lon0) * MW, (lat1 - la) / (lat1 - lat0) * MH)
-    yy, xx = np.mgrid[0:MH, 0:MW]; r = np.hypot((xx - MW / 2) / MW, (yy - MH / 2) / MH)
-    base = np.stack([6 + 0 * r, 12 + 0 * r, 22 + 0 * r], -1) * (1 - 0.7 * r[..., None])
-    im = Image.fromarray(base.astype(np.uint8)); d = ImageDraw.Draw(im)
-    for lo in range(-180, 181, 5): x, _ = P(lo, 0); d.line([(x, 0), (x, MH)], fill=(14, 28, 44), width=1)
-    for la in range(-90, 91, 5): _, y = P(0, la); d.line([(0, y), (MW, y)], fill=(14, 28, 44), width=1)
+    rel = relief(); ppd = 60.0
+    xs = (lon0 + (np.arange(MW) + .5) / MW * (lon1 - lon0) + 25) * ppd
+    ys = (65 - (lat1 - (np.arange(MH) + .5) / MH * (lat1 - lat0))) * ppd
+    mx, my = np.meshgrid(xs.astype(np.float32), ys.astype(np.float32))
+    base = cv2.GaussianBlur(cv2.remap(rel, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT), (0, 0), max(0.1, 0.35 * MW / ((lon1 - lon0) * 60))).astype(np.float32)
+    yy, xx = np.mgrid[0:MH, 0:MW]; rr = np.hypot((xx - MW / 2) / MW, (yy - MH / 2) / MH)
+    base *= (1 - 0.55 * rr[..., None] ** 1.5)
+    im = Image.fromarray(base.astype(np.uint8)); d = ImageDraw.Draw(im, 'RGBA')
     glow = Image.new('RGB', (MW, MH)); gd = ImageDraw.Draw(glow)
     for n, polys in COUNTRIES.items():
         col = hi.get(n)
@@ -73,19 +99,24 @@ def mapbase(key_, ext, hi):
             for k, rg in enumerate(p):
                 pts = [P(*q) for q in rg]
                 if len(pts) < 3: continue
-                if k == 0: d.polygon(pts, fill=tuple(int(c * 0.22) for c in col) if col else (24, 32, 44))
-                d.line(pts + [pts[0]], fill=col if col else (52, 72, 96), width=4 if col else 1)
-                if col: gd.line(pts + [pts[0]], fill=col, width=14)
-    glow = glow.filter(ImageFilter.GaussianBlur(16))
-    out = np.clip(np.asarray(im).astype(np.float32) + np.asarray(glow).astype(np.float32) * 1.2, 0, 255).astype(np.uint8)
+                if col and k == 0: d.polygon(pts, fill=(*col, 46))
+                d.line(pts + [pts[0]], fill=(*col, 255) if col else (235, 240, 255, 70), width=5 if col else 2)
+                if col: gd.line(pts + [pts[0]], fill=col, width=22)
+    glow = glow.filter(ImageFilter.GaussianBlur(20))
+    out = np.clip(np.asarray(im).astype(np.float32) + np.asarray(glow).astype(np.float32) * 1.35, 0, 255).astype(np.uint8)
     MAPC[key_] = (out, P); return MAPC[key_]
 CY = (60, 230, 255); RD = (255, 50, 70); GD = (255, 190, 60)
 def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None):
     """cam=(z,cx,cy) ; route=[(lon,lat)...] with (t_start,t_end); pins=[(lon,lat,label,t_on,col)]"""
     def f(t, t0, t1):
         base, P = mapbase(key_, ext, hi); p = ease((t - t0) / (t1 - t0))
-        z = cam0[0] + (cam1[0] - cam0[0]) * p; cx = cam0[1] + (cam1[1] - cam0[1]) * p; cy = cam0[2] + (cam1[2] - cam0[2]) * p
-        Hb, Wb = base.shape[:2]; s = max(W / Wb, H / Hb) * z
+        Hb, Wb = base.shape[:2]
+        def C(c):
+            if abs(c[1]) > 1.5 or abs(c[2]) > 1.5:
+                X, Y = P(c[1], c[2]); return (c[0], X / Wb, Y / Hb)
+            return c
+        c0, c1 = C(cam0), C(cam1)
+        z = c0[0] + (c1[0] - c0[0]) * p; cx = c0[1] + (c1[1] - c0[1]) * p; cy = c0[2] + (c1[2] - c0[2]) * p; s = max(W / Wb, H / Hb) * z
         cw, ch = W / s, H / s; x0 = min(max(cx * Wb - cw / 2, 0), Wb - cw); y0 = min(max(cy * Hb - ch / 2, 0), Hb - ch)
         M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
         fr = cv2.warpAffine(base, M, (W, H), flags=cv2.INTER_LINEAR)
@@ -122,6 +153,11 @@ def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None):
         fr = fr.astype(np.float32)
         G = np.asarray(gl).astype(np.float32); fr = fr + G[..., :3] * (G[..., 3:] / 255) * 0.9
         O = np.asarray(ov).astype(np.float32); A = O[..., 3:] / 255; fr = fr * (1 - A) + O[..., :3] * A
+        fr = np.clip(fr, 0, 255).astype(np.uint8)
+        k = 0.075; src = np.float32([[0, 0], [W, 0], [W, H], [0, H]]); dst = np.float32([[-W * k, -H * .06], [W * (1 + k), -H * .06], [W, H], [0, H]])
+        fr = cv2.warpPerspective(fr, cv2.getPerspectiveTransform(src, dst), (W, H), borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        hz = np.clip(1 - np.arange(H) / (H * 0.45), 0, 1)[:, None, None] ** 2
+        fr = fr * (1 - 0.45 * hz) + np.array([20, 40, 60]) * 0.45 * hz
         return np.clip(fr, 0, 255).astype(np.uint8)
     return f
 

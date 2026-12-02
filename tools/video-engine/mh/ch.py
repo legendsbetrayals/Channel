@@ -1,3 +1,4 @@
+import math
 """Chapter renderer v2: clip-first, big captions with proper holds, gap-tightened voice."""
 import json, math, sys, os, subprocess, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFilter
@@ -75,16 +76,53 @@ def smart_y(fr):
     e = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0)) + np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1))
     bands = {300: e[180:420].mean(), 540: e[420:660].mean(), 780: e[660:900].mean()}
     return min(bands, key=bands.get)
+def anim_of(c):
+    txt = ' '.join(c['lines']); R_ = (235, 35, 50); C_ = (60, 220, 255)
+    if any(n in txt for n in ('MARGARETHA', 'RUDOLF', 'JEANNE SURVIVED', 'NORMAN')): return 'shutter'
+    if any(ch.isdigit() for ch in txt): return 'slam'
+    if R_ in c['cols']: return 'hit'
+    if C_ in c['cols']: return 'glitch'
+    if len(txt) > 15: return 'type'
+    return ['shutter', 'whip'][int(c['t0'] * 7) % 2]
 def bigcap(fr, t, c):
     t0, t1 = c['t0'], c['t1']
     if not (t0 - 0.01 <= t < t1): return fr
-    pin = eout((t - t0) / 0.3); pout = ease((t1 - t) / 0.45)
-    al = pin * pout; sc = (1.12 - 0.12 * eback((t - t0) / 0.45)) * (1 + 0.025 * (t - t0))
-    dark = 0.38 * al
+    A = c.setdefault('anim', anim_of(c)); u = t - t0
+    pout = ease((t1 - t) / 0.45); dx = dy = 0.0; blur = 0; tint = None
+    lines = c['lines']
+    if A == 'slam':
+        p = eout(u / 0.18); pin = min(1, u / 0.08); sc = 1 + 1.3 * (1 - p); blur = int((1 - p) * 10)
+        if 0.18 < u < 0.5: k = (0.5 - u) / 0.32; dx = 14 * k * math.sin(u * 90); dy = 10 * k * math.cos(u * 77)
+    elif A == 'hit':
+        p = eout(u / 0.14); pin = min(1, u / 0.06); sc = 1 + 0.45 * (1 - p)
+        if u < 0.4: k = (0.4 - u) / 0.4; dx = 18 * k * math.sin(u * 95); dy = 12 * k * math.cos(u * 81); tint = (255, 30, 40, 0.30 * k)
+    elif A == 'glitch':
+        pin = 1.0 if u > 0.05 else 0.0; sc = 1.0 + 0.04 * (1 - eout(u / 0.4))
+        if u < 0.4: dx = (np.random.rand() - .5) * 60 * (0.4 - u) / 0.4
+    elif A == 'shutter':
+        pin = 1.0; sc = 1.06 - 0.06 * eout(u / 0.3)
+        if u < 0.14: tint = (255, 255, 255, 0.85 * (1 - u / 0.14))
+    elif A == 'type':
+        pin = 1.0; sc = 1.0; n = sum(len(l) for l in lines); k = int(min(1, u / 0.55) * n + 0.999)
+        out = []
+        for l in lines: out.append(l[:max(0, k)]); k -= len(l)
+        lines = [l if l else ' ' for l in out]
+    else:  # whip
+        p = eout(u / 0.25); pin = min(1, u / 0.1); sc = 1.0; dx = (1 - p) * W * 0.55; blur = 0
+    sc *= (1 + 0.02 * u) * (1 + 0.06 * (1 - pout))
+    al = pin * pout
+    dark = 0.38 * min(1, u / 0.2) * pout
     fr = (fr.astype(np.float32) * (1 - dark)).astype(np.uint8)
-    im = bc_img(c['lines'], c['sizes'], c['cols'], c.get('glow', False))
-    blur = int((1 - pin) * 8)
+    im = bc_img(lines, c['sizes'], c['cols'], c.get('glow', False))
+    if A == 'type':
+        full = bc_img(c['lines'], c['sizes'], c['cols'], c.get('glow', False))
+        if im.size != full.size:
+            pad = Image.new('RGBA', full.size, (0, 0, 0, 0)); pad.paste(im, (0, (full.height - im.height) // 2)); im = pad
+    if A == 'whip' and u < 0.25:
+        arr = np.asarray(im).astype(np.float32); kw = max(1, int((1 - eout(u / 0.25)) * 60))
+        arr = cv2.filter2D(arr, -1, np.ones((1, kw), np.float32) / kw); im = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
     if blur: im = im.filter(ImageFilter.GaussianBlur(blur))
+    if pout < 1: im = im.filter(ImageFilter.GaussianBlur(int((1 - pout) * 8)))
     if 'mode' not in c:
         m = person_mask(fr); c['mode'] = 'behind' if m.mean() > 0.04 else 'place'
         if c['mode'] == 'behind':
@@ -95,22 +133,19 @@ def bigcap(fr, t, c):
             space_l, space_r = left, W - right
             if space_l > space_r: space, edge, sgn = space_l, left, -1
             else: space, edge, sgn = space_r, right, 1
-            wtxt = 2 * hw; tuck = -80
-            c['fit'] = float(min(1.0, max(0.45, (space + tuck - 60) / wtxt)))
-            w2 = wtxt * c['fit']
-            c['x'] = edge + sgn * (w2 / 2 + 80)
+            wtxt = 2 * hw
+            c['fit'] = float(min(1.0, max(0.45, (space - 140) / wtxt)))
+            w2 = wtxt * c['fit']; c['x'] = edge + sgn * (w2 / 2 + 80)
             c['fit'] = float(min(c['fit'], (W - 120) / (wtxt * 1.15))); w2 = wtxt * c['fit']; c['x'] = float(np.clip(c['x'], w2 * 0.58 + 60, W - w2 * 0.58 - 60))
         if c['mode'] == 'place': c['y'] = smart_y(fr)
-    if c['mode'] == 'behind':
-        n = c.get('mf', 0); c['mf'] = n + 1
-        if False:
-            new = cv2.dilate(person_mask(fr), np.ones((9, 9), np.uint8))
-            new = cv2.GaussianBlur(new, (0, 0), 4.0)
-            c['mp'] = new if 'mp' not in c else 0.55 * c['mp'] + 0.45 * new
-        return paste(fr, im, c.get('x', W / 2), c.get('y', H / 2 - 40), al, sc * c.get('fit', 1.0))
-        out = paste(fr.copy(), im, c.get('x', W / 2), c.get('y', H / 2 - 40), al, sc * c.get('fit', 1.0))
-        return (fr.astype(np.float32) * m + out.astype(np.float32) * (1 - m)).astype(np.uint8)
-    return paste(fr, im, c.get('x', W / 2), c.get('y', H / 2 - 40), al, sc)
+    if tint is not None:
+        r, g, b, k = tint; fr = (fr.astype(np.float32) * (1 - k) + np.array([r, g, b]) * k).astype(np.uint8)
+    x = c.get('x', W / 2) + dx; y = c.get('y', H / 2 - 40) + dy
+    out = paste(fr, im, x, y, al, sc * c.get('fit', 1.0))
+    if A == 'glitch' and u < 0.4:
+        k = int(18 * (0.4 - u) / 0.4) + 1; out = out.copy()
+        out[..., 0] = np.roll(out[..., 0], k, 1); out[..., 2] = np.roll(out[..., 2], -k, 1)
+    return out
 COLS = {'W': (255, 255, 255), 'Y': (255, 196, 60), 'R': (235, 35, 50), 'C': (60, 220, 255)}
 CAPS = []
 for c in CFG['caps']:
@@ -123,7 +158,7 @@ for c in CFG['caps']:
 # no overlapping caps: trim earlier
 CAPS.sort(key=lambda c: c['t0'])
 for a, b in zip(CAPS, CAPS[1:]):
-    if a['t1'] > b['t0'] - 0.1: a['t1'] = max(a['t0'] + 1.0, b['t0'] - 0.1)
+    if a['t1'] > b['t0'] - 0.08: a['t1'] = b['t0'] - 0.08
 R.HIDE.extend([(c['t0'] - 0.15, c['t1']) for c in CAPS])
 
 # ---- shots
