@@ -110,3 +110,17 @@ Pipeline:
 Workflow rules:
 - Render PER CHAPTER into separate parts (parts/chNN.mp4) plus one audio mix. A fix re-renders only the affected chapter (a few minutes), then a quick concat. Never re-render the whole video for a small fix.
 - Ask for all permissions ONCE at the start, then work unattended.
+
+## Body rules learned from the Mata Hari v1 failure (Dec 2026), MANDATORY
+- The body must match the hook quality. No body built mostly from stills.
+- Mostly VIDEO CLIPS (Kling 2.5 Turbo Pro unlimited; image-to-video for character shots, text-to-video for the rest). Stills only for real archive photos. Max shot length about 2.5 s.
+- NEVER fake new shots by re-cropping the same image.
+- Big captions on EVERY name, place, date, number and quote, plus the key impact words, each with its own SFX.
+- Big caption timing: ease in about 0.3 s, HOLD at least 1.2 s after the last word is spoken, ease out about 0.4 s. Never snap closed. Minimum on-screen time 1.8 s.
+- Maps or explainer cards about every 30–40 s. Eased camera moves, accurate routes, pre-rendered frames (no stutter).
+- QA BEFORE delivery:
+  - re-transcribe the final cut and compare it to the script to catch leftover mistakes and broken joins
+  - check every cut seam audio for clipped words
+  - frame-step through chapter seams
+  - check for frozen or duplicate frames (ffmpeg freezedetect / mpdecimate)
+- Deliver chapter by chapter for approval.
