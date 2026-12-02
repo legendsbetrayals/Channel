@@ -106,9 +106,48 @@ def mapbase(key_, ext, hi):
     out = np.clip(np.asarray(im).astype(np.float32) + np.asarray(glow).astype(np.float32) * 1.35, 0, 255).astype(np.uint8)
     MAPC[key_] = (out, P); return MAPC[key_]
 CY = (60, 230, 255); RD = (255, 50, 70); GD = (255, 190, 60)
-def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None):
+GLOBE = None
+def globe(lon0, lat0, rad, size=(960, 540)):
+    global GLOBE
+    if GLOBE is None:
+        g = cv2.cvtColor(cv2.imread('/home/claude/mh/geo/2_no_clouds_4k.jpg'), cv2.COLOR_BGR2RGB).astype(np.float32)
+        GLOBE = np.clip((g - 6) * 0.85, 0, 255).astype(np.uint8)
+    w, h = size; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    x = (xx - w / 2) / rad; y = -(yy - h / 2) / rad; r2 = x * x + y * y; ins = r2 < 1
+    z = np.sqrt(np.clip(1 - r2, 0, 1)); la0, lo0 = math.radians(lat0), math.radians(lon0)
+    lat = np.arcsin(np.clip(z * math.sin(la0) + y * math.cos(la0), -1, 1))
+    lon = lo0 + np.arctan2(x, z * math.cos(la0) - y * math.sin(la0))
+    Hg, Wg = GLOBE.shape[:2]
+    mx = (((np.degrees(lon) + 180) % 360) / 360 * Wg).astype(np.float32); my = ((90 - np.degrees(lat)) / 180 * Hg).astype(np.float32)
+    im = cv2.remap(GLOBE, mx, my, cv2.INTER_LINEAR).astype(np.float32)
+    shade = (0.35 + 0.65 * z)[..., None]; im = im * shade
+    rim = np.exp(-((np.sqrt(r2) - 1) ** 2) / 0.0015)[..., None] * np.array([60, 160, 255])
+    stars = (np.random.RandomState(3).rand(h, w) > 0.9985)[..., None] * 180
+    out = np.where(ins[..., None], im, stars) + rim * 0.8
+    return cv2.resize(np.clip(out, 0, 255).astype(np.uint8), (W, H), interpolation=cv2.INTER_CUBIC)
+CLOUD = None
+def clouds(fr, t):
+    global CLOUD
+    if CLOUD is None:
+        rs = np.random.RandomState(7); c = np.zeros((270, 960), np.float32)
+        for k, sz in enumerate([(4, 12), (8, 24), (16, 48), (32, 96)]):
+            c += cv2.resize(rs.rand(*sz).astype(np.float32), (960, 270), interpolation=cv2.INTER_CUBIC) / (k + 1)
+        c = np.clip((c - c.mean()) / c.std() * 0.5 - 0.2, 0, 1); CLOUD = np.concatenate([c, c], 1)
+    off = int(t * 40) % 960; m = cv2.resize(CLOUD[:, off:off + 960], (W, H))[..., None] * 0.35
+    return (fr.astype(np.float32) * (1 - m) + 225 * m).astype(np.uint8)
+def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None, intro=None):
     """cam=(z,cx,cy) ; route=[(lon,lat)...] with (t_start,t_end); pins=[(lon,lat,label,t_on,col)]"""
     def f(t, t0, t1):
+        if intro:
+            lo, la, d = intro; u = (t - t0) / d
+            if u < 1:
+                rad = 230 * (1 + 7 * ease(u) ** 2); g = globe(lo + 25 * (1 - ease(u)), la - 8 * (1 - ease(u)), rad)
+                if u > 0.7:
+                    m_ = g0(t0 + d, t0 + d, t1); k = (u - 0.7) / 0.3; g = (g * (1 - k) + m_ * k).astype(np.uint8)
+                return g
+            t0 = t0 + d
+        return clouds(g0(t, t0, t1), t)
+    def g0(t, t0, t1):
         base, P = mapbase(key_, ext, hi); p = ease((t - t0) / (t1 - t0))
         Hb, Wb = base.shape[:2]
         def C(c):

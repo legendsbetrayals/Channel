@@ -111,7 +111,9 @@ def bigcap(fr, t, c):
         p = eout(u / 0.25); pin = min(1, u / 0.1); sc = 1.0; dx = (1 - p) * W * 0.55; blur = 0
     sc *= (1 + 0.02 * u) * (1 + 0.06 * (1 - pout))
     al = pin * pout
-    dark = 0.38 * min(1, u / 0.2) * pout
+    hero = c.get('tier') == 'H'
+    dark = (0.42 if hero else 0.0) * min(1, u / 0.2) * pout
+    if not hero: sc *= 0.74
     fr = (fr.astype(np.float32) * (1 - dark)).astype(np.uint8)
     im = bc_img(lines, c['sizes'], c['cols'], c.get('glow', False))
     if A == 'type':
@@ -153,11 +155,14 @@ for c in CFG['caps']:
     t0 = T(o_on); t1 = max(T(o_hold) + 1.2, t0 + 1.8)
     sizes = [int(s) for s in style.split('/')[0].split(',')]
     cols = [COLS[x] for x in style.split('/')[1].split(',')]
-    CAPS.append({'t0': t0, 't1': t1, 'lines': lines, 'sizes': sizes, 'cols': cols, 'glow': 'g' in style.split('/')[-1],
+    tier = CFG.get('tiers', {}).get(lines[0], 'S')
+    if tier == 'M': continue
+    CAPS.append({'tier': tier, 't0': t0, 't1': t1, 'lines': lines, 'sizes': sizes, 'cols': cols, 'glow': 'g' in style.split('/')[-1],
                  'y': c[4] if len(c) > 4 else H / 2 - 40, 'sfx': c[5] if len(c) > 5 else 'boom2'})
 # no overlapping caps: trim earlier
 CAPS.sort(key=lambda c: c['t0'])
 for a, b in zip(CAPS, CAPS[1:]):
+    if a['t1'] > b['t0'] - 1.5: a['t1'] = max(a['t0'] + 1.3, b['t0'] - 1.5)
     if a['t1'] > b['t0'] - 0.08: a['t1'] = b['t0'] - 0.08
 R.HIDE.extend([(c['t0'] - 0.15, c['t1']) for c in CAPS])
 
@@ -165,7 +170,8 @@ R.HIDE.extend([(c['t0'] - 0.15, c['t1']) for c in CAPS])
 def V(name, off=0.0, sp=1.0, z0=1.0, z1=1.06, cx=.5, cy=.5):
     def f(t, t0, t1):
         fr = vat(name, off + (t - t0) * sp); p = (t - t0) / max(0.01, t1 - t0)
-        return cover(fr, z0 + (z1 - z0) * p, cx, cy)
+        dr = (hash(name) % 3 - 1) * 0.035
+        return cover(fr, z0 + (z1 - z0) * p, cx + dr * (p - 0.5), cy - 0.01 * (p - 0.5))
     return f
 def I(name, z0=1.04, z1=1.16, c0=(.5, .5), c1=(.5, .5)): return R.S_img(name, z0, z1, c0, c1)
 def ARC(photo, label, bg):
@@ -173,6 +179,16 @@ def ARC(photo, label, bg):
         b = cover(img(bg), 1.1, .5, .5) if not bg.startswith('v_') else cover(vat(bg, (t - t0)), 1.1, .5, .5)
         return archive(b, t, t0, t1, photo, label, b)
     return f
+_sh = []
+for k, s_ in enumerate(CFG['shots']):
+    _sh.append(s_)
+    if s_[1] == 'v' and k + 1 < len(CFG['shots']):
+        a_, b_ = T(s_[0]), T(CFG['shots'][k + 1][0])
+        if b_ - a_ > 3.2 and 53 <= a_ <= 76:
+            mid = s_[0] + (CFG['shots'][k + 1][0] - s_[0]) / 2
+            q = list(s_); q[0] = mid; q[3] = s_[3] + (mid - s_[0]) * (s_[4] if len(s_) > 4 else 1.0); q[5] = 1.16; q[6] = 1.24
+            _sh.append(q)
+CFG['shots'] = _sh
 SH = []
 for k, s in enumerate(CFG['shots']):
     o, kind = s[0], s[1]
@@ -186,7 +202,17 @@ for k, s in enumerate(CFG['shots']):
 STAMPS = [(T(o), n, title) for o, n, title in CFG.get('stamps', [])]
 TAGS = [(T(o), a, b) for o, a, b in CFG.get('tags', [])]
 FLASH = [T(o) for o in CFG.get('flash', [])]
+for k_, v_ in CFG.get('keyc', {}).items(): R.KEYC[k_] = COLS[v_]
 
+def texture(fr):
+    sm = cv2.resize(fr, (480, 270), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    lum = sm.max(-1, keepdims=True)
+    hal = cv2.GaussianBlur(np.clip(lum - 0.72, 0, 1) * sm, (0, 0), 9) * np.array([1.0, 0.55, 0.3])
+    st = np.clip(lum - 0.9, 0, 1) * 6
+    st = cv2.blur(st, (161, 1))[..., None] if st.ndim == 2 else cv2.blur(st[..., 0], (161, 1))[..., None]
+    st = st * np.array([0.35, 0.6, 1.0])
+    add = cv2.resize(hal * 0.55 + st * 0.5, (W, H), interpolation=cv2.INTER_LINEAR)
+    return np.clip(fr.astype(np.float32) + add * 255, 0, 255).astype(np.uint8)
 def stamp(fr, t):
     for a, n, title in STAMPS:
         d = t - a
@@ -212,6 +238,7 @@ def frame(i):
     isface = getattr(fn, 'face', False)
     fr = np.clip(fr, 0, 255).astype(np.uint8)
     fr = (fr.astype(np.float32) * R.VIG ** 0.5).astype(np.uint8) if isface else grade(fr, i)
+    fr = texture(fr)
     for c in CAPS: fr = bigcap(fr, t, c)
     for a, x, y in TAGS:
         if a <= t < a + 3.2: fr = tag(fr, t, a, a + 3.2, x, y)

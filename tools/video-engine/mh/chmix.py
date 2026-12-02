@@ -1,3 +1,4 @@
+import json
 import sys, numpy as np, subprocess
 sys.argv=['ch.py', sys.argv[1]]
 exec(open('ch.py').read().split("if __name__")[0])
@@ -10,8 +11,19 @@ v=load('voice_proc.wav'); voice=np.zeros((N,2),np.float32)
 for a,b,s in segs:
     seg=v[int(a*SR):int(b*SR)].copy(); f=int(.015*SR); seg[:f]*=np.linspace(0,1,f)[:,None]; seg[-f:]*=np.linspace(1,0,f)[:,None]
     i=int(s*SR); n=min(len(seg),N-i); voice[i:i+n]+=seg[:n]
-m=load(CFG.get('music','sfx/music2.wav')); off=int(CFG.get('music_off',0)*SR)
-music=np.zeros((N,2),np.float32); L=min(N,len(m)-off); music[:L]=m[off:off+L]
+music=np.zeros((N,2),np.float32)
+cues=CFG['music']
+for k,(st,nm,off) in enumerate(cues):
+    a0=T(st) if k else 0.0; a1=(T(cues[k+1][0]) if k+1<len(cues) else DUR/1)+1.5
+    trk=load(f'sfx/{nm}.mp3'); i0=int(a0*SR); i1=min(N,int(a1*SR)); seg=trk[int(off*SR):int(off*SR)+(i1-i0)].copy()
+    seg/=max(1e-6,np.abs(seg).max())*1.25
+    fi=int(1.5*SR); env_=np.ones(len(seg),np.float32)
+    if k: env_[:fi]=np.linspace(0,1,fi)
+    if k+1<len(cues): env_[-fi:]=np.minimum(env_[-fi:],np.linspace(1,0,fi))
+    music[i0:i0+len(seg)]+=seg*env_[:,None]
+for st,d in CFG.get('silence',[]):
+    c=T(st); i0=int((c-d)*SR); i1=int(c*SR); f=int(.25*SR)
+    g=np.ones(N,np.float32); g[i0:i1]=0.02; g=np.convolve(g,np.ones(f)/f,'same'); music*=g[:,None]
 env=np.abs(voice).mean(1); k=int(.25*SR); env=np.convolve(env,np.ones(k)/k,'same')
 duck=np.where(env>0.01,db(-17),db(-9)).astype(np.float32); duck=np.convolve(duck,np.ones(int(.4*SR))/int(.4*SR),'same')
 music*=duck[:,None]*db(-2)
@@ -28,14 +40,19 @@ def put(n,at,g=0,dur=None,fade=.25,peak=False):
     if i<N: n_=min(len(a),N-i); sfx[i:i+n_]+=a[:n_]*db(g)
 import re
 for c in CAPS:
-    A=c.get('anim') or anim_of(c); t0=c['t0']
-    if A=='slam':  put('slam',t0+0.16,-3,1.6,.5,peak=True); put('boom1',t0+0.16,-8,1.0,.4)
-    elif A=='hit': put('hit',t0+0.02,-4,1.4,.5,peak=True)
-    elif A=='glitch': put('glitch',t0,-5,0.6,.2); put('data',t0-0.1,-9,0.8,.3)
-    elif A=='shutter': put('shutter2',t0,-2,0.7,.2,peak=True); put('boom2',t0,-12,0.6,.3)
-    elif A=='type': put('type',t0,-4,0.6,.15); put('swish',t0-0.05,-12,0.5,.2)
-    else: put('swish',t0+0.12,-4,0.7,.2,peak=True)
-    put('slide',c['t1']-0.4,-14,0.45,.2)   # soft exit swish
+    A=c.get('anim') or anim_of(c); t0=c['t0']; H_=c.get('tier')=='H'
+    if H_:
+        if A=='slam': put('slam',t0+0.16,-2,1.6,.5,peak=True)
+        else: put('hit',t0+0.02,-2,1.4,.5,peak=True)
+        put('subdrop',t0+0.02,-3,2.2,.6,peak=True)
+    else:
+        if A=='slam': put('click',t0,-7,0.4,.1); put('swish',t0+0.1,-9,0.6,.2,peak=True); put('boom2',t0+0.1,-14,0.6,.3)
+        elif A=='glitch': put('glitch',t0,-9,0.5,.2)
+        elif A=='shutter': put('shutter2',t0,-6,0.6,.2,peak=True)
+        elif A=='type': put('type',t0,-8,0.6,.15)
+        elif A=='hit': put('click',t0,-6,0.4,.1); put('boom2',t0,-11,0.6,.3)
+        else: put('swish',t0+0.12,-8,0.6,.2,peak=True)
+    put('slide',c['t1']-0.4,-17,0.45,.2)
 for (t0,t1,fn) in SH[1:]: put('whoosh1',t0-0.28,-12,0.6,.25)
 for tf in FLASH: put('riser',tf-1.6,-12,1.6,.1)
 for a,n,ti in STAMPS: put('pop',a,-5)
@@ -48,7 +65,15 @@ for sh in CFG['shots']:
         put('travel',ra,-4,rb-ra+0.6,.6); put('whoosh2',ra,-9,0.8,.3)
     for p in re.findall(r"'[A-Z ]+',T\(([\d.]+)\)",sh[2]): put('ping',T(float(p)),-4,0.9,.3); put('boom2',T(float(p)),-14,0.6,.3)
     put('data',T(sh[0]),-10,0.9,.3)
-mix=voice+music+sfx; mix/=max(1,np.abs(mix).max()/.95)
+amb=np.zeros((N,2),np.float32); AC={}
+for (t0,t1,fn),sh in zip(SH,CFG['shots']):
+    key=next((v for k,v in CFG.get('amb',{}).items() if k in json.dumps(sh)),None)
+    if not key: continue
+    if key not in AC: x=load(f'sfx/amb_{key}.mp3'); AC[key]=x/max(1e-6,np.sqrt((x**2).mean()))*0.05
+    x=AC[key]; i0=int(max(0,t0-0.4)*SR); i1=min(N,int((t1+0.4)*SR)); n_=min(i1-i0,len(x)); seg=x[int(7*SR):int(7*SR)+n_].copy(); n_=len(seg)
+    f=int(.4*SR); seg[:f]*=np.linspace(0,1,f)[:,None]; seg[-f:]*=np.linspace(1,0,f)[:,None]; amb[i0:i0+n_]+=seg
+amb*=np.where(env>0.01,db(-4),db(0))[:,None]
+mix=voice+music+sfx+amb*db(-6); mix/=max(1,np.abs(mix).max()/.95)
 mix.astype(np.float32).tofile('tmp.raw')
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','tmp.raw','-af','alimiter=limit=0.89:level=false,loudnorm=I=-12:TP=-1:LRA=9','-ar',str(SR),f'v2/{sys.argv[1]}.wav'])
 print('ok',DUR)
