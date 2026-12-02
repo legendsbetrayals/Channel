@@ -142,3 +142,21 @@ Workflow rules:
   - everything else → whip slide + swish
   - every exit gets a soft slide.
 - SFX are normalized and placed peak-to-frame, loud: −2 to −5 dB under the voice, never −17.
+
+### Premium polish standards (user-approved 2026-12-02; apply to EVERY video)
+1. CAPTION TIERS. Every name, place and date is still captioned.
+   - HERO (6–8 per chapter: deaths, twists, key dates): big, full animation, impact + sub-drop, frame darkened.
+   - STANDARD (names, places, dates): about 70% size, quicker, lighter SFX (click, shutter, swish), soft local shadow only, no frame darkening.
+   - MINOR (small impact words): a coloured keyword in the running caption, not a big caption.
+   - Target: big-caption screen time 35–45%, never above 50%.
+2. Darken the frame ONLY for HERO captions.
+3. At least 1.5 s of clean picture between big captions; emotional shots get room to breathe.
+4. Sound by tier: hero = impact + sub-drop, loud; standard = click, shutter or swish at a moderate level.
+5. SILENCE BEATS: before the biggest reveals (deaths, betrayals) dip the music to silence for about 1 s, then hit.
+6. VARIED PACING: tension beats get cuts every 1.5–2.5 s; emotional faces hold 4–5 s. Never a uniform rhythm.
+7. CAMERA: every clip gets a slow push-in or parallax drift; faces get a slow push.
+8. FILM TEXTURE: subtle grain, halation on highlights, anamorphic streak flares on practical lights (candles, lamps, sun).
+9. AMBIENT SOUND under the voice for every scene (rain, sea and ship horn, jungle insects, clocks, crowds, trains), at a low level.
+10. MUSIC ARC: the score follows the story emotion (tender → dread → grief → rise), changing per section with crossfades, never one flat track.
+11. MAPS: the first map flies in from space (globe → region), with cloud wisps; night city lights for night scenes.
+12. MONEY SHOT: 1 per chapter. Use Artlist unlimited models first (browser). Paid Artlist tokens are allowed only if needed, capped at 3–4K tokens per video. Do NOT use Google Flow credits for this.
