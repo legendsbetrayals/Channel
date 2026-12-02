@@ -82,3 +82,31 @@ Never use the Mac's main ~/Downloads.
 - Sensitive subjects (dancers etc.): elegant and fully covered, ad-safe.
 - Review checkpoint: deliver the finished first 60–90s hook for approval, then build the rest.
 - Always transcribe the actual recording for word-level sync, even when the script matches the repo.
+
+## Production recipe v3, as used on the approved Mata Hari hook (Dec 2026)
+Pipeline:
+1. Extract audio from the MOV, then Adobe Enhance (user drags the file in, 50%). Transcribe with faster-whisper word timestamps.
+2. Find retakes by energy plus a re-transcribe of suspicious gaps. Keep the best take. Never clip word ends: check the energy until it is below -45 dB.
+3. Assets:
+   - Character reference: Nano Banana 2 / Seedream 5.5 in Artlist, saved as a Reference (@name).
+   - Scenes with characters: Nano Banana 2 + @ref, then animated with Kling 2.5 Turbo Pro 1080p unlimited (4 parallel, reselect the model every time).
+   - Non-character stills: Flow Nano Banana 2.1 (0 credits, parallel), downloaded via JS fetch.
+   - Hero shots: Flow Veo 3.1 Fast (20 cr), downloaded as 1080p.
+   - Real archive: Wikimedia Commons public domain (rate-limited: sleep between calls).
+4. Face: green-screen key, subject shifted to centre, dark set background with drift. Big words are drawn BETWEEN the background and the body layer, left and right of the body, with edge letters tucked behind him. Each word pops on its spoken time.
+5. Overlays:
+   - typewriter date card with a click per character
+   - location tag
+   - archive photo card with tilt, shadow and label
+   - number pop-ups (12, 41) and a counter (50,000) with an SFX trimmed to the count duration
+   - neon/glow big words
+   - video-fill title
+   - gunshot flash and shake on the exact word
+6. Running captions: 2-4 words, bottom bar, keyword colours. The WHOLE chunk is hidden if it overlaps any big caption, counter or title window (no duplication).
+7. SFX: every SFX trimmed with a fade so nothing bleeds past its scene. Whooshes 0.75 s, booms ≤1.2 s, braams ≤1.6 s except the title.
+8. Images: never repeat the same image or clip close together. Reuse only if unavoidable, and far apart with a different crop.
+9. Use maps (neon borders, routes, tokens) and cards (documents, highlighter, photos) for storytelling in every chapter.
+
+Workflow rules:
+- Render PER CHAPTER into separate parts (parts/chNN.mp4) plus one audio mix. A fix re-renders only the affected chapter (a few minutes), then a quick concat. Never re-render the whole video for a small fix.
+- Ask for all permissions ONCE at the start, then work unattended.
