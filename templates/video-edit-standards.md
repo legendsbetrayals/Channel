@@ -160,3 +160,4 @@ Workflow rules:
 10. MUSIC ARC: the score follows the story emotion (tender → dread → grief → rise), changing per section with crossfades, never one flat track.
 11. MAPS: the first map flies in from space (globe → region), with cloud wisps; night city lights for night scenes.
 12. MONEY SHOT: 1 per chapter. Use Artlist unlimited models first (browser). Paid Artlist tokens are allowed only if needed, capped at 3–4K tokens per video. Do NOT use Google Flow credits for this.
+- MUSIC TONE (user rule): never happy, bright or uplifting tracks. Always a dark cinematic score: dark orchestral, mysterious, suspense pulses, mournful post-classical, dark epic hybrid for the builds. Check the mood tags before picking (dark, mysterious, suspense, mournful, epic); reject any tagged hopeful, happy or inspirational.
