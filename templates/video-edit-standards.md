@@ -71,3 +71,8 @@ The new standard:
 3. Claude edits inside that video folder.
 4. The final render goes to `L&B/Finalized Videos/`.
 Never use the Mac's main ~/Downloads.
+
+## AI generation budget
+- Bulk (about 90% of the shots): Artlist UNLIMITED models only, through the browser (never the Artlist MCP). Kling 2.5 Turbo Pro 1080p for video, Nano Banana 2 2K for images. Check the Unlimited toggle on every generation.
+- Hero shots only: Google Flow (Veo), 1000 credits/month. Spend about 250 per video, saved for the cold open, the biggest reveals and the climax. Check the credit cost in Flow before each generation. Use Fast mode for most and Quality only for 1–2 key shots.
+- Real archive photos and documents come from public-domain sources, not AI.
