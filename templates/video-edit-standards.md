@@ -124,3 +124,8 @@ Workflow rules:
   - frame-step through chapter seams
   - check for frozen or duplicate frames (ffmpeg freezedetect / mpdecimate)
 - Deliver chapter by chapter for approval.
+
+### Big-caption placement rule (learned Mata Hari ch1-2 v3 → v4)
+- Never cut text with a per-frame person mask: the AI cut-out jitters every frame, so moving hands and hair make letters flicker and get clipped.
+- Place each big caption fully in the clear space beside the subject (find the subject once per caption; leave 80 px of gap; scale down to fit, minimum 45%). Text never covers the face or subject and is never covered by it.
+- Keep a 60 px safe margin from the frame edges, so no letter is cut off.
