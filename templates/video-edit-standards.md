@@ -64,3 +64,10 @@ The new standard:
 - FACE: original framing, smooth push-ins on emotional lines, a +15% snap punch-in on reveals, a dark, premium, story-matched set, sharpening only.
 - SOUND: a trailer-style score that changes per chapter, risers into reveals, sub-drops and braams on titles, whooshes on transitions, scene foley, music ducked under the voice. Master about −12 LUFS with real dynamics (not −8).
 - STRUCTURE: cold open, title stinger, open loops before chapters, animated chapter cards with SFX.
+
+## Folder workflow (Mac: ~/Documents/L&B)
+1. AI tools (Artlist, Flow, Adobe) download into `L&B/Downloads` (Chrome's download location).
+2. Claude moves the files into `L&B/Claude Work/<NN Title>/` (e.g. `42 Mata Hari`), sorted into scenes/, images/, audio/.
+3. Claude edits inside that video folder.
+4. The final render goes to `L&B/Finalized Videos/`.
+Never use the Mac's main ~/Downloads.
