@@ -76,3 +76,9 @@ Never use the Mac's main ~/Downloads.
 - Bulk (about 90% of the shots): Artlist UNLIMITED models only, through the browser (never the Artlist MCP). Kling 2.5 Turbo Pro 1080p for video, Nano Banana 2 2K for images. Check the Unlimited toggle on every generation.
 - Hero shots only: Google Flow (Veo), 1000 credits/month. Spend about 250 per video, saved for the cold open, the biggest reveals and the climax. Check the credit cost in Flow before each generation. Use Fast mode for most and Quality only for 1–2 key shots.
 - Real archive photos and documents come from public-domain sources, not AI.
+
+## Defaults confirmed (Dec 2026)
+- Face on camera 15–20%: hook, chapter turns, key opinions. The rest is cinematic scenes.
+- Sensitive subjects (dancers etc.): elegant and fully covered, ad-safe.
+- Review checkpoint: deliver the finished first 60–90s hook for approval, then build the rest.
+- Always transcribe the actual recording for word-level sync, even when the script matches the repo.
