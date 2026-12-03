@@ -18,7 +18,7 @@ def t2o(t):
     for a, b, s in segs:
         if s <= t < s + (b - a) + 1e-6: return a + (t - s)
     return segs[-1][1]
-FIX = {'Matahari.': 'Mata Hari.', 'Matahari': 'Mata Hari', 'Matahari,': 'Mata Hari,', 'Margarita': 'Margaretha', 'Girtrude': 'Geertruida', 'Leewarden,': 'Leeuwarden,',
+FIX = {'Ladox,': 'Ladoux,', 'Ladocs,': 'Ladoux,', 'Ladoc,': 'Ladoux,', 'Jules': 'jewels', 'Silk': 'silk', 'Girtruda': 'Geertruida', 'H21': 'H-21', 'H21.': 'H-21.', 'Vadym': 'Vadim', 'Moslov': 'Maslov', 'Moslov.': 'Maslov.', 'Ladocs': 'Ladoux', 'Ladoc': 'Ladoux', 'Clunett': 'Clunet', 'Liwarden,': 'Leeuwarden,', 'scenes.': '', 'actress.': '', 'Guidme,': 'Guimet,', 'Edward': 'Édouard', 'Andre': 'André', 'Matahari.': 'Mata Hari.', 'Matahari': 'Mata Hari', 'Matahari,': 'Mata Hari,', 'Margarita': 'Margaretha', 'Girtrude': 'Geertruida', 'Leewarden,': 'Leeuwarden,',
        'McLeod.': 'MacLeod.', 'McLeod': 'MacLeod', 'Jean,': 'Jeanne,', 'Jean': 'Jeanne', 'Jean.': 'Jeanne.', 'Guimette,': 'Guimet,', 'carrier': 'career', 'Krummer': 'Kroemer',
        'first': 'furs', 'Madame': 'Vadim', 'Ladox.': 'Ladoux.', 'Ladox': 'Ladoux', "George's": 'Georges', 'Kelly.': 'Kalle.', 'Kelly': 'Kalle', 'Elysees': 'Elysée',
        'mutinite.': 'mutinied.', 'Mordnet,': 'Mornet,', 'Mordnet': 'Mornet', 'Edward': 'Edouard', 'Clonet,': 'Clunet,', 'fines,': 'files,', 'musloff': 'Maslov', 'win': 'Vincennes.',

@@ -45,6 +45,8 @@ def cover(a, z, cx, cy):
     return cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 VC = {}
 def vframes(name):
+    if name not in VC and len(VC) >= 3:
+        VC.pop(next(iter(VC)))
     if name not in VC:
         cap = cv2.VideoCapture(f'clips/{name}.mp4'); fr = []
         fps = cap.get(cv2.CAP_PROP_FPS) or 24
@@ -121,10 +123,25 @@ KEYC = {'dangerous': (235, 40, 50), 'spy': (235, 40, 50), 'deaths': (235, 40, 50
         'secret': (60, 220, 255), 'files,': (60, 220, 255), 'radio': (60, 220, 255), 'message': (60, 220, 255), 'century': (60, 220, 255),
         'German': (255, 196, 60), 'French': (60, 220, 255), 'trial': (235, 40, 50), 'evidence': (235, 40, 50), 'grief.': (60, 220, 255),
         'Mata': (255, 196, 60), 'Hari.': (255, 196, 60), 'Hari': (255, 196, 60), '1917,': (255, 196, 60), '50,000': (235, 40, 50)}
+KEEPT = ['world war one', 'first world war', 'world war', 'musée guimet', 'mata hari', 'rudolf macleod', 'the hague', 'monte carlo',
+ 'georges ladoux', 'arnold kalle', 'andré mornet', 'karl kroemer', 'vadim maslov', 'édouard clunet', 'dutch east indies', 'east indies',
+ 'eiffel tower', 'eye of the day', 'agent h-21', '20,000 francs', 'million francs', '1 million', 'young russian', 'double agent', 'firing squad']
+def _norm(x): return x.lower().strip('.,?!:;"\'')
+def _joined(a, b):
+    for p in KEEPT:
+        ws = p.split()
+        for i in range(len(ws) - 1):
+            if _norm(a) == ws[i] and _norm(b) == ws[i + 1]: return True
+    return False
 def chunks():
     out = []; cur = []
     for w in WORDS:
-        if cur and (len(cur) >= 4 or w[0] - cur[-1][1] > 0.45 or cur[-1][2][-1] in '.,?'):
+        brk = cur and (len(cur) >= 4 or w[0] - cur[-1][1] > 0.45 or cur[-1][2][-1] in '.,?!')
+        if brk and _joined(cur[-1][2], w[2]) and len(cur) < 6 and cur[-1][2][-1] not in '.?!': brk = False
+        if brk and len(cur) == 1 and _joined(cur[-1][2], w[2]): brk = False
+        MON = ('january','february','march','april','may','june','july','august','september','october','november','december')
+        if brk and len(cur) < 6 and (_norm(cur[-1][2]) in MON or (_norm(cur[-1][2]).isdigit() and len(cur) >= 1 and _norm(cur[-2][2] if len(cur) > 1 else '') in MON) or (_norm(w[2]).isdigit() and len(_norm(w[2])) == 4 and cur[-1][2].endswith(','))): brk = False
+        if brk:
             out.append(cur); cur = []
         cur.append(w)
     if cur: out.append(cur)
@@ -267,8 +284,8 @@ def archive(fr, t, t0, t1, photo, label, bg):
     slide = (1 - eout((t - t0) / 0.5)) * 300
     base = paste(base, shadowed(im, 30, 230), W / 2 - 160, H / 2 + slide, 1.0, sc)
     # label
-    l = text_img([label], 36, (255, 196, 60, 255), 800)
-    base = paste(base, shadowed(l, 8), W / 2 + 330, H / 2 - 300, cl((t - t0 - 0.5) / 0.4))
+    l = text_img([label], 30, (255, 214, 140, 255), 700)
+    base = paste(base, shadowed(l, 8), W / 2 + 170 + l.width / 2, H / 2 + 250, cl((t - t0 - 0.5) / 0.4))
     return cv2.addWeighted(fr, 1 - q, base, q, 0) if q < 1 else base
 
 # ---------------- face ----------------

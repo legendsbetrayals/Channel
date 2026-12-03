@@ -40,7 +40,7 @@ def endscreen(t, i):
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     gl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(gl)
     a = eout(t / 0.8)
-    boxes = [(80, 360, 720, 720, 'LATEST VIDEO'), (1200, 360, 1840, 720, 'WATCH NEXT')]
+    boxes = [(88, 366, 712, 720, 'LATEST VIDEO'), (1196, 366, 1820, 720, 'WATCH NEXT')]  # measured YouTube Studio geometry
     for k, (x0, y0, x1, y1, lab) in enumerate(boxes):
         dx = (1 - eout(max(0, t - 0.15 * k) / 0.9)) * (-300 if k == 0 else 300)
         x0 += dx; x1 += dx
@@ -51,11 +51,11 @@ def endscreen(t, i):
         d.line([(max(x0, sx), y0), (min(x1, sx + 120), y0)], fill=(255, 240, 200, int(220 * a)), width=4)
         d.text(((x0 + x1) / 2, y0 - 50), lab, font=R.font(46, 900), fill=(255, 255, 255, int(255 * a)), anchor='mm')
         d.line([((x0 + x1) / 2 - 60, y0 - 18), ((x0 + x1) / 2 + 60, y0 - 18)], fill=(*GOLD, int(255 * a)), width=3)
-    cx, cy, r = 960, 540, 221
+    cx, cy, r = 961, 550, 148  # subscribe circle, measured
     pr = r * (0.9 + 0.1 * eout(t / 0.9)); pulse = 1 + 0.03 * math.sin(t * 3)
     g.ellipse((cx - pr * pulse - 8, cy - pr * pulse - 8, cx + pr * pulse + 8, cy + pr * pulse + 8), outline=(215, 40, 50, int(230 * a)), width=16)
     d.ellipse((cx - pr, cy - pr, cx + pr, cy + pr), outline=(*GOLD, int(255 * a)), width=4)
-    d.text((cx, cy + r + 60), 'SUBSCRIBE', font=R.font(56, 900), fill=(255, 255, 255, int(255 * a)), anchor='mm')
+    d.text((cx, cy + r + 62), 'SUBSCRIBE', font=R.font(56, 900), fill=(255, 255, 255, int(255 * a)), anchor='mm')
     d.text((cx, cy + r + 112), 'LEGENDS & BETRAYALS', font=R.font(30, 700), fill=(*GOLD, int(255 * a)), anchor='mm')
     d.text((cx, 150), 'THE BETRAYAL CONTINUES', font=R.font(64, 900), fill=(255, 255, 255, int(255 * eout(max(0, t - 0.3) / 0.8))), anchor='mm')
     gl = gl.filter(ImageFilter.GaussianBlur(14))
