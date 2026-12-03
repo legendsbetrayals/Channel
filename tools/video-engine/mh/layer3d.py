@@ -31,7 +31,19 @@ if __name__ == '__main__':
     keep = np.zeros_like(dm)
     for k in range(1, n_):
         if st[k, 4] > dm.size * 0.004: keep[lab == k] = 1
-    m = np.maximum(m, cv2.GaussianBlur(keep.astype(np.float32), (0, 0), 2.0))
+    m = np.maximum(m, keep.astype(np.float32))
+    # make the subject a SOLID matte: binarize, close gaps, fill all interior holes, then feather only the outer edge
+    b = (m > 0.35).astype(np.uint8)
+    b = cv2.morphologyEx(b, cv2.MORPH_CLOSE, np.ones((31, 31), np.uint8))
+    ff = b.copy(); hh, ww = b.shape; msk = np.zeros((hh + 2, ww + 2), np.uint8)
+    cv2.floodFill(ff, msk, (0, 0), 1)                     # paint outside
+    b = np.maximum(b, 1 - ff)                             # holes (not reachable from outside) become solid
+    n2, lab2, st2, _ = cv2.connectedComponentsWithStats(b)
+    b2 = np.zeros_like(b)
+    for k in range(1, n2):
+        if st2[k, 4] > b.size * 0.004: b2[lab2 == k] = 1
+    m = cv2.GaussianBlur(cv2.erode(b2, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 1.6)
+    cv2.imwrite('/tmp/matte.png', (m * 255).astype(np.uint8))
     Pb = cv2.GaussianBlur(P, (0, 0), 1.6)                      # far plane slightly soft (depth of field)
     rs = np.random.RandomState(4); dust = [(rs.rand() * W, rs.rand() * H, rs.rand() * 2 + 0.6, rs.rand()) for _ in range(70)]
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-c:v', 'libx264', '-crf', '15', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)

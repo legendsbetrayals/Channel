@@ -227,6 +227,8 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 ### Parallax = layer3d.py (PROFESSIONAL, replaces parallax3.py)
 - For every still with people: generate the still in Flow (Nano Banana) → in Flow's editor ask "Remove the [person] … keep everything else exactly identical" → download both at 2K (free upscale).
 - Subject matte = person mask ∪ difference matte (original vs clean plate), so held objects (a hat, a letter, a glass) stay with the subject.
+- The matte must be SOLID: binarize, close gaps, flood-fill every interior hole, keep large components, feather only the outer edge (~1.6 px). Dark objects over dark backgrounds otherwise turn see-through.
+- QA per layered shot: inspect a crop of first/middle/last frames around the subject and any held object; no see-through patches, no ghost edges.
 - Far plane = clean plate, slightly soft (depth of field), slow drift + 3D yaw. Near plane = the subject as a RIGID card, so bodies never distort. Optional floating dust in front. Moves: 'orbit' (arc + push) or 'dolly' (straight push).
 - Stills prompts must say "no text, no signage, no lettering" (Flow added shop-window lettering).
 ### (old) parallax3.py — depth warp, only for empty scenes with no people
