@@ -73,6 +73,8 @@ for (t0,t1,fn),sh in zip(SH,CFG['shots']):
     x=AC[key]; i0=int(max(0,t0-0.4)*SR); i1=min(N,int((t1+0.4)*SR)); n_=min(i1-i0,len(x)); seg=x[int(7*SR):int(7*SR)+n_].copy(); n_=len(seg)
     f=int(.4*SR); seg[:f]*=np.linspace(0,1,f)[:,None]; seg[-f:]*=np.linspace(1,0,f)[:,None]; amb[i0:i0+n_]+=seg
 amb*=np.where(env>0.01,db(-4),db(0))[:,None]
+if 'subscribe' in CFG:
+    a=T(CFG['subscribe']); put('click',a+1.25,-3,0.4,.1); put('pop',a+1.3,-6); put('click',a+2.35,-3,0.4,.1); put('ping',a+2.4,-4,0.9,.3); put('swish',a,-8,0.6,.2)
 mix=voice+music+sfx+amb*db(-6); mix/=max(1,np.abs(mix).max()/.95)
 mix.astype(np.float32).tofile('tmp.raw')
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(SR),'-i','tmp.raw','-af','alimiter=limit=0.89:level=false,loudnorm=I=-12:TP=-1:LRA=9','-ar',str(SR),f'v2/{sys.argv[1]}.wav'])

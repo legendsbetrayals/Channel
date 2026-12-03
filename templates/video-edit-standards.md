@@ -161,3 +161,11 @@ Workflow rules:
 11. MAPS: the first map flies in from space (globe → region), with cloud wisps; night city lights for night scenes.
 12. MONEY SHOT: 1 per chapter. Use Artlist unlimited models first (browser). Paid Artlist tokens are allowed only if needed, capped at 3–4K tokens per video. Do NOT use Google Flow credits for this.
 - MUSIC TONE (user rule): never happy, bright or uplifting tracks. Always a dark cinematic score: dark orchestral, mysterious, suspense pulses, mournful post-classical, dark epic hybrid for the builds. Check the mood tags before picking (dark, mysterious, suspense, mournful, epic); reject any tagged hopeful, happy or inspirational.
+
+### Overnight pipeline lessons (Mata Hari full build)
+- Artlist unlimited (Gemini Omni): max 6 parallel; a "reasonable use" pause after about 45–50 clips that lasts a few hours. Prompts that mention her age, police arrests, firing squads or bodies get rejected. If a reference-based prompt fails, retry with "an elegant dark-haired woman…" and no reference.
+- Get finished clips via the Artlist list_generations fileUrl and curl (free, no Mac round-trip). Map clips to prompts by submission order.
+- Render with sup.py (auto-renders every chunk whose clips exist). QA = whisper transcript of each chapter plus freezedetect.
+- Validate archive photos with cv2.imread before use (several Wikimedia downloads were HTML pages).
+- End screen: hollow gold 640×360 video slots left and right, a 442 px subscribe circle in the centre (YouTube 615×345 / 294 at 1280 scale), "THE BETRAYAL CONTINUES", 10 s.
+- Check free disk on the Mac before committing large exports (~3 GB needed for the 1440p final).

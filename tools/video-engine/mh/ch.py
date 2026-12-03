@@ -176,7 +176,7 @@ def V(name, off=0.0, sp=1.0, z0=1.0, z1=1.06, cx=.5, cy=.5):
 def I(name, z0=1.04, z1=1.16, c0=(.5, .5), c1=(.5, .5)): return R.S_img(name, z0, z1, c0, c1)
 def ARC(photo, label, bg):
     def f(t, t0, t1):
-        b = cover(img(bg), 1.1, .5, .5) if not bg.startswith('v_') else cover(vat(bg, (t - t0)), 1.1, .5, .5)
+        b = cover(vat(bg, (t - t0)), 1.1, .5, .5) if os.path.exists(f'clips/{bg}.mp4') else cover(img(bg), 1.1, .5, .5)
         return archive(b, t, t0, t1, photo, label, b)
     return f
 _sh = []
@@ -213,6 +213,39 @@ def texture(fr):
     st = st * np.array([0.35, 0.6, 1.0])
     add = cv2.resize(hal * 0.55 + st * 0.5, (W, H), interpolation=cv2.INTER_LINEAR)
     return np.clip(fr.astype(np.float32) + add * 255, 0, 255).astype(np.uint8)
+def subscribe_ui(fr, t):
+    if 'subscribe' not in CFG: return fr
+    a = T(CFG['subscribe']); d = t - a
+    if not (0 <= d < 4.6): return fr
+    al = eout(d / 0.3) * ease((4.6 - d) / 0.4)
+    clicked = d > 1.25; bell = d > 2.35
+    im = Image.new('RGBA', (900, 200), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+    pop = 1 + 0.08 * math.exp(-max(0, d - 1.25) * 10) if clicked else 1.0
+    col = (60, 60, 64, 245) if clicked else (215, 30, 40, 250)
+    dr.rounded_rectangle((20, 50, 560, 150), 50, fill=col)
+    dr.text((290, 100), 'SUBSCRIBED' if clicked else 'SUBSCRIBE', font=R.font(58, 900), fill=(255, 255, 255, 255), anchor='mm')
+    # bell
+    bx, by = 700, 100; ang = math.sin(max(0, d - 2.35) * 30) * 25 * math.exp(-max(0, d - 2.35) * 3) if bell else 0
+    b = Image.new('RGBA', (140, 140), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+    bc = (255, 200, 60, 255) if bell else (235, 235, 235, 255)
+    bd.ellipse((40, 22, 100, 96), fill=bc); bd.rectangle((40, 58, 100, 96), fill=bc); bd.polygon([(30, 100), (110, 100), (100, 88), (40, 88)], fill=bc)
+    bd.ellipse((60, 98, 80, 118), fill=bc); bd.ellipse((63, 12, 77, 26), fill=bc)
+    if bell:
+        for k in (1, 2):
+            bd.arc((10 - 8 * k, 20 - 8 * k, 130 + 8 * k, 120 + 8 * k), 200, 250, fill=(255, 200, 60, 200), width=5)
+            bd.arc((10 - 8 * k, 20 - 8 * k, 130 + 8 * k, 120 + 8 * k), 290, 340, fill=(255, 200, 60, 200), width=5)
+    b = b.rotate(ang, resample=Image.BICUBIC, center=(70, 20)); im.alpha_composite(b, (bx - 70, by - 70))
+    # cursor
+    if d < 1.25: cx, cy = 290 + 400 * (1 - eout(d / 1.1)), 110 + 160 * (1 - eout(d / 1.1))
+    elif d < 2.35: u = eout((d - 1.25) / 0.9); cx, cy = 290 + (bx - 290) * u, 110 + (by + 10 - 110) * u
+    else: cx, cy = bx, by + 10
+    press = (1.15 < d < 1.35) or (2.25 < d < 2.45)
+    sz = 0.8 if press else 1.0
+    pts = [(0, 0), (0, 46), (12, 35), (21, 56), (29, 52), (20, 32), (36, 32)]
+    dr2 = ImageDraw.Draw(im); P_ = [(cx + x * sz, cy + y * sz) for x, y in pts]
+    dr2.polygon(P_, fill=(255, 255, 255, 255), outline=(0, 0, 0, 255))
+    im = im.resize((int(im.width * pop), int(im.height * pop)))
+    return paste(fr, shadowed(im, 14, 200), W / 2 - 60, H - 300, al)
 def stamp(fr, t):
     for a, n, title in STAMPS:
         d = t - a
@@ -243,6 +276,7 @@ def frame(i):
     for a, x, y in TAGS:
         if a <= t < a + 3.2: fr = tag(fr, t, a, a + 3.2, x, y)
     fr = stamp(fr, t)
+    fr = subscribe_ui(fr, t)
     if not isface: fr = letterbox(fr)
     return R.draw_running(fr, t, not isface)
 
