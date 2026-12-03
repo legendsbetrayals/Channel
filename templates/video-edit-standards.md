@@ -235,3 +235,9 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Depth map (MiDaS) split into NEAR/FAR with a soft edge (no cut-outs, no inpainting: those leave ghosts like a floating hat). The far plane moves as one unit (≈1%), the near plane counter-moves (≈2.6%), plus a slow dolly-in (1.10→1.18) and a slight 3D perspective orbit (yaw ≈3.5%). Never warp the background per pixel (swirl).
 ### End screen (measured from YouTube Studio, 1920×1080)
 - Left video box: x 88–712, y 366–720 (624×354). Subscribe circle: centre (961, 550), Ø 296. Right video box: x 1196–1820, y 366–720.
+
+## ARTLIST REFERENCE UPLOADS (fixed 2026-12-03)
+- Browser file uploads to Artlist fail (S3 PUT blocked from the extension) → NEVER ask the user to upload.
+- Route: commit ref image to public repo `assets/refs/<video#>/` → Artlist MCP `upload_image` with the raw.githubusercontent URL (free, not a generation) → in the video prompt bar: **+ → Image → My Library → My Uploads** → select → "Add 1 Image" → reference it as `@img1, same face`.
+- Existing characters (@matahari, @macleod) stay the face source for anyone already on screen in reused clips; new sheets only for characters without one.
+- Rejection triggers seen: "arrest/military police", sick child + character ref. Reword (kepis, sealed paper) or switch the row to a layered Flow still.
