@@ -223,8 +223,8 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 
 ### Text placement & legibility (user feedback 2026-12-03)
 - Text NEVER covers a face. Detect faces/people per shot (person mask) and place titles in the clearest region. For split screens, labels go in the lower third over a soft gradient.
-- Legibility: when the background is light or busy, add a soft local scrim (blurred dark radial gradient) behind the text block; white/ivory titles with a strong soft shadow; gold reserved for small labels on dark areas.
-### Parallax = true layers
-- Subject layer (person mask) moves rigidly as the near plane; the inpainted background is a far plane with slow drift, slight 3D perspective tilt and depth-of-field blur. Never warp the background per pixel (it causes swirling). Keep relative motion small (~1.8%) so the inpainted area stays hidden.
+- Legibility: when the background is light or busy, add a soft local scrim (blurred dark radial gradient) behind the text block; white/ivory titles with a strong soft shadow; gold reserved for small labels on dark areas. Small labels/dates over bright areas: heavier weight (800), warm light-gold (255,214,140), wider tracking, double shadow, inside the scrim.
+### Parallax = parallax3.py (user-approved look)
+- Depth map (MiDaS) split into NEAR/FAR with a soft edge (no cut-outs, no inpainting: those leave ghosts like a floating hat). The far plane moves as one unit (≈1%), the near plane counter-moves (≈2.6%), plus a slow dolly-in (1.10→1.18) and a slight 3D perspective orbit (yaw ≈3.5%). Never warp the background per pixel (swirl).
 ### End screen (measured from YouTube Studio, 1920×1080)
 - Left video box: x 88–712, y 366–720 (624×354). Subscribe circle: centre (961, 550), Ø 296. Right video box: x 1196–1820, y 366–720.
