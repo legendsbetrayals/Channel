@@ -197,3 +197,26 @@ Workflow rules:
 - End screen: match YouTube Studio's actual element positions (measure a real Studio template), not blog numbers.
 ### Process (mandatory)
 - Plan → user approval → produce → full audit (edit points, shot table, captions, loudness, freezes, watch-through) → fix → final QA report → deliver. Show one sample chapter for approval before mass production.
+
+## RETENTION TOOLKIT (apply ALL editing-level devices in every video)
+Editing-level (always):
+- Pre-chapter cliffhanger: hook line + stinger into each chapter card. Hook payoff/callback at the climax (return to the hook image).
+- Stakes freeze-frames at emotional peaks (red outline + label/counter).
+- Character freeze-frame intros for every key person: freeze + desaturate + NAME · ROLE · one-line hook stamp.
+- Evidence board through-line: corkboard with photos + red string, revisited as new people join; full web at the end.
+- Split-screen comparisons: real photo vs recreation, "what she said / what was true", two sides at once (e.g. working for France AND Germany).
+- MYTH ✕ / FACT ✓ stamps with SFX on legends and misconceptions.
+- Animated counters for money, deaths, dates (roll-up + tick + impact).
+- Pattern interrupt every 20–30 s: change of visual type (map → document → face → freeze → clip).
+- Real documents: public-domain newspapers/documents (Gallica, Chronicling America…) as aged pages with push-in, highlighter sweep, red circle, translation, source tag. Reconstructions only as clearly labelled stylised cards, never fake "real" scans.
+- Public-domain historical film (archive.org, Commons, LoC, NARA): rights logged per clip in a credits file, graded and framed as archive.
+- Signature Legends & Betrayals sound logo on every chapter card + outro.
+- Heartbeat/ticking bed under rising tension, cut to silence at the reveal.
+- Quote voice treatment (old-radio/gramophone filter) on quoted lines.
+- Mid-video viewer question on screen at ~60%.
+- Chapter progress indicator ("CHAPTER 6 OF 10" + thin timeline) on chapter cards; YouTube chapters in the description.
+- Visual next-video tease before the end screen.
+Script-level (Claude writes these into all NEW scripts): open loops (3–4 per video, before drop-off points) and retention lines every 30–45 s ("But here's what no one knew…").
+
+## LOOK & FEEL (non-negotiable)
+Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional. Refined typography (no clutter), restrained colour, elegant motion, generous negative space. Small and big captions both elegant and consistent. Cards, maps, documents and freeze-frames share one premium design system. Emotion first: pauses, music arc, silence beats, close-ups.
