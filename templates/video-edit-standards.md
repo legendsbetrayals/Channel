@@ -223,8 +223,13 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 
 ### Text placement & legibility (user feedback 2026-12-03)
 - Text NEVER covers a face. Detect faces/people per shot (person mask) and place titles in the clearest region. For split screens, labels go in the lower third over a soft gradient.
-- Legibility: when the background is light or busy, add a soft local scrim (blurred dark radial gradient) behind the text block; white/ivory titles with a strong soft shadow; gold reserved for small labels on dark areas. Small labels/dates over bright areas: heavier weight (800), warm light-gold (255,214,140), wider tracking, double shadow, inside the scrim.
-### Parallax = parallax3.py (user-approved look)
+- Legibility: when the background is light or busy, add a soft local scrim (blurred dark radial gradient) behind the text block; white/ivory titles with a strong soft shadow; gold reserved for small labels on dark areas. Date labels get an animated thin red underline (~4 px, deep red 206,34,40) that wipes in left→right over 0.45 s, exactly the width of the text, with a soft swish. Small labels/dates over bright areas: heavier weight (800), warm light-gold (255,214,140), wider tracking, double shadow, inside the scrim.
+### Parallax = layer3d.py (PROFESSIONAL, replaces parallax3.py)
+- For every still with people: generate the still in Flow (Nano Banana) → in Flow's editor ask "Remove the [person] … keep everything else exactly identical" → download both at 2K (free upscale).
+- Subject matte = person mask ∪ difference matte (original vs clean plate), so held objects (a hat, a letter, a glass) stay with the subject.
+- Far plane = clean plate, slightly soft (depth of field), slow drift + 3D yaw. Near plane = the subject as a RIGID card, so bodies never distort. Optional floating dust in front. Moves: 'orbit' (arc + push) or 'dolly' (straight push).
+- Stills prompts must say "no text, no signage, no lettering" (Flow added shop-window lettering).
+### (old) parallax3.py — depth warp, only for empty scenes with no people
 - Depth map (MiDaS) split into NEAR/FAR with a soft edge (no cut-outs, no inpainting: those leave ghosts like a floating hat). The far plane moves as one unit (≈1%), the near plane counter-moves (≈2.6%), plus a slow dolly-in (1.10→1.18) and a slight 3D perspective orbit (yaw ≈3.5%). Never warp the background per pixel (swirl).
 ### End screen (measured from YouTube Studio, 1920×1080)
 - Left video box: x 88–712, y 366–720 (624×354). Subscribe circle: centre (961, 550), Ø 296. Right video box: x 1196–1820, y 366–720.
