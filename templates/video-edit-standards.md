@@ -169,3 +169,31 @@ Workflow rules:
 - Validate archive photos with cv2.imread before use (several Wikimedia downloads were HTML pages).
 - End screen: hollow gold 640×360 video slots left and right, a 442 px subscribe circle in the centre (YouTube 615×345 / 294 at 1280 scale), "THE BETRAYAL CONTINUES", 10 s.
 - Check free disk on the Mac before committing large exports (~3 GB needed for the 1440p final).
+
+## QA FAILURES FROM MATA HARI v6 → PERMANENT RULES (user feedback 2026-12-03)
+### Root causes (never repeat)
+- Transcript-only QA hides stumbles. Every edit point must be checked by ear and by waveform: 1.5 s either side of each cut, never cut within 150 ms of a word, keep a natural breath between sentences. Whisper segment timing hides retakes inside a line (e.g. "March 13, [wrong take + silence] 1905"): look for gaps over 1 s between words inside a segment.
+- A character reference left attached in Artlist puts her in every clip. Attach a reference ONLY when that character is in the shot, and check every clip against the narration line before use.
+- Contact sheets only catch technical faults. Story QA needs a shot table: narration line → on-screen content → pass/fail (wrong character, AI artefacts such as a door opening through a person, duplicates, historical accuracy).
+### Audio / pacing
+- Fix every retake and clipped word (e.g. "wife", "suspected / Mata Hari", "most historians").
+- Emotional pauses of 0.8–1.5 s after big beats (bankruptcy, a death, a verdict, an execution), each with its own cinematic moment and SFX. Do not rush; clarity over speed.
+### Characters
+- A reference for every recurring character (protagonist, spouse, children, officers, judges, and the next video's lead, e.g. Napoleon), reused across videos.
+- Clip uniqueness: each clip used once except deliberate callbacks. No duplicated images.
+### Chapters / music
+- Chapter transition about 2.5 s: music tail-out, riser, dip to black, chapter card + impact, short pause, new score fades in. No abrupt music or chapter starts.
+### Maps
+- Slow and readable: 6–8 s per move, holds on key frames, routes drawn at a readable pace. Use period-correct borders (e.g. 1914) for historical eras.
+### Captions
+- Big captions are timed from word timestamps: in 0.1 s before the word, hold at least 1.5 s after it. No big caption when a map pin or card already shows the same text (no duplicates).
+- Running captions are ALWAYS on while the narrator speaks. They hide only while a big caption is on screen. When it ends, they resume at the start of the next phrase, never mid-sentence.
+- Phrase chunking by natural pauses and punctuation. Keep-together list: names, places, dates, numbers with units, titles (e.g. "World War One", "Mata Hari", "Dutch East Indies", "20,000 francs", "Captain Georges Ladoux"). Never split these across lines, in running or big captions.
+- Automatic QA: zero moments over 0.3 s of narration with no caption; zero running captions starting mid-phrase.
+### Visual storytelling
+- Biography cards for key people (photo, name, role, dates). Parallax 3D on archive photos. Explainer graphics: timeline, "web of betrayal" relationship map, money trail, document/telegram cards.
+### Quality
+- Preferred pipeline: high-res key frame (Nano Banana + references) → animate with Kling 2.5 Turbo Pro 1080p (unlimited). Export 1440p. 4K only via a dedicated upscaler (e.g. Topaz).
+- End screen: match YouTube Studio's actual element positions (measure a real Studio template), not blog numbers.
+### Process (mandatory)
+- Plan → user approval → produce → full audit (edit points, shot table, captions, loudness, freezes, watch-through) → fix → final QA report → deliver. Show one sample chapter for approval before mass production.
