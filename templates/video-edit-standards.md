@@ -241,3 +241,11 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Route: commit ref image to public repo `assets/refs/<video#>/` → Artlist MCP `upload_image` with the raw.githubusercontent URL (free, not a generation) → in the video prompt bar: **+ → Image → My Library → My Uploads** → select → "Add 1 Image" → reference it as `@img1, same face`.
 - Existing characters (@matahari, @macleod) stay the face source for anyone already on screen in reused clips; new sheets only for characters without one.
 - Rejection triggers seen: "arrest/military police", sick child + character ref. Reword (kepis, sealed paper) or switch the row to a layered Flow still.
+
+## CHARACTER CONSISTENCY AUDIT (added 2026-12-03, Mata Hari #42)
+- Before reusing ANY old clip, frame-grab every clip showing a named character and compare against the locked reference. v6 reuse audit found 5 mismatches (Ladoux x2, Kalle x2, Mornet wrong age/role) → regenerated with refs.
+- Characters already established by an Artlist @character (e.g. @matahari, @macleod) must ALWAYS be generated in Artlist with that character — never via a Flow sheet (different face).
+- Verify the character chip is attached before clicking Generate (zoom on prompt bar). A "text-to-video" result in list_generations = reference was NOT attached → reject.
+- Artlist image models have NO unlimited mode → stills go to Flow (free) using the same sheets as Artlist uploads (identical faces).
+- Flow clean plates: + ingredients → pick still → "Edit this exact image: remove the person … keep everything else identical". Pair plates to originals automatically by min median abs diff (<7 = match).
+- Flow bulk 2K download script (dl2k) skips index 0 → download newest tile manually.
