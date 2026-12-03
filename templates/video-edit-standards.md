@@ -220,3 +220,11 @@ Script-level (Claude writes these into all NEW scripts): open loops (3–4 per v
 
 ## LOOK & FEEL (non-negotiable)
 Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional. Refined typography (no clutter), restrained colour, elegant motion, generous negative space. Small and big captions both elegant and consistent. Cards, maps, documents and freeze-frames share one premium design system. Emotion first: pauses, music arc, silence beats, close-ups.
+
+### Text placement & legibility (user feedback 2026-12-03)
+- Text NEVER covers a face. Detect faces/people per shot (person mask) and place titles in the clearest region. For split screens, labels go in the lower third over a soft gradient.
+- Legibility: when the background is light or busy, add a soft local scrim (blurred dark radial gradient) behind the text block; white/ivory titles with a strong soft shadow; gold reserved for small labels on dark areas.
+### Parallax = true layers
+- Subject layer (person mask) moves rigidly as the near plane; the inpainted background is a far plane with slow drift, slight 3D perspective tilt and depth-of-field blur. Never warp the background per pixel (it causes swirling). Keep relative motion small (~1.8%) so the inpainted area stays hidden.
+### End screen (measured from YouTube Studio, 1920×1080)
+- Left video box: x 88–712, y 366–720 (624×354). Subscribe circle: centre (961, 550), Ø 296. Right video box: x 1196–1820, y 366–720.
