@@ -264,3 +264,9 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Face-cam segments are never cut, punched-in, frozen, or covered by cards; chapter pauses never fall inside face-cam.
 - Big captions: 3 fixed size tiers, consistent across video; wrap long lines instead of shrinking.
 - QA gate after every step (not only at the end).
+
+## CLIP INGEST QA (added v8)
+- Run cropdetect on every generated clip at ingest. Any side (pillarbox) bar > 8 px: crop it out at the original aspect ratio, then scale back up (keep the original in clips/orig/). Top/bottom bars under ~90 px at 720p are hidden by the 2.39 letterbox.
+- Voice-ratio QA is measured on speech samples only (the pause SFX are meant to be loud). Gate: every window ≥ 10 dB, median ≥ 18 dB.
+- Captions: no single-word fragments; a lonely word joins the neighbouring phrase.
+- Maps: dark cinematic grade, comet route the camera follows, pulsing pins, gold label plates with leader lines, faint clouds, vignette.

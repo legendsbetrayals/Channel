@@ -145,6 +145,15 @@ def chunks():
             out.append(cur); cur = []
         cur.append(w)
     if cur: out.append(cur)
+    m = []   # merge 1-word fragments into the following phrase (no lonely 'BECAUSE,')
+    for ck in out:
+        if m and len(m[-1]) == 1 and ck[0][0] - m[-1][-1][1] < 0.5 and len(ck) < 5: m[-1] = m[-1] + ck
+        else: m.append(ck)
+    m2 = []
+    for ck in m:   # a lonely last word joins the phrase before it
+        if m2 and len(ck) == 1 and ck[0][0] - m2[-1][-1][1] < 0.5 and len(m2[-1]) <= 5: m2[-1] = m2[-1] + ck
+        else: m2.append(ck)
+    out = m2
     res = []
     for k, c in enumerate(out):
         t1 = out[k + 1][0][0] if k + 1 < len(out) else c[-1][1] + 0.6

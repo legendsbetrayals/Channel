@@ -1,6 +1,6 @@
 import os
 import json, math, sys, os, subprocess, numpy as np, cv2
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import render as R
 from render import W, H, FPS, cl, ease, eout, eback, img, cover, vat, grade, letterbox, text_img, paste, shadowed, typecard, counter, archive, tag, word_img, bigwords, big_fill
 sys.path.insert(0, '/home/claude/edit'); from keyer import key
@@ -99,13 +99,14 @@ def mapbase(key_, ext, hi):
             for k, rg in enumerate(p):
                 pts = [P(*q) for q in rg]
                 if len(pts) < 3: continue
-                if col and k == 0: d.polygon(pts, fill=(*col, 46))
-                d.line(pts + [pts[0]], fill=(*col, 255) if col else (235, 240, 255, 70), width=5 if col else 2)
-                if col: gd.line(pts + [pts[0]], fill=col, width=22)
+                if col and k == 0: d.polygon(pts, fill=(*col, 28))
+                d.line(pts + [pts[0]], fill=(*col, 200) if col else (230, 215, 180, 55), width=3 if col else 2)
+                if col: gd.line(pts + [pts[0]], fill=col, width=10)
     glow = glow.filter(ImageFilter.GaussianBlur(20))
-    out = np.clip(np.asarray(im).astype(np.float32) + np.asarray(glow).astype(np.float32) * 1.35, 0, 255).astype(np.uint8)
+    base2 = np.asarray(im).astype(np.float32) * np.array([0.86, 0.9, 0.95]) * 0.82   # darker cinematic grade
+    out = np.clip(base2 + np.asarray(glow).astype(np.float32) * 0.55, 0, 255).astype(np.uint8)
     MAPC[key_] = (out, P); return MAPC[key_]
-CY = (60, 230, 255); RD = (255, 50, 70); GD = (255, 190, 60)
+CY = (120, 200, 235); RD = (220, 70, 70); GD = (232, 185, 95)
 GLOBE = None
 def globe(lon0, lat0, rad, size=(960, 540)):
     global GLOBE
@@ -133,7 +134,7 @@ def clouds(fr, t):
         for k, sz in enumerate([(4, 12), (8, 24), (16, 48), (32, 96)]):
             c += cv2.resize(rs.rand(*sz).astype(np.float32), (960, 270), interpolation=cv2.INTER_CUBIC) / (k + 1)
         c = np.clip((c - c.mean()) / c.std() * 0.5 - 0.2, 0, 1); CLOUD = np.concatenate([c, c], 1)
-    off = int(t * 40) % 960; m = cv2.resize(CLOUD[:, off:off + 960], (W, H))[..., None] * 0.35
+    off = int(t * 40) % 960; m = cv2.GaussianBlur(cv2.resize(CLOUD[:, off:off + 960], (W, H)), (0, 0), 25)[..., None] * 0.10
     return (fr.astype(np.float32) * (1 - m) + 225 * m).astype(np.uint8)
 def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None, intro=None):
     """cam=(z,cx,cy) ; route=[(lon,lat)...] with (t_start,t_end); pins=[(lon,lat,label,t_on,col)]"""
@@ -155,7 +156,14 @@ def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None, intro=N
                 X, Y = P(c[1], c[2]); return (c[0], X / Wb, Y / Hb)
             return c
         c0, c1 = C(cam0), C(cam1)
-        z = c0[0] + (c1[0] - c0[0]) * p; cx = c0[1] + (c1[1] - c0[1]) * p; cy = c0[2] + (c1[2] - c0[2]) * p; s = max(W / Wb, H / Hb) * z
+        z = c0[0] + (c1[0] - c0[0]) * p; cx = c0[1] + (c1[1] - c0[1]) * p; cy = c0[2] + (c1[2] - c0[2]) * p
+        if route:
+            pts_, (ra_, rb_) = route; q_ = ease(cl((t - ra_) / (rb_ - ra_)))
+            seg_n = len(pts_) - 1; fi = q_ * seg_n; i_ = min(int(fi), seg_n - 1); u_ = fi - i_
+            hx_, hy_ = P(pts_[i_][0] + (pts_[i_ + 1][0] - pts_[i_][0]) * u_, pts_[i_][1] + (pts_[i_ + 1][1] - pts_[i_][1]) * u_)
+            r_ = cl((t - ra_) / (rb_ - ra_)); wf = 0.9 * min(1, r_ * 4, (1 - r_) * 2 + 0.5) if t >= ra_ else 0.0
+            cx = cx * (1 - wf) + hx_ / Wb * wf; cy = cy * (1 - wf) + hy_ / Hb * wf; z *= 1 + 0.12 * wf
+        s = max(W / Wb, H / Hb) * z
         cw, ch = W / s, H / s; x0 = min(max(cx * Wb - cw / 2, 0), Wb - cw); y0 = min(max(cy * Hb - ch / 2, 0), Hb - ch)
         M = np.float32([[s, 0, -x0 * s], [0, s, -y0 * s]])
         fr = cv2.warpAffine(base, M, (W, H), flags=cv2.INTER_LINEAR)
@@ -172,31 +180,51 @@ def map_shot(key_, ext, hi, cam0, cam1, route=None, pins=(), token=None, intro=N
                 (xa, ya), (xb, yb) = sp[i], sp[i + 1]; mx, my = (xa + xb) / 2, (ya + yb) / 2 - 0.18 * math.hypot(xb - xa, yb - ya)
                 for k in range(40):
                     u = k / 40; dense.append(((1 - u) ** 2 * xa + 2 * (1 - u) * u * mx + u * u * xb, (1 - u) ** 2 * ya + 2 * (1 - u) * u * my + u * u * yb))
-            dense.append(sp[-1]); n = max(2, int(len(dense) * q))
+            dense.append(sp[-1]); n = max(2, int(len(dense) * ease(q)))
             seg = dense[:n]
-            for k in range(0, len(seg) - 1, 2): d.line([seg[k], seg[k + 1]], fill=(255, 220, 120, 255), width=5)
-            g.line(seg, fill=(255, 170, 40, 255), width=18)
+            g.line(seg, fill=(255, 190, 90, 150), width=8)                       # soft glow of the whole path
+            d.line(seg, fill=(255, 236, 200, 170), width=3)                      # fine persistent line
+            tail = seg[-min(len(seg), 28):]
+            for k in range(len(tail) - 1):                                        # comet tail: brighter + thicker toward head
+                a_ = (k + 1) / len(tail); d.line([tail[k], tail[k + 1]], fill=(255, 245, 225, int(255 * a_)), width=int(3 + 7 * a_))
+                g.line([tail[k], tail[k + 1]], fill=(255, 170, 60, int(255 * a_)), width=int(10 + 26 * a_))
             if 0 < q < 1.0 or token:
-                hx, hy = seg[-1]
-                g.ellipse((hx - 26, hy - 26, hx + 26, hy + 26), fill=(255, 200, 80, 255))
-                d.ellipse((hx - 13, hy - 13, hx + 13, hy + 13), fill=(255, 255, 255, 255), outline=(255, 170, 40, 255), width=4)
+                hx, hy = seg[-1]; rs_ = np.random.RandomState(int(t * 30))
+                g.ellipse((hx - 40, hy - 40, hx + 40, hy + 40), fill=(255, 200, 110, 255))
+                d.ellipse((hx - 10, hy - 10, hx + 10, hy + 10), fill=(255, 255, 255, 255))
+                for _ in range(10):                                               # sparks
+                    sx_, sy_ = hx - rs_.rand() * 60 + 20, hy + (rs_.rand() - .5) * 40; r_ = 1 + rs_.rand() * 2.5
+                    d.ellipse((sx_ - r_, sy_ - r_, sx_ + r_, sy_ + r_), fill=(255, 220, 160, int(200 * rs_.rand())))
         for lo, la, lab, ton, col in pins:
             if t < ton: continue
-            a = eout((t - ton) / 0.35); X, Y = S(lo, la); pr = 10 + 26 * ((t - ton) * 1.2 % 1)
-            g.ellipse((X - 20, Y - 20, X + 20, Y + 20), fill=(*col, int(255 * a)))
-            d.ellipse((X - pr, Y - pr, X + pr, Y + pr), outline=(*col, int(200 * (1 - ((t - ton) * 1.2 % 1)) * a)), width=3)
-            d.ellipse((X - 9, Y - 9, X + 9, Y + 9), fill=(255, 255, 255, int(255 * a)))
-            f_ = R.font(40, 800); tw = f_.getbbox(lab)[2]
-            d.text((X + 22, Y - 52), lab, font=f_, fill=(255, 255, 255, int(255 * a)), stroke_width=3, stroke_fill=(0, 0, 0, int(220 * a)))
+            a = eout((t - ton) / 0.35); X, Y = S(lo, la)
+            for ph_ in (0.0, 0.5):
+                fr_ = ((t - ton) * 0.9 + ph_) % 1; pr = 8 + 46 * fr_
+                d.ellipse((X - pr, Y - pr, X + pr, Y + pr), outline=(*col, int(210 * (1 - fr_) * a)), width=3)
+            g.ellipse((X - 22, Y - 22, X + 22, Y + 22), fill=(*col, int(255 * a)))
+            d.ellipse((X - 8, Y - 8, X + 8, Y + 8), fill=(255, 255, 255, int(255 * a)), outline=(*col, int(255 * a)), width=3)
+            parts = lab.split(' · '); f1 = ImageFont.truetype('/home/claude/mh/fonts/Cinzel.ttf', 42); f2 = ImageFont.truetype('/home/claude/mh/fonts/Inter.ttf', 22)
+            tw = max(f1.getlength(parts[0]), f2.getlength(parts[1]) if len(parts) > 1 else 0) + 44; th = 70 if len(parts) > 1 else 58
+            side_ = 1 if X < W * 0.7 else -1; lx = X + side_ * 70; ly = Y - 90 if Y > 260 else Y + 30
+            u2 = eout((t - ton - 0.1) / 0.35)
+            d.line((X, Y, X + side_ * 40 * u2, ly + th / 2, lx, ly + th / 2), fill=(*GD, int(220 * u2)), width=2)
+            bx0 = lx if side_ > 0 else lx - tw
+            d.rectangle((bx0, ly, bx0 + tw * u2, ly + th), fill=(12, 12, 14, int(200 * u2)), outline=(*GD, int(230 * u2)), width=2)
+            if u2 > 0.6:
+                al_ = int(255 * cl((u2 - 0.6) / 0.4))
+                d.text((bx0 + 22, ly + (24 if len(parts) > 1 else th / 2)), parts[0], font=f1, fill=(245, 236, 215, al_), anchor='lm')
+                if len(parts) > 1: d.text((bx0 + 22, ly + 54), parts[1], font=f2, fill=(*GD, al_), anchor='lm')
         gl = gl.filter(ImageFilter.GaussianBlur(14))
         fr = fr.astype(np.float32)
         G = np.asarray(gl).astype(np.float32); fr = fr + G[..., :3] * (G[..., 3:] / 255) * 0.9
         O = np.asarray(ov).astype(np.float32); A = O[..., 3:] / 255; fr = fr * (1 - A) + O[..., :3] * A
         fr = np.clip(fr, 0, 255).astype(np.uint8)
-        k = 0.075; src = np.float32([[0, 0], [W, 0], [W, H], [0, H]]); dst = np.float32([[-W * k, -H * .06], [W * (1 + k), -H * .06], [W, H], [0, H]])
+        k = 0.11; src = np.float32([[0, 0], [W, 0], [W, H], [0, H]]); dst = np.float32([[-W * k, -H * .06], [W * (1 + k), -H * .06], [W, H], [0, H]])
         fr = cv2.warpPerspective(fr, cv2.getPerspectiveTransform(src, dst), (W, H), borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
         hz = np.clip(1 - np.arange(H) / (H * 0.45), 0, 1)[:, None, None] ** 2
         fr = fr * (1 - 0.45 * hz) + np.array([20, 40, 60]) * 0.45 * hz
+        yy_, xx_ = np.mgrid[0:H, 0:W]; vg = np.clip(np.hypot((xx_ - W / 2) / W, (yy_ - H / 2) / H) * 1.7, 0, 1) ** 1.6
+        fr = fr * 0.86 * (1 - 0.7 * vg[..., None]) * np.array([1.04, 1.0, 0.92])
         return np.clip(fr, 0, 255).astype(np.uint8)
     return f
 
@@ -330,7 +358,7 @@ for k, (o, fn) in enumerate(SHOTS):
         z, cx, cy = VAR[j % 4]
         g = fn if j == 0 else (lambda F, Z, X, Y, A, B: (lambda t, a, b: cover(F(t, A, B), Z, X, Y)))(fn, z, cx, cy, t0, t1)
         SH.append((t0 + j * L, t0 + (j + 1) * L, g))
-PUNCH[:] = [T(x) for x in (362.9, 418.0, 552.0, 562.3, 764.6, 776.5, 789.0, 799.6)]
+PUNCH[:] = []   # no punch-in zooms on face cam (user rule: face segments smooth)
 
 STAMPS = [(111.4, '01', 'THE DUTCH GIRL'), (157.7, '02', 'JAVA'), (239.6, '03', 'THE DANCE'), (304.2, '04', 'WAR'),
           (334.3, '05', 'AGENT H-21'), (375.2, '06', 'THE TRAP'), (427.3, '07', 'MADRID'), (484.95, '08', 'THE TRIAL'),

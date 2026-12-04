@@ -19,10 +19,11 @@ def shadow(lay, r=16, k=0.8):
     s = lay.split()[3].filter(ImageFilter.GaussianBlur(r)); o = Image.new('RGBA', lay.size, (0, 0, 0, 0)); o.putalpha(s.point(lambda v: int(v * k)))
     o.alpha_composite(lay); return o
 def comp(fr, lay, a=1.0):
+    a = float(min(1.0, max(0.0, a)))
     if a <= 0: return fr
-    L = np.asarray(lay).astype(np.float32); al = L[..., 3:] / 255 * a
-    return (fr.astype(np.float32) * (1 - al) + L[..., :3] * al).astype(np.uint8)
-def dark(fr, k): return (fr.astype(np.float32) * (1 - k)).astype(np.uint8)
+    L = np.asarray(lay).astype(np.float32); al = np.clip(L[..., 3:] / 255 * a, 0, 1)
+    return np.clip(fr.astype(np.float32) * (1 - al) + L[..., :3] * al, 0, 255).astype(np.uint8)
+def dark(fr, k): return np.clip(fr.astype(np.float32) * (1 - min(1, max(0, k))), 0, 255).astype(np.uint8)
 def bgclip(name, t, t0, z=1.08):
     if name and os.path.exists(f'clips/{name}.mp4'): return cover(vat(name, 0.3 + (t - t0)), z + 0.02 * (t - t0), .5, .5)
     return film_black(t)
@@ -42,9 +43,11 @@ def frame_of(clip, ts=2.0):
     c = cv2.VideoCapture(f'clips/{clip}.mp4'); c.set(1, int(ts * 24)); ok, f = c.read()
     return cv2.cvtColor(f, cv2.COLOR_BGR2RGB) if ok else np.zeros((H, W, 3), np.uint8)
 # ------------------------------------------------------------------ chapter card (during inserted gap)
-CHN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
+CHN = ['I', 'II', 'III', 'IV']
 def chapter_card(fr, t, g0, g1, kd):
     n, title, sub = kd.split('|'); d = t - g0; D = g1 - g0
+    if d < 0:   # last 0.3 s before the act pause: outgoing shot dips to black
+        return np.clip(fr.astype(np.float32) * min(1.0, -d / 0.3), 0, 255).astype(np.uint8)
     a = eout(d / 0.35) * ease((g1 + 0.5 - t) / 0.55)
     base = film_black(t)
     if t > g1: fr2 = fr
@@ -52,19 +55,19 @@ def chapter_card(fr, t, g0, g1, kd):
     lay = layer(); dr = ImageDraw.Draw(lay)
     sc = 1 + 0.03 * d
     u = eout(d / 0.6)
-    txt(dr, (W / 2, H / 2 - 150), 'CHAPTER  ' + n, F('Cinzel.ttf', 40), (*GOLD, int(255 * u)), track=10)
+    txt(dr, (W / 2, H / 2 - 150), 'ACT  ' + n, F('Cinzel.ttf', 40), (*GOLD, int(255 * u)), track=10)
     dr.line((W / 2 - 220 * u, H / 2 - 105, W / 2 + 220 * u, H / 2 - 105), fill=(*RED, 230), width=3)
     tf = F('Playfair.ttf', 118 if len(title) < 14 else 96)
     txt(dr, (W / 2, H / 2), title, tf, (*IVORY, int(255 * eout((d - 0.15) / 0.5))), track=4)
     txt(dr, (W / 2, H / 2 + 105), sub, F('Cormorant.ttf', 46), (*LG, int(255 * eout((d - 0.35) / 0.5))), track=6)
     k = CHN.index(n); y = H / 2 + 200
-    for i in range(10):
-        x = W / 2 + (i - 4.5) * 46; on = i <= k
+    for i in range(4):
+        x = W / 2 + (i - 1.5) * 60; on = i <= k
         dr.ellipse((x - 7, y - 7, x + 7, y + 7), fill=(*(RED if i == k else GOLD), 255 if on else 70))
     out = comp(fr2, shadow(lay, 18), a if t > g1 else 1.0)
     if t <= g1:
         # crossfade into the card from the incoming frame and flash on impact
-        if d < 0.35: out = (fr.astype(np.float32) * (1 - d / 0.35) + out.astype(np.float32) * (d / 0.35)).astype(np.uint8)
+        if d < 0.45: out = np.clip(out.astype(np.float32) * max(0, d / 0.45), 0, 255).astype(np.uint8)  # rise from black, never from a frozen frame
         fl = math.exp(-abs(d - 0.32) * 18) * 0.35
         out = np.clip(out.astype(np.float32) + 255 * fl * np.array([1, .85, .6]), 0, 255).astype(np.uint8)
     return out
@@ -103,6 +106,7 @@ def make(spec, prev, T, md=None):
     g = sp.get('g') or spec.get('g')
     fn = {'doc': g_doc, 'split': g_split, 'myth': g_myth, 'freeze': g_freeze, 'counter': g_counter, 'evidence': g_evidence,
           'hero': g_hero, 'quote': g_quote, 'stamp': g_stamp, 'chapter': g_chapterbg}.get(g, g_hero)
+    if g == 'doc': return g_doc(sp, prev, md)
     return fn(dict(spec, **sp), prev)
 def g_chapterbg(sp, prev):
     bg = sp.get('bg') or prev
@@ -116,43 +120,14 @@ def paper(w, h):
     yy, xx = np.mgrid[0:h, 0:w]; e = np.clip(1 - np.minimum.reduce([xx, yy, w - xx, h - yy]) / 60, 0, 1)
     a = a - e[..., None] * 70
     return Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert('RGBA')
-def g_doc(sp, prev):
-    big = sp.get('big'); w, h = (1060, 700)
-    P = paper(w, h); d = ImageDraw.Draw(P)
-    txt(d, (w / 2, 70), sp['head'], F('Playfair.ttf', 34), (40, 30, 20, 255))
-    d.line((60, 105, w - 60, 105), fill=(60, 45, 30, 255), width=2)
-    rows = []; y = 190
-    for i, line in enumerate(sp['body']):
-        f = F('Playfair.ttf', 92 if (big and i < 2) else 48) if big else F('SpecialElite.ttf', 50)
-        bb = d.textbbox((w / 2, y), line, font=f, anchor='mm'); rows.append(bb)
-        d.text((w / 2, y), line, font=f, fill=(35, 28, 22, 255), anchor='mm'); y += (110 if (big and i < 2) else 78)
-    def f(t, t0, t1):
-        d_ = t - t0; base = bgclip(prev, t, t0); base = dark(cv2.GaussianBlur(base, (0, 0), 9), 0.55)
-        im = P.copy(); dd = ImageDraw.Draw(im, 'RGBA')
-        hl = sp.get('hl')
-        if hl is not None:
-            u = eout((d_ - 0.9) / 0.7); x0, y0, x1, y1 = rows[hl]
-            if u > 0:
-                A = np.asarray(im).astype(np.float32); xa, xb = int(x0 - 14), int(x0 - 14 + (x1 - x0 + 28) * u); ya, yb = int(y0 - 6), int(y1 + 6)
-                A[ya:yb, xa:xb, :3] *= np.array([1.0, 0.93, 0.35]); im = Image.fromarray(A.clip(0, 255).astype(np.uint8)); dd = ImageDraw.Draw(im, 'RGBA')
-        if sp.get('stamp') and d_ > 1.6:
-            k = eout((d_ - 1.6) / 0.18); sl = Image.new('RGBA', (420, 200), (0, 0, 0, 0)); sd = ImageDraw.Draw(sl)
-            sd.rounded_rectangle((10, 10, 410, 190), 14, outline=(190, 25, 30, 230), width=10)
-            txt(sd, (210, 100), sp['stamp'], F('Oswald.ttf', 120), (190, 25, 30, 235))
-            sl = sl.rotate(-12, expand=True, resample=Image.BICUBIC).resize((int(sl.width * (2.2 - 1.2 * k)), int(sl.height * (2.2 - 1.2 * k))))
-            im.alpha_composite(sl, (w - sl.width - 40, h - sl.height - 30))
-        if sp.get('circle') and d_ > 1.8:
-            x0, y0, x1, y1 = rows[1]; u = eout((d_ - 1.8) / 0.6)
-            dd.arc((x0 - 30, y0 - 25, x1 + 30, y1 + 25), -90, -90 + 360 * u, fill=(200, 20, 25, 230), width=7)
-        z = 0.92 + 0.06 * eout(d_ / 1.2) + 0.012 * d_; ang = -2.5 + 1.5 * eout(d_ / 1.2)
-        im2 = im.rotate(ang, expand=True, resample=Image.BICUBIC); im2 = im2.resize((int(im2.width * z), int(im2.height * z)))
-        lay = layer(); y_in = (1 - eout(d_ / 0.6)) * 200
-        lay.alpha_composite(im2, (int(W / 2 - im2.width / 2), int(H / 2 - im2.height / 2 - 75 + y_in)))
-        dr = ImageDraw.Draw(lay)
-        if sp.get('trans') and d_ > 1.4:
-            txt(dr, (W / 2, H - 200), sp['trans'], F('Cormorant.ttf', 46), (*IVORY, int(255 * eout((d_ - 1.4) / 0.5))))
-        txt(dr, (W - 150, H - 165), sp['label'], F('Inter.ttf', 22), (*LG, 200), anchor='rm', track=3)
-        return comp(base, shadow(lay, 24, 0.9), eout(d_ / 0.3) * ease((t1 - t) / 0.3))
+DOC8 = {9: ('ad', dict(body=['OFFICIER, met verlof uit Indië,', 'zoekt kennismaking met een', 'lief meisje van goeden huize,', 'met het doel tot huwelijk.']), (0, 1), None, 'MARRIAGE ADVERT · 1895 · RECONSTRUCTION'),
+ 49: ('file', dict(body=['Agentin:  ZELLE, Margaretha', 'Deckname:  H-21', 'Vorschuss:  20.000 Francs'], photo='arch/Mata-Hari_1915.jpg'), (1,), 'H-21', 'GERMAN AGENT FILE · 1916 · RECONSTRUCTION'),
+ 79: ('tele', dict(body=['AGENT H-21 ARRIVÉE PARIS.', 'PAYER 5.000 FRANCS.', 'AUCUNE INFORMATION UTILE.']), (0,), None, 'INTERCEPTED TELEGRAM · DEC 1916 · RECONSTRUCTION'),
+ 99: ('news', dict(head=['MATA HARI', 'CONDAMNÉE À MORT'], deck="Le conseil de guerre a rendu son verdict à l'unanimité", photo='arch/Mata-Hari_1915.jpg'), (0, 1), None, 'NEWSPAPER · JULY 1917 · RECONSTRUCTION')}
+def g_doc(sp, prev, md=None):
+    import docs8
+    kind, spec, hl, st, label = DOC8[md]
+    def f(t, t0, t1): return docs8.animate(kind, spec, t, t0, t1, hl_rows=hl, stamp=st, label=label)
     return f
 def side(src, t, t0, w, h):
     if src.startswith('@'):
@@ -160,23 +135,29 @@ def side(src, t, t0, w, h):
     fr = cover(vat(src, 0.5 + (t - t0)), 1.05 + 0.015 * (t - t0), .5, .5)
     x0 = (fr.shape[1] - w) // 2; return fr[:h, x0:x0 + w]
 def g_split(sp, prev):
-    w = W // 2 - 6
+    w = W // 2 - 4
+    yy = np.mgrid[0:H, 0:1][0].astype(np.float32)
+    PLATE = np.clip((yy - H * 0.52) / (H * 0.36), 0, 1) ** 1.3 * 0.82      # dark gradient for text
     def f(t, t0, t1):
         d = t - t0; out = np.zeros((H, W, 3), np.uint8)
         L = side(sp['L'][0], t, t0, w, H); Rr = side(sp['R'][0], t, t0, w, H)
         sl = int((1 - eout(d / 0.45)) * w)
-        out[:, :w - sl] = L[:, sl:] if sl < w else 0
-        out[:, W - w + sl:] = Rr[:, :w - sl] if sl < w else 0
-        out = dark(out, 0.25)
-        lay = layer(); dr = ImageDraw.Draw(lay)
-        dr.rectangle((W // 2 - 3, 0, W // 2 + 3, H), fill=(*GOLD, int(255 * eout(d / 0.5))))
-        for (src, t1_, t2_), x, col in ((sp['L'], W * 0.25, (90, 170, 255)), (sp['R'], W * 0.75, (235, 70, 70))):
-            u = eout((d - 0.4) / 0.4)
-            txt(dr, (x, H - 290), t1_, F('Inter.ttf', 30), (*LG, int(255 * u)), track=6)
-            txt(dr, (x, H - 225), t2_, F('Oswald.ttf', 64 if len(t2_) < 22 else 48), (255, 255, 255, int(255 * u)))
+        if sl < w: out[:, :w - sl] = L[:, sl:]; out[:, W - w + sl:] = Rr[:, :w - sl]
+        o = out.astype(np.float32) * (1 - PLATE[..., None]) * 0.92
+        out = o.clip(0, 255).astype(np.uint8)
+        lay = layer(); dr = ImageDraw.Draw(lay); u = eout((d - 0.35) / 0.4)
+        for (src, top, main), x, col in ((sp['L'], W * 0.25, (110, 180, 255)), (sp['R'], W * 0.75, (245, 80, 80))):
+            dr.rectangle((x - 60, H - 330, x + 60, H - 322), fill=(*col, int(255 * u)))
+            txt(dr, (x, H - 285), top, F('Inter.ttf', 40), (*col, int(255 * u)), track=8)
+            fs = 92 if len(main) < 18 else 72 if len(main) < 26 else 60
+            txt(dr, (x, H - 205), main, F('Oswald.ttf', fs), (255, 255, 255, int(255 * u)))
+        g_ = eout(d / 0.5)
+        dr.rectangle((W // 2 - 3, int(H * (1 - g_) / 2), W // 2 + 3, int(H - H * (1 - g_) / 2)), fill=(*GOLD, 255))
         if sp.get('mid'):
-            u = eout((d - 0.7) / 0.3); txt(dr, (W / 2, H / 2), sp['mid'], F('Oswald.ttf', 54), (*GOLD, int(255 * u)))
-        return comp(out, shadow(lay, 14), 1.0)
+            k = eout((d - 0.6) / 0.3); r = 70
+            dr.ellipse((W / 2 - r, H / 2 - r, W / 2 + r, H / 2 + r), fill=(14, 12, 10, int(235 * k)), outline=(*GOLD, int(255 * k)), width=4)
+            txt(dr, (W / 2, H / 2), sp['mid'], F('Oswald.ttf', 40 if len(sp['mid']) < 5 else 30), (*GOLD, int(255 * k)))
+        return comp(out, shadow(lay, 12, 0.9), 1.0)
     return f
 def g_myth(sp, prev):
     bg = sp.get('bg') or prev

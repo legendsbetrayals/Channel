@@ -157,9 +157,9 @@ def bigcap(fr, t, c):
             if space_l > space_r: space, edge, sgn = space_l, left, -1
             else: space, edge, sgn = space_r, right, 1
             wtxt = 2 * hw
-            c['fit'] = float(min(1.0, max(0.45, (space - 140) / wtxt)))
+            c['fit'] = float(min(1.0, max(0.85, (space - 140) / wtxt)))
             w2 = wtxt * c['fit']; c['x'] = edge + sgn * (w2 / 2 + 80)
-            c['fit'] = float(min(c['fit'], (W - 120) / (wtxt * 1.15))); w2 = wtxt * c['fit']; c['x'] = float(np.clip(c['x'], w2 * 0.58 + 60, W - w2 * 0.58 - 60))
+            c['fit'] = float(max(0.85, min(c['fit'], (W - 120) / (wtxt * 1.15)))); w2 = wtxt * c['fit']; c['x'] = float(np.clip(c['x'], w2 * 0.58 + 60, W - w2 * 0.58 - 60))
         if c['mode'] == 'place': c['y'] = smart_y(fr)
     if tint is not None:
         r, g, b, k = tint; fr = (fr.astype(np.float32) * (1 - k) + np.array([r, g, b]) * k).astype(np.uint8)
@@ -184,6 +184,15 @@ for c in CFG['caps']:
     sizes = [int(s) for s in style.split('/')[0].split(',')]
     cols = [COLS[x] for x in style.split('/')[1].split(',')]
     tier = CFG.get('tiers', {}).get(lines[0], 'S')
+    # fixed tier sizes: main line 150 (hero shows 150, standard ×0.74 = 111); secondary lines 42 % of main
+    mx = max(sizes); sizes = [150 if s_ == mx else 63 for s_ in sizes]
+    nl, ns, nc = [], [], []
+    for l_, s_, c_ in zip(lines, sizes, cols):
+        if s_ == 150 and len(l_) > 16 and ' ' in l_:
+            sp = [i for i, ch in enumerate(l_) if ch == ' ']; m = min(sp, key=lambda i: abs(i - len(l_) / 2))
+            nl += [l_[:m], l_[m + 1:]]; ns += [s_, s_]; nc += [c_, c_]
+        else: nl.append(l_); ns.append(s_); nc.append(c_)
+    lines, sizes, cols = nl, ns, nc
     if tier == 'M': continue
     CAPS.append({'tier': tier, 't0': t0, 't1': t1, 'lines': lines, 'sizes': sizes, 'cols': cols, 'glow': 'g' in style.split('/')[-1],
                  'y': c[4] if len(c) > 4 else H / 2 - 40, 'sfx': c[5] if len(c) > 5 else 'boom2'})
