@@ -255,18 +255,34 @@ def face(words=()):
         bg = cv2.GaussianBlur(bg, (0, 0), 3.2).astype(np.float32) * 0.78
         subj = rgb.astype(np.float32); lum = subj.mean(-1, keepdims=True); subj = np.where(lum > 200, 200 + (subj - 200) * 0.6, subj)
         Ms = np.float32([[1, 0, -110], [0, 1, 0]]); subj = cv2.warpAffine(subj, Ms, (W, H)); A = cv2.warpAffine(A, Ms, (W, H))
-        z = 1.0 + 0.06 * (0.5 - 0.5 * math.cos(2 * math.pi * (t - t0) / 7.0))
-        for tp in PUNCH:
-            if t0 <= tp <= t: z += 0.08 * eout((t - tp) / 0.25)
-        bgz = cover(np.clip(bg, 0, 255).astype(np.uint8), z, 0.5, 0.42)
-        sz = cover(np.clip(subj, 0, 255).astype(np.uint8), z, 0.5, 0.42).astype(np.float32)
-        Az = cover((A * 255).astype(np.uint8), z, 0.5, 0.42).astype(np.float32)[..., None] / 255
+        z, cx_, cy_ = cam(t, t0, t1)
+        bgz = cover(np.clip(bg, 0, 255).astype(np.uint8), z, cx_, cy_)
+        sz = cover(np.clip(subj, 0, 255).astype(np.uint8), z, cx_, cy_).astype(np.float32)
+        Az = cover((A * 255).astype(np.uint8), z, cx_, cy_).astype(np.float32)[..., None] / 255
         if words: bgz = bigwords(bgz, t, words, t0, t1)
         bf = bgz.astype(np.float32); out = sz * Az + bf * (1 - Az)
         e = Az * (1 - Az) * 4; out = out * (1 - e * 0.5) + cv2.GaussianBlur(bf, (0, 0), 20) * e * 0.5
         return np.clip(out, 0, 255).astype(np.uint8)
     f.face = True
     return f
+
+
+# ---- two-camera documentary feel: angle changes ONLY in sentence pauses, slow push-in / pull-out inside each angle
+ANG = [(1.00, .50, .42, +1), (1.42, .47, .31, +1), (1.20, .49, .37, -1), (1.50, .45, .30, -1), (1.08, .51, .40, +1)]
+_CC = {}
+def cam(t, t0, t1):
+    k_ = (round(t0, 3), round(t1, 3))
+    if k_ not in _CC:
+        cuts = [t0]
+        ws = [w for w in R.WORDS if t0 <= w[0] < t1]
+        for a_, b_ in zip(ws, ws[1:]):
+            if a_[2][-1:] in '.?!,' and b_[0] - a_[1] >= 0.15 and (b_[0] + a_[1]) / 2 - cuts[-1] >= 2.2 and t1 - (b_[0] + a_[1]) / 2 >= 1.8:
+                cuts.append((b_[0] + a_[1]) / 2)
+        _CC[k_] = cuts + [t1]
+    cuts = _CC[k_]; i = max(j for j in range(len(cuts) - 1) if cuts[j] <= t) if t >= cuts[0] else 0
+    z0, cx, cy, dr = ANG[(i + int(t0 * 7)) % len(ANG)]; p_ = (t - cuts[i]) / max(0.5, cuts[i + 1] - cuts[i])
+    z = z0 * (1 + 0.07 * (p_ if dr > 0 else 1 - p_))       # smooth push-in or pull-out
+    return z, cx, cy
 
 # ---------------- shot list (orig times) ----------------
 def I(name, z0=1.04, z1=1.16, c0=(.5, .5), c1=(.5, .5)): return R.S_img(name, z0, z1, c0, c1)

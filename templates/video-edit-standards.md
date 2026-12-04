@@ -270,3 +270,13 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Voice-ratio QA is measured on speech samples only (the pause SFX are meant to be loud). Gate: every window ≥ 10 dB, median ≥ 18 dB.
 - Captions: no single-word fragments; a lonely word joins the neighbouring phrase.
 - Maps: dark cinematic grade, comet route the camera follows, pulsing pins, gold label plates with leader lines, faint clouds, vignette.
+
+## FACE CAM v8 (user request 4 Dec 2026)
+- Two-camera documentary feel: angle changes between wide (z 1.0), medium (1.08–1.2) and close (1.42–1.5, framed higher on the face), ONLY at sentence pauses (gap ≥ 0.15 s, at least 2.2 s apart). Never cut mid-word.
+- Inside each angle there's a slow 7% push-in or pull-out (alternating direction). No sudden punch-zooms.
+- Over-picture captions on face cam get a soft dark gradient band plus a 3 px black stroke (a white shirt made white text unreadable).
+- Transcription ghosts: drop a repeated word with confidence < 0.15 (e.g. "France. France.").
+
+## FINAL QA SCAN (qa8.py)
+- Sample every 3rd frame: corruption (Laplacian > 2500 + saturation > 90 + hue jitter > 25), black frames, frozen > 2 s. Check every flag visually; intended fades and dips are OK.
+- The hook is remixed with the same voice-first limiters as the chapters (min ≥ 10 dB, median ≥ 18 dB), and the master is at -14 LUFS.

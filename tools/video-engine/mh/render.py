@@ -170,8 +170,8 @@ def cap_img(c, t):
     for (w0, w1, raw), w, ww in zip(c, words, ws):
         col = KEYC.get(raw, (255, 255, 255))
         on = w0 <= t + 0.02
-        fill = (*col, 255) if on else (255, 255, 255, 90)
-        d.text((x, 18), w, font=f, fill=fill, stroke_width=2, stroke_fill=(0, 0, 0, 200)); x += ww
+        fill = (*col, 255) if on else (255, 255, 255, 120)
+        d.text((x, 18), w, font=f, fill=fill, stroke_width=3, stroke_fill=(0, 0, 0, 235)); x += ww
     im = shadowed(im, 8, 180); CAPC[key_] = im; return im
 def draw_running(fr, t, ybar=True):
     for a, b, c in CH:
@@ -180,6 +180,10 @@ def draw_running(fr, t, ybar=True):
             im = cap_img(c, t)
             y = H - BAR / 2 if ybar else H - 95
             al = cl((t - a + 0.05) / 0.12) * cl((b - t) / 0.12)
+            if not ybar:   # over-picture caption (face cam): soft dark band so white text never sits on a white shirt
+                y0_, y1_ = int(y - 190), H; g_ = np.linspace(0, 1, y1_ - y0_) ** 1.6
+                g_ = np.minimum(g_ * 1.6, 1.0)[:, None, None] * 0.62 * al
+                fr = fr.copy(); fr[y0_:y1_] = (fr[y0_:y1_].astype(np.float32) * (1 - g_)).astype(np.uint8)
             sc = 0.92 + 0.08 * eout((t - a + 0.05) / 0.15)
             return paste(fr, im, W / 2, y, al, sc)
     return fr

@@ -58,12 +58,12 @@ This is the story of the WW2 double agent who almost broke the Double-Cross Syst
 --------------------------------------------------
 TIMESTAMPS:
 00:00 - Agent Snow: Britain's Most Dangerous Spy
-00:20 - 1940: Britain Stands Alone
-01:35 - The Birth of Agent Snow
-02:40 - The Secret Greed in Lisbon
-03:45 - MI5's Trap Closes
-04:50 - The Silent Arrest & Operation Fortitude
-05:45 - Traitor or Con Man?
+00:31 - 1940: Britain Stands Alone
+02:25 - The Birth of Agent Snow
+04:05 - The Secret Greed in Lisbon
+05:45 - MI5's Trap Closes
+07:25 - The Silent Arrest & Operation Fortitude
+08:50 - Traitor or Con Man?
 --------------------------------------------------
 WATCH NEXT:
 Greatest Traitors in History: https://www.youtube.com/playlist?list=PLVl9aBiTjyjE
@@ -128,13 +128,13 @@ Altered or synthetic content: Yes (realistic AI scenes)
 ```text
 CHAPTERS
 00:00 Agent Snow: Britain's Most Dangerous Spy
-00:20 1940: Britain Stands Alone
-01:35 The Birth of Agent Snow
-02:40 The Secret Greed in Lisbon
-03:45 MI5's Trap Closes
-04:50 The Silent Arrest & Operation Fortitude
-05:45 Traitor or Con Man?
-(script timings: re-check against the final edit before publishing)
+00:31 1940: Britain Stands Alone
+02:25 The Birth of Agent Snow
+04:05 The Secret Greed in Lisbon
+05:45 MI5's Trap Closes
+07:25 The Silent Arrest & Operation Fortitude
+08:50 Traitor or Con Man?
+(scaled to the 9:35 final; nudge each to the exact cut in your edit)
 ```
 
 ```text

@@ -11,7 +11,8 @@ CH = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].replace('.', '').isdig
 CFG = json.load(open(f'{CH}.json'))
 V7 = json.load(open('v7/cfg7.json'))[CH]
 CFG.update(V7)
-RAW = sorted([tuple(x[:3]) for x in json.load(open('words2.json'))])
+_rw = sorted(json.load(open('words2.json')))
+RAW = [tuple(x[:3]) for i, x in enumerate(_rw) if not (len(x) > 3 and x[3] < 0.15 and i and x[2].lower() == _rw[i - 1][2].lower())]   # drop ghost repeats
 
 # ---- keep ranges: from coarse ranges, compress pauses > MAXGAP down to GAP
 MAXGAP, PAD = 0.62, 0.13

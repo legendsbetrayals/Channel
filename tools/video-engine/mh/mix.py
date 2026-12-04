@@ -61,9 +61,21 @@ put('pop', 62.14, -8); put('boom2', 62.70, -10, 0.8, 0.3)
 put('pop', 64.62, -9); put('pop', 64.78, -9); put('pop', 65.14, -9); put('boom2', 65.56, -10, 0.9, 0.3)
 put('pop', 26.66, -9); put('pop', 27.06, -9); put('pop', 28.34, -9)
 put('riser', 86.4 - 5.36, -10); put('braam', 86.4, -3)
+# ---- v8 voice-first limiters (same rules as chmix8)
+def _sm(x, sec):
+    k = max(1, int(sec * SR)); return np.convolve(x, np.ones(k) / k, 'same')
+def _db(x): return 10 ** (x / 20)
+venv = np.sqrt(_sm((voice ** 2).mean(1), 0.05)) + 1e-9; spk = venv > venv.max() * 0.03
+senv = np.sqrt(_sm((sfx ** 2).mean(1), 0.05)) + 1e-9
+sfx *= _sm(np.where(spk, np.minimum(1.0, venv * _db(-10) / senv), 1.0), 0.03)[:, None]
+benv = np.sqrt(_sm(((music + sfx) ** 2).mean(1), 0.08)) + 1e-9
+lim2 = _sm(np.where(spk, np.minimum(1.0, venv * _db(-11.5) / benv), 1.0), 0.06)
+music *= lim2[:, None]; sfx *= lim2[:, None]
+q = [20 * np.log10(np.sqrt((voice[i:i+SR//2][spk[i:i+SR//2]] ** 2).mean()) / max(np.sqrt(((music + sfx)[i:i+SR//2][spk[i:i+SR//2]] ** 2).mean()), 1e-9)) for i in range(0, N - SR//2, SR//2) if spk[i:i+SR//2].mean() > 0.6]
+print('HOOK QA voice-vs-bed min %.1f median %.1f' % (min(q), float(np.median(q))))
 mix = voice + music + sfx
 mix = mix / max(1.0, np.abs(mix).max() / 0.95)
 mix.astype(np.float32).tofile('mix.raw')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-i', 'mix.raw',
-                '-af', 'alimiter=limit=0.89:level=false,loudnorm=I=-12:TP=-1:LRA=9', '-ar', str(SR), 'mix.wav'])
+                '-af', 'alimiter=limit=0.89:level=false,loudnorm=I=-14:TP=-1:LRA=9', '-ar', str(SR), 'mix.wav'])
 print('ok')
