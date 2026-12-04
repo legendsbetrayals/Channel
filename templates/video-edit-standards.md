@@ -249,3 +249,18 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Artlist image models have NO unlimited mode → stills go to Flow (free) using the same sheets as Artlist uploads (identical faces).
 - Flow clean plates: + ingredients → pick still → "Edit this exact image: remove the person … keep everything else identical". Pair plates to originals automatically by min median abs diff (<7 = match).
 - Flow bulk 2K download script (dl2k) skips index 0 → download newest tile manually.
+
+## AUDIO HIERARCHY (user rule, 2026-12-04) — VOICE IS KING
+- Voice always clearly on top. Music bed ≤ -20 dB under voice while speaking; rises only in pauses/cards.
+- SFX while voice is speaking: snap to nearest voice pause (≥0.25 s) within ±0.6 s; if none, play ≥10 dB under voice.
+- SFX that land in a voice pause: LOUD and full (cinematic) — impacts, glass shatter, volley at full weight; music ducks briefly under them.
+- Never place impact SFX ON the spoken impact word ("Die"): it goes in the pause right after (or before) the word.
+- Single loudness pass at the end (no double loudnorm). Auto QA: per-word voice-to-bed ratio ≥ 10 dB.
+- Every on-screen action with a sound (glass, door, gunshots, typewriter, telegraph, applause, ship horn, rain) gets foley at the exact frame.
+- Every card / highlight / stamp / counter reveal gets a matched soft SFX.
+
+## STRUCTURE & FACE CAM (user rule, 2026-12-04)
+- Max 4–5 acts per video (no 10 micro-chapters). One continuous score per act; crossfade 3–4 s on phrase; only deliberate hard stops.
+- Face-cam segments are never cut, punched-in, frozen, or covered by cards; chapter pauses never fall inside face-cam.
+- Big captions: 3 fixed size tiers, consistent across video; wrap long lines instead of shrinking.
+- QA gate after every step (not only at the end).
