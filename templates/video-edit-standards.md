@@ -287,3 +287,10 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 - Add soft coverage: maps (whoosh + travel + ping) and picture cuts that fall in a pause (soft swish -17).
 - Face cam: no angle change unless ≥ 1.2 s of speech follows it, so there's never a new angle on a silent face at the end.
 - Revisions: fix only what changed (remix audio, re-render only the affected chunk, splice at a keyframe with a frame-exact check). Never rebuild the whole video.
+
+## CAPTION SFX SYNC (5 Dec 2026, v10)
+- An impact's PEAK sits on the frame the caption LANDS, not on its start time. Landing offsets: hit +0.18 s, slam +0.14, whip +0.22, shutter +0.05; glitch and type start at t0.
+- EVERY caption gets a sound: hero → hit + subdrop; hit → hit + light subdrop; slam → swish + boom; shutter → shutter; whip → whoosh; glitch → glitch; type → typing. Date tags → type + pop; stamps → whoosh.
+- Caption SFX under speech are still audible (quiet = -9 dB before the limiter, which keeps them ≥ 10 dB under the voice).
+- QA gate: script check that every caption has an SFX peak within 60 ms of its landing frame.
+- Audio-only revisions: send only the new soundtrack and remux on the Mac (no 1.7 GB re-transfer).

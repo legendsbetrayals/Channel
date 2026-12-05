@@ -61,7 +61,7 @@ def get(n):
         p = f'sfx/{n}.wav'
         x = load(p); x /= max(1e-6, np.abs(x).max()); C[n] = (x, int(np.argmax(np.abs(x).mean(1))))
     return C[n]
-def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-14, snapit=True):
+def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-9, snapit=True):
     """lvl: peak dB rel. voice speech RMS*4 when in a pause (cinematic); quiet: used if it must overlap speech"""
     x, pk = get(n)
     t = at; ok = True
@@ -73,38 +73,22 @@ def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-14, snapit=True):
     if i < N: n_ = min(len(x), N - i); sfx[i:i + n_] += x[:n_] * db(g) * VR * 4
     LOG.append((round(at, 2), round(t, 2), n, ok))
 # big captions: hero -> impact AFTER the word, in the pause
+# CAPTIONS: every caption gets a sound; the impact PEAK is placed on the frame the text LANDS (end of its entrance animation)
+LAND = {'hit': 0.18, 'slam': 0.14, 'shutter': 0.05, 'whip': 0.22, 'glitch': 0.0, 'type': 0.0}
 for c in CAPS:
-    t0 = c['t0']; A = c.get('anim') or anim_of(c)
-    if c.get('tier') == 'H': put('hit', t0, -2); put('subdrop', t0, -4, 2.2, .6)
-    elif A == 'slam': put('swish', t0, -9); put('boom2', t0 + 0.1, -12, 0.6, .3)
-    elif A == 'glitch': put('glitch', t0, -10, 0.5)
-    elif A == 'shutter': put('shutter2', t0, -8, 0.6)
-    elif A == 'type': put('type', t0, -12, 0.6, snapit=False, quiet=-16)
-    else: put('swish', t0, -10, 0.6)
-# graphics
-import g7
-for k, s in enumerate(CFG['shots']):
-    if s[1] != 'g': continue
-    md = s[-1] if isinstance(s[-1], int) else None; sp = dict(s[2], **(g7.SPEC.get(md) or {})); t0 = T(s[0]); gg = sp.get('g')
-    if gg == 'doc':
-        put('f_paper', t0 + 0.05, -8, snapit=False, quiet=-12)
-        if sp.get('hl') is not None: put('f_marker', t0 + 0.9, -10, 0.8, .2, peak=False, quiet=-15)
-        if sp.get('stamp'): put('f_stamp', t0 + 1.6, -3); put('boom2', t0 + 1.6, -10, 0.6, .3)
-        if sp.get('circle'): put('f_marker', t0 + 1.8, -12, 0.6, .2, peak=False, quiet=-16)
-    elif gg in ('myth', 'stamp'):
-        put('swish', t0, -10); put('f_stamp', t0 + (1.1 if gg == 'myth' else 0.5), -2); put('f_slam', t0 + (1.1 if gg == 'myth' else 0.5), -6)
-    elif gg == 'freeze': put('shutter2', t0, -5, 0.6); put('boom2', t0 + 0.05, -10, 0.6)
-    elif gg == 'counter':
-        for j in range(8): put('click', t0 + 0.5 + j * 0.2, -16, 0.15, .05, snapit=False, quiet=-18)
-        put('hit', t0 + 2.1, -4)
-    elif gg == 'split': put('whoosh1', t0, -9, 0.6); put('swish', t0 + 0.45, -12)
-    elif gg == 'evidence':
-        for j in range(6): put('pop', t0 + 0.12 * j, -14, snapit=False, quiet=-17)
-        put('f_paper', t0 + 0.6, -12, snapit=False, quiet=-15)
-        if sp.get('stage') == 2: put('hit', t0 + 1.6, -3)
-    elif gg == 'hero': put('hit', t0 + 0.05, -2); put('subdrop', t0 + 0.05, -5, 2.0, .6)
-    elif gg == 'quote': put('type', t0 + 0.3, -14, 1.8, .3, peak=False, snapit=False, quiet=-17); put('f_stamp', t0 + 2.6, -6)
-# foley at action frames: clip -> [(local time, sfx, lvl, dur)]
+    t0 = c['t0']; A = c.get('anim') or anim_of(c); L = t0 + LAND.get(A, 0.1)
+    if c.get('tier') == 'H': put('hit', L, -2); put('subdrop', L, -4, 2.2, .6, peak=False)
+    elif A == 'hit': put('hit', L, -5); put('subdrop', L, -8, 1.4, .5, peak=False)
+    elif A == 'slam': put('swish', L, -10, 0.5); put('boom2', L, -9, 0.8, .3)
+    elif A == 'shutter': put('shutter2', L, -8, 0.5)
+    elif A == 'whip': put('whoosh1', L, -9, 0.8, .3)
+    elif A == 'glitch': put('glitch', t0, -10, 0.5, peak=False)
+    elif A == 'type': put('type', t0, -12, min(1.6, 0.05 * len(' '.join(c['lines']))), .2, peak=False)
+    else: put('pop', L, -10)
+for a_, x_, y_ in TAGS:        # date / place tags: type-on
+    put('type', a_, -14, 0.6, .15, peak=False); put('pop', a_ + 0.05, -14)
+for a_, n_, ti_ in STAMPS:     # chapter stamps slide in
+    put('whoosh2', a_ + 0.3, -11, 0.8, .3)
 FOLEY = {'a20_glass': [(1.50, 'f_glass', 0, None)], 'a86_ministers': [(1.50, 'f_slam', -1, None)], 'volley': [(0.38, 'f_volley', 1, None)],
          'x_ovation': [(0.0, 'f_applause', -6, 4.0)], 'a75_radio': [(0.2, 'f_telegraph', -9, 3.0)], 'L114_ship': [(0.8, 'f_horn', -6, 4.5)],
          'a82_arrest': [(0.3, 'f_door', -8, 2.0)], 'x_arrest_door': [(0.3, 'f_door', -8, 2.0)], 'L88_doors': [(0.6, 'f_door', -9, 2.5)],
