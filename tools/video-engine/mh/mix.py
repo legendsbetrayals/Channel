@@ -67,10 +67,10 @@ def _sm(x, sec):
 def _db(x): return 10 ** (x / 20)
 venv = np.sqrt(_sm((voice ** 2).mean(1), 0.05)) + 1e-9; spk = venv > venv.max() * 0.03
 senv = np.sqrt(_sm((sfx ** 2).mean(1), 0.05)) + 1e-9
-sfx *= _sm(np.where(spk, np.minimum(1.0, venv * _db(-10) / senv), 1.0), 0.03)[:, None]
+sfx *= _sm(np.where(spk, np.minimum(1.0, venv * _db(-10) / senv), 1.0), 0.12)[:, None] * _db(-3)
 benv = np.sqrt(_sm(((music + sfx) ** 2).mean(1), 0.08)) + 1e-9
 lim2 = _sm(np.where(spk, np.minimum(1.0, venv * _db(-11.5) / benv), 1.0), 0.06)
-music *= lim2[:, None]; sfx *= lim2[:, None]
+sfx *= _sm(lim2, 0.2)[:, None]   # music untouched (no pumping)
 q = [20 * np.log10(np.sqrt((voice[i:i+SR//2][spk[i:i+SR//2]] ** 2).mean()) / max(np.sqrt(((music + sfx)[i:i+SR//2][spk[i:i+SR//2]] ** 2).mean()), 1e-9)) for i in range(0, N - SR//2, SR//2) if spk[i:i+SR//2].mean() > 0.6]
 print('HOOK QA voice-vs-bed min %.1f median %.1f' % (min(q), float(np.median(q))))
 mix = voice + music + sfx

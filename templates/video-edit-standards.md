@@ -280,3 +280,10 @@ Clean, elegant, cinematic: Netflix / Hollywood documentary style, very emotional
 ## FINAL QA SCAN (qa8.py)
 - Sample every 3rd frame: corruption (Laplacian > 2500 + saturation > 90 + hue jitter > 25), black frames, frozen > 2 s. Check every flag visually; intended fades and dips are OK.
 - The hook is remixed with the same voice-first limiters as the chapters (min ≥ 10 dB, median ≥ 18 dB), and the master is at -14 LUFS.
+
+## AUDIO v9 FIX (user feedback 5 Dec 2026): supersedes the v8 bed/snap rules
+- Music is ONE steady bed (-17 dB vs voice RMS). It doesn't rise in pauses and has no fast limiters on music. Its only moves are slow ones: a 1 s leveller where the score is loud, act cards (-7) and beats (-15) with 1–2 s ramps. Fast ducking makes it sound like a scratched CD.
+- SFX are NEVER moved: each one is locked to the exact frame its text or visual appears (text and SFX in sync). SFX are 3 dB quieter than v8. SFX limiter smoothing ≥ 0.12 s.
+- Add soft coverage: maps (whoosh + travel + ping) and picture cuts that fall in a pause (soft swish -17).
+- Face cam: no angle change unless ≥ 1.2 s of speech follows it, so there's never a new angle on a silent face at the end.
+- Revisions: fix only what changed (remix audio, re-render only the affected chunk, splice at a keyframe with a frame-exact check). Never rebuild the whole video.

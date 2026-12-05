@@ -276,7 +276,7 @@ def cam(t, t0, t1):
         cuts = [t0]
         ws = [w for w in R.WORDS if t0 <= w[0] < t1]
         for a_, b_ in zip(ws, ws[1:]):
-            if a_[2][-1:] in '.?!,' and b_[0] - a_[1] >= 0.15 and (b_[0] + a_[1]) / 2 - cuts[-1] >= 2.2 and t1 - (b_[0] + a_[1]) / 2 >= 1.8:
+            if a_[2][-1:] in '.?!,' and b_[0] - a_[1] >= 0.15 and (b_[0] + a_[1]) / 2 - cuts[-1] >= 2.2 and t1 - (b_[0] + a_[1]) / 2 >= 1.8 and ws[-1][1] - (b_[0] + a_[1]) / 2 >= 1.2:
                 cuts.append((b_[0] + a_[1]) / 2)
         _CC[k_] = cuts + [t1]
     cuts = _CC[k_]; i = max(j for j in range(len(cuts) - 1) if cuts[j] <= t) if t >= cuts[0] else 0
