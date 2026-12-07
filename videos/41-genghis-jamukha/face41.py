@@ -48,4 +48,6 @@ def comp(fr_rgb, z=1.0, cx=0.5, cy=0.45, t=0.0):
     out = out * (1 - 0.55 * vg[..., None])
     M = cv2.getRotationMatrix2D((W * cx, H * cy), 0, z); M[0, 2] += (0.5 - cx) * W; M[1, 2] += (0.5 - cy) * H * 0.2
     out = cv2.warpAffine(out, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    global LASTA
+    LASTA = cv2.warpAffine(A.astype(np.float32), M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
     return np.clip(out, 0, 255).astype(np.uint8)

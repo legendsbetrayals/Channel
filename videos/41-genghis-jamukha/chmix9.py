@@ -52,7 +52,7 @@ menv = np.sqrt(smooth((music ** 2).mean(1), 1.5)) + 1e-6
 music *= np.clip(np.median(menv[menv > 1e-3]) / menv, 0.2, 2.0)[:, None]     # even out swells
 bed = np.full(N, db(-19), np.float32)          # ONE steady bed level (no pumping)
 for g0, g1, kd in GAPT:
-    i0 = int(g0 * SR); i1 = int(g1 * SR); bed[i0:i1] = db(-7) if kd.startswith('ch:') else db(-15)
+    i0 = int(g0 * SR); i1 = int(g1 * SR); bed[i0:i1] = db(-7) if kd.startswith('ch:') else (db(-11) if kd == 'montage' else db(-15))
 music *= (smooth(smooth(bed, 1.2), 1.2) * VR)[:, None]
 # ---------------- SFX
 sfx = np.zeros((N, 2), np.float32); C = {}; LOG = []
@@ -61,7 +61,7 @@ def get(n):
         p = f'sfx/{n}.wav'
         x = load(p); x /= max(1e-6, np.abs(x).max()); C[n] = (x, int(np.argmax(np.abs(x).mean(1))))
     return C[n]
-def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-9, snapit=True):
+def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-9, snapit=True, buf=None):
     """lvl: peak dB rel. voice speech RMS*4 when in a pause (cinematic); quiet: used if it must overlap speech"""
     x, pk = get(n)
     t = at; ok = True
@@ -70,21 +70,64 @@ def put(n, at, lvl=-3, dur=None, fade=.2, peak=True, quiet=-9, snapit=True):
     if dur: x = x[:int(dur * SR)].copy(); f = min(len(x) - 1, int(fade * SR)); x[-f:] *= np.linspace(1, 0, f)[:, None]
     i = int(t * SR) - (pk if peak else 0)
     if i < 0: x = x[-i:]; i = 0
-    if i < N: n_ = min(len(x), N - i); sfx[i:i + n_] += x[:n_] * db(g) * VR * 4
+    B_ = sfx if buf is None else buf
+    if i < N: n_ = min(len(x), N - i); B_[i:i + n_] += x[:n_] * db(g) * VR * 4
     LOG.append((round(at, 2), round(t, 2), n, ok))
 # big captions: hero -> impact AFTER the word, in the pause
 # CAPTIONS: every caption gets a sound; the impact PEAK is placed on the frame the text LANDS (end of its entrance animation)
 LAND = {'hit': 0.18, 'slam': 0.14, 'shutter': 0.05, 'whip': 0.22, 'glitch': 0.0, 'type': 0.0}
+capx = np.zeros_like(sfx)
+def cput(n, at, lvl, dur=None, fade=.2, peak=True): put(n, at, lvl, dur, fade, peak, quiet=lvl - 3, buf=capx)
 for c in CAPS:
     t0 = c['t0']; A = c.get('anim') or anim_of(c); L = t0 + LAND.get(A, 0.1)
-    if c.get('tier') == 'H': put('hit', L, -2); put('subdrop', L, -4, 2.2, .6, peak=False)
-    elif A == 'hit': put('hit', L, -5); put('subdrop', L, -8, 1.4, .5, peak=False)
-    elif A == 'slam': put('swish', L, -10, 0.5); put('boom2', L, -9, 0.8, .3)
-    elif A == 'shutter': put('shutter2', L, -8, 0.5)
-    elif A == 'whip': put('whoosh1', L, -9, 0.8, .3)
-    elif A == 'glitch': put('glitch', t0, -10, 0.5, peak=False)
-    elif A == 'type': put('type', t0, -12, min(1.6, 0.05 * len(' '.join(c['lines']))), .2, peak=False)
-    else: put('pop', L, -10)
+    if c.get('tier') == 'H': cput('hit', L, -2); cput('subdrop', L, -4, 2.2, .6, peak=False)
+    elif A == 'hit': cput('hit', L, -5); cput('subdrop', L, -8, 1.4, .5, peak=False)
+    elif A == 'slam': cput('swish', L, -9, 0.5); cput('boom2', L, -7, 0.8, .3)
+    elif A == 'shutter': cput('shutter2', L, -6, 0.5)
+    elif A == 'whip': cput('whoosh1', L, -7, 0.8, .3)
+    elif A == 'glitch': cput('glitch', t0, -8, 0.5, peak=False)
+    elif A == 'type': cput('type', t0, -9, min(1.6, 0.05 * len(' '.join(c['lines']))), .2, peak=False)
+    else: cput('hit', L, -7)
+# graphics: every graphic gets an entrance sound + its own beats
+for k, sh in enumerate(CFG['shots']):
+    if sh[1] != 'g': continue
+    a = ST(sh[0]); g = sh[2].get('g') if isinstance(sh[2], dict) else ''
+    cput('whoosh2', a + 0.05, -8, 0.9, .3)
+    if g in ('hero',): cput('boom1', a + 0.18, -6, 1.6, .5)
+    elif g == 'quote': cput('type', a + 0.3, -11, 2.0, .3, peak=False)
+    elif g == 'split': cput('slam', a + 0.35, -7, 0.8, .3)
+    elif g == 'ms':
+        cput('f_paper', a + 0.1, -9, 1.2, .3); cput('type', a + 0.55, -13, 2.6, .3, peak=False); cput('f_marker', a + 1.6, -11, 1.0, .3)
+    elif g == 'tree':
+        for j in range(3): cput('pop', a + 0.2 + 0.35 * j, -10)
+        for j in range(2): cput('slide', a + 0.65 + 0.35 * j, -14, 0.5)
+        cput('f_stamp', a + 1.7, -5)
+    elif g == 'count':
+        cput('counter', a + 0.25, -11, 1.5, .2, peak=False); cput('boom2', a + 1.7, -6, 1.2, .4); cput('hit', a + 1.7, -8)
+    elif g == 'vs':
+        cput('slam', a + 0.1, -6, 0.8, .3)
+        for j in range(6): cput('pop', a + 0.9 + 0.45 * (j // 2) + 0.2 * (j % 2), -11)
+    elif g in ('web', 'tl', 'oaths', 'tally'):
+        for j in range(6): cput('pop', a + 0.5 + j * (0.55 if g != 'tally' else 0.5), -11)
+        if g == 'tally': cput('f_stamp', a + 0.75, -6); cput('f_stamp', a + 1.25, -6)
+# character ID cards
+for a_, nm_, rl_ in IDS: cput('whoosh1', a_ + 0.05, -10, 0.7, .3); cput('pop', a_ + 0.32, -9); cput('type', a_ + 0.45, -14, 0.5, .2, peak=False)
+# teaser montage (gap with no narration): impacts on every cut, war cries, horses, riser -> silence -> title
+for g0, g1, kd in GAPT:
+    if kd != 'montage': continue
+    put('f_warcry', g0 + 0.1, -9, 6.0, .5, peak=False, snapit=False, quiet=-9)
+    for j in range(9):
+        c_ = g0 + 0.7 * j
+        put(['hit', 'f_clash', 'whoosh1'][j % 3], c_, -7, 0.8, .3, snapit=False, quiet=-7)
+    put('f_neigh', g0 + 2.0, -10, 1.8, .3, snapit=False, quiet=-10); put('f_arrow', g0 + 3.5, -10, snapit=False, quiet=-10)
+    put('riser', g1 - 4.2, -8, 1.6, .1, peak=False, snapit=False, quiet=-8)
+# scene ambience beds (low, under everything)
+for r0, r1, n_, lv_ in [(142.6, 216.0, 'f_wind', -24), (267.3, 290.0, 'f_fire', -25), (356.6, 409.0, 'f_battle', -27), (504.1, 534.0, 'f_wind', -24), (534.4, 680.0, 'f_fire', -26)]:
+    a_ = T(r0); b_ = T(r1); tt = a_
+    while tt < b_ - 1.0:
+        put(n_, tt, lv_, min(6.0, b_ - tt), 1.5, peak=False, snapit=False, quiet=lv_); tt += 5.0
+# cold open ambience before the first word
+put('f_wind', 0.0, -8, 5.0, 1.5, peak=False, snapit=False, quiet=-16); put('crows', 0.5, -10, 3.5, 1.0, peak=False, snapit=False, quiet=-18); put('f_horses', 1.4, -16, 3.0, 1.2, peak=False, snapit=False, quiet=-22)
 for a_, x_, y_ in TAGS:        # date / place tags: type-on
     put('type', a_, -14, 0.6, .15, peak=False); put('pop', a_ + 0.05, -14)
 for a_, n_, ti_ in STAMPS:     # chapter stamps slide in
@@ -101,22 +144,22 @@ FOLEY = {'h02_riders': [(0.2, 'f_horses', -14, 4.0)], 'h03_camp': [(0.0, 'f_fire
          'f1_kurultai': [(0.5, 'f_drum', -10, None)], 'f3_proclaim': [(0.3, 'f_drum', -8, None)], 'h01_mountains': [(0.0, 'f_wind', -14, 3.5)]}
 for k, s in enumerate(CFG['shots']):
     if s[1] != 'v' or s[2] not in FOLEY: continue
-    a = T(s[0]); b = T(CFG['shots'][k + 1][0]) if k + 1 < len(CFG['shots']) else DUR; off = s[3] if len(s) > 3 else 0
+    a = ST(s[0]); b = ST(CFG['shots'][k + 1][0]) if k + 1 < len(CFG['shots']) else DUR; off = s[3] if len(s) > 3 else 0
     for lt, n, lv, du in FOLEY[s[2]]:
         t = a + (lt - off)
         if a - 0.05 <= t < b: put(n, t, lv, du, .3, snapit=False, quiet=lv - 12)   # foley stays on its frame
 # maps: soft travel + pings
 for sh in CFG['shots']:
     if sh[1] != 'map': continue
-    a = T(sh[0]); put('whoosh2', a, -12, 1.2, .4, snapit=False, quiet=-20); put('travel', a + 0.8, -16, 3.0, 1.0, peak=False, snapit=False, quiet=-22); put('ping', a + 2.2, -16, 0.8, snapit=False, quiet=-22)
-for k, sh in enumerate(CFG['shots'][1:], 1):
-    a = T(sh[0])
-    if sh[1] in ('v', 'arc') and not speaking(a): put('swish', a - 0.08, -17, 0.6, .3, snapit=False, quiet=-24)
+    a = ST(sh[0]); [cput('pop', a + 0.7 + 0.5 * j, -12) for j in range(len(re.findall(r"T\(", sh[2])) or 1)]; put('whoosh2', a, -12, 1.2, .4, snapit=False, quiet=-20); put('travel', a + 0.8, -16, 3.0, 1.0, peak=False, snapit=False, quiet=-22); put('ping', a + 2.2, -16, 0.8, snapit=False, quiet=-22)
+for k, sh in enumerate(CFG['shots'][1:], 1):      # every cut has a sound
+    a = ST(sh[0])
+    if sh[1] in ('v', 'arc', 'face'): cput('swish', a - 0.06, -15, 0.5, .25, peak=False)
 # chapter (act) cards: riser into the card, impact on the title (voice is silent here -> full weight)
 for g0, g1, kd in GAPT:
     if kd.startswith('ch:'):
         put('riser', g0 - 1.4, -10, 1.5, .1, peak=False, snapit=False, quiet=-16); put('f_drum', g0 + 0.32, 0, snapit=False); put('subdrop', g0 + 0.32, -4, 2.4, .8, snapit=False)
-    else: put('subdrop', g0 + 0.05, -6, 1.6, .5, snapit=False)
+    elif kd != 'montage': put('subdrop', g0 + 0.05, -6, 1.6, .5, snapit=False)
 if 'subscribe' in CFG:
     a = T(CFG['subscribe']); put('click', a + 1.25, -8, 0.4, snapit=False, quiet=-14); put('click', a + 2.35, -8, 0.4, snapit=False, quiet=-14); put('ping', a + 2.4, -10, 0.9, snapit=False, quiet=-15)
 # ---------------- SAFETY: SFX never within 10 dB of voice while speaking
@@ -129,6 +172,9 @@ music *= smooth(1 - 0.35 * (1 - duckm) / 0.6, 0.6)[:, None]   # gentle, slow
 benv = np.sqrt(smooth(((music + sfx) ** 2).mean(1), 0.08)) + 1e-9
 lim2 = np.where(spk, np.minimum(1.0, venv * db(-11.5) / benv), 1.0).astype(np.float32); lim2 = smooth(lim2, 0.06)
 lim2 = smooth(lim2, 0.2); sfx *= lim2[:, None]          # music untouched by fast limiters
+cenv = np.sqrt(smooth((capx ** 2).mean(1), 0.05)) + 1e-9
+limc = np.where(spk, np.minimum(1.0, venv * db(-5) / cenv), 1.0).astype(np.float32)
+capx *= smooth(limc, 0.1)[:, None]; sfx += capx
 vs_ = np.sqrt(smooth((voice ** 2).mean(1) * spk, 0.8) / np.maximum(smooth(spk.astype(np.float32), 0.8), 1e-3)) + 1e-9
 ms_ = np.sqrt(smooth((music ** 2).mean(1), 0.8)) + 1e-9
 lm = np.where(smooth(spk.astype(np.float32), 0.8) > 0.3, np.minimum(1.0, vs_ * db(-13) / ms_), 1.0)

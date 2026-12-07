@@ -83,7 +83,7 @@ BC = {}
 def bc_img(lines, size, cols, glow):
     k = (tuple(lines), tuple(size), tuple(map(tuple, cols)), glow)
     if k in BC: return BC[k]
-    ims = [text_img([l], s, (*c, 255), 900, stroke=5, sc=(0, 0, 0, 255), spacing=1.0) for l, s, c in zip(lines, size, cols)]
+    ims = [text_img([l], int(s * 1.32), (*c, 255), 900, path=R.BEBAS, stroke=3, sc=(0, 0, 0, 255), spacing=1.0, track=2) if s >= 100 else text_img([l], s, (*c, 255), 700, path=R.CINZ, stroke=2, sc=(0, 0, 0, 255), spacing=1.0) for l, s, c in zip(lines, size, cols)]
     wmax = max(i.width for i in ims); htot = sum(int(i.height * 0.86) for i in ims)
     im = Image.new('RGBA', (wmax + 80, htot + 80), (0, 0, 0, 0)); y = 40
     for i in ims: im.alpha_composite(i, ((im.width - i.width) // 2, y)); y += int(i.height * 0.86)
@@ -102,6 +102,19 @@ def person_mask(fr):
     m = cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR)
     m = cv2.GaussianBlur(m, (0, 0), 2.0)
     return np.clip((m - 0.3) / 0.5, 0, 1)
+CUR_FACE = [False]
+def free_spot(fr, im, sc):
+    sm = cv2.cvtColor(cv2.resize(fr, (640, 360)), cv2.COLOR_RGB2GRAY)
+    fs = FACEC.detectMultiScale(sm, 1.12, 4, minSize=(22, 22)); k = W / 640
+    faces = [(x * k - w * k * 0.4, y * k - h * k * 0.4, (x + w) * k + w * k * 0.4, (y + h) * k + h * k * 0.6) for x, y, w, h in fs]
+    tw, th = im.width * sc, im.height * sc
+    cands = [(W / 2, H * 0.70), (W / 2, H * 0.30), (tw / 2 + 110, H * 0.70), (W - tw / 2 - 110, H * 0.70), (tw / 2 + 110, H * 0.30), (W - tw / 2 - 110, H * 0.30), (W / 2, H / 2 - 40)]
+    def ov(cx, cy):
+        a = (cx - tw / 2, cy - th / 2, cx + tw / 2, cy + th / 2); o = 0
+        for f in faces: o += max(0, min(a[2], f[2]) - max(a[0], f[0])) * max(0, min(a[3], f[3]) - max(a[1], f[1]))
+        return o
+    if not faces: return W / 2, smart_y(fr)
+    return min(cands, key=lambda p: (ov(*p), cands.index(p)))
 def smart_y(fr):
     g = cv2.cvtColor(fr, cv2.COLOR_RGB2GRAY).astype(np.float32)
     e = np.abs(cv2.Sobel(g, cv2.CV_32F, 1, 0)) + np.abs(cv2.Sobel(g, cv2.CV_32F, 0, 1))
@@ -157,23 +170,40 @@ def bigcap(fr, t, c):
     if blur: im = im.filter(ImageFilter.GaussianBlur(blur))
     if pout < 1: im = im.filter(ImageFilter.GaussianBlur(int((1 - pout) * 8)))
     if 'mode' not in c:
-        m = person_mask(fr); c['mode'] = 'behind' if m.mean() > 0.04 else 'place'
+        import face41 as F41
+        m = F41.LASTA.copy() if (CUR_FACE[0] and getattr(F41, 'LASTA', None) is not None) else np.zeros((H, W), np.float32)
+        if CUR_FACE[0]:                                  # union of his silhouette over the caption's life -> stable tuck
+            keep_ = F41.LASTA
+            for tt in np.linspace(t0, t1, 14):
+                for a_, b_, fn_ in SH:
+                    if a_ <= tt < b_ and getattr(fn_, 'face', False): fn_(tt, a_, b_); m = np.maximum(m, F41.LASTA)
+            F41.LASTA = keep_
+        c['mode'] = 'behind' if m.mean() > 0.04 else 'place'
         if c['mode'] == 'behind':
-            cols_ = m.mean(0); xs = np.arange(W)
+            rws = m.mean(1); top0 = int(np.argmax(rws > 0.02)) if (rws > 0.02).any() else 200
+            yb = int(min(H - 1, top0 + 450)); band = m[max(0, top0):yb]      # head + shoulders only (hands move)
+            cols_ = band.mean(0); xs = np.arange(W)
             cx = (cols_ * xs).sum() / max(cols_.sum(), 1e-6)
-            nz = np.where(cols_ > 0.08)[0]; left, right = (nz.min(), nz.max()) if len(nz) else (cx - 300, cx + 300)
+            nz = np.where(cols_ > 0.03)[0]; left, right = (nz.min(), nz.max()) if len(nz) else (cx - 300, cx + 300)
             im0 = bc_img(c['lines'], c['sizes'], c['cols'], c.get('glow', False)); hw = im0.width / 2
             space_l, space_r = left, W - right
             if space_l > space_r: space, edge, sgn = space_l, left, -1
             else: space, edge, sgn = space_r, right, 1
             wtxt = 2 * hw
-            c['fit'] = float(min(1.0, max(0.85, (space - 140) / wtxt)))
-            w2 = wtxt * c['fit']; c['x'] = edge + sgn * (w2 / 2 + 80)
-            c['fit'] = float(max(0.85, min(c['fit'], (W - 120) / (wtxt * 1.15)))); w2 = wtxt * c['fit']; c['x'] = float(np.clip(c['x'], w2 * 0.58 + 60, W - w2 * 0.58 - 60))
-        if c['mode'] == 'place': c['y'] = smart_y(fr)
+            c['fit'] = 1.0; w2 = wtxt * 0.74 * (1.0 if c.get('tier') == 'H' else 0.74) / 0.74
+            rows_ = m.mean(1); top = int(np.argmax(rows_ > 0.02)) if (rows_ > 0.02).any() else 200
+            tuck = 24                                   # about half a letter goes behind him
+            hh = im0.height * (1.0 if c.get('tier') == 'H' else 0.74)
+            if space - 60 >= w2 - tuck:
+                c['x'] = edge + sgn * (w2 / 2 - tuck); c['y'] = top0 + 150
+            elif top - 50 >= hh * 0.85:                  # above his head, bottom edge tucked behind the head
+                c['x'] = cx; c['y'] = top - hh / 2 + 30
+            else:                                        # shrink to fit beside him, half a letter tucked
+                c['fit'] = max(0.55, (space - 60 + tuck) / w2); w3 = w2 * c['fit']; c['x'] = edge + sgn * (w3 / 2 - tuck); c['y'] = top0 + 150
+        if c['mode'] == 'place': c['x'], c['y'] = free_spot(fr, bc_img(c['lines'], c['sizes'], c['cols'], c.get('glow', False)), 0.74 if c.get('tier') != 'H' else 1.0)
     if tint is not None:
         r, g, b, k = tint; fr = (fr.astype(np.float32) * (1 - k) + np.array([r, g, b]) * k).astype(np.uint8)
-    x = c.get('x', W / 2) + dx; y = c.get('y', H / 2 - 40) + dy
+    _hw = im.width * sc * c.get('fit', 1.0) / 2; x = float(np.clip(c.get('x', W / 2), _hw + 30, W - _hw - 30)) + dx; y = c.get('y', H / 2 - 40) + dy
     out = paste(fr, im, x, y, al, sc * c.get('fit', 1.0))
     if any(re.search(r'\b1[89]\d\d\b|\b20[0-2]\d\b', l) for l in c['lines']) and not c.get('nound'):
         s_ = sc * c.get('fit', 1.0); hw = im.width * s_ * 0.36; yy = int(y + im.height * s_ / 2 - 18 * s_)
@@ -213,16 +243,22 @@ for a, b in zip(CAPS, CAPS[1:]):
     if a['t1'] > b['t0'] - 0.08: a['t1'] = b['t0'] - 0.08
 _BND = []
 for k_, s_ in enumerate(CFG['shots']):
-    if s_[1] in ('map', 'g', 'arc'): _BND.append(T(s_[0]))
+    if s_[1] in ('map', 'g', 'arc'): _BND.append(T(s_[0][0]) + s_[0][1] if isinstance(s_[0], list) else T(s_[0]))
 for c in CAPS:
     for b_ in _BND:
         if c['t0'] + 0.3 < b_ < c['t1']: c['t1'] = max(c['t0'] + 1.0, b_ - 0.05)
 R.HIDE.extend([(c['t0'] - 0.15, c['t1']) for c in CAPS])
 
 # ---- shots
+def ST(o): return T(o[0]) + o[1] if isinstance(o, (list, tuple)) else T(o)
 def V(name, off=0.0, sp=1.0, z0=1.0, z1=1.06, cx=.5, cy=.5):
     def f(t, t0, t1):
-        fr = vat(name, off + (t - t0) * sp); p = (t - t0) / max(0.01, t1 - t0)
+        fr_, fps_ = R.vframes(name); dur = len(fr_) / fps_ - 0.08
+        L = max(0.01, t1 - t0); o = min(off, max(0.0, dur - 1.5))
+        se = min(sp, max(0.42, (dur - o) / L)); ct = o + (t - t0) * se
+        if ct > dur:  # ping-pong instead of freezing
+            span = max(0.5, dur - o); k = (ct - o) % (2 * span); ct = o + (k if k <= span else 2 * span - k)
+        fr = vat(name, ct); p = (t - t0) / L
         dr = (hash(name) % 3 - 1) * 0.035
         return cover(fr, z0 + (z1 - z0) * p, cx + dr * (p - 0.5), cy - 0.01 * (p - 0.5))
     return f
@@ -236,10 +272,10 @@ _sh = []
 for k, s_ in enumerate(CFG['shots']):
     _sh.append(s_)
     if s_[1] == 'v' and k + 1 < len(CFG['shots']):
-        a_, b_ = T(s_[0]), T(CFG['shots'][k + 1][0])
-        if b_ - a_ > 4.5:
-            mid = s_[0] + (CFG['shots'][k + 1][0] - s_[0]) / 2
-            q = list(s_); q[0] = mid; q[3] = s_[3] + (mid - s_[0]) * (s_[4] if len(s_) > 4 else 1.0); q[5] = 1.16; q[6] = 1.24
+        a_, b_ = ST(s_[0]), ST(CFG['shots'][k + 1][0])
+        if b_ - a_ > 5.2 and not isinstance(s_[0], list):   # punch-in cut inside long shots (keeps a 2-4 s cut rhythm)
+            q = list(s_) + [0.0] * (7 - len(s_)); q[0] = [s_[0], (b_ - a_) / 2]; q[3] = (s_[3] if len(s_) > 3 else 0) + (b_ - a_) / 2 * 0.85
+            q[4] = s_[4] if len(s_) > 4 else 1.0; q[5] = 1.2; q[6] = 1.27; q = q[:7] + [0.38 if k % 2 else 0.62]
             _sh.append(q)
 CFG['shots'] = _sh
 SH = []
@@ -247,7 +283,7 @@ for k, s in enumerate(CFG['shots']):
     o, kind = s[0], s[1]
     MD = s[-1] if isinstance(s[-1], int) and not isinstance(s[-1], bool) and len(s) > 2 else None
     if MD is not None: s = s[:-1]
-    t0 = T(o); t1 = T(CFG['shots'][k + 1][0]) if k + 1 < len(CFG['shots']) else DUR
+    t0 = ST(o); t1 = ST(CFG['shots'][k + 1][0]) if k + 1 < len(CFG['shots']) else DUR
     if kind == 'v': fn = V(*s[2:])
     elif kind == 'i': fn = I(*s[2:])
     elif kind == 'arc': fn = ARC(*s[2:])
@@ -257,6 +293,8 @@ for k, s in enumerate(CFG['shots']):
         import g7; prev = next((q[2] for q in reversed(CFG['shots'][:k]) if q[1] == 'v'), None)
         fn = g7.make(s[2], prev, T, MD)
     SH.append((t0, t1, fn))
+SH[0] = (0.0, SH[0][1], SH[0][2])
+LB = [(ST(CFG['shots'][k][0]), ST(CFG['shots'][k + 1][0]) if k + 1 < len(CFG['shots']) else DUR) for k, q in enumerate(CFG['shots']) if q[1] == 'v' and any(n in q[2] for n in CFG.get('lb', []))]
 STAMPS = [(T(o), n, title) for o, n, title in CFG.get('stamps', [])]
 TAGS = [(T(o), a, b) for o, a, b in CFG.get('tags', [])]
 FLASH = [T(o) for o in CFG.get('flash', [])]
@@ -269,7 +307,7 @@ def texture(fr):
     st = np.clip(lum - 0.9, 0, 1) * 6
     st = cv2.blur(st, (161, 1))[..., None] if st.ndim == 2 else cv2.blur(st[..., 0], (161, 1))[..., None]
     st = st * np.array([0.35, 0.6, 1.0])
-    add = cv2.resize(hal * 0.55 + st * 0.5, (W, H), interpolation=cv2.INTER_LINEAR)
+    add = cv2.resize(hal * 0.3 + st * 0.25, (W, H), interpolation=cv2.INTER_LINEAR)
     return np.clip(fr.astype(np.float32) + add * 255, 0, 255).astype(np.uint8)
 def subscribe_ui(fr, t):
     if 'subscribe' not in CFG: return fr
@@ -317,6 +355,35 @@ def stamp(fr, t):
             fr = paste(fr, shadowed(im, 12, 220), x + 450, 230, al)
     return fr
 
+FACEC = cv2.CascadeClassifier('/home/claude/v41/eng/haar/face.xml')
+def depth_mask(fr, isface):
+    if isface:
+        import face41 as F41
+        A = getattr(F41, 'LASTA', None)
+        return None if A is None else A[..., None]
+    return None
+    sm = cv2.cvtColor(cv2.resize(fr, (640, 360)), cv2.COLOR_RGB2GRAY)
+    fs = FACEC.detectMultiScale(sm, 1.15, 5, minSize=(28, 28))
+    if len(fs) == 0: return None
+    m = np.zeros((360, 640), np.float32)
+    for x, y, w, h in fs: cv2.ellipse(m, (int(x + w / 2), int(y + h * 0.55)), (int(w * 0.62), int(h * 0.85)), 0, 0, 360, 1.0, -1)
+    m = cv2.GaussianBlur(cv2.resize(m, (W, H)), (0, 0), 14)
+    return np.clip(m * 1.3, 0, 1)[..., None]
+IDS = [(T(o), n, r) for o, n, r in CFG.get('ids', [])]
+from PIL import ImageFont
+def idcard(fr, d, name, role):
+    al = eout(d / 0.35) * ease((3.6 - d) / 0.45)
+    im = Image.new('RGBA', (900, 190), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+    wbar = int(6 + 820 * eout(cl((d - 0.1) / 0.45)))
+    dr.rectangle((0, 40, 8, 170), fill=(235, 190, 60, 255))
+    f1 = ImageFont.truetype('/home/claude/mh/fonts/Cinzel.ttf', 64); f2 = ImageFont.truetype('/home/claude/mh/fonts/Bebas.ttf', 44)
+    try: f1.set_variation_by_name('Bold')
+    except Exception: pass
+    dr.text((30, 34), name, font=f1, fill=(255, 255, 255, 255))
+    dr.line((30, 118, 30 + min(wbar, 700), 118), fill=(235, 190, 60, 230), width=3)
+    dr.text((30, 126), role, font=f2, fill=(235, 190, 60, 255))
+    x = 120 + 450 - 60 * (1 - eout(d / 0.4))
+    return paste(fr, shadowed(im, 14, 230), x, H - 290, al)
 def frame(i):
     t = i / FPS
     for t0, t1, fn in SH:
@@ -330,7 +397,13 @@ def frame(i):
     fr = np.clip(fr, 0, 255).astype(np.uint8)
     fr = (fr.astype(np.float32) * R.VIG ** 0.5).astype(np.uint8) if isface else grade(fr, i)
     fr = texture(fr)
+    pre = fr; CUR_FACE[0] = isface
     for c in CAPS: fr = bigcap(fr, t, c)
+    if fr is not pre:
+        M = depth_mask(pre, isface)
+        if M is not None: fr = (fr.astype(np.float32) * (1 - M) + pre.astype(np.float32) * M).astype(np.uint8)
+    for a_, nm, rl in IDS:
+        if a_ - 0.05 <= t < a_ + 3.6: fr = idcard(fr, t - a_, nm, rl)
     for a, x, y in TAGS:
         if a <= t < a + 3.2: fr = tag(fr, t, a, a + 3.2, x, y)
     fr = stamp(fr, t)
@@ -338,7 +411,7 @@ def frame(i):
     for g0, g1, kd in GAPT:
         if kd.startswith('ch:') and g0 - 0.3 <= t < g1 + 0.5: fr = g7.chapter_card(fr, t, g0, g1, kd[3:])
     fr = subscribe_ui(fr, t)
-    if not isface: fr = letterbox(fr)
+    if not isface and any(t0_ <= t < t1_ for t0_, t1_ in LB): fr = letterbox(fr)
     return R.draw_running(fr, t, not isface)
 
 if __name__ == '__main__':

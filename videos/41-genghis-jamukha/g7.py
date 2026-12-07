@@ -281,3 +281,223 @@ def g_evidence(sp, prev):
         out = np.asarray(im.convert('RGB')).copy()
         z = 1.0 + 0.05 * d / max(1, t1 - t0); return cover(out, z, .5, .5)
     return f
+
+# ------------------------------------------------------------------ explainer graphics (v41)
+_PORT = {}
+def portrait(clip, ts, r, cx=.5, cy=.42):
+    k = (clip, ts, r)
+    if k not in _PORT:
+        f = frame_of(clip, ts); h, w = f.shape[:2]; s = int(min(h, w) * 0.62)
+        x0 = int(w * cx - s / 2); y0 = int(h * cy - s / 2); x0 = max(0, min(w - s, x0)); y0 = max(0, min(h - s, y0))
+        im = Image.fromarray(f[y0:y0 + s, x0:x0 + s]).resize((2 * r, 2 * r))
+        m = Image.new('L', (2 * r, 2 * r), 0); ImageDraw.Draw(m).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=255)
+        o = Image.new('RGBA', (2 * r, 2 * r), (0, 0, 0, 0)); o.paste(im, (0, 0), m); _PORT[k] = o
+    return _PORT[k]
+def bgdim(sp, prev, t, t0, k=0.62):
+    return dark(cv2.GaussianBlur(bgclip(sp.get('bg') or prev, t, t0), (0, 0), 7), k)
+def g_web(sp, prev):
+    """relationship web: nodes (portrait, name, sub) + labelled links that draw in"""
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0); lay = layer(); dr = ImageDraw.Draw(lay)
+        nodes = sp['nodes']
+        for j, (a, b, lab, col) in enumerate(sp['links']):
+            p = eout(cl((d - 0.9 - 0.6 * j) / 0.6))
+            if p <= 0: continue
+            (xa, ya), (xb, yb) = nodes[a][0], nodes[b][0]; xe, ye = xa + (xb - xa) * p, ya + (yb - ya) * p
+            dr.line((xa, ya, xe, ye), fill=(*col, 255), width=7)
+            if p > 0.9:
+                mx, my = xa + (xb - xa) * 0.58, ya + (yb - ya) * 0.58; q = eout((p - 0.9) / 0.1)
+                f_ = F('Oswald.ttf', 46); tw = f_.getlength(lab)
+                dr.rounded_rectangle((mx - tw / 2 - 22, my - 36, mx + tw / 2 + 22, my + 36), 12, fill=(14, 12, 10, int(235 * q)), outline=(*col, int(255 * q)), width=3)
+                txt(dr, (mx, my), lab, f_, (*col, int(255 * q)), track=3)
+        for i, nd in enumerate(nodes):
+            (x, y), clip, ts, name, sub, col = nd[:6]; pcx, pcy = (nd[6] if len(nd) > 6 else (.5, .42))
+            p = eout(cl((d - 0.5 * i) / 0.45)); 
+            if p <= 0: continue
+            r = int(118 * (0.6 + 0.4 * p)); pr = portrait(clip, ts, 118, pcx, pcy).resize((2 * r, 2 * r))
+            dr.ellipse((x - r - 7, y - r - 7, x + r + 7, y + r + 7), fill=(*col, int(255 * p)))
+            lay.alpha_composite(pr, (int(x - r), int(y - r)))
+            dr = ImageDraw.Draw(lay)
+            txt(dr, (x, y + 160), name, F('Oswald.ttf', 58), (255, 255, 255, int(255 * p)), track=4)
+            txt(dr, (x, y + 212), sub, F('Inter.ttf', 30), (*LG, int(255 * p)), track=3)
+        if sp.get('title'): txt(dr, (W / 2, 172), sp['title'], F('Oswald.ttf', 46), (*GOLD, int(255 * eout(d / 0.4))), track=12)
+        return comp(base, shadow(lay, 14, 0.9))
+    return f
+def g_tl(sp, prev):
+    """timeline: line draws left->right, year nodes light up in turn, last one pulses red"""
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.68); lay = layer(); dr = ImageDraw.Draw(lay)
+        ev = sp['ev']; n = len(ev); x0, x1, y = 170, W - 170, H / 2 + 20
+        dur = max(1.5, min(t1 - t0 - 0.8, 0.55 * n + 0.6)); p = eout(cl((d - 0.2) / dur))
+        dr.line((x0, y, x0 + (x1 - x0) * p, y), fill=(*GOLD, 255), width=6)
+        for i, (yr, lab, col) in enumerate(ev):
+            x = x0 + (x1 - x0) * i / (n - 1); k = eout(cl(((d - 0.2) / dur - i / (n - 1) + 0.02) / 0.08))
+            if k <= 0: continue
+            hot = i == sp.get('hot', -1); r = 22 if not hot else 22 + 6 * abs(math.sin(d * 4))
+            dr.ellipse((x - r, y - r, x + r, y + r), fill=(*(col if col else GOLD), int(255 * k)), outline=(255, 255, 255, int(255 * k)), width=3)
+            up = i % 2 == 0
+            txt(dr, (x, y - 80 if up else y + 80), yr, F('Oswald.ttf', 64), (255, 255, 255, int(255 * k)))
+            for li, ln in enumerate(lab.split('|')):
+                txt(dr, (x, (y - 150 - 38 * (len(lab.split('|')) - 1 - li)) if up else (y + 150 + 38 * li)), ln, F('Inter.ttf', 30), (*(col if col else LG), int(255 * k)), track=3)
+        if sp.get('title'): txt(dr, (W / 2, 215), sp['title'], F('Oswald.ttf', 52), (*GOLD, int(255 * eout(d / 0.4))), track=12)
+        return comp(base, shadow(lay, 12, 0.9))
+    return f
+def g_oaths(sp, prev):
+    """three oath cards, each a clip still; the current one lights up"""
+    cards = sp['cards']
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.7); lay = layer(); dr = ImageDraw.Draw(lay)
+        cw, ch = 470, 300; gap = 70; X0 = W / 2 - (3 * cw + 2 * gap) / 2
+        for i, (clip, ts, num, lab) in enumerate(cards):
+            p = eout(cl((d - 0.15 - 0.45 * i) / 0.4)); 
+            if p <= 0: continue
+            x = X0 + i * (cw + gap); y = H / 2 - ch / 2 + 40 * (1 - p)
+            hot = i == len(cards) - 1 and d > 0.15 + 0.45 * i + 0.4
+            im = Image.fromarray(frame_of(clip, ts)).resize((cw, ch))
+            if not hot: im = Image.fromarray(dark(np.asarray(im), 0.35))
+            lay.alpha_composite(im.convert('RGBA'), (int(x), int(y))); dr = ImageDraw.Draw(lay)
+            dr.rectangle((x - 4, y - 4, x + cw + 4, y + ch + 4), outline=(*(RED if hot else GOLD), int(255 * p)), width=6 if hot else 3)
+            txt(dr, (x + cw / 2, y - 55), num, F('Oswald.ttf', 54), (*(RED if hot else GOLD), int(255 * p)), track=6)
+            txt(dr, (x + cw / 2, y + ch + 55), lab, F('Oswald.ttf', 44), (255, 255, 255, int(255 * p)), track=3)
+        if sp.get('title'): txt(dr, (W / 2, 215), sp['title'], F('Oswald.ttf', 56), (*GOLD, int(255 * eout(d / 0.4))), track=14)
+        return comp(base, shadow(lay, 14, 0.9))
+    return f
+def g_tally(sp, prev):
+    """battle tally: rows appear, each stamped LOST in red"""
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.7); lay = layer(); dr = ImageDraw.Draw(lay)
+        rows = sp['rows']; y0 = H / 2 - 60 * (len(rows) - 1)
+        if sp.get('title'): txt(dr, (W / 2, y0 - 170), sp['title'], F('Oswald.ttf', 54), (*GOLD, int(255 * eout(d / 0.3))), track=12)
+        for i, (yr, lab) in enumerate(rows):
+            p = eout(cl((d - 0.1 - 0.5 * i) / 0.3)); y = y0 + 120 * i
+            if p <= 0: continue
+            txt(dr, (W / 2 - 430, y), yr, F('Oswald.ttf', 70), (255, 255, 255, int(255 * p)), anchor='lm')
+            txt(dr, (W / 2 - 230, y), lab, F('Inter.ttf', 42), (*LG, int(255 * p)), anchor='lm', track=3)
+            s = cl((d - 0.35 - 0.5 * i) / 0.12)
+            if s > 0:
+                sc = 1 + 1.2 * (1 - eout(s)); f_ = F('Oswald.ttf', int(70 * sc))
+                txt(dr, (W / 2 + 470, y), 'LOST', f_, (235, 40, 45, int(255 * min(1, s * 2))))
+                dr.rectangle((W / 2 + 470 - 105 * sc, y - 48 * sc, W / 2 + 470 + 105 * sc, y + 48 * sc), outline=(235, 40, 45, int(255 * min(1, s * 2))), width=5)
+        return comp(base, shadow(lay, 12, 0.9))
+    return f
+_old_make = make
+def make(spec, prev, T, md=None):
+    sp = SPEC.get(md) or {}; g = sp.get('g') or spec.get('g')
+    nf = {'web': g_web, 'tl': g_tl, 'oaths': g_oaths, 'tally': g_tally}.get(g)
+    if nf: return nf(dict(spec, **sp), prev)
+    return _old_make(spec, prev, T, md)
+SPEC.update({
+ 111: dict(g='web', title="TEMÜJIN'S ONLY HOPE", bg='b5_alone', nodes=[((W / 2, 360), 'b5_alone', 3.5, 'TEMÜJIN', 'NO ARMY', GOLD, (.4, .3)), ((380, 720), 'b6_toghrul', 2.0, 'TOGHRUL', 'KHAN OF THE KEREIT', (110, 180, 255)), ((1540, 720), 'c2_jamspeaks', 3.0, 'JAMUKHA', 'RISING CHIEF', (245, 80, 80))],
+           links=[(0, 1, "FATHER'S ALLY", (110, 180, 255)), (0, 2, 'SWORN BROTHER', (245, 80, 80))]),
+ 112: dict(g='oaths', title='THE SAME OATH, THREE TIMES', bg='b11_feast', cards=[('a10_knuckle', 2.0, 'OATH I', 'KNUCKLEBONES'), ('a11_oath', 2.0, 'OATH II', 'ARROWS'), ('b10_belts', 2.5, 'OATH III', 'GOLDEN BELTS')]),
+ 113: dict(g='tl', title='15 YEARS OF RIVALRY', bg='d1_rise', hot=5, ev=[('1187', 'DALAN BALJUT|JAMUKHA WINS', None), ('1201', 'GÜR KHAN|COALITION', None), ('1203', 'TOGHRUL|TURNS', None), ('1204', 'NAIMAN|WAR', None), ('1205', 'BETRAYED|BY HIS MEN', (235, 70, 70)), ('1206', 'GENGHIS|KHAN', None)]),
+ 114: dict(g='tally', title='JAMUKHA AGAINST TEMÜJIN', bg='d9_burning', rows=[('1201', 'GÜR KHAN COALITION'), ('1203', 'TOGHRUL & THE KEREIT')]),
+})
+
+# ------------------------------------------------------------------ v41 rebuild: manuscript / tree / counter / versus
+def g_ms(sp, prev):
+    """aged manuscript page; title, then lines type on, key line highlighted"""
+    pw, ph = 1400, 800; PAP = paper(pw, ph)
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.66); lay = layer()
+        p = eout(cl(d / 0.5)); card = PAP.copy(); dr = ImageDraw.Draw(card)
+        txt(dr, (pw / 2, 95), sp['title'], F('Cinzel.ttf', 60), (60, 30, 20, 255), track=4)
+        dr.line((pw / 2 - 300, 140, pw / 2 + 300, 140), fill=(120, 60, 30, 200), width=2)
+        y = 220
+        for i, ln in enumerate(sp['lines']):
+            k = cl((d - 0.5 - 0.55 * i) / 0.5); n = int(len(ln) * k)
+            if n <= 0: break
+            hl = i == sp.get('hl', -1)
+            if hl:
+                hk = eout(cl((d - 0.5 - 0.55 * i - 0.5) / 0.5)); fnt = F('Playfair.ttf', 74); tw = fnt.getlength(ln)
+                dr.rectangle((pw / 2 - tw / 2 - 16, y - 46, pw / 2 - tw / 2 - 16 + (tw + 32) * hk, y + 46), fill=(235, 190, 60, 170))
+            txt(dr, (pw / 2, y), ln[:n], F('Playfair.ttf', 74 if hl else 62), (40, 25, 15, 255))
+            y += 118
+        if sp.get('src'): txt(dr, (pw / 2, ph - 60), sp['src'], F('Cinzel.ttf', 34), (110, 70, 40, int(255 * eout(cl((d - 1.2) / 0.5)))), track=4)
+        card = card.rotate(-1.2 + 1.2 * p, resample=Image.BICUBIC, expand=True)
+        sc = 0.9 + 0.1 * p + 0.012 * d; card = card.resize((int(card.width * sc), int(card.height * sc)))
+        a = np.asarray(card)[..., 3].astype(np.float32) * p; card.putalpha(Image.fromarray(a.astype(np.uint8)))
+        lay.alpha_composite(card, (int(W / 2 - card.width / 2), int(H / 2 - card.height / 2 + 60 * (1 - p))))
+        return comp(base, shadow(lay, 22, 0.95))
+    return f
+def g_tree(sp, prev):
+    """family tree with text nodes; a node can be struck (red X)"""
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.7); lay = layer(); dr = ImageDraw.Draw(lay)
+        if sp.get('title'): txt(dr, (W / 2, 190), sp['title'], F('Cinzel.ttf', 56), (*GOLD, int(255 * eout(d / 0.4))), track=10)
+        N = sp['nodes']
+        for j, (a, b) in enumerate(sp['links']):
+            p = eout(cl((d - 0.6 - 0.35 * j) / 0.4))
+            if p <= 0: continue
+            (xa, ya), (xb, yb) = N[a][0], N[b][0]; ym = (ya + yb) / 2
+            pts = [(xa, ya + 60), (xa, ym), (xb, ym), (xb, yb - 60)]
+            L = sum(abs(pts[k + 1][0] - pts[k][0]) + abs(pts[k + 1][1] - pts[k][1]) for k in range(3)); rem = L * p
+            for k in range(3):
+                (x0, y0), (x1, y1) = pts[k], pts[k + 1]; sl = abs(x1 - x0) + abs(y1 - y0)
+                if rem <= 0: break
+                q = min(1, rem / max(sl, 1)); dr.line((x0, y0, x0 + (x1 - x0) * q, y0 + (y1 - y0) * q), fill=(*GOLD, 230), width=5); rem -= sl
+        for i, ((x, y), name, sub, struck) in enumerate(N):
+            p = eout(cl((d - 0.15 - 0.35 * i) / 0.35))
+            if p <= 0: continue
+            fn = F('Cinzel.ttf', 64); tw = max(fn.getlength(name), 320)
+            dr.rounded_rectangle((x - tw / 2 - 30, y - 72, x + tw / 2 + 30, y + 72), 14, fill=(16, 13, 10, int(235 * p)), outline=(*(RED if struck else GOLD), int(255 * p)), width=4)
+            txt(dr, (x, y - 18), name, fn, (255, 255, 255, int(255 * p)), track=3)
+            txt(dr, (x, y + 40), sub, F('Inter.ttf', 30), (*(RED if struck else LG), int(255 * p)), track=3)
+            if struck:
+                s = eout(cl((d - sp.get('strike', 1.6)) / 0.2))
+                if s > 0:
+                    r = 60 * s; dr.line((x - tw / 2 - 30, y - 72, x - tw / 2 - 30 + (tw + 60) * s, y - 72 + 144 * s), fill=(235, 40, 45, 255), width=8)
+        return comp(base, shadow(lay, 14, 0.9))
+    return f
+def g_count(sp, prev):
+    """big number counts up, label under, optional sub line"""
+    def f(t, t0, t1):
+        d = t - t0; base = bgdim(sp, prev, t, t0, 0.6); lay = layer(); dr = ImageDraw.Draw(lay)
+        k = eout(cl((d - 0.25) / sp.get('dur', 1.4))); v = int(round(sp['a'] + (sp['b'] - sp['a']) * k))
+        s = f"{v:,}"; fn = F('Bebas.ttf', 330)
+        txt(dr, (W / 2, H / 2 - 40), s, fn, (*sp.get('col', (235, 45, 50)), 255 if d > 0.2 else 0))
+        txt(dr, (W / 2, H / 2 + 150), sp['unit'], F('Cinzel.ttf', 64), (*GOLD, int(255 * eout(cl((d - 0.4) / 0.4)))), track=16)
+        if sp.get('sub'): txt(dr, (W / 2, H / 2 + 230), sp['sub'], F('Inter.ttf', 34), (*LG, int(255 * eout(cl((d - 1.0) / 0.4)))), track=4)
+        out = comp(base, shadow(lay, 18))
+        if 0.25 + sp.get('dur', 1.4) < d < 0.25 + sp.get('dur', 1.4) + 0.25: out = np.roll(out, int(10 * math.sin(d * 140)), 0)
+        return out
+    return f
+def g_vs(sp, prev):
+    """two-column comparison over a split of two clips"""
+    def f(t, t0, t1):
+        d = t - t0; w = W // 2
+        L = dark(cover(vat(sp['lc'], 0.5 + (t - t0) * 0.8), 1.08, .5, .5), 0.55); Rr = dark(cover(vat(sp['rc'], 0.5 + (t - t0) * 0.8), 1.08, .5, .5), 0.55)
+        p = eout(cl(d / 0.45)); cut = int(w * p)
+        base = np.concatenate([L[:, w // 2 - 0:w // 2 + w][:, :w], Rr[:, w // 2:w // 2 + w][:, :w]], 1)
+        base = np.ascontiguousarray(base); base[:, w - 3:w + 3] = (235, 190, 60)
+        lay = layer(); dr = ImageDraw.Draw(lay)
+        for side_, x, (name, rows), col in ((0, w / 2, sp['L'], (245, 80, 80)), (1, w + w / 2, sp['R'], GOLD)):
+            k = eout(cl((d - 0.3 - 0.2 * side_) / 0.4))
+            txt(dr, (x, 250), name, F('Bebas.ttf', 120), (*col, int(255 * k)), track=4)
+            for i, r_ in enumerate(rows):
+                q = eout(cl((d - 0.9 - 0.45 * i - 0.2 * side_) / 0.35))
+                txt(dr, (x, 430 + 90 * i), r_, F('Cinzel.ttf', 50), (255, 255, 255, int(255 * q)), track=3)
+        return comp(base, shadow(lay, 14, 0.9))
+    return f
+def _node_portrait_fallback(): pass
+_old_make2 = make
+def make(spec, prev, T, md=None):
+    sp = SPEC.get(md) or {}; g = sp.get('g') or spec.get('g')
+    nf = {'ms': g_ms, 'tree': g_tree, 'count': g_count, 'vs': g_vs}.get(g)
+    if nf: return nf(dict(spec, **sp), prev)
+    return _old_make2(spec, prev, T, md)
+SPEC.update({
+ 120: dict(g='ms', bg='a1_scribe', title='THE SECRET HISTORY OF THE MONGOLS', hl=3, src='OUR ONLY MONGOL SOURCE',
+           lines=['Author: unknown', 'Written soon after Genghis Khan died', 'in 1227', 'The Mongols telling their own story']),
+ 121: dict(g='tree', bg='a5_abandon', title='THE FAMILY THAT WAS LEFT TO DIE', strike=1.7,
+           nodes=[((W / 2 - 400, 400), 'YESÜGEI', 'FATHER · POISONED', True), ((W / 2 + 400, 400), "HÖ'ELÜN", 'MOTHER', False), ((W / 2, 760), 'TEMÜJIN', 'AND HIS SIBLINGS · ABANDONED', False)],
+           links=[(0, 2), (1, 2)]),
+ 122: dict(g='ms', bg='a11_oath', title='ANDA', hl=1, src='MONGOL CUSTOM',
+           lines=['a sworn brother', 'closer than a blood brother', 'two lives become one']),
+ 123: dict(g='count', bg='b8_command', a=0, b=40000, unit='RIDERS', sub='TOGHRUL 20,000  +  JAMUKHA 20,000  ·  SECRET HISTORY', col=(255, 196, 60)),
+ 124: dict(g='count', bg='m5_cauldrons', a=1, b=70, unit='CAULDRONS', sub='AS THE SECRET HISTORY TELLS IT', dur=1.6),
+ 125: dict(g='vs', lc='c12_jamcold', rc='d1_rise', L=('JAMUKHA', ['RANK BY BIRTH', 'OLD ARISTOCRATS', 'FEAR']), R=('TEMÜJIN', ['RANK BY LOYALTY', 'TALENT OVER BLOOD', 'SHARED PLUNDER'])),
+ 126: dict(g='ms', bg='e13_shadow', title="JAMUKHA'S LAST REQUEST", hl=1, src='THE SECRET HISTORY OF THE MONGOLS',
+           lines=['Kill me quickly,', 'and without shedding my blood.']),
+ 127: dict(g='count', bg='c10_tribes', a=1, b=13, unit='TRIBES', sub='AGAINST HIS OWN SWORN BROTHER · 1187', dur=1.0),
+})
