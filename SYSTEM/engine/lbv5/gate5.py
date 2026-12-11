@@ -42,6 +42,13 @@ def main(reel, script_dir=None):
     if os.path.exists(g10):
         f = json.load(open(g10)); ok = all(x['sharp'] >= 0.95 and x['green_prot'] == 0 for x in f)
         rows.append(('G10 face fidelity', ok, '; '.join(f"{x['line']}: sharp {x['sharp']}, green {x['green_prot']}" for x in f)))
+    g25 = os.path.join(reel, 'G25_voice_clarity.json')
+    if os.path.exists(g25):
+        c = json.load(open(g25)); rows.append(('G25 voice clarity', c['passed'], f"voice >= 10 dB over music+SFX in {c['share_ok']*100:.1f}% of speech (need 95%); weakest {c['min_db']} dB (need >= 6)"))
+    g26 = os.path.join(reel, 'G26_lipsync.json')
+    if os.path.exists(g26):
+        L = json.load(open(g26)); ok = bool(L) and all(x['max_err_s'] <= 1 / 30 for x in L)
+        rows.append(('G26 lip sync', ok, '; '.join(f"{x['line']}: worst {x['max_err_s']*1000:.0f} ms seen-vs-heard over {x['frames']} frames" for x in L)))
     out = ['| Gate | Result | Measured |', '|---|---|---|'] + [f"| {n} | {'PASS' if ok else ('n/a' if ok is None else 'FAIL')} | {m} |" for n, ok, m in rows]
     open(os.path.join(reel, 'gate5-report.md'), 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))
     return all(ok is not False for _, ok, _ in rows)

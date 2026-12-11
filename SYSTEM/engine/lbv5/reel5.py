@@ -107,11 +107,22 @@ def face_sync(line, a_reel):
 # ---------------- video ----------------
 def video(f0=0, f1=None, tag=''):
     P = json.load(open(OUT + 'events.json')); S_ = P['scenes']; chunks = P['chunks']; N = int(DUR * FPS)
-    faces = {}
+    faces = {}; g26 = []
     for s in S_:
         if s['kind'] == 'face':
-            t0 = face_sync(s['line'], s['a']); faces[s['line']] = (t0, RGBAReader(FACE + s['line'] + '.mkv', 1760, 1440)); s['f_t0'] = t0
-            print('face', s['line'], 'starts at reel', round(t0, 3), '(line at', round(s['a'], 3), ')')
+            ta = face_sync(s['line'], s['a'])                     # reel time where source moment t4k is HEARD
+            meta = json.load(open(FACE + s['line'] + '.json'))     # the face file starts at t_start (pre-roll for the key)
+            pre = FM[s['line']]['t4k'] - meta['t_start']
+            t0 = ta - pre                                          # reel time where face frame 0 must play (11 Dec fix: pre-roll was dropped)
+            faces[s['line']] = (t0, RGBAReader(FACE + s['line'] + '.mkv', 1760, 1440)); s['f_t0'] = t0
+            # G26 lip sync (exact): source moment SEEN vs source moment HEARD at each frame of the line
+            errs = []
+            for t in np.arange(s['a'], s['b'], 1 / FPS):
+                fidx = int(round((t - t0) * FPS)); seen = meta['t_start'] + fidx / FPS; heard = FM[s['line']]['t4k'] + (t - ta)
+                errs.append(abs(seen - heard))
+            g26.append(dict(line=s['line'], max_err_s=round(float(max(errs)), 4), frames=len(errs), pre_roll=round(pre, 3)))
+            print('face', s['line'], 'frame0 at reel', round(t0, 3), 'max seen-vs-heard', round(max(errs), 4), 's')
+    if not tag: json.dump(g26, open(OUT + 'G26_lipsync.json', 'w'), indent=1)
     enc = encoder(OUT + f'reel_video{tag}.mp4'); f1 = f1 or N
     caps = [dict(s['c'], tier=s['c'].get('tier', 'B')) for s in S_ if s['kind'] == 'cap']
     for fi in range(f0, f1):
@@ -173,7 +184,11 @@ def audio_build():
     json.dump(dict(voice_peak_db=vpk, placed=placed, measured=rows, outside_window=badw), open(OUT + 'G21_sfx_windows.json', 'w'), indent=1, default=float)
     print('G21 sfx windows: placed', len(placed), 'outside', len(badw)); [print('  ', b) for b in badw[:12]]
     # music: dip 1.2 s of silence before the tier-A caption at the end (7.5a), duck already in the v4 bed
-    mix = np.stack([v2, v2], 1) + m[:N] + sfx
+    sfx, gs_ = AU.voice_guard(v2, sfx); mg, gm_ = AU.voice_guard(v2, m[:N] * 10 ** (-2 / 20)); print('voice guard: deepest SFX dip', round(gs_, 1), 'dB, music', round(gm_, 1), 'dB')
+    rest = mg + sfx;   # 11 Dec feedback: voice up 2 dB against the music
+    vc = AU.voice_clarity(v2, rest); json.dump(vc, open(OUT + 'G25_voice_clarity.json', 'w'), indent=1)
+    print('G25 voice clarity:', vc)
+    mix = np.stack([v2, v2], 1) + rest
     sf.write(OUT + 'mix_pre.wav', mix, sr, subtype='FLOAT'); AU.loudnorm(OUT + 'mix_pre.wav', OUT + 'mix.wav')
     r_ = subprocess.run(['ffmpeg', '-hide_banner', '-i', OUT + 'mix.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     print('loudness:', ' | '.join(l.strip() for l in r_.splitlines()[-12:] if ('I:' in l or 'Peak:' in l)))

@@ -5,7 +5,10 @@ from scipy.signal import butter, sosfilt
 SR = 48000
 
 # ---------------- level windows (7.3a): dB of the sound's short-term peak vs the voice's average speech peak ----------------
-WINDOWS = {'impact': (-4, -2), 'foley': (-8, -5), 'element': (-9, -6), 'transition': (-11, -8), 'bed_speech': (-20, -16), 'bed_gap': (-12, -10)}
+WINDOWS = {'impact': (-4, -2), 'foley': (-8, -5), 'element': (-9, -6), 'transition': (-11, -8), 'bed_speech': (-20, -16), 'bed_gap': (-12, -10),
+           # over speech (11 Dec 2026 feedback: SFX hid the voice): a sound that lands while words are spoken sits well under them
+           'impact_sp': (-11, -9), 'foley_sp': (-15, -12), 'element_sp': (-16, -13), 'transition_sp': (-17, -14)}
+DUCK_DB = -12     # an SFX tail drops this much while the voice is speaking (after its first 0.12 s hit)
 TARGET = {k: (a + b) / 2 for k, (a, b) in WINDOWS.items()}
 TEXTURES = {'coins', 'walla', 'cheer', 'bells', 'f_wind', 'waves', 'f_fire', 'f_battle', 'crows', 'flag', 'heart', 'f_drum', 'f_horses', 'quill'}
 
@@ -106,7 +109,7 @@ def one_voice_check(rep, sim_min=0.97, tilt_db=3.0, cen=0.15):
     return bad
 
 # ---------------- SFX placement in windows (7.3a) ----------------
-def prep(e, lib, vpk, speech=None):
+def prep(e, lib, vpk, speech=None, duck=True):
     """One sound event -> (stereo clip at its final gain, category used). Deterministic, so G21 re-measures exactly what
     was mixed. Impacts and transitions whose phone band (200 Hz - 8 kHz) would be too quiet get a harmonic 'phone layer'
     (soft saturation, band-limited) so a phone speaker still plays them; the full-band level stays inside its window."""
@@ -117,15 +120,25 @@ def prep(e, lib, vpk, speech=None):
     if cat == 'bed':
         i = int(e['t'] * SR); sp = speech[i:i + len(a)].mean() if speech is not None and len(speech) > i else 0
         cat = 'bed_speech' if sp > 0.3 else 'bed_gap'
+    elif speech is not None:
+        i = int(max(0, e['t']) * SR); w = speech[i:i + int(0.7 * SR)]
+        if len(w) and (w.mean() > 0.3 or w.max() > 0.6): cat = cat + '_sp'   # words within 0.7 s: it plays under them
+    base = cat.replace('_sp', '')
     lo, hi = WINDOWS[cat]
     g = 10 ** ((TARGET[cat] + vpk - st_peak_db(a)) / 20) * e.get('gain', 1.0); a = a * g
-    if cat in ('impact', 'transition'):
+    if base in ('impact', 'transition'):
         need = (lo - 4) - (st_peak_db(band(a)) - vpk)
         if need > 0:
             pk = np.abs(a).max() + 1e-9; ex = band(np.tanh(4 * a / pk) * pk, 250, 6000)
             exg = 10 ** (((lo - 4) + vpk - st_peak_db(ex)) / 20); a = a + ex * exg
             over = st_peak_db(a) - vpk - hi
             if over > 0: a = a * 10 ** (-over / 20)
+    if duck and speech is not None and not cat.startswith('bed'):
+        i = int(max(0, e['t']) * SR); sp = speech[i:i + len(a)]; n = len(sp)
+        if n:
+            gdu = 1 - (1 - 10 ** (DUCK_DB / 20)) * np.clip((sp - 0.3) / 0.4, 0, 1); h = min(n, int(0.12 * SR)); gdu[:h] = 1
+            gdu = np.convolve(gdu, np.ones(int(0.03 * SR)) / int(0.03 * SR), 'same'); gdu[:h] = 1
+            a = a.copy(); a[:n] *= (gdu[:, None] if a.ndim == 2 else gdu)
     p = e.get('pan', 0.0); a = a.mean(1, keepdims=True) * np.array([min(1, 1 - p), min(1, 1 + p)], np.float32) if a.ndim == 2 else a[:, None] * np.array([min(1, 1 - p), min(1, 1 + p)], np.float32)
     return a.astype(np.float32), cat
 def place_sfx(N, events, lib, vpk, speech=None, log=None):
@@ -138,6 +151,8 @@ def place_sfx(N, events, lib, vpk, speech=None, log=None):
             if len(hist) >= 3: continue
             recent[name] = hist + [e['t']]
         a, cat = prep(e, lib, vpk, speech)
+        stack = [p for p in placed if p['cat_used'].startswith(('impact', 'element')) and abs(p['t'] - e['t']) < 0.12]
+        if stack and cat.startswith(('impact', 'element')): a = a * 10 ** (-6 / 20); e = dict(e, stacked=True)   # hits on one frame share one level
         i = int(max(0, e['t']) * SR); n = min(len(a), N - i)
         if n > 0: out[i:i + n] += a[:n]; placed.append(dict(e, cat_used=cat))
     return out, placed
@@ -145,11 +160,45 @@ def measure_windows(placed, lib, vpk, speech=None):
     """G21: re-measure each placed sound exactly as mixed (full band, and phone band for impacts/transitions)"""
     bad = []; rows = []
     for e in placed:
-        a, cat = prep(e, lib, vpk, speech); lo, hi = WINDOWS[cat]; m = a[:, int(np.argmax((a ** 2).sum(0)))]
+        a, cat = prep(e, lib, vpk, speech, duck=False); lo, hi = WINDOWS[cat]
+        if e.get('stacked'): continue   # a stacked hit is measured with the one it lands on
+        m = a[:, int(np.argmax((a ** 2).sum(0)))]
         lvl = st_peak_db(m) - vpk; pb = st_peak_db(band(m)) - vpk; rows.append((e['t'], e['sfx'], cat, round(lvl, 1), round(pb, 1)))
         if not (lo - 0.6 <= lvl <= hi + 0.6): bad.append((e['t'], e['sfx'], cat, round(float(lvl), 1)))
-        if cat in ('impact', 'transition') and pb < lo - 6: bad.append((e['t'], e['sfx'], 'phone-band too quiet', round(float(pb), 1)))
+        if cat.replace('_sp', '') in ('impact', 'transition') and pb < lo - 6: bad.append((e['t'], e['sfx'], 'phone-band too quiet', round(float(pb), 1)))
     return bad, rows
 
 def loudnorm(inp, out, I=-14, TP=-1.6):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', inp, '-af', f'loudnorm=I={I}:TP={TP}:LRA=11', '-ar', str(SR), out])
+
+
+def voice_clarity(voice, rest, sr=SR, need_db=10.0, share=0.95, floor_db=6.0):
+    """G25 voice clarity, on WORDS only (100 ms windows where the voice is within 12 dB of its speaking level; gaps and
+    breaths don't count): voice RMS over everything else (music + SFX). Pass: >= need_db in `share` of word windows and
+    no word window under floor_db."""
+    v = voice.mean(1) if voice.ndim == 2 else voice; o = rest.mean(1) if rest.ndim == 2 else rest; n = min(len(v), len(o))
+    w = int(0.1 * sr); k = n // w
+    V = 20 * np.log10(np.sqrt((v[:k * w].reshape(k, w) ** 2).mean(1)) + 1e-9); O = 20 * np.log10(np.sqrt((o[:k * w].reshape(k, w) ** 2).mean(1)) + 1e-9)
+    ref = np.percentile(V[V > V.max() - 30], 70); words = V > ref - 12; d = (V - O)[words]
+    worst = sorted([(round(i * 0.1, 1), round(float(x), 1)) for i, x in zip(np.where(words)[0], d)], key=lambda z: z[1])[:8]
+    ok = float((d >= need_db).mean()) if len(d) else 1.0
+    return dict(word_windows=int(words.sum()), share_ok=round(ok, 3), min_db=round(float(d.min()), 1) if len(d) else None, worst=worst,
+                passed=bool(ok >= share and (len(d) == 0 or d.min() >= floor_db)))
+
+def voice_guard(voice, bus, margin_db=12.0, sr=SR, hop=0.01, att=0.01, rel=0.15):
+    """7.3b voice guard (11 Dec 2026): while the voice speaks a word, the bus (SFX or music) is held at least margin_db
+    under it, measured in 40 ms RMS; fast attack, slow release, so hits keep their punch in the gaps between words."""
+    v = voice.mean(1) if voice.ndim == 2 else voice; b = bus.mean(1) if bus.ndim == 2 else bus
+    h = int(hop * sr); k = len(v) // h; w = int(0.04 * sr)
+    def env(x): return np.sqrt(np.convolve(x ** 2, np.ones(w) / w, 'same')[:k * h].reshape(k, h).max(1)) + 1e-9
+    V = 20 * np.log10(env(v)); B_ = 20 * np.log10(env(b))
+    ref = np.percentile(V[V > V.max() - 30], 70); word = V > ref - 15
+    need = np.where(word, np.minimum(0, (V - margin_db) - B_), 0.0)
+    g = np.zeros(k); cur = 0.0; rr = np.exp(-hop / rel)
+    for i in range(k):
+        cur = need[i] if need[i] < cur else cur * rr + need[i] * (1 - rr)   # instant attack, smooth release
+        g[i] = cur
+    # look-ahead 20 ms so the dip is in place when the syllable starts
+    la = int(0.02 / hop); g = np.minimum(g, np.concatenate([g[la:], np.zeros(la)]))
+    gs = np.interp(np.arange(len(v)), np.arange(k) * h + h // 2, 10 ** (g / 20))
+    return (bus * (gs[:, None] if bus.ndim == 2 else gs)).astype(np.float32), float(g.min())

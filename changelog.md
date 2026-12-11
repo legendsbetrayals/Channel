@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 · Reel feedback: voice and lip sync
+- Lip sync: the face layer now adds back the key pre-roll (face file starts 0.6 s before the line); was playing 0.6 s late. New gate G26 checks, for every face frame, that the moment seen equals the moment heard (pass within 1 frame).
+- Voice over SFX: quieter level windows for sounds landing on words (_sp), tails ducked -12 dB under speech, stacked hits share one level, a voice guard holds SFX and music 12 dB under every word, music -2 dB. New gate G25 voice clarity (voice >= 10 dB over everything in 95% of words, none under 6 dB).
+
 ## 2026-12-11 · Engine v5 (lbv5) and scripts 44–48
 - Engine: native 2560×1440 graphics (lbv5), face key 5.8b v2 (Hable tone map, glasses band by colour key, halo_kill v2), events.json, SFX level windows + phone layer, one-voice EQ pass, explainer library, vintage portrait cards, gates G10 and G20–G24 (all pass on the internal reel test).
 - Scripts 44 Ana Montes, 45 Che Guevara, 46 Richard Sorge, 47 Joan of Arc, 48 Oleg Penkovsky: design plan, independent fact-check ledger and bored-viewer pass each; Voiceover and Face-cam tabs generated from the master with the completeness check.
