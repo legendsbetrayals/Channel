@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-11 · Engine v5 (lbv5) and scripts 44–48
+- Engine: native 2560×1440 graphics (lbv5), face key 5.8b v2 (Hable tone map, glasses band by colour key, halo_kill v2), events.json, SFX level windows + phone layer, one-voice EQ pass, explainer library, vintage portrait cards, gates G10 and G20–G24 (all pass on the internal reel test).
+- Scripts 44 Ana Montes, 45 Che Guevara, 46 Richard Sorge, 47 Joan of Arc, 48 Oleg Penkovsky: design plan, independent fact-check ledger and bored-viewer pass each; Voiceover and Face-cam tabs generated from the master with the completeness check.
+
 Every change to a live video, with the views at the time of the change. Check each video again 7 days after a change and add the result.
 
 ## 2026-12-11: Production system replaced (video 43 v4 approved as the reference)
