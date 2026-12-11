@@ -214,3 +214,17 @@ def encoder(out, w=None, h=None, crf=14):
     import subprocess
     return subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w or PW}x{h or PH}', '-r', str(FPS), '-i', '-',
                              '-c:v', 'libx264', '-preset', 'medium', '-crf', str(crf), '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+
+def clear_x(img, card_w_frac=0.20, xs=(0.74, 0.26, 0.50)):
+    """Where a card can sit without covering a face in the picture behind it (6.9a: never over a face).
+    img: the base picture as RGB; returns the first x (share of width) whose card band misses every face, else the one farthest away."""
+    global _FD
+    H_, W_ = img.shape[:2]; sc = 960 / max(H_, W_); sm = cv2.resize(img, (int(W_ * sc), int(H_ * sc)), interpolation=cv2.INTER_AREA)
+    if _FD is None: _FD = cv2.FaceDetectorYN.create('/home/claude/models/yunet.onnx', '', (320, 320), 0.6)
+    _FD.setInputSize((sm.shape[1], sm.shape[0])); _, f = _FD.detect(cv2.cvtColor(sm, cv2.COLOR_RGB2BGR))
+    if f is None or not len(f): return xs[0]
+    faces = [((x + w / 2) / sm.shape[1], w / sm.shape[1]) for x, y, w, h in f[:, :4]]
+    def gap(cx): return min(abs(cx - fx) - (card_w_frac + fw) / 2 for fx, fw in faces)
+    for cx in xs:
+        if gap(cx) > 0.02: return cx
+    return max(xs, key=gap)

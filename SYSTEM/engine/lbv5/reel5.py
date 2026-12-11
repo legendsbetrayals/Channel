@@ -46,7 +46,7 @@ def plan():
         a, b = L(i); S_.append(dict(kind='still', a=t0 if t0 is not None else a, b=t1 if t1 is not None else b, img=SC + img, z0=z0, z1=z1, fx=fx, fy=fy, id=i))
     a, b = L('L047'); still('L047', 's_marmont_camp.png')
     S_.append(dict(kind='el', fn='vintage', a=wt('L047', 'Marshal') - 0.15, b=b, spec=dict(t0=wt('L047', 'Marshal') - 0.15, portrait='marmont', name='AUGUSTE MARMONT',
-               years='1774 – 1852', credit='Portrait, Wikimedia Commons', source='Wikimedia Commons', x=W * 0.74, y=H * 0.46, rot=-3)))
+               years='1774 – 1852', credit='Portrait, Wikimedia Commons', source='Wikimedia Commons', x=W * clear_x(np.array(Image.open(SC + 's_marmont_camp.png').convert('RGB'))), y=H * 0.46, rot=-3)))
     a, b = L('L048'); still('L048', 'n_young_friends.jpg', 1.10, 1.03); _, b49 = L('L049'); still('L049', 's_marmont_duke.png')
     S_.append(dict(kind='el', fn='timeline', a=a + 0.2, b=b49, spec=dict(t0=a + 0.2, points=[dict(date='1793', label='Siege of Toulon', t=wt('L048', 'Toulon')),
                dict(date='1808', label='Duke of Ragusa', t=wt('L049', 'Duke'))])))
