@@ -37,7 +37,7 @@ def main(reel, script_dir=None):
     ok, msg = g22(os.path.join(reel, 'events.json')); rows.append(('G22 explainer density', ok, msg))
     ok, msg = g23(script_dir); rows.append(('G23 script attraction', ok, msg))
     vid = os.path.join(reel, 'reel_final.mp4')
-    if os.path.exists(vid): ok, msg = g24(vid); rows.append(('G24 native 2560x1440', ok, msg))
+    if os.path.exists(vid): ok, msg = g24(vid); rows.append(('G27 native 2560x1440', ok, msg))
     g10 = os.path.join(reel, 'G10_face.json')
     if os.path.exists(g10):
         f = json.load(open(g10)); ok = all(x['sharp'] >= 0.95 and x['green_prot'] == 0 for x in f)
