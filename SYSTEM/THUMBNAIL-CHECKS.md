@@ -1,0 +1,11 @@
+# Thumbnail checks (every thumbnail must pass ALL before approval)
+Tool: Google Flow, Nano Banana 2.1, x4 per prompt. Regenerate until one passes.
+Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still) + the story character still.
+
+1. FACE IDENTITY: looks exactly like Hassan - round full face, fair wheatish skin, black hair slicked back with short sides, thick clear crystal transparent glasses.
+2. MOUSTACHE/BEARD: moustache THIN, light and sparse (never thick/dense); short dark goatee on chin; only light stubble on cheeks.
+3. EXPRESSION: lively and expressive (sly half-smile, raised eyebrow, shock, curiosity) - never stern, angry or blank.
+4. TEXT: exact words, correct spelling, no extra or gibberish text anywhere; line 1 white, punch line bright yellow, top-left, heavy wide sans-serif; never covers a face.
+5. STORY: the main character matches the video still; the scene reads in 1 second; historically right (no wrong-era objects, no swastikas, no gore).
+6. QUALITY: hands have 5 fingers, no melted objects, no warped faces, sharp at phone size.
+7. LAYOUT: bottom-right corner free for the timestamp; Hassan big and clear on the right.

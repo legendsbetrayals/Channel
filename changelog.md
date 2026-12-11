@@ -2,6 +2,12 @@
 
 Every change to a live video, with the views at the time of the change. Check each video again 7 days after a change and add the result.
 
+## 2026-12-11: Production system replaced (video 43 v4 approved as the reference)
+
+- Removed the old procedure: `templates/` (old edit standards, old thumbnail prompt), `tools/video-engine/` (v41 engine and the retired Netflix-edit standard), `tests/`.
+- Added `SYSTEM/`: verbatim copies of the live production and video-package skills (rules gate G1–G24, design plan 3.0, attraction rules 3.3a, locked script 3.6a, one-voice pass 4.6, explainer library 5.6a, ultra-HD face-cam 5.8b, vintage portrait cards 6.9a, SFX level windows 7.3a), the run book, the v43 engine and its guide, the feedback ledger, templates.
+- Added `videos/43-napoleon-marshals/`: final narration, scene plan, gate report, credits, status.
+
 ## 2026-10-25: SEO re-optimization (applied through vidIQ)
 
 | Video | Changed | Views at change | Views after 7 days (1 Nov) |

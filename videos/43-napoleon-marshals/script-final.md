@@ -1,0 +1,121 @@
+# Video 43: Napoleon's Marshals — final narration as delivered (v4, 11 Dec 2026)
+
+Built from the delivered voice track (`timeline4.json`). `FACE` = said on camera; `VOICE` = a character's AI voice (Napoleon: Gravity; Ney: Shadow). Times are in the final video.
+
+- `0:03.0` **L001** VO | April 4th, 1814, the palace of Fontainebleau, south of Paris.
+- `0:10.4` **L002** VO | Paris has fallen, Russian, Prussian and Austrian soldiers are marching through its streets, but Napoleon still has 60,000 men and a plan.
+- `0:22.9` **L003** VO | March on Paris and take it back.
+- `0:26.0` **L004** VO | He gives the order and for the first time in his life, his marshals do not move.
+- `0:32.7` **L005** VO | Marshal Michel Ney, the bravest man in the French army, steps forward.
+- `0:39.3` **L006** VO | 
+  - VOICE: NAPOLEON | "The army will obey me."
+- `0:42.1` **L007** VO | Ney answers, the
+  - VOICE: NEY | "The army will obey its generals."
+- `0:47.5` **L008** VO | Within days, Napoleon would lose his throne.
+- `0:52.1` **L009** VO | Within a week he would try to kill himself.
+- `0:55.5` **L010** VO | So how did the men he raised from nothing turn on the greatest general of his age?
+- `1:02.7` **L011** VO | And why did one of them have to pay with his life?
+- `1:19.5` **L012** VO | In 1804, Napoleon crowned himself emperor of the French.
+- `1:25.4` **L013** VO | One of his first acts was to create 18 marshals of the empire.
+- `1:31.1` **L014** VO | Most of them were not noblemen.
+- `1:34.1` **L015** VO | Michel Ney was the son of a barrel maker, Joachim Murat, the son of an innkeeper.
+- `1:41.5` **L016** VO | Auguste Marmont had been his friend since they were artillery officers together.
+- `1:47.8` **L017** VO | Napoleon gave them palaces, fortunes, titles.
+- `1:52.1` **L018** VO | Murat married his sister and became king of Naples.
+- `1:57.4` **L019** FACE | These were not strangers.
+- `2:00.2` **L020** FACE | These were the men he made and one by one they walked away.
+- `2:07.1` **L021** VO | Think about that barrel maker's son, innkeeper's son.
+- `2:11.9` **L022** VO | Now, dukes and kings, everything they had came from one man.
+- `2:17.6` **L023** VO | another marshal, Jean-Baptiste Bernadotte, was chosen by Sweden to be its crown prince.
+- `2:24.8` **L024** VO | Napoleon believed these men owed him everything and that was exactly the problem.
+- `2:31.1` **L025** VO | In 1812, Napoleon invaded Russia with the largest army Europe had ever seen.
+- `2:38.1` **L026** VO | He came back with a fraction of it.
+- `2:40.7` **L027** VO | Hundreds of thousands were dead, frozen or captured.
+- `2:44.9` **L028** VO | Ney commanded the rearguard and became a legend, said to be the last Frenchman to leave Russian soil.
+- `2:54.0` **L029** VO | But the marshals were now rich and tired and one of them had already changed sides.
+- `3:01.4` **L030** VO | In October 1813, at the Battle of Leipzig, Bernadotte led troops against his old emperor.
+- `3:10.9` **L031** VO | Napoleon was beaten and soon another member of his family would turn.
+- `3:16.3` **L032** VO | Then, in January 1814, Murat, the innkeeper's son, Napoleon had made a king, signed a deal with Austria to save his own crown.
+- `3:27.5` **L033** VO | Napoleon reportedly called it the most unheard of betrayal.
+- `3:33.1` **L034** FACE | Two down, a Swedish prince and a king of Naples and the war wasn't even over yet.
+- `3:41.0` **L035** VO | Napoleon fought on, winning battle after battle with a much smaller army, but he could not be everywhere.
+- `3:50.6` **L036** VO | Then on March 31st, the Allies marched into Paris.
+- `3:56.1` **L037** VO | His own former foreign minister, Talleyrand, helped set up a government that voted to remove him.
+- `4:04.5` **L038** VO | Napoleon fell back to Fontainebleau.
+- `4:08.1` **L039** VO | He needed only one thing now, the loyalty of his marshals.
+- `4:13.7` **L040** VO | That is how we come back to April 4th and the moment his marshals refused to march.
+- `4:21.4` **L041** VO | Historians call it the marshals revolt.
+- `4:24.8` **L042** VO | They told him the only way to save France was to give up the throne to his young son.
+- `4:31.3` **L043** VO | Napoleon agreed on one condition.
+- `4:34.7` **L044** VO | His son would rule.
+- `4:36.3` **L045** VO | He sent his envoys to Paris to bargain with the Russian Tsar.
+- `4:42.2` **L046** VO | He still had one shield, the sixth Corps, camped at Essonne between Fontainebleau and the enemy.
+- `4:50.8` **L047** VO | Its commander was his oldest friend, Marshal Auguste Marmont.
+- `4:56.9` **L048** VO | Marmont had been with Napoleon since the siege of Toulon in 1793.
+- `5:04.2` **L049** VO | Napoleon had made him Duke of Ragusa.
+- `5:07.8` **L050** FACE | Remember that name, Marmont, because the next 48 hours are the reason the French language has a new word for a traitor.
+- `5:19.1` **N2** VO | Now put yourself in his place. You are Marmont. Your oldest friend is counting on your army, and the enemy is offering to let you keep everything.
+- `5:31.4` **L051** VO | But Marmont had already been talking in secret to the Austrian commander, Prince Schwarzenberg.
+- `5:39.4` **L052** VO | On the night of April 4th, his soldiers were marched out of their camp straight into the enemy lines.
+- `5:46.4` **L053** VO | Many of them did not know where they were being taken.
+- `5:50.3` **L054** VO | When they realized some were furious, it was too late.
+- `5:55.8` **N1** VO | If your history books left this night out, subscribe. They left out a lot more than this.
+- `6:04.9` **L055** VO | With his shield gone, Napoleon had nothing left to bargain with.
+- `6:09.6` **L056** VO | The Tsar demanded he give up everything.
+- `6:13.2` **L057** VO | On April 6th, 1814, Napoleon signed his unconditional abdication.
+- `6:19.8` **L058** VO | In France, Marmont's title Duke of Ragusa became a verb, raguser, to Ragusa, to betray.
+- `6:29.6` **L059** FACE | Imagine your name becoming the word for betrayal for the rest of your life.
+- `6:35.8` **L060** VO | On the night of April 12th, Napoleon swallowed a poison he had carried since the retreat from Russia.
+- `6:43.8` **L061** VO | According to the men around him, it was old and had lost its strength.
+- `6:48.9` **L062** VO | He was violently sick all night.
+- `6:51.8` **L063** VO | He survived.
+- `6:53.4` **L064** VO | He was sent to rule the tiny island of Elba off the coast of Italy.
+- `6:59.4` **L065** VO | And most of the marshals swore loyalty to the new king, Louis XVIII, including Ney.
+- `7:06.4` **L066** VO | But Napoleon was not finished.
+- `7:09.3` **L067** VO | On March 1st, 1815, Napoleon escaped and landed in France with about a thousand men.
+- `7:17.9` **L068** VO | The king sent Ney to stop him.
+- `7:20.5` **L069** VO | Ney promised to
+  - VOICE: NEY | "I will bring him back to Paris in an iron cage."
+- `7:28.4` **N3** VO | You are Ney. You promised the king a cage, and now your old emperor is only a few days' march away.
+- `7:37.2` **L070** VO | But on March 14th, Ney read a proclamation to his troops and joined Napoleon.
+  - VOICE: NEY | "Officers, soldiers! The cause of the Bourbons is lost forever!"
+- `7:51.8` **L071** VO | He had now betrayed both of his masters.
+- `7:55.7` **L072** FACE | Ney promised a cage.
+- `7:57.8` **L073** FACE | Ten days later, he was marching beside the man he swore to capture.
+- `8:02.9` **L074** VO | Three months later, the two armies met at a village in Belgium called Waterloo.
+- `8:10.2` **L075** VO | Ney led the French cavalry again and again into the British squares.
+- `8:15.2` **L076** VO | Five horses were shot from under him.
+- `8:18.5` **L077** VO | He fought like a man who wanted to die.
+- `8:21.4` **L078** VO | Napoleon lost anyway.
+- `8:23.9` **L079** VO | Napoleon was sent to St Helena, a rock in the South Atlantic.
+- `8:29.1` **L080** VO | He never came back.
+- `8:30.6` **L081** VO | The Bourbons wanted an example.
+- `8:33.7` **L082** VO | Ney was tried for treason and condemned.
+- `8:37.0` **L083** VO | On December 7th, 1815, near the Luxembourg Gardens in Paris, Ney faced a firing squad.
+- `8:46.3` **L084** VO | According to the accounts, he refused a blindfold and
+  - VOICE: NEY | "Soldiers! I protest against my condemnation—"
+- `8:55.2` **L085** FACE | The bravest of the brave, even at the end, he gave the order himself.
+- `9:01.2` **L086** VO | Murat was shot in Italy that same autumn.
+- `9:05.5` **L087** VO | Bernadotte became king of Sweden and his family still sits on the Swedish throne today.
+- `9:12.2` **L088** VO | And Marmont, he lived for decades, rich and despised.
+- `9:18.7` **L089** VO | Napoleon said he would be the object of horror for posterity.
+- `9:24.8` **L090** VO | So how did the man he raised from nothing turn against him?
+- `9:30.6` **L091** VO | Because he had given them everything and they were afraid to lose it.
+- `9:36.0` **L092** VO | And why did Ney have to die?
+- `9:38.8` **L093** VO | Because he betrayed two masters in one year.
+- `9:42.0` **L094** VO | When the music stopped, he was the one left standing.
+- `9:46.2` **N4** VO | But Napoleon left his own answer in his will, written on Saint Helena. He blamed France's defeat on the treason of four men. Marmont's name came first. Ney's was not on the list at all. Napoleon
+  - VOICE: NAPOLEON | "The two invasions of France were due to the treason of Marmont, Augereau, Talleyrand and La Fayette."
+- `10:08.7` **N5** VO | On my Betrayal Index, Marmont scores 25 out of 30. Deep trust, total loss, and secret talks with the enemy while his emperor waited. Ney, who paid with his life, scores far lower.
+- `10:28.8` **L095** VO | So who was the real traitor?
+- `10:31.5` **L096** VO | Marmont, who handed his army to the enemy?
+- `10:34.9` **L097** VO | Or Ney, who switched sides twice?
+- `10:38.4` **L098** VO | Tell me in the comments.
+- `10:40.2` **L099** FACE | I will tell you who I think it was in the pinned comment.
+- `10:44.7` **L100** FACE | But first tell me yours.
+- `10:47.0` **L101** VO | Napoleon's marshals betrayed him on the battlefield.
+- `10:50.1` **L102** VO | Next, a woman who betrayed America from inside the Pentagon for 17 years and never took a dollar.
+- `10:59.7` **L103** VO | Her name was Ana Montes.
+- `11:02.9` **L104** VO | That's next.
+- `11:04.2` **L105** VO | Subscribe so you don't miss it.
+- `11:07.6` **N6** VO | And while you wait, the story of how Alexander the Great's own generals tore his empire apart is on your screen right now.

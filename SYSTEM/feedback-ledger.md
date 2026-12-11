@@ -1,0 +1,36 @@
+# Feedback ledger — every correction from the creator, re-tested on every video
+| Date | Video | Creator's correction | Skill section | Gate |
+|---|---|---|---|---|
+| 10 Dec 2026 | 43 | Chipmunk voice (16 kHz file played at 48 kHz) | 4.3 | G1/G12 |
+| 10 Dec 2026 | 43 | "Jo… Joachim" restart and pause left in | 4.5 | G1 |
+| 10 Dec 2026 | 43 | Abrupt / inappropriate cuts | 4.5, 5.1 | G2 |
+| 10 Dec 2026 | 43 | Numbers on maps must roll as counters, then attach to the army | 6.7 | G6/G9 |
+| 10 Dec 2026 | 43 | Running captions not in approved format; plain, boring | 6.3, 6.4a | G8 |
+| 10 Dec 2026 | 43 | No sound on in-scene actions (soldier's hat splashing in water) | 5.3c, rules gate 2–3 | G6 |
+| 10 Dec 2026 | 43 | Many captions and the counter had no sound | 7.4 | G6 |
+| 10 Dec 2026 | 43 | Gunfire sounds over Fontainebleau / palace scenes | rules gate 2 | G7 |
+| 10 Dec 2026 | 43 | One image for a long sentence; all stills; boring | 5.1, 5.1a | G3/G4 |
+| 10 Dec 2026 | 43 | Maps too long; must follow the narration only | 6.7 | G9 |
+| 10 Dec 2026 | 43 | Not creative: e.g. "18 marshals" should show 18 blocks | 5.1a | G5 |
+| 10 Dec 2026 | 43 | Face-cam cheap quality; hair and an eye keyed out | 5.8 | G10 |
+| 10 Dec 2026 | 43 | More big impact captions | 6.4a | G8 |
+| 10 Dec 2026 | 43 | Empty space beside face-cam must work (side stage); more face-cam | 5.8a | G16 |
+| 10 Dec 2026 | 43 | Retention all the time, especially the start | 3.2c, 5.9 | G15/G17 |
+| 10 Dec 2026 | 43 | Music too sad at start and end; only the march worked | 7.5a | G18 |
+| 10 Dec 2026 | 43 | Real quotes must be in the character's own AI voice, narrator stops | 3.9 | G19 |
+| 10 Dec 2026 | 43 | Corrections keep coming back; must be guaranteed | rules gate 1–13 | all |
+
+## 11 Dec 2026 (after video 43 v4 was approved as "the perfect video"; v4 is not to be edited again)
+| # | Correction (creator's words, summarised) | Skill section | Gate |
+|---|---|---|---|
+| 19 | Face video lower definition than the iPhone original; must look rich, neat, ultra-HD | 5.8b | G10 |
+| 20 | Glasses cut on the last face-cam lines; green not fully removed | 5.8b (protected zone, one run) | G10 |
+| 21 | Some SFX too low; background textures (coins etc.) too loud | 7.3a | G21 |
+| 22 | SFX missing between clips, acts and on engaging elements | 7.2 rows | G21 |
+| 23 | Voice quality kept changing; never voice-clone; script must be final before recording | 3.6a, 4.6 | G20 |
+| 24 | Script must be much more engaging and attractive | 3.3a | G23 |
+| 25 | A little more explainers and engaging elements | 5.6a | G22 |
+| 26 | Face-cam a little more often (real, authentic channel) | 3.5, 3.7 | G16 |
+| 27 | Plan the explainers creatively per video while writing the script | 3.0 | G23 |
+| 28 | Real photos/portraits of characters as vintage cards | 6.9a | G24 |
+| 29 | One day per video, right the first time | Rules gate 14 | all |

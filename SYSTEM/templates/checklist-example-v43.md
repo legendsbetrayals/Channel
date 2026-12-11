@@ -1,0 +1,12 @@
+# Video 43 v4 checklist (RULES GATE)
+- [x] Skill re-read before building; feedback-ledger items mapped (18)
+- [x] Voice: narrator stops at every real quote; 6 character lines (Napoleon: Gravity, Ney: Shadow), room reverb, quote card + source line
+- [x] Fact fixes: L084 "gave the order to fire himself" cut from narration; L085 tagged ACCORDING TO LEGEND; "martyr" line removed (unverified); L089 tagged AS REPORTED
+- [x] One idea = one scene: 215 scenes, none over 4.5 s except HOLDs (maps, face-cam, voices, documents)
+- [x] Devices: 18-marshal board, roadmap envelopes + tracker, evidence board x4 with betrayal sting, web x3, calendar, crown climb, title stamps, icon field, shield, scales, typewriter word, TRAITOR stamp, count, St Helena map, will document, list, index, VS
+- [x] Side stage beside the face-cam on 14 of 16 face shots
+- [x] Big captions 44 (8 tier A) + 57 text devices
+- [x] Music: 7.5a cues (high energy open and close, march kept, 1 cello island, silence before reveals); music 16-19 dB under voice
+- [x] SFX: 821 events; every cut, caption word, device beat and in-scene action; no gunfire over palace scenes
+- [x] Gate run: see gate-report.md
+- [ ] Face-cam share 15-18%: NOT MET (recording has 10 lines, 52 s = 7.7%)

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Napoleon's marshals: picture sheet v4</title>
+<meta name="claude:search" content="Picture sheet for a history documentary rebuild: the face-cam look before and after, the character faces and voices, every scene line by line with its visual device and sound, the music energy plan and open fact checks. Styled like an imperial dossier in midnight blue, gold and red.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a production dossier, confident and exact.
+   IDEA: an imperial campaign ledger the director signs off.
+   PICTURE: the face-cam before/after, then the characters.
+   COLOUR and TYPE: midnight blue ground, gold, imperial red accent; Cinzel titles, Montserrat text.
+   LAYOUT: bands; scene lines as a ledger, chips per scene. */
+:root{color-scheme:dark;--bg:#0c1428;--bg2:#121d38;--ink:#eef0f6;--mut:#a9b1c6;--gold:#d8b25a;--red:#d2303a;--line:#26345a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,serif;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1320px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(30px,4.4vw,50px);color:var(--gold)}
+.hero p{max-width:70ch;color:var(--mut);margin:.3em 0}
+.sw{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.sw span{display:flex;align-items:center;gap:8px;font-size:14px}.sw i{width:26px;height:26px;border-radius:50%;border:1px solid #fff3}
+.ask{margin-top:18px;background:var(--bg2);border-left:3px solid var(--red);padding:14px 18px;max-width:78ch}
+</style>
+<section class="band hero">
+<h1>Napoleon's Marshals · rebuild v4</h1>
+<p>Everything the new video will show, scene by scene, before anything is built. {{TOT}} scenes in about 11 minutes, a new picture every 2–4 seconds.</p>
+<p><b>Scene mix:</b> {{MIX}}</p>
+<div class="sw"><span><i style="background:#9e1b22"></i>Imperial red</span><span><i style="background:#d8b25a"></i>Gold</span><span><i style="background:#14234a"></i>Midnight blue</span><span>Key object: the abdication paper and quill</span></div>
+<div class="ask">Reply <b>ok</b> to approve, or name what to change. After approval there are no more questions until the finished video.</div>
+</section>
+<style>
+.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:18px}
+.fc figure{margin:0}.fc img{width:100%;display:block;border-radius:6px;border:1px solid var(--line)}
+.fc figcaption{font-size:14px;color:var(--mut);margin-top:6px}.fc b{color:var(--ink)}
+.notes{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;margin-top:18px;align-items:start}
+.notes img{width:100%;border-radius:6px}.notes ul{margin:0;padding-left:1.1em}
+@media(max-width:600px){.notes{grid-template-columns:1fr}}
+</style>
+<section class="band">
+<h2>Your face-cam: before and after</h2>
+<div class="fc">
+<figure><img src="{{FB}}" alt="Old face-cam frame"><figcaption><b>Before (v1–v3).</b> Flat iPhone HDR conversion, one green key, compressed several times.</figcaption></figure>
+<figure><img src="{{FA}}" alt="New face-cam frame"><figcaption><b>After (v4).</b> From your original 4K file, proper HDR conversion, two-matte key, natural skin grade. You sit right of centre so the left side is the stage for the side elements.</figcaption></figure>
+</div>
+<div class="notes"><img src="{{FC}}" alt="Close-up of the new key"><ul>
+<li>Eyes and glasses can never be cut: an AI silhouette of you is forced solid inside.</li>
+<li>Hair keeps its fine edge from a soft green key used only around your outline.</li>
+<li>No green or yellow fringe: edge colour is pulled from inside, not desaturated.</li>
+<li>Skin toned down from the iPhone's red push; deep clean blacks; one encode at the end.</li>
+<li>Once approved, this look is saved as the channel's face-cam grade for every video.</li>
+</ul></div>
+</section>
+<style>
+.ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px}
+.ch figure{margin:0;background:var(--bg2);border-radius:6px;overflow:hidden}.ch img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.ch figcaption{padding:10px 12px;font-size:14px}.ch .vo{margin:.3em 0 0;color:var(--mut);font-size:13px}
+</style>
+<section class="band">
+<h2>Characters and their voices</h2>
+<p style="color:var(--mut);max-width:72ch">Every real quote is now spoken by the character, never by you: your line stops at the lead-in ("Ney answers,"), a short beat, then his voice. Three voices are auditioned per character and the most commanding kept for the whole series.</p>
+<div class="ch">{{CHARS}}</div>
+</section>
+<style>
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mut);margin-bottom:10px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.act{font-size:clamp(22px,2.6vw,30px);color:var(--gold);margin:28px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+.ln{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.lt .id{font-weight:700;color:var(--gold);margin-right:8px}.lt .tm{font-size:13px;color:var(--mut)}.lt q{display:block;margin-top:4px;font-style:italic;color:#d8dcea}
+.scs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px}
+.sc{display:flex;gap:8px;background:var(--bg2);border-radius:6px;padding:8px;border-left:3px solid var(--c)}
+.sc img{width:84px;height:47px;object-fit:cover;border-radius:3px;flex:none}
+.sc .k{font-size:12px;font-weight:700;color:var(--c)}.sc p{margin:2px 0;font-size:13px;line-height:1.4}.sc small{font-size:12px;color:var(--mut)}
+.new{background:var(--red);color:#fff;border-radius:3px;padding:0 5px;font-size:11px;margin-left:4px}
+.clip{--c:#6fb6ff}.still{--c:#c9b48a}.dev{--c:#f2c94c}.map{--c:#6fd3a8}.face{--c:#ff8fa3}.voice{--c:#e36cff}
+@media(max-width:700px){.ln{grid-template-columns:1fr}}
+</style>
+<section class="band">
+<h2>The scene plan</h2>
+<div class="legend"><span class="clip">Moving clip</span><span class="still">Living still</span><span class="dev">Visual device</span><span class="map">Map beat</span><span class="face">Your face-cam + side stage</span><span class="voice">Character voice</span><span>♪ sounds on that scene</span></div>
+{{ROWS}}
+</section>
+<style>
+.mu{display:grid;grid-template-columns:96px minmax(0,200px) minmax(0,160px) 22px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mt{color:var(--mut);white-space:nowrap}.mn{font-weight:600}.bar{height:10px;background:#ffffff14;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}.bar i.isl{background:#7f8fb8}.me{text-align:right;font-weight:700}.md{color:var(--mut)}
+@media(max-width:700px){.mu{grid-template-columns:80px minmax(0,1fr) 60px 22px}.md{grid-column:1/-1}}
+</style>
+<section class="band">
+<h2>Music: energy plan</h2>
+<p style="color:var(--mut);max-width:72ch">Driving and cinematic from the first frame; a beat under most of it; only two short emotional islands (grey bars); the ending rises instead of mourning. Each track is cut so its climax lands on the reveal. No loops.</p>
+{{MUSIC}}
+</section>
+<style>.fx li{margin:6px 0}.gen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}.gen div{background:var(--bg2);border-radius:6px;padding:14px}.gen b{font-family:Cinzel,serif;font-size:28px;color:var(--gold);display:block}</style>
+<section class="band">
+<h2>Fact checks still open</h2>
+<p style="color:var(--mut)">Each is checked against a real source before building. Anything that can't be confirmed is cut or labelled, never shown as fact.</p>
+<ul class="fx">{{FACTS}}</ul>
+<h2 style="margin-top:28px">What gets made after you approve</h2>
+<div class="gen">
+<div><b>23</b>new scenes generated free on Artlist Unlimited in your Chrome</div>
+<div><b>17</b>existing stills turned into moving clips (image-to-video, same faces)</div>
+<div><b>6</b>character voice lines plus trailer shouts, about 40–60 credits (budget left: about 2,900)</div>
+<div><b>19</b>automatic rule checks must pass before the video reaches you</div>
+</div>
+</section>
+</body></html>

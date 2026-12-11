@@ -1,0 +1,20 @@
+# <NN Title> — checklist (tick only with evidence: a number, a file or a gate ID)
+- [ ] Skills re-read at the start of each step (rules gate 1); feedback ledger re-tested
+- [ ] Design plan written before the script (3.0): devices, explainer map, density map, face-cam placement, portraits
+- [ ] Script: spine, first/last 30 s, retention engine, attraction rules; scorecard ≥3 every line, ≥4.5 key lines; bored-viewer pass 0 open; fact-check 0 unconfirmed (G23)
+- [ ] Script: FACE lines 15–18% of words, 12–16 lines, no gap over 75 s (G16)
+- [ ] Every real quote is a VOICE line; narrator stops at the attribution (G19)
+- [ ] Script LOCKED on approval (3.6a)
+- [ ] Voice: one enhance run; accurate cut; one-voice pass; 0 cloned lines; transcript = script (G1, G2, G20)
+- [ ] events.json: every shot, action, device element, caption word, transition with its sound and shot ID (G6, G7)
+- [ ] Shots 2–4 s, none over 4.5 s unless HOLD; scene mix; no two plain stills in a row (G3, G4)
+- [ ] Device or explainer every 15–20 s; every new name/place/number/cause explained (G5, G22)
+- [ ] Vintage portrait cards for every character with a real portrait (G24)
+- [ ] Face-cam 5.8b pipeline; 100% crop sheet; fidelity ≥95%; protected zone opaque; 0 green (G10); side stage ≥70% of lines (G16)
+- [ ] Big captions per 6.4a (G8); maps only on map words (G9); no dead window (G11)
+- [ ] Music 7.5a measured (G18); SFX windows 7.3a measured (G21); −14 LUFS, TP −1.5 (G12)
+- [ ] Finishing layer (G17); retention engine (G15); freeze/black scan (G13)
+- [ ] Master rendered natively at 2560×1440
+- [ ] gate-report.md all PASS; independent reviewer findings fixed; gate re-run
+- [ ] Delivered to Finalized Videos (md5 checked); report sent
+- [ ] Package, thumbnails, subtitles, scheduled upload; calendar.md updated; repo updated
