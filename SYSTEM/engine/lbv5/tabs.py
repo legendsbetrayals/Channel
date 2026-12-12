@@ -35,7 +35,7 @@ def build(d):
     for x in vo:
         if x['act']!=cur: cur=x['act']; V.append(f"\n### {cur}\n")
         V.append(f"**{x['id']}** — {x['text']}{' …' if x['beat'] else ''}  ")
-    F=["**Recording notes (every video):** green screen lit evenly by its own light; stand 1.5–2 m in front of it. One soft key light at about 45°, a small light behind you for a rim. Dark plain matte clothes, nothing green or shiny. Hands empty. 1 s of silence before and after each line. After a mistake: pause, say **\"again\"**, restart the line.  ",
+    F=["**Recording notes (every video):** green screen lit evenly by its own light; stand 1.5–2 m in front of it. One soft key light at about 45°, a small light behind you for a rim. Dark plain matte clothes, nothing green or shiny. Hands empty. 1 s of silence before and after each line. After a mistake: pause, say **\"again\"**, restart the line. **[CLAP]** = after the last word, one sharp clap with both hands in frame at chest height, then hold still for 1 second.  ",
        "**Camera:** iPhone 4K, highest bitrate setting you have, focus and exposure locked on your face (long-press on your face).  ",""]
     for x in fc:
         eye=x['eye'] or 'LENS'
