@@ -3,7 +3,9 @@ PRON={'44':['Montes (MON-tess)','Belén (beh-LEN)','Guantánamo (gwahn-TAH-nah-m
  '45':['Guevara (geh-VAH-rah)','Monje (MON-heh)','Bustos (BOO-stos)','Peña (PEN-yah)','Río Grande (REE-oh GRAN-deh)','La Higuera (lah ee-GHEH-rah)'],
  '46':['Sorge (ZOR-geh)','Ozaki (oh-ZAH-kee)','Hotsumi (hoh-TSOO-mee)','Sugamo (soo-GAH-mo)','Clausen (KLOW-zen)'],
  '47':['Compiègne (kom-PYEN-yuh)','Cauchon (koh-SHON)','Reims (RANSE)','Domrémy (dom-RAY-mee)','Flavy (flah-VEE)','livres (LEE-vruh)'],
- '48':['Penkovsky (pen-KOFF-skee)','Varentsov (vah-RENT-sov)','Chisholm (CHIZ-um)','Pushkinskaya (POOSH-kin-sky-uh)']}
+ '48':['Penkovsky (pen-KOFF-skee)','Varentsov (vah-RENT-sov)','Chisholm (CHIZ-um)','Pushkinskaya (POOSH-kin-sky-uh)'],
+ '49':['Ropsha (ROP-shuh)','Orlov (or-LOFF)','Passek (PAH-sek)','Izmailovsky (iz-my-LOFF-skee)','Peterhof (PEE-ter-hof)','Oranienbaum (or-AH-nee-en-baum)','Pugachev (poo-gah-CHOFF)','Yemelyan (yeh-meh-LYAN)'],
+ '50':['Fuchs (FOOKS)','Peierls (PIE-erls)','Genia (GEN-ya)','Kuczynski (koo-CHIN-skee)','Banbury (BAN-bree)','Harwell (HAR-well)','Skardon (SKAR-dun)','Venona (veh-NO-nuh)','Rossendorf (ROSS-en-dorf)']}
 def parse(p):
     s=open(p).read(); out=[]; act='Opening'
     for l in s.split('\n'):
