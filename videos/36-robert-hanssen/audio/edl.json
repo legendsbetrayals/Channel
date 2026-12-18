@@ -1,0 +1,746 @@
+[
+ {
+  "seg": 0,
+  "raw_start": 8.486,
+  "raw_end": 34.651,
+  "clean_start": 0.0,
+  "clean_end": 26.165,
+  "text": "February 18, 2001, Foxtone Park, Virginia. After dark, a man in a dark coat walks down a w"
+ },
+ {
+  "seg": 1,
+  "raw_start": 34.81,
+  "raw_end": 37.556,
+  "clean_start": 26.554,
+  "clean_end": 29.3,
+  "text": "but FBI agents come out of the dark."
+ },
+ {
+  "seg": 2,
+  "raw_start": 37.645,
+  "raw_end": 63.778,
+  "clean_start": 29.62,
+  "clean_end": 55.752,
+  "text": "Guns drawn and the man they are arresting is one of their own, a senior FBI counterintelli"
+ },
+ {
+  "seg": 3,
+  "raw_start": 64.109,
+  "raw_end": 82.206,
+  "clean_start": 56.313,
+  "clean_end": 74.41,
+  "text": "For much of that time, he had been working inside the very team that was hunting him and w"
+ },
+ {
+  "seg": 4,
+  "raw_start": 82.569,
+  "raw_end": 107.221,
+  "clean_start": 75.003,
+  "clean_end": 99.655,
+  "text": "A boy who read about a traitor and choose to become one. A letter that sent three men to t"
+ },
+ {
+  "seg": 5,
+  "raw_start": 110.572,
+  "raw_end": 132.389,
+  "clean_start": 100.355,
+  "clean_end": 122.172,
+  "text": "Robert Philip Hansen was born in Chicago in 1944. His father was a Chicago police officer."
+ },
+ {
+  "seg": 6,
+  "raw_start": 132.606,
+  "raw_end": 146.95,
+  "clean_start": 122.619,
+  "clean_end": 136.963,
+  "text": "to watch, to hide what he really thought. Then at 14 he read a book, My Silent War, the me"
+ },
+ {
+  "seg": 8,
+  "raw_start": 161.811,
+  "raw_end": 176.46,
+  "clean_start": 137.413,
+  "clean_end": 152.062,
+  "text": "If you watched our Cambridge 5 video, you know exactly who Philby was. Most readers saw a "
+ },
+ {
+  "seg": 10,
+  "raw_start": 186.454,
+  "raw_end": 191.256,
+  "clean_start": 152.512,
+  "clean_end": 157.314,
+  "text": "In a letter later quoted in the FBI's official affidavit,"
+ },
+ {
+  "seg": 11,
+  "raw_start": 191.484,
+  "raw_end": 199.685,
+  "clean_start": 157.772,
+  "clean_end": 165.973,
+  "text": "He wrote, \"I decided on this course when I was 14 years old. I had read Filby's book.\""
+ },
+ {
+  "seg": 12,
+  "raw_start": 199.784,
+  "raw_end": 222.294,
+  "clean_start": 166.302,
+  "clean_end": 188.812,
+  "text": "He studied chemistry, then dentistry, then business. He became a Chicago police officer in"
+ },
+ {
+  "seg": 13,
+  "raw_start": 223.748,
+  "raw_end": 243.063,
+  "clean_start": 189.512,
+  "clean_end": 208.827,
+  "text": "Then in 1979, the FBI sent him to New York to work against Soviet intelligence. His job wa"
+ },
+ {
+  "seg": 14,
+  "raw_start": 243.207,
+  "raw_end": 247.903,
+  "clean_start": 209.201,
+  "clean_end": 213.897,
+  "text": "Soviet military intelligence and he offered to sell them secrets"
+ },
+ {
+  "seg": 15,
+  "raw_start": 248.026,
+  "raw_end": 249.488,
+  "clean_start": 214.25,
+  "clean_end": 215.712,
+  "text": "Nobody recruited him."
+ },
+ {
+  "seg": 16,
+  "raw_start": 249.643,
+  "raw_end": 250.85,
+  "clean_start": 216.097,
+  "clean_end": 217.304,
+  "text": "he went to them. According to the FBI's affidavit,"
+ },
+ {
+  "seg": 18,
+  "raw_start": 260.927,
+  "raw_end": 268.687,
+  "clean_start": 217.754,
+  "clean_end": 225.514,
+  "text": "According to the FBI's affidavit, among the secrets he gave away was the identity of Dmitr"
+ },
+ {
+  "seg": 19,
+  "raw_start": 269.04,
+  "raw_end": 279.044,
+  "clean_start": 226.097,
+  "clean_end": 236.101,
+  "text": "a Soviet general who had spied for America for almost 20 years. Poliakov was later arreste"
+ },
+ {
+  "seg": 22,
+  "raw_start": 293.965,
+  "raw_end": 300.936,
+  "clean_start": 236.551,
+  "clean_end": 243.522,
+  "text": "Then, in 1980, his wife, Bonny, walked into the basement and found him writing something."
+ },
+ {
+  "seg": 23,
+  "raw_start": 301.066,
+  "raw_end": 310.666,
+  "clean_start": 243.882,
+  "clean_end": 253.482,
+  "text": "He quickly tried to hide. He told her part of the truth, that he had sold the Russians inf"
+ },
+ {
+  "seg": 24,
+  "raw_start": 310.872,
+  "raw_end": 318.28,
+  "clean_start": 253.918,
+  "clean_end": 261.326,
+  "text": "Bony was a devout Catholic. She took him to a priest. The priest told him to stop."
+ },
+ {
+  "seg": 25,
+  "raw_start": 318.409,
+  "raw_end": 322.469,
+  "clean_start": 261.685,
+  "clean_end": 265.745,
+  "text": "and to give the money away to charity. He did both."
+ },
+ {
+  "seg": 26,
+  "raw_start": 322.615,
+  "raw_end": 328.311,
+  "clean_start": 266.121,
+  "clean_end": 271.817,
+  "text": "For five years, Robert Hansen was clean, but he had learned something dangerous."
+ },
+ {
+  "seg": 27,
+  "raw_start": 328.395,
+  "raw_end": 332.816,
+  "clean_start": 272.131,
+  "clean_end": 276.552,
+  "text": "He could do it and nobody at the FBI noticed."
+ },
+ {
+  "seg": 29,
+  "raw_start": 349.535,
+  "raw_end": 354.324,
+  "clean_start": 277.002,
+  "clean_end": 281.791,
+  "text": "October 1985, a KGB officer living in Virginia"
+ },
+ {
+  "seg": 30,
+  "raw_start": 354.56,
+  "raw_end": 356.14,
+  "clean_start": 282.257,
+  "clean_end": 283.837,
+  "text": "Victor D'Etior"
+ },
+ {
+  "seg": 31,
+  "raw_start": 356.297,
+  "raw_end": 363.177,
+  "clean_start": 284.224,
+  "clean_end": 291.104,
+  "text": "finds and envelop at his home. Inside is a letter for his boss, Victor Cherkishin."
+ },
+ {
+  "seg": 32,
+  "raw_start": 363.334,
+  "raw_end": 391.408,
+  "clean_start": 291.491,
+  "clean_end": 319.565,
+  "text": "the man who was at that very moment also running Eldrick Ames. The letter is unsigned. It "
+ },
+ {
+  "seg": 33,
+  "raw_start": 391.529,
+  "raw_end": 422.374,
+  "clean_start": 319.916,
+  "clean_end": 350.761,
+  "text": "Sergey Motoren, Valerie Martinev, three KGB officers secretly working for the FBI. If you "
+ },
+ {
+  "seg": 34,
+  "raw_start": 422.559,
+  "raw_end": 432.642,
+  "clean_start": 351.176,
+  "clean_end": 361.259,
+  "text": "America had two moes at that same time. Neither one knew the other existed and only one of"
+ },
+ {
+  "seg": 36,
+  "raw_start": 440.287,
+  "raw_end": 448.846,
+  "clean_start": 361.709,
+  "clean_end": 370.268,
+  "text": "What made Hansan so dangerous was discipline. He never told the Russians his name. To them"
+ },
+ {
+  "seg": 37,
+  "raw_start": 449.061,
+  "raw_end": 451.087,
+  "clean_start": 370.713,
+  "clean_end": 372.739,
+  "text": "Later, Raman Garshia."
+ },
+ {
+  "seg": 38,
+  "raw_start": 451.267,
+  "raw_end": 499.207,
+  "clean_start": 373.149,
+  "clean_end": 421.089,
+  "text": "He never met a handler. He chose the drop sites. He set the rules. He hid packages under f"
+ },
+ {
+  "seg": 39,
+  "raw_start": 499.35,
+  "raw_end": 503.581,
+  "clean_start": 421.462,
+  "clean_end": 425.693,
+  "text": "hundreds of millions of dollars of worth, Hansen gave it away."
+ },
+ {
+  "seg": 40,
+  "raw_start": 503.873,
+  "raw_end": 513.02,
+  "clean_start": 426.215,
+  "clean_end": 435.362,
+  "text": "Stop for a second and think about that number. 6000 pages. If you stack them, they would s"
+ },
+ {
+  "seg": 42,
+  "raw_start": 517.884,
+  "raw_end": 522.932,
+  "clean_start": 435.812,
+  "clean_end": 440.86,
+  "text": "Each page could cost a life and the next morning he was back at"
+ },
+ {
+  "seg": 43,
+  "raw_start": 523.039,
+  "raw_end": 528.272,
+  "clean_start": 441.197,
+  "clean_end": 446.43,
+  "text": "church, but the people closest to him were starting to notice things."
+ },
+ {
+  "seg": 47,
+  "raw_start": 554.225,
+  "raw_end": 582.901,
+  "clean_start": 446.88,
+  "clean_end": 475.556,
+  "text": "The Justice Department later investigated how the FBI missed him for so long. Its inspecto"
+ },
+ {
+  "seg": 48,
+  "raw_start": 583.27,
+  "raw_end": 584.373,
+  "clean_start": 476.155,
+  "clean_end": 477.258,
+  "text": "Nothing was done."
+ },
+ {
+  "seg": 49,
+  "raw_start": 584.526,
+  "raw_end": 599.227,
+  "clean_start": 477.641,
+  "clean_end": 492.342,
+  "text": "In 1993, Hansen approached a Russian officer in a parking garage and offered to sell secre"
+ },
+ {
+  "seg": 51,
+  "raw_start": 607.792,
+  "raw_end": 625.18,
+  "clean_start": 492.792,
+  "clean_end": 510.18,
+  "text": "he hacked into a colleague's computer. When caught, he said he was only proving the securi"
+ },
+ {
+  "seg": 52,
+  "raw_start": 625.465,
+  "raw_end": 626.628,
+  "clean_start": 510.695,
+  "clean_end": 511.858,
+  "text": "Nobody was."
+ },
+ {
+  "seg": 62,
+  "raw_start": 672.318,
+  "raw_end": 680.555,
+  "clean_start": 512.308,
+  "clean_end": 520.545,
+  "text": "So let me ask you before we go on, his own brother-in-law warned the FBI in 1990, 11 years"
+ },
+ {
+  "seg": 63,
+  "raw_start": 680.714,
+  "raw_end": 682.554,
+  "clean_start": 520.934,
+  "clean_end": 522.774,
+  "text": "Should they have caught him then?"
+ },
+ {
+  "seg": 64,
+  "raw_start": 682.654,
+  "raw_end": 686.057,
+  "clean_start": 523.104,
+  "clean_end": 526.507,
+  "text": "Or would you have believed it about your own colleague?"
+ },
+ {
+  "seg": 65,
+  "raw_start": 686.283,
+  "raw_end": 688.587,
+  "clean_start": 526.963,
+  "clean_end": 529.267,
+  "text": "Tell me in the comments below. I read them."
+ },
+ {
+  "seg": 66,
+  "raw_start": 688.711,
+  "raw_end": 693.632,
+  "clean_start": 529.621,
+  "clean_end": 534.542,
+  "text": "Because the FBI was sure the mole was somebody else."
+ },
+ {
+  "seg": 67,
+  "raw_start": 695.668,
+  "raw_end": 710.66,
+  "clean_start": 535.242,
+  "clean_end": 550.234,
+  "text": "By the late 1990s, the FBI knew another mole existed. Ames was in prison. Secrets were sti"
+ },
+ {
+  "seg": 68,
+  "raw_start": 717.358,
+  "raw_end": 738.926,
+  "clean_start": 550.934,
+  "clean_end": 572.502,
+  "text": "According to the Inspector General's report, the FBI spent years on him. They followed him"
+ },
+ {
+  "seg": 69,
+  "raw_start": 739.357,
+  "raw_end": 745.145,
+  "clean_start": 573.163,
+  "clean_end": 578.951,
+  "text": "Now, his own colleagues were treating him as one. His family was questioned."
+ },
+ {
+  "seg": 70,
+  "raw_start": 745.228,
+  "raw_end": 753.976,
+  "clean_start": 579.264,
+  "clean_end": 588.012,
+  "text": "His careers stopped. He lived for years under suspicion with no idea why. And he had done "
+ },
+ {
+  "seg": 71,
+  "raw_start": 754.101,
+  "raw_end": 760.669,
+  "clean_start": 588.367,
+  "clean_end": 594.935,
+  "text": "Brighton Kelly was innocent. The man they wanted was sitting in FBI offices the whole time"
+ },
+ {
+  "seg": 72,
+  "raw_start": 760.946,
+  "raw_end": 768.92,
+  "clean_start": 595.442,
+  "clean_end": 603.416,
+  "text": "Close enough to watch the hunt. So the FBI tried something different. If they could not fi"
+ },
+ {
+  "seg": 73,
+  "raw_start": 769.2,
+  "raw_end": 771.394,
+  "clean_start": 603.926,
+  "clean_end": 606.12,
+  "text": "they would buy him in Moscow."
+ },
+ {
+  "seg": 75,
+  "raw_start": 782.247,
+  "raw_end": 800.325,
+  "clean_start": 606.57,
+  "clean_end": 624.648,
+  "text": "So, the FBI found a former Russian intelligence officer with access to the KGB's file on B"
+ },
+ {
+  "seg": 76,
+  "raw_start": 800.587,
+  "raw_end": 803.05,
+  "clean_start": 625.14,
+  "clean_end": 627.603,
+  "text": "had once used to wrap documents. It still has"
+ },
+ {
+  "seg": 77,
+  "raw_start": 807.782,
+  "raw_end": 816.212,
+  "clean_start": 628.303,
+  "clean_end": 636.733,
+  "text": "It still had fingerprints on it and a recording of a 1986 phone call between B and the KGB"
+ },
+ {
+  "seg": 78,
+  "raw_start": 816.348,
+  "raw_end": 834.215,
+  "clean_start": 637.098,
+  "clean_end": 654.965,
+  "text": "FBI agents listened to the voice, expecting Brian Kelly, but it was not Brian Kelly. One o"
+ },
+ {
+  "seg": 81,
+  "raw_start": 842.978,
+  "raw_end": 851.647,
+  "clean_start": 655.415,
+  "clean_end": 664.084,
+  "text": "pattern about the purple-pissing Japanese. An agent remembered a colleague who used to say"
+ },
+ {
+  "seg": 82,
+  "raw_start": 852.001,
+  "raw_end": 859.147,
+  "clean_start": 664.668,
+  "clean_end": 671.814,
+  "text": "Robert Hanson. Then the fingerprints also matched. Now think about what that moment was li"
+ },
+ {
+  "seg": 83,
+  "raw_start": 859.36,
+  "raw_end": 860.91,
+  "clean_start": 672.257,
+  "clean_end": 673.807,
+  "text": "ears hunting one man"
+ },
+ {
+  "seg": 84,
+  "raw_start": 861.088,
+  "raw_end": 863.616,
+  "clean_start": 674.215,
+  "clean_end": 676.743,
+  "text": "and the voice on the tape belongs to someone"
+ },
+ {
+  "seg": 85,
+  "raw_start": 863.749,
+  "raw_end": 869.86,
+  "clean_start": 677.106,
+  "clean_end": 683.217,
+  "text": "who sat in your meetings, ate in your cafeteria, maybe helped plan the search,"
+ },
+ {
+  "seg": 86,
+  "raw_start": 870.05,
+  "raw_end": 872.827,
+  "clean_start": 683.637,
+  "clean_end": 686.414,
+  "text": "Now they had to catch him in the act."
+ },
+ {
+  "seg": 87,
+  "raw_start": 877.145,
+  "raw_end": 888.195,
+  "clean_start": 687.114,
+  "clean_end": 698.164,
+  "text": "So the FBI gave Hansen a new job at headquarters where he could be watched and they gave h"
+ },
+ {
+  "seg": 88,
+  "raw_start": 888.346,
+  "raw_end": 889.529,
+  "clean_start": 698.545,
+  "clean_end": 699.728,
+  "text": "Eric O'Neill"
+ },
+ {
+  "seg": 89,
+  "raw_start": 889.75,
+  "raw_end": 893.184,
+  "clean_start": 700.179,
+  "clean_end": 703.613,
+  "text": "O'Neill later told the full story in his book."
+ },
+ {
+  "seg": 90,
+  "raw_start": 893.255,
+  "raw_end": 894.429,
+  "clean_start": 703.914,
+  "clean_end": 705.088,
+  "text": "Greedy"
+ },
+ {
+  "seg": 91,
+  "raw_start": 894.736,
+  "raw_end": 909.973,
+  "clean_start": 705.625,
+  "clean_end": 720.862,
+  "text": "His real job was to watch his boss every hour of every day. One afternoon, while Hansen wa"
+ },
+ {
+  "seg": 92,
+  "raw_start": 910.274,
+  "raw_end": 912.073,
+  "clean_start": 721.393,
+  "clean_end": 723.192,
+  "text": "moments before handsome return."
+ },
+ {
+  "seg": 93,
+  "raw_start": 913.383,
+  "raw_end": 917.301,
+  "clean_start": 723.892,
+  "clean_end": 727.81,
+  "text": "on it were the details of his next dead drop."
+ },
+ {
+  "seg": 99,
+  "raw_start": 933.366,
+  "raw_end": 936.568,
+  "clean_start": 728.26,
+  "clean_end": 731.462,
+  "text": "Hollywood later turned this into the film."
+ },
+ {
+  "seg": 100,
+  "raw_start": 936.716,
+  "raw_end": 937.757,
+  "clean_start": 731.84,
+  "clean_end": 732.881,
+  "text": "breach"
+ },
+ {
+  "seg": 101,
+  "raw_start": 937.92,
+  "raw_end": 945.764,
+  "clean_start": 733.274,
+  "clean_end": 741.118,
+  "text": "On February 18, 2001, Hansen went to Foxtone Park, left one final package under the footbr"
+ },
+ {
+  "seg": 102,
+  "raw_start": 946.004,
+  "raw_end": 947.54,
+  "clean_start": 741.588,
+  "clean_end": 743.124,
+  "text": "What took you so long?"
+ },
+ {
+  "seg": 105,
+  "raw_start": 977.915,
+  "raw_end": 1003.58,
+  "clean_start": 743.574,
+  "clean_end": 769.239,
+  "text": "So to avoid the death penalty, Hansen pleaded guilty to 15 counts of espionage and conspir"
+ },
+ {
+  "seg": 106,
+  "raw_start": 1003.67,
+  "raw_end": 1006.2,
+  "clean_start": 769.559,
+  "clean_end": 772.089,
+  "text": "and Brian Kelly"
+ },
+ {
+  "seg": 107,
+  "raw_start": 1006.36,
+  "raw_end": 1009.38,
+  "clean_start": 772.479,
+  "clean_end": 775.499,
+  "text": "He was cleared and the FBI apologized to him."
+ },
+ {
+  "seg": 108,
+  "raw_start": 1009.46,
+  "raw_end": 1023.43,
+  "clean_start": 775.809,
+  "clean_end": 789.779,
+  "text": "He went back to work at the CIA training officers to catch spies. He died then in 2011. He"
+ },
+ {
+  "seg": 109,
+  "raw_start": 1023.53,
+  "raw_end": 1031.85,
+  "clean_start": 790.109,
+  "clean_end": 798.429,
+  "text": "The Justice Department's Inspector General called his spying possibly the worst intelligen"
+ },
+ {
+  "seg": 110,
+  "raw_start": 1037.96,
+  "raw_end": 1039.78,
+  "clean_start": 799.129,
+  "clean_end": 800.949,
+  "text": "And why did he do it?"
+ },
+ {
+  "seg": 111,
+  "raw_start": 1039.93,
+  "raw_end": 1042.13,
+  "clean_start": 801.329,
+  "clean_end": 803.529,
+  "text": "He never gave one clear answer."
+ },
+ {
+  "seg": 112,
+  "raw_start": 1042.34,
+  "raw_end": 1043.05,
+  "clean_start": 803.969,
+  "clean_end": 804.679,
+  "text": "money"
+ },
+ {
+  "seg": 113,
+  "raw_start": 1043.21,
+  "raw_end": 1043.95,
+  "clean_start": 805.069,
+  "clean_end": 805.809,
+  "text": "ego"
+ },
+ {
+  "seg": 114,
+  "raw_start": 1044.21,
+  "raw_end": 1051.34,
+  "clean_start": 806.299,
+  "clean_end": 813.429,
+  "text": "anger at a bureau he felt never respected him or maybe the answer was written in his own l"
+ },
+ {
+  "seg": 115,
+  "raw_start": 1051.44,
+  "raw_end": 1056.58,
+  "clean_start": 813.759,
+  "clean_end": 818.899,
+  "text": "A 14 year old boy reading about Kim Filvi and deciding"
+ },
+ {
+  "seg": 116,
+  "raw_start": 1056.7,
+  "raw_end": 1061.15,
+  "clean_start": 819.249,
+  "clean_end": 823.699,
+  "text": "who he wanted to be. So what do you think really drove him?"
+ },
+ {
+  "seg": 117,
+  "raw_start": 1061.37,
+  "raw_end": 1062.1,
+  "clean_start": 824.149,
+  "clean_end": 824.879,
+  "text": "money"
+ },
+ {
+  "seg": 118,
+  "raw_start": 1062.39,
+  "raw_end": 1064.38,
+  "clean_start": 825.399,
+  "clean_end": 827.389,
+  "text": "ego or that book."
+ },
+ {
+  "seg": 119,
+  "raw_start": 1064.58,
+  "raw_end": 1065.86,
+  "clean_start": 827.819,
+  "clean_end": 829.099,
+  "text": "Tell me in the comments."
+ },
+ {
+  "seg": 120,
+  "raw_start": 1065.94,
+  "raw_end": 1087.2,
+  "clean_start": 829.409,
+  "clean_end": 850.669,
+  "text": "For 22 years, Robert Hansen hunted spies, and for 22 years he was the spy. He prayed in th"
+ },
+ {
+  "seg": 121,
+  "raw_start": 1088.66,
+  "raw_end": 1098.45,
+  "clean_start": 851.369,
+  "clean_end": 861.159,
+  "text": "But 200 years earlier in South India, a ruler who had beaten the British on the battlefiel"
+ },
+ {
+  "seg": 122,
+  "raw_start": 1098.55,
+  "raw_end": 1102.12,
+  "clean_start": 861.489,
+  "clean_end": 865.059,
+  "text": "What happens when the traitors are inside your walls?"
+ },
+ {
+  "seg": 123,
+  "raw_start": 1102.71,
+  "raw_end": 1110.87,
+  "clean_start": 865.759,
+  "clean_end": 873.919,
+  "text": "Tipu Sultan, the Tiger of Mysore. That's next. Subscribe to Legends and Betrayal so you do"
+ }
+]
