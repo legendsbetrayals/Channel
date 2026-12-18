@@ -121,7 +121,22 @@ if G('underline', True):
     ul = Image.new('L', (W, H), 0); du = ImageDraw.Draw(ul); rnd = np.random.RandomState(3)
     top = [(x, uy + (x - ux0) * -0.012 + rnd.uniform(-3, 3)) for x in range(int(ux0), int(ux1) + 1, 24)]
     bot = [(x, uy + th_ - (x - ux0) / (ux1 - ux0) * th_ * 0.45 + (x - ux0) * -0.012 + rnd.uniform(-4, 4)) for x in range(int(ux1), int(ux0) - 1, -24)]
-    du.polygon(top + bot, fill=255); ul = ul.filter(ImageFilter.GaussianBlur(1.4))
+    sty = G('ul_style', 'brush')
+    if sty == 'brush': du.polygon(top + bot, fill=255)
+    elif sty == 'double':
+        for k, t2 in ((0, th_ * .42), (th_ * .62, th_ * .3)):
+            du.polygon([(x, y + k) for x, y in top] + [(ux1, uy + k + t2), (ux0, uy + k + t2)], fill=255)
+    elif sty == 'swoosh':
+        xs = np.linspace(ux0, ux1, 120); tt_ = (xs - ux0) / (ux1 - ux0)
+        yc = uy + th_ * .5 + np.sin(tt_ * np.pi) * th_ * .35 - tt_ * th_ * .6; hw = th_ * .5 * np.sin(np.clip(tt_, .02, .98) * np.pi) ** .6
+        du.polygon(list(zip(xs, yc - hw)) + list(zip(xs[::-1], (yc + hw)[::-1])), fill=255)
+    elif sty == 'scribble':
+        for k in range(3):
+            pts = [(x, uy + k * th_ * .3 + rnd.uniform(-6, 6) + (8 if (i % 2) else -8)) for i, x in enumerate(range(int(ux0) + k * 20, int(ux1) - k * 30, 40))]
+            du.line(pts, fill=255, width=int(th_ * .28), joint='curve')
+    elif sty == 'tape':
+        du.polygon([(ux0, uy - 4), (ux1, uy + 4), (ux1 - 14, uy + th_ * .5), (ux1, uy + th_ + 6), (ux0 + 10, uy + th_ - 2), (ux0 - 8, uy + th_ * .5)], fill=255)
+    ul = ul.filter(ImageFilter.GaussianBlur(1.4))
     uc = tuple(G('ul_color', [255, 59, 31] if imp[1] > 180 else [255, 226, 0]))
     sha = Image.new('L', (W, H), 0); sha.paste(ul, (8, 12)); sha = sha.filter(ImageFilter.GaussianBlur(14)).point(lambda v: int(v * .8))
     ua = np.array(ul).astype(np.float32) / 255.; sa = np.array(sha).astype(np.float32) / 255.
