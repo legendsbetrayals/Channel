@@ -1,5 +1,5 @@
 # scene list for plan47 (exec'd inside it). SC[line] = [(cut word or 0, maker(duration, F))]; F('word') = time of that word inside the shot
-POSTGAP = {'L001': .30, 'L005': .35, 'L008': .2, 'L037': .3, 'L043': .45, 'L046': .45, 'L062': .35, 'L063': .3, 'L066': .35, 'L073': .3, 'L078': .55}
+POSTGAP = {'L001': .30, 'L005': .35, 'L008': .2, 'L037': .3, 'L043': .45, 'L046': .45, 'L062': .35, 'L063': .3, 'L066': .35, 'L073': .3, 'L078': .15}
 L, RT = -330, 300                                                                 # presenter shift: L = he sits left, text on the right
 GOLD = (240, 190, 60); OG = (255, 150, 50)
 def FA(lid, sh, caps, tint='warm', prop=None, pev=(), punch=(), size=104):
@@ -257,19 +257,36 @@ def Xgold(d, F):
     def fn(fr, t):
         CT.kicker(fr, 'WHY REOPEN THE CASE?', W / 2, 100, t, 0); u = eout(ramp(t, t1 - .4, .8)); col = lerp3((70, 66, 70), GOLD, u); put(fr, photo('mini', 380, 460, .08, cap='HER NAME'), 420, 520, ramp(t, 0, .3), -3); thread(fr, (640, 520), (1290, 520), ramp(t, .1, .5), col, 10, 50); crown(fr, 1480, 500, 380, lerp3((90, 84, 84), GOLD, u)); mono(fr, 'HIS CROWN', 1480, 745, 50, lerp3((150, 150, 155), Y, u), 1, 'c', 4); text(fr, [('Clear one, ', 'serif', WH), ('clear the other', 'key', Y, (Y, 24, 3))], 110, W / 2, 930, t, t1)
     return Ex(d, fn, [(0, 'photo', 'paper_pin'), (.1, 'string', 'string'), (max(0, t1 - .4), 'gold', 'riser'), (t1 + .3, 'land', 'hit')])
-def Xindex(d, F):
-    t1 = F('scores'); tn = F('twenty-eight'); th = F('highest'); B_ = [('TRUST BROKEN', 10, RED), ('DAMAGE', 10, RED), ('COLDNESS', 8, RED)]
+def Xnowhere(d, F):
+    """the girl on trial, and the king who is not there: his card empties on the word"""
+    t1 = F('nowhere')
     def fn(fr, t):
-        CT.kicker(fr, 'THE BETRAYAL INDEX', W / 2, 60, t, 0); put(fr, photo('karl', 330, 420, .1, cap='CHARLES VII', src='SOURCE: PUBLIC DOMAIN'), 290, 500, ramp(t, .1, .3), -2)
-        for i, (s, v, c) in enumerate(B_):
-            u = eout(ramp(t, (F('trust'), F('damage'), F('coldness'))[i] - .1, .5)); y = 280 + i * 130; mono(fr, s, 560, y, 40, WH, ramp(t, .2 + i * .15, .3), 'l', 2); cv2.rectangle(fr, (560, y + 22), (1160, y + 56), (44, 38, 34), -1); cv2.rectangle(fr, (560, y + 22), (int(560 + 60 * v * u), y + 56), c[::-1], -1); mono(fr, str(int(round(v * u))) if u > 0 else '', 1185, y + 54, 46, Y, u, 'l', 0)
-        u = ramp(t, tn, .7)
-        if u > 0: im, p, b, a = CT.word(str(int(round(28 * eout(u)))), 'inter', 330, Y); CT.over(fr, im, 1560 - a / 2 - p, 500 - b, 1); mono(fr, 'OUT OF 30', 1560, 580, 46, WH, eout(ramp(t, tn + .5, .3)), 'c', 5)
+        CT.kicker(fr, 'WHO STOOD BY HER?', W / 2, 90, t, 0); put(fr, photo('mini', 420, 500, .08, cap='JOAN'), 560, 470, ramp(t, 0, .25), -2); mono(fr, 'ON TRIAL', 560, 880, 56, RED, ramp(t, .3, .25), 'c', 5)
+        thread(fr, (790, 470), (1130, 470), ramp(t, .25, .4), (120, 116, 118) if t >= t1 else Y, 10, 40)
+        gone = t >= t1; put(fr, silcard(420, 500, 'THE KING') if gone else photo('karl', 420, 500, .1, cap='THE KING'), 1360, 470, ramp(t, .12, .25), 2, 1 + (.06 * (1 - ramp(t, t1, .3)) if gone else 0))
+        if gone: text(fr, [('Nowhere.', 'key', Y, (Y, 24, 4))], 120, 1360, 900, t, t1)
+    return Ex(d, fn, [(0, 'photo', 'paper_pin'), (.12, 'photo2', 'paper_pin'), (.25, 'string', 'string'), (t1, 'gone', 'hit')], UP + '128.jpg', .3)
+def Xindex(d, F):
+    """first half: the three scores fill on their words"""
+    B_ = [('TRUST BROKEN', 10, 'trust'), ('DAMAGE', 10, 'damage'), ('COLDNESS', 8, 'coldness')]
+    def fn(fr, t):
+        CT.kicker(fr, 'THE BETRAYAL INDEX', W / 2, 90, t, 0); put(fr, photo('karl', 430, 560, .1, cap='CHARLES VII', src='SOURCE: PUBLIC DOMAIN'), 400, 560, ramp(t, .1, .3), -2)
+        for i, (s, v, w) in enumerate(B_):
+            u = eout(ramp(t, F(w) - .1, .5)); y = 340 + i * 190; mono(fr, s, 760, y, 50, WH, ramp(t, .2 + i * .15, .3), 'l', 3); cv2.rectangle(fr, (760, y + 28), (1600, y + 80), (44, 38, 34), -1); cv2.rectangle(fr, (760, y + 28), (int(760 + 84 * v * u), y + 80), RED[::-1], -1); mono(fr, str(int(round(v * u))) if u > 0 else '', 1635, y + 78, 66, Y, u, 'l', 0)
+    return Ex(d, fn, [(.1, 'photo', 'paper_pin')] + [(F(w) - .1, 'bar', 'counter', .5) for _, _, w in B_], rate=.006)
+def Xscore(d, F):
+    """second half: the total and the ranking"""
+    tn = F('twenty-eight'); th = F('highest')
+    def fn(fr, t):
+        CT.kicker(fr, 'TOTAL SCORE', W / 2, 90, t, -1); put(fr, photo('karl', 330, 420, .1, cap='CHARLES VII', src='SOURCE: PUBLIC DOMAIN'), 420, 380, 1, 2, 1 + .04 * eout(ramp(t, tn, .3)))
+        for i, (s, v) in enumerate((('TRUST', 10), ('DAMAGE', 10), ('COLDNESS', 8))): a = ramp(t, .1 + i * .12, .25); mono(fr, s, 730, 260 + i * 110, 44, WH, a, 'l', 3); mono(fr, str(v), 1090, 262 + i * 110, 56, Y, a, 'r', 0)
+        u = ramp(t, tn, .6)
+        if u > 0: im, p, b, a = CT.word(str(int(round(28 * eout(u)))), 'inter', 400, Y); CT.over(fr, im, 1500 - a / 2 - p, 490 - b, 1); mono(fr, 'OUT OF 30', 1500, 590, 54, WH, eout(ramp(t, tn + .4, .3)), 'c', 5)
         for i, (s, v) in enumerate((('CHARLES VII / JOAN', 28), ('STALIN / SORGE', 27), ('ANA MONTES', 26))):
-            u = eout(ramp(t, th - .3 + i * .15, .35)); y = 690 + i * 100
-            if u > 0: cv2.rectangle(fr, (560, y), (int(560 + 1160 * v / 30 * u), y + 76), (Y if i == 0 else (92, 98, 110))[::-1], -1); mono(fr, f'{i + 1}  {s}', 584, y + 52, 44, (18, 16, 14) if i == 0 else WH, u, 'l', 2); mono(fr, str(v), 560 + 1160 * v / 30 - 24, y + 53, 46, (18, 16, 14) if i == 0 else WH, u, 'r', 0)
-    return Ex(d, fn, [(.1, 'photo', 'paper_pin')] + [(F(w) - .1, 'bar', 'counter', .5) for w in ('trust', 'damage', 'coldness')] + [(tn, 'score', 'counter', .7), (tn + .7, 'score_land', 'boom')] + [(th - .3 + i * .15, 'rank', 'hit') for i in range(3)], rate=.003)
-def Xtimeline(ttl, items, bg='grid'):
+            u = eout(ramp(t, th - .3 + i * .15, .35)); y = 690 + i * 104
+            if u > 0: cv2.rectangle(fr, (340, y), (int(340 + 1300 * v / 30 * u), y + 82), (Y if i == 0 else (92, 98, 110))[::-1], -1); mono(fr, f'{i + 1}  {s}', 368, y + 57, 48, (18, 16, 14) if i == 0 else WH, u, 'l', 2); mono(fr, str(v), 340 + 1300 * v / 30 - 28, y + 58, 50, (18, 16, 14) if i == 0 else WH, u, 'r', 0)
+    return Ex(d, fn, [(.1 + i * .12, 'part', 'tick_big') for i in range(3)] + [(tn, 'score', 'counter', .6), (tn + .6, 'score_land', 'boom')] + [(th - .3 + i * .15, 'rank', 'hit') for i in range(3)], rate=.006)
+def Xtimeline(ttl, items, bg='grid', dim=.22):
     def mk(d, F):
         it = [(F(*(w if isinstance(w, tuple) else (w,))), a, b, c) for w, a, b, c in items]; n = len(it); X0 = [lerp(330, W - 330, i / max(1, n - 1)) for i in range(n)]
         def fn(fr, t):
@@ -279,7 +296,7 @@ def Xtimeline(ttl, items, bg='grid'):
             for (t0, a, b, c), x in zip(it, X0):
                 k = ramp(t, t0, .3)
                 if k > 0: cv2.circle(fr, (int(x), 640), int(24 * eback(k)), c[::-1], -1, cv2.LINE_AA); text(fr, [(a, 'inter', c)], 120 if n < 4 else 80, x, 560, t, t0); mono(fr, b, x, 750, 42 if n < 4 else 32, WH, k, 'c', 3)
-        return Ex(d, fn, [(q[0], 'mark:' + q[1], 'hit') for q in it], bg, .22)
+        return Ex(d, fn, [(q[0], 'mark:' + q[1], 'hit') for q in it], bg, dim)
     return mk
 def Vq(n, mv, lines_, who, focus=(.5, .5)):
     """character voice: slow still + quote caption typed in time with the voice"""
@@ -334,7 +351,7 @@ SC = {
  'L005': [(0, Vq('095', 'dolly_in', [('\u201cIf I am not, may ', 'God put me there;', ''), ('and if I am, may ', 'God so keep me.', '\u201d')], 'JOAN, AT HER TRIAL · TRANSLATION', (.8, .4)))],
  'L006': [(0, lambda d, F: Still('130', d, 'dolly_in', [Tg(F('notaries'), 'A COURT NOTARY', .05, .12)], (.7, .4))), ('answer', lambda d, F: statement(d, 'Her answer left them ', 'stunned.', 'THE NOTARY REMEMBERS', .05, UP + '132.jpg', 150))],
  'L007': [(0, lambda d, F: Mv('092', d, .3, 1., [So('TWO YEARS EARLIER', 'She had ', 'saved France', .4)])), ('put', lambda d, F: Mv('110', d, .5, 1., [Tg(F('king'), 'SHE MADE HIM KING', .05, .12)]))],
- 'L008': [(0, lambda d, F: Still('128', d, 'dolly_out', [bigk(F('nowhere'), 'The king? ', 'Nowhere.', .88)]))],
+ 'L008': [(0, Xnowhere)],
  'L009': [(0, FA('L009', L, [('gave', 1, 'SHE GAVE FRANCE', 'its king.', Y), ('who', 1, 'SO WHO HANDED HER', 'to her enemies?', RED)], prop=shadows, pev=((('who',), 'cards', 'paper_pin'), (('who', 1, .26), 'cards', 'paper_pin')), size=100))],
  'L010': [(0, lambda d, F: Still('091', d, 'truck_right', [So('JOAN OF ARC', 'A farmer\u2019s ', 'daughter', .3)])), ('village', Mdom)],
  'L011': [(0, lambda d, F: Still('124', d, 'crane_up', [Tg(F('losing'), 'FRANCE IS LOSING', .05, .12, 'red')])), ('war', lambda d, F: Mv('038', d, .5, 1., [Tg(.15, 'ENGLISH LONGBOWMEN', .05, .12)], 'truck_left')), ('almost', Xwar)],
@@ -392,7 +409,7 @@ SC = {
  'L063': [(0, lambda d, F: Still('214', d, 'dolly_in', [St(F('relapsed'), 'RELAPSED HERETIC', .64, .20)])), (('The', 1), lambda d, F: statement(d, 'The sentence: ', 'death.', 'ROUEN · MAY 1431', .05, UP + '214.jpg', 190, 'braam', .22))],
  'L064': [(0, lambda d, F: Mv('042', d, .3, 1., [So('30 MAY 1431', 'Rouen, ', 'the last morning', .3)], 'truck_right')), ('the', lambda d, F: Mv('056', d, .4, 1., [Tg(F('Old'), 'THE OLD MARKET', .05, .12)]))],
  'L065': [(0, lambda d, F: Arch('vig10', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.12), (.35, .4), [], 'MEDIEVAL MANUSCRIPT')), ('An', lambda d, F: Mv('055', d, .4, .9, [Tg(F('Englishman'), 'AN ENGLISHMAN IN THE CROWD', .05, .12)])), (('a', 4), lambda d, F: Still('068', d, 'dolly_in', [], (.5, .5)))],
- 'L066': [(0, lambda d, F: Still('052', d, 'crane_up', [big(F('nineteen'), '19', .2, .55, 330), Dark(max(.8, d - .7), .7)]))],
+ 'L066': [(0, Xtimeline('HER WHOLE LIFE', [(.05, '13', 'HEARS VOICES', WH), (.55, '17', 'LEADS AN ARMY', WH), ('nineteen', '19', 'BURNED IN ROUEN', RED)], UP + '052.jpg', .42))],
  'L067': [(0, lambda d, F: Mv('051', d, .3, 1., [Dark(9, .5)], 'crane_up')), ('thrown', lambda d, F: Still('048', d, 'truck_left', [Tg(F('Seine'), 'THE SEINE · ROUEN', .05, .12)]))],
  'L068': [(0, FA('L068', L, [('king', 1, 'THE KING SHE CROWNED', 'did nothing.', RED)], 'cold', prop=noes, pev=(('ransom', 'no1', 'thud'), ('rescue', 'no2', 'thud'), ('word', 'no3', 'thud'))))],
  'L069': [(0, Xwall(-1))],
@@ -403,7 +420,7 @@ SC = {
  'L076': [(0, Xgold), (('clearing', 2), lambda d, F: Still('204', d, 'dolly_in', [bigk(F('crown'), 'Clearing ', 'his crown', .90)], (.6, .4)))],
  'L077': [(0, FA('L077', RT, [("didn't", 1, "HE DIDN'T SAVE", 'her life.', RED)])), ('But', lambda d, F: Mv('212', d, .4, 1., [bigk(F('save'), 'He saved ', 'his crown.', .88)]))],
  'L078': [(0, FA('L078', L, [('verdict', 1, 'SO, THE', 'verdict.', Y)], 'red', size=150))],
- 'L079': [(0, Xindex)],
+ 'L079': [(0, Xindex), ('King', Xscore)],
  'L080': [(0, FA('L080', L, [('cowardice', 1, 'TELL ME IN THE COMMENTS', 'which one?', Y)], prop=poll, pev=(('cowardice', 'btn', 'pop'), ('cold', 'btn', 'pop')), size=100))],
  'L081': [(0, FA('L081', RT, [('Next', 1, 'NEXT CASE', 'Penkovsky', Y)], prop=penk, pev=(('Soviet', 'photo', 'paper_pin'),), size=110)), ('helped', lambda d, F: Mv('202', d, .3, 1., [Tg(F('Cuban'), 'THE CUBAN MISSILE CRISIS', .05, .12, 'red')]))],
 }

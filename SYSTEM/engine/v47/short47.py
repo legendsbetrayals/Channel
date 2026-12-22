@@ -8,11 +8,12 @@ TL = json.load(open(V + 'timeline.json')); LN = TL['lines']; CUT = json.load(ope
 UP = V + 'st/up/'; CL = V + 'clips/'
 def M(t, n, fx, st=.3): return (t, 'cl', CL + n + '.mp4', (fx, st)) if os.path.exists(CL + n + '.mp4') else (t, 'st', UP + n + '.jpg', fx)
 L = lambda l, k=0: LN[l][k]
+G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # start of shot k of a line in the long video
 # (story time from, to, [(from, kind, source, extra)])   kind: face | st (still: x focus) | cl (clip: x focus, start) | fit (finished 16:9 frame, crop width)
 SEG = [(0., L('L002') - .02, [(0., 'face', 'L001', 0), (1.62, 'st', UP + '044.jpg', .5), (2.75, 'face', 'L001', 0)]),
-       (L('L007') - .06, L('L009') - .12, [M(L('L007') - .06, '092', .52), M(37.43, '110', .5), (L('L008') - .02, 'st', UP + '128.jpg', .36)]),
-       (L('L034') - .06, L('L037', 1) + .2, [M(L('L034') - .06, '014', .5), (185.7, 'st', UP + '079.jpg', .42), (188.25, 'st', UP + '013.jpg', .5), (190.33, 'fit', 'c4', 1900), M(192.43, '101', .5), (195.38, 'st', UP + '078.jpg', .5)]),
-       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (235.66, 'st', UP + '108.jpg', .5), (238.7, 'st', UP + '136.jpg', .58), M(241.12, '006', .45), (242.86, 'fit', 'c5', 1900)])]
+       (L('L007') - .06, L('L009') - .12, [M(L('L007') - .06, '092', .52), M(G('L007', 1), '110', .5), (L('L008') - .02, 'st', UP + '128.jpg', .36)]),
+       (L('L034') - .06, L('L037', 1) + .2, [M(L('L034') - .06, '014', .5), (L('L034') + 2.55, 'st', UP + '079.jpg', .42), (G('L035', 0), 'st', UP + '013.jpg', .5), (G('L035', 1), 'fit', 'c4', 1900), M(G('L036', 0), '101', .5), (G('L037', 0), 'st', UP + '078.jpg', .5)]),
+       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (G('L045', 1), 'st', UP + '108.jpg', .5), (G('L046', 0), 'st', UP + '136.jpg', .58), M(G('L047', 0), '006', .45), (G('L047', 1), 'fit', 'c5', 1900)])]
 C0 = {f'c{i}': 41. * i for i in range(11)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
 DUR = T + END

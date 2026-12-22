@@ -44,8 +44,8 @@ TIMESTAMPS:
 01:50 - The Siege of Orléans and the Crown
 02:44 - The Gate of Compiègne, 1430
 04:30 - The Trial of Joan of Arc
-05:38 - The Fire in Rouen, 1431
-06:07 - Who Betrayed Joan of Arc?
+05:37 - The Fire in Rouen, 1431
+06:06 - Who Betrayed Joan of Arc?
 --------------------------------------------------
 WATCH NEXT:
 Knights Templar: burned by another king of France

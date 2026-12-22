@@ -40,6 +40,16 @@ def run():
             for i, (x, y) in enumerate(q):
                 p.append([round(max(s, x - (PRE if i == 0 else KEEP)), 3), round(min(e, y + (POST if i == len(q) - 1 else KEEP)), 3)])
             res[lid] = dict(id=lid, src=src, text=SCRIPT[lid][1], pieces=p)
+    return tight(res)
+def tight(res):
+    """no breath or waiting left at the ends: at most 0.20 s before the first clear sound, 0.28 s after the last on camera"""
+    for x in res.values():
+        a = face if x['src'] == 'face' else vo; P = x['pieces']
+        for i, p in enumerate(P):
+            q = a[int(p[0] * SR):int(p[1] * SR)]; n = len(q) // 960; e = np.sqrt((q[:n * 960].reshape(n, 960) ** 2).mean(1)); on = np.where(e > np.percentile(e, 90) * 10 ** (-26 / 20))[0] * .02
+            if on[0] > .29: p[0] = round(float(p[0] + on[0] - .20), 3)
+            if x['src'] == 'face' and (p[1] - p[0]) and n * .02 - on[-1] > .33: p[1] = round(float(p[1] - (n * .02 - on[-1]) + .28), 3)
+    if 'L058' in res: res['L058']['pieces'][-1][1] = 59.97   # soft tail of 'clothes'
     return res
 NUM = {'1431':'fourteen thirty one','1429':'twenty nine','1456':'fifty six','17th':'seventeenth','23rd':'twenty third','30th':'thirtieth'}
 nz = lambda s: re.sub('[^a-z]', '', s.lower())
