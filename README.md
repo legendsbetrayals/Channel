@@ -7,7 +7,9 @@ This repository is the channel's backup brain. It holds:
 2. **The engine code** that built the approved reference video (video 43) (`SYSTEM/engine/v43/`).
 3. **Every video's record**: scripts, SEO packages, thumbnails notes, gate reports (`videos/`).
 
-> **Status (11 Dec 2026).** Video 43 "Napoleon's Marshals" (v4) was approved by the creator as the reference video: look, pace, sound and structure. Every video from now on follows the system below, and is made right the first time in one production day.
+> **Status (22 Dec 2026).** Video 45 "Che Guevara" is the approved template (skill 7.9). Current engine: `SYSTEM/engine/le2/` + `SYSTEM/engine/v45/`. Full workflow, folders and status: `SYSTEM/WORKFLOW-2026-12.md`; handoff: `SYSTEM/HANDOFF-2026-12-22.md`. Video 46 needs v4 (see the feedback ledger).
+>
+> **Older status (11 Dec 2026).** Video 43 "Napoleon's Marshals" (v4) was approved by the creator as the reference video: look, pace, sound and structure. Every video from now on follows the system below, and is made right the first time in one production day.
 
 ---
 

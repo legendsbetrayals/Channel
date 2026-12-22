@@ -34,3 +34,13 @@
 | 27 | Plan the explainers creatively per video while writing the script | 3.0 | G23 |
 | 28 | Real photos/portraits of characters as vintage cards | 6.9a | G24 |
 | 29 | One day per video, right the first time | Rules gate 14 | all |
+
+## Videos 44–46 (Dec 2026)
+- V45 approved as the house template (21 Dec): music under the character voices, parallax v2 with clean plates, a varied camera move per scene, whole-body colour glows, circles, stamps and tears on images. → skill 7.9.
+- From V46: AI clips every 30–45 s; explainers/maps at Curiosity Unleashed quality, at least one every 20–30 s. → skill 7.9.6–7.
+- V46 feedback (22 Dec):
+  - Cuts must be on the exact first and last spoken word, with no silent or "getting ready" face time and only the last full take (a half take plus a repeat appeared). The clap sentence was cut early. → gate R01, R03, R17.
+  - Glows covered half a body. → R18.
+  - Music was boring: use energetic, driving tracks that change at every chapter and twist.
+  - More explainers and infographics, so the story is shown, not only told.
+  - The first 30–60 s must be very fast and creative, with a premium feel.
