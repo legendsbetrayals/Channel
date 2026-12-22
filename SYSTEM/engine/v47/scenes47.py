@@ -266,6 +266,15 @@ def Xnowhere(d, F):
         gone = t >= t1; put(fr, silcard(420, 500, 'THE KING') if gone else photo('karl', 420, 500, .1, cap='THE KING'), 1360, 470, ramp(t, .12, .25), 2, 1 + (.06 * (1 - ramp(t, t1, .3)) if gone else 0))
         if gone: text(fr, [('Nowhere.', 'key', Y, (Y, 24, 4))], 120, 1360, 900, t, t1)
     return Ex(d, fn, [(0, 'photo', 'paper_pin'), (.12, 'photo2', 'paper_pin'), (.25, 'string', 'string'), (t1, 'gone', 'hit')], UP + '128.jpg', .3)
+def Xaim(d, F):
+    """who was the trial really aimed at? the sight slides from her card to the crown"""
+    t1 = F('only')
+    def fn(fr, t):
+        CT.kicker(fr, 'THE REAL TARGET', W / 2, 90, t, -1); u = ease(ramp(t, t1 - .15, .45)); put(fr, photo(V + 'arch/joan138.jpg', 460, 560, .3, cap='JOAN'), 560, 540, ramp(t, 0, .2), -2); crown(fr, 1360, 510, 430, lerp3((96, 88, 84), GOLD, u)); mono(fr, 'HIS CROWN', 1360, 850, 56, lerp3((150, 150, 155), Y, u), ramp(t, .1, .2), 'c', 5)
+        x, y, r = lerp(560, 1360, u), 500, 250 + 60 * np.sin(np.pi * u)
+        for q, w in ((r, 10), (r * .62, 5)): cv2.circle(fr, (int(x), y), int(q), RED[::-1], w, cv2.LINE_AA)
+        for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1)): cv2.line(fr, (int(x + a * r * .78), int(y + b * r * .78)), (int(x + a * r * 1.18), int(y + b * r * 1.18)), RED[::-1], 10, cv2.LINE_AA)
+    return Ex(d, fn, [(0, 'photo', 'paper_pin'), (max(0, t1 - .15), 'slide', 'whoosh_cut'), (t1 + .3, 'lock', 'hit')], 'room')
 def Xindex(d, F):
     """first half: the three scores fill on their words"""
     B_ = [('TRUST BROKEN', 10, 'trust'), ('DAMAGE', 10, 'damage'), ('COLDNESS', 8, 'coldness')]
@@ -368,13 +377,13 @@ SC = {
  'L022': [(0, lambda d, F: Doc(d, 'doodle', [(0, .5, .5, 1.9), (d, .34, .45, 1.35)], (), [(.2, 'The only drawing ', 'from her lifetime'), (1.25, 'by a clerk who ', 'never saw her')], 'PARIS · 10 MAY 1429', src=SW)), ('Later', lambda d, F: Arch('scherrer', d, 'J.-J. SCHERRER, 1887, PUBLIC DOMAIN', (1.02, 1.2), (.5, .38), [bigk(F('Maid'), 'The Maid of ', 'Orléans', .86)], 'PAINTING, 1887'))],
  'L023': [(0, lambda d, F: Still('082', d, 'punch', [R(F('arrow'), .66, .575, .065, .085, 'red', 'ARROW WOUND', (1, 1))], (.55, .4), 'hit')), ('went', lambda d, F: Still('044', d, 'push_diag', [Tg(F('fight'), 'BACK IN THE FIGHT', .05, .12)]))],
  'L024': [(0, FA('L024', L, [('Wounded', 1, 'WOUNDED', 'back the same day', Y), ('soldiers', 1, 'THE SOLDIERS', 'start to believe', Y)], prop=believe, pev=(('soldiers', 'light', 'counter'),), size=92))],
- 'L025': [(0, lambda d, F: Still('027', d, 'truck_left', [Tg(F('Charles'), 'THE ROAD TO REIMS', .05, .12)])), ('through', Mreims), ('where', lambda d, F: Still('112', d, 'crane_up', [Tg(F('kings'), 'WHERE KINGS ARE CROWNED', .05, .12)]))],
+ 'L025': [(0, lambda d, F: Still('027', d, 'truck_left', [Tg(F('Charles'), 'THE ROAD TO REIMS', .05, .12)])), ('through', Mreims), ('where', lambda d, F: Mv('112', d, .3, 1., [Tg(F('kings'), 'WHERE KINGS ARE CROWNED', .05, .12)], 'crane_up'))],
  'L026': [(0, lambda d, F: Arch('couro', d, 'BNF, PUBLIC DOMAIN', (1.02, 1.15), (.5, .35), [big(F('17th'), '17 JULY 1429', .5, .82, 170)], 'MEDIEVAL MANUSCRIPT')), ('Charles', lambda d, F: Still('108', d, 'dolly_in', [bigk(F('King'), 'King of ', 'France', .88)]))],
  'L027': [(0, lambda d, F: Still('080', d, 'truck_right', [Tg(F('banner'), 'HER BANNER', .05, .12)]))],
  'L028': [(0, lambda d, F: Still('024', d, 'dolly_in', [Tg(F('Charles'), 'A LETTER FROM THE KING', .05, .12)])), ('whole', Xarms)],
  'L029': [(0, FA('L029', RT, [('Remember', 1, 'REMEMBER', 'this moment.', Y), ('owes', 1, 'THE KING OWES HER', 'his crown', Y)], prop=debt, pev=(('king', 'crown', 'glow'), ('owes', 'string', 'string')), size=100))],
  'L030': [(0, lambda d, F: Still('106', d, 'dolly_in', [Tg(F('wanted'), "THE KING'S COUNCIL", .05, .12)])), ('peace', lambda d, F: person_card(d, 'philip', .05, 'PEACE TALKS WITH', 'Philip ', 'the Good', [(.35, 'DUKE OF BURGUNDY')], 'AFTER R. VAN DER WEYDEN, PUBLIC DOMAIN', 1, cy=.05))],
- 'L031': [(0, lambda d, F: Still('018', d, 'truck_right', [Tg(F('year'), 'SEPTEMBER 1429', .05, .12)])), ('failed', lambda d, F: Arch('paris', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.12), (.4, .5), [Tg(F('Paris') - .3, 'THE ATTACK ON PARIS', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('the', 2), lambda d, F: Still('105', d, 'punch', [St(F('off'), 'CALLED OFF', .24, .83)], (.5, .4)))],
+ 'L031': [(0, lambda d, F: Mv('018', d, .3, 1., [Tg(F('year'), 'SEPTEMBER 1429', .05, .12)], 'truck_right')), ('failed', lambda d, F: Arch('paris', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.12), (.4, .5), [Tg(F('Paris') - .3, 'THE ATTACK ON PARIS', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('the', 2), lambda d, F: Still('105', d, 'punch', [St(F('off'), 'CALLED OFF', .24, .83)], (.5, .4)))],
  'L032': [(0, lambda d, F: Still('016', d, 'dolly_out', [Tg(F('fighting'), 'SHE KEEPS FIGHTING', .05, .12)])), ('with', Xfewer)],
  'L033': [(0, Mcomp)],
  'L034': [(0, lambda d, F: Mv('014', d, .2, .95, [So('23 MAY 1430', 'One last ', 'charge', .3)]))],
@@ -393,13 +402,13 @@ SC = {
  'L047': [(0, lambda d, F: Mv('006', d, .4, 1., [Tg(F('English'), 'ENGLISH GOLD', .05, .12)], sfx='coins')), ('ten', Xlivres)],
  'L048': [(0, lambda d, F: Still('004', d, 'truck_left', [Tg(F('want'), 'THE ENGLISH PLAN', .05, .12, 'red')])), (('They', 2), lambda d, F: Still('066', d, 'punch', [St(F('condemned'), 'CONDEMNED', .24, .8)], (.5, .5)))],
  'L049': [(0, Xlogic), ('crown', lambda d, F: Still('002', d, 'dolly_in', [bigk(F("Charles's"), 'His crown would be ', 'cursed', .90)]))],
- 'L050': [(0, lambda d, F: Still('138', d, 'dolly_out', [Tg(F('only'), 'NOT ONLY ABOUT HER', .05, .12)], (.65, .4))), ('It', FA('L050', RT, [('attack', 1, 'AN ATTACK ON', 'his crown.', RED)], 'red', prop=target, pev=(('attack', 'target', 'hit'),), punch=('crown',)))],
+ 'L050': [(0, Xaim), ('It', FA('L050', RT, [('attack', 1, 'AN ATTACK ON', 'his crown.', RED)], 'red', prop=target, pev=(('attack', 'target', 'hit'),), punch=('crown',)))],
  'L051': [(0, FA('L051', L, [('history', 1, 'NEW TO YOU?', 'subscribe', Y), ("There's", 1, 'THERE IS A LOT MORE', 'they left out.', Y)], prop=subbtn, pev=(('subscribe', 'sub', 'pop'),)))],
- 'L052': [(0, lambda d, F: Still('065', d, 'dolly_in', [Tg(F('Pierre'), 'PIERRE CAUCHON · THE JUDGE', .05, .12, 'red')], (.5, .35))), (('a', 1), lambda d, F: Arch('cauchon', d, 'BNF LATIN 5969, PUBLIC DOMAIN', (1.0, 1.08), (.45, .42), [R(F('bishop'), .505, .33, .06, .15, 'red', 'CAUCHON', (1, -1)), R(F('English') - .1, .637, .53, .05, .13, 'yellow', 'JOAN', (1, -1))], 'MEDIEVAL MANUSCRIPT'))],
+ 'L052': [(0, lambda d, F: Mv('065', d, .3, 1., [Tg(F('Pierre'), 'PIERRE CAUCHON · THE JUDGE', .05, .12, 'red')], 'dolly_in', (.5, .35))), (('a', 1), lambda d, F: Arch('cauchon', d, 'BNF LATIN 5969, PUBLIC DOMAIN', (1.0, 1.08), (.45, .42), [R(F('bishop'), .505, .33, .06, .15, 'red', 'CAUCHON', (1, -1)), R(F('English') - .1, .637, .53, .05, .13, 'yellow', 'JOAN', (1, -1))], 'MEDIEVAL MANUSCRIPT'))],
  'L053': [(0, Xchairs)],
  'L054': [(0, lambda d, F: Still('001', d, 'truck_right', [Tg(F('record'), 'THE TRIAL RECORD', .05, .12)])), ('we', lambda d, F: Doc(d, 'dicta', [(0, .35, .5, .80), (d, .66, .5, .72)], (), [(.1, 'Joan of Arc, ', 'called the Maid'), (F('close'), 'Close to ', 'her own words')], 'A REAL MANUSCRIPT', src=SW))],
  'L055': [(0, lambda d, F: Still('074', d, 'dolly_in', [Ar(F('lawyer') - .1, (.80, .24), (.63, .50), 'yellow', 'NO LAWYER')])), ('The', Xadvise), (('and', 1), lambda d, F: statement(d, 'She turned them ', 'down.', '', .1, UP + '074.jpg', 180))],
- 'L056': [(0, lambda d, F: Still('022', d, 'truck_right', [Tg(F('charges'), 'EARLY CHARGES', .05, .12)])), ('her', lambda d, F: Still('062', d, 'dolly_in', [Tg(F('sorcery'), 'SORCERY', .05, .12, 'red')], (.6, .4))), ('By', Xcharges)],
+ 'L056': [(0, lambda d, F: Still('022', d, 'truck_right', [Tg(F('charges'), 'EARLY CHARGES', .05, .12)])), ('her', lambda d, F: Mv('062', d, .3, 1., [Tg(F('sorcery'), 'SORCERY', .05, .12, 'red')], 'dolly_in', (.6, .4))), ('By', Xcharges)],
  'L057': [(0, lambda d, F: Still('021', d, 'crane_down', [bigk(F("men's"), "Men's ", 'clothes', .90)]))],
  'L058': [(0, FA('L058', RT, [('charge', 1, 'THE CHARGE THAT', 'killed her', RED), ('about', 1, 'WAS ABOUT', 'her clothes.', Y)], 'red', prop=clothes, pev=(('about', 'tunic', 'paper_pin'),)))],
  'L059': [(0, lambda d, F: Still('060', d, 'dolly_in', [Tg(F('fire'), 'THREATENED WITH THE FIRE', .05, .12, 'red')])), ('signed', Xsign)],
