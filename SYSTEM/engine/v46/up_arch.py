@@ -2,7 +2,7 @@
 import sys, os, cv2, numpy as np, torch
 sys.argv = ['x', '0', '1000000']; src = open('/home/claude/v46/code/up46.py').read().split("k, m = int")[0]; exec(src); NET = n
 A = '/home/claude/v46/arch/'; os.makedirs(A + 'up', exist_ok=True)
-for n in 'telegram sorge40 presspass ozaki ott ozaki2 clausen stalin42 stalin37 sorge_r hospital moscow'.split():
+for n in 'telegram sorge40 presspass ozaki ott ozaki2 clausen stalin42 stalin37 sorge_r hospital moscow ski'.split():
     o = A + f'up/{n}.jpg'
     if os.path.exists(o): continue
     im = cv2.imread(A + n + '.jpg')

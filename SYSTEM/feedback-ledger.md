@@ -54,3 +54,14 @@
   - Check whose soldiers are in a still before using it (one "Siberia" still showed Japanese troops).
   - Clean plates: inpaint only a thin rim under the cut-out, and use a real clean plate for large figures (no smears).
   - Thumbnail: the red place/date stamp is redrawn at full brightness after the grade.
+- V46 v4 independent review (22 Dec, all fixed before delivery):
+  - A hand that reaches the camera edge must also reach the video edge: place the presenter on that side, or the arm looks cut off (L046).
+  - The keyer's hole fill must treat the picture edges as open, or a hand at the edge turns the background between arm and body solid (`facekey4k.py`).
+  - Pictures check for history: season (no snow in May or June), tank and uniform models of the right year, borders of the right year for every map frame, and use real public-domain footage when a generated clip has the wrong model.
+  - A counter must finish counting and hold before the cut: start at once, roll 0.35 s.
+  - Tags and captions never sit on a face or a cap; put them in the emptiest corner.
+  - Stills where an object touches or hides the person (lamp, hands with small objects) move the camera only, no depth layers (`PLANE` list in `px2.py`).
+  - The spoken claim and the caption say the same thing ("may have saved", not "saved").
+  - A SOURCE line on a bright photo gets a dark strip behind it.
+  - A picture never stays longer than 5 s, and no 45 s stretch passes without a moving clip (gate CLIP).
+  - The project file store adds a small content-credentials box to every MP4, so checksums differ from the render; compare the streams (`ffmpeg -c copy -f md5 -`), not the file.

@@ -35,7 +35,7 @@ def whip(t0, sgn=1):
     ov.append(Overlay(t0 - .067, t0 + .1, fn, [(t0 - .05, 'whip', 'whoosh_cut')], 'whip'))
 k = 0
 for a, b in zip(segs, segs[1:]):
-    if a['lid'].endswith('_ch') or b['lid'].endswith('_ch') or b['lid'] in ('END',) or a.get('face') or b.get('face') or 'TRAILER' in (a['lid'], b['lid']) or b['dur'] < 1.2: continue
+    if a['lid'].endswith('_ch') or b['lid'].endswith('_ch') or b['lid'] in ('END',) or a.get('face') or b.get('face') or 'TRAILER' in (a['lid'], b['lid']) or b['dur'] < 1.2 or a['lid'] == b['lid'] == 'L060': continue
     k += 1
     if k % 5 == 2: whip(b['t0'])
 # ---- emotion effects (each caused by its line, at most twice)

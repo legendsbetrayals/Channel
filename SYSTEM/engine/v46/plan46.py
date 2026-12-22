@@ -48,7 +48,7 @@ class Arch:
         fr = cv2.warpAffine(s.im, A, (W, H), flags=cv2.INTER_LINEAR).astype(np.float32); M = np.float32([[b * w / W, 0, tx], [0, b * h / H, ty]])
         if s.tag: AN.tag(fr, s.tag, 44, 70, 'yellow', eout(ramp(t, .1, .3)))
         for a in s.an: a(fr, t, M, None)
-        mono(fr, 'SOURCE: ' + s.src, W - 40, H - 28, 20, (225, 228, 232), 1, 'r', 1); return fr
+        tw = CT.word('SOURCE: ' + s.src, 'mono', 24, WH, 1)[3]; x0 = int(W - 40 - tw - 14); fr[H - 62:H - 18, x0:W - 26] *= .35; mono(fr, 'SOURCE: ' + s.src, W - 40, H - 32, 24, (235, 238, 242), 1, 'r', 1); return fr
 # annotations: each returns (draw, events)
 def G(t0, path, box, col, label=None, side='top'):
     def f(fr, t, M, px): AN.glow(fr, t, t0, M, UP + path + '.jpg', box, col, label, side)
