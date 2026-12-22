@@ -65,3 +65,4 @@
   - A SOURCE line on a bright photo gets a dark strip behind it.
   - A picture never stays longer than 5 s, and no 45 s stretch passes without a moving clip (gate CLIP).
   - The project file store adds a small content-credentials box to every MP4, so checksums differ from the render; compare the streams (`ffmpeg -c copy -f md5 -`), not the file.
+- V46 v4 approved by Hassan (23 Dec 2026): "not a single flaw", "visualistic and engaging and ultra retentive"; he wants every future video like this. It is now the house standard (production skill, "Approved style: video 46"). Do not change its look, pace or sound without his ask.

@@ -106,6 +106,19 @@ If any section below states a different number, this table wins and that section
 
 ---
 
+## Approved style: video 46 (Richard Sorge) v4, creator-approved 23 Dec 2026. This is the house standard for every video from 47 on.
+His words: "not a single flaw", "visualistic and engaging and ultra retentive". Where this block and the video 45 block below differ, this block wins. Everything else in the video 45 block still stands.
+- **Start from the code, not from memory:** copy `SYSTEM/engine/v46` and `SYSTEM/engine/le2` (repo legendsbetrayals/Channel; also `Claude Work/46 Richard Sorge/work/v46-code.tgz` on the Mac). Change only the script data, the scenes and the music plan.
+- **Cuts:** word-level listening on the raw takes, only the last full take, cut on the exact first and last word. Every line is heard again in the FINAL file and compared with the script.
+- **Face-cam:** keyed from the 4K HLG original with solid glasses. Text sits on his empty side and behind him. If a hand reaches the camera edge, place him on that side of the frame.
+- **Opening:** about 28 shots in the first 51 s, clap line first, then map, number, document and character card, then a fast trailer of half-second clips and the title.
+- **Rhythm:** median shot about 2.6 s; no picture over 5.6 s except a character-voice quote card; an explainer, map, document or quote card starts at least every 20 s; a moving clip at least every 45 s; something new for eye or ear at least every 5 s.
+- **Explainers are built for the line** (race track, spy-ring web, scales, unopened envelopes, radar map, counters, Betrayal Index). Never a title alone on an empty screen; a counter finishes and holds before the cut.
+- **Music:** a different energetic licensed track for each chapter and twist (13 in this video), each starting on its strongest stretch, none repeated. Voice at least 10 dB over music and effects in 95 % of word windows.
+- **Pictures:** no picture used for two lines. Check season, uniforms, tank models and borders for the exact year. Real public-domain photos carry a REAL PHOTO tag and a SOURCE line. Tags stay off faces.
+- **Before delivery, in this order:** view every rendered chunk, run `gate46.py` on the final file, get the independent review, fix everything, and run the gate again until all 21 rules pass.
+- **For the next recordings:** 16 or more FACE lines, so no stretch passes 75 s without him on camera (video 46 had 14 lines and one 76 s gap).
+
 ## 0. Standing rules (never break)
 
 **Working with the creator**
