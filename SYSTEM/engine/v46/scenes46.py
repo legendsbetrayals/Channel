@@ -14,7 +14,7 @@ def FA(lid, sh, caps, tint='warm', prop=None, pev=(), punch=(), size=104):
         return Face(lid, d, sh, el, ev, tint, 0., [F(*(p if isinstance(p, tuple) else (p,))) for p in punch])
     return mk
 def ncards(fr, t, F, x):                                                           # L016: Soviet spy / Nazi card
-    put(fr, photo('sorge40', 250, 300, .2, cap='SOVIET SPY'), x - 60, 640, ramp(t, F('spy'), .3), -5); put(fr, ncard(), x + 150, 890, ramp(t, F('Nazi'), .3), 5, .66)
+    put(fr, photo('sorge40', 250, 300, .2, cap='SOVIET SPY'), x - 40, 590, ramp(t, F('spy'), .3), -5); put(fr, ncard(), x + 130, 945, ramp(t, F('Nazi'), .3), 5, .66)
 def ears(fr, t, F, x):
     for i, (w, s, c) in enumerate((('both', 'GERMANY', (190, 196, 205)), ('Stalin', 'JAPAN', CY))):
         u = ramp(t, F(w) + .1, .3); y = 560 + i * 150
@@ -116,11 +116,11 @@ def Xtimeline(ttl, items, bg='grid'):
         return Ex(d, fn, [(q[0], 'mark:' + q[1], 'hit') for q in it], bg, .22)
     return mk
 def Xwarn(d, F):
-    t0 = (F('sent'), F('warning'), F('warning', 2))
+    t0 = (F('sent'), F('warning'), F('warning', 2)); tp = F('Sorge') - 1.
     def fn(fr, t):
-        CT.kicker(fr, 'SPRING 1941 · TOKYO TO MOSCOW', W / 2, 100, t, 0)
-        for i in range(3): put(fr, slip(560, 330, ('GERMANY WILL', 'ATTACK THE', 'SOVIET UNION'), f'WARNING {i + 1}'), 480 + i * 480, 590 + (i % 2) * 40, ramp(t, t0[i], .28), (-7, 3, 8)[i], 1.05)
-    return Ex(d, fn, [(q, 'telegram', 'stamp') for q in t0], 'room')
+        CT.kicker(fr, 'SPRING 1941 · TOKYO TO MOSCOW', W / 2, 100, t, 0); put(fr, photo('sorge_r', 400, 500, .25, cap='RICHARD SORGE'), 300, 600, ramp(t, tp, .3), -4)
+        for i in range(3): put(fr, slip(560, 330, ('GERMANY WILL', 'ATTACK THE', 'SOVIET UNION'), f'WARNING {i + 1}'), 870 + i * 375, 590 + (i % 2) * 40, ramp(t, t0[i], .28), (-7, 3, 8)[i], 1.05)
+    return Ex(d, fn, [(q, 'telegram', 'stamp') for q in t0] + [(max(0., tp), 'photo', 'paper_pin')], 'room')
 def Xtrue(d, F):
     def fn(fr, t): put(fr, photo('telegram', 520, 700, .3), 620, 550, 1, -4, 1.02); stamp(fr, t, F('right'), 'HE WAS RIGHT', .66, .5, 'yellow', -8)
     return Ex(d, fn, [(0, 'paper', 'paper_pin'), (F('right'), 'stamp', 'braam')], 'room')
@@ -151,30 +151,32 @@ def Xtwice(d, F):
     a, b = F('once'), F('once', 2)
     def fn(fr, t):
         CT.kicker(fr, 'TWO WARNINGS TO MOSCOW', W / 2, 90, t, 0)
-        put(fr, slip(760, 400, ('GERMANY WILL ATTACK', 'JUNE 1941'), 'WHAT WAS COMING'), 500, 500, ramp(t, a, .3), -3); put(fr, slip(760, 400, ('JAPAN WILL NOT', 'ATTACK FROM THE EAST'), "WHAT WASN'T"), 1420, 500, ramp(t, b, .3), 3); stamp(fr, t, F('coming') + .1, 'TRUE', .26, .75, 'yellow', -6); stamp(fr, t, F("wasn't") + .15, 'TRUE', .74, .75, 'yellow', 6)
-    return Ex(d, fn, [(a, 'slip1', 'paper_pin'), (F('coming') + .1, 'stamp', 'stamp'), (b, 'slip2', 'paper_pin'), (F("wasn't") + .15, 'stamp', 'stamp')], 'room')
+        put(fr, photo('sorge_r', 400, 500, .25, cap='RICHARD SORGE'), W / 2, 500, ramp(t, .05, .3), 2)
+        put(fr, slip(620, 360, ('GERMANY WILL ATTACK', 'JUNE 1941'), 'WHAT WAS COMING'), 385, 500, ramp(t, a, .3), -3); put(fr, slip(620, 360, ('JAPAN WILL NOT', 'ATTACK FROM THE EAST'), "WHAT WASN'T"), 1535, 500, ramp(t, b, .3), 3); stamp(fr, t, F('coming') + .1, 'TRUE', .2, .75, 'yellow', -6); stamp(fr, t, F("wasn't") + .15, 'TRUE', .8, .75, 'yellow', 6)
+    return Ex(d, fn, [(.05, 'photo', 'paper_pin'), (a, 'slip1', 'paper_pin'), (F('coming') + .1, 'stamp', 'stamp'), (b, 'slip2', 'paper_pin'), (F("wasn't") + .15, 'stamp', 'stamp')], 'room')
 def Xthread(d, F):
     t1 = F('pulling')
     def fn(fr, t): CT.kicker(fr, 'THE RING · TOKYO', W / 2, 60, t, 0); ring_board(fr, t, 0., (), ('MIYAGI', t1))
     return Ex(d, fn, [(.12 * i, 'card', 'paper_pin') for i in range(5)] + [(t1, 'thread_pull', 'string'), (t1 + .1, 'tension', 'heartbeat')], 'room')
 def Xozaki(d, F):
     t1 = F('taken')
-    def fn(fr, t): put(fr, photo('ozaki2', 560, 640, .1, cap='HOTSUMI OZAKI', src='SOURCE: WIKIMEDIA COMMONS, PUBLIC DOMAIN'), W / 2, 530, ramp(t, 0, .25), -2, 1.02 + .02 * t); fr *= 1 - np.array([.35, .35, 0], np.float32) * eout(ramp(t, t1, .2)); stamp(fr, t, t1, 'TAKEN', .5, .78, 'red', -8)
+    def fn(fr, t): put(fr, photo('ozaki2', 560, 640, .1, cap='HOTSUMI OZAKI', src='SOURCE: WIKIMEDIA COMMONS, PUBLIC DOMAIN'), W / 2, 530, ramp(t, 0, .25), -2, 1.02 + .02 * t); fr *= 1 - np.array([.35, .35, 0], np.float32) * eout(ramp(t, t1, .2)); stamp(fr, t, t1, 'TAKEN', .79, .5, 'red', -8)
     return Ex(d, fn, [(0, 'photo', 'paper_pin'), (t1, 'stamp', 'stamp')], 'room')
 def X35(d, F):
-    t1 = max(.1, F('thirty-five', 1, -.3))
+    t1 = F('police'); dn = F('thirty-five') + .1 - t1
     def fn(fr, t):
-        CT.kicker(fr, 'THE ROUND-UP', W / 2, 90, t, 0); n = 35 * eout(ramp(t, t1, .9))
+        CT.kicker(fr, 'THE ROUND-UP', W / 2, 90, t, 0); n = 35 * ramp(t, t1, dn)
         for i in range(35):
             x, y = 250 + (i % 12) * 86, 330 + (i // 12) * 200; person(fr, x, y, 130, RED if i < n else (74, 78, 88))
-        im, p, b, a = CT.word(f'~{int(round(n))}', 'inter', 300, WH); CT.over(fr, im, 1560 - a / 2 - p, 560 - b, 1); text(fr, [('people ', 'serif', WH), ('arrested', 'key', Y, (Y, 20, 3))], 84, 1560, 690, t, t1)
-    return Ex(d, fn, [(t1, 'counter', 'counter', .9), (t1 + .9, 'cell_door', 'thud')])
+        if n >= 1: im, p, b, a = CT.word(f'~{int(round(n))}', 'inter', 300, WH); CT.over(fr, im, 1560 - a / 2 - p, 560 - b, 1)
+        text(fr, [('people ', 'serif', WH), ('arrested', 'key', Y, (Y, 20, 3))], 84, 1560, 690, t, F('arrested'))
+    return Ex(d, fn, [(t1, 'counter', 'counter', dn), (t1 + dn, 'cell_door', 'thud')])
 def Xoffer(d, F):
     t1 = F('no') if False else F('same')
     def fn(fr, t):
         CT.kicker(fr, "MOSCOW'S ANSWERS", W / 2, 110, t, 0)
         for i in range(3):
-            v = ramp(t, .1 + i * .3, .3); x = 420 + i * 540; put(fr, envelope(i + 1), x, 520, v, (-4, 2, 5)[i], 1.15, how='left'); stamp(fr, t, t1 + i * .16 - .1, 'UNKNOWN', x / W, .52, 'red', -10 + 6 * i)
+            v = ramp(t, .1 + i * .3, .3); x = 420 + i * 540; put(fr, envelope(i + 1), x, 520, v, (-4, 2, 5)[i], 1.15, how='left'); stamp(fr, t, t1 + i * .16 - .1, 'UNKNOWN', x / W, .74, 'red', -10 + 6 * i)
     return Ex(d, fn, [(.1 + i * .3, 'envelope', 'paper_pin') for i in range(3)] + [(t1 + i * .16 - .1, 'stamp', 'stamp') for i in range(3)], 'room')
 def Xgone(d, F):
     t1 = F('no')
@@ -203,7 +205,7 @@ def Xdots(k):
                 if u > 0:
                     r = int(84 * eback(u)); cv2.circle(fr, (X_[i], 430), r + 14, tuple(int(v * .35) for v in c[::-1]), -1, cv2.LINE_AA); cv2.circle(fr, (X_[i], 430), r, c[::-1], -1, cv2.LINE_AA); im, p, b, a = CT.word(DOTS[i][0], 'inter', 100, (16, 14, 14)); CT.over(fr, im, X_[i] - a / 2 - p, 466 - b, u); mono(fr, DOTS[i][1], X_[i], 610, 46, WH, u, 'c', 2); text(fr, [(DOTS[i][2], 'serif_i', Y)], 54, X_[i], 700, t if i == k else 9, t1 if i == k else 0)
             if k < 2:
-                for i in range(k + 1, 3): cv2.circle(fr, (X_[i], 430), 84, (70, 64, 60), 4, cv2.LINE_AA); mono(fr, '?', X_[i], 456, 80, GR)
+                for i in range(k + (t >= t1), 3): cv2.circle(fr, (X_[i], 430), 84, (70, 64, 60), 4, cv2.LINE_AA); mono(fr, '?', X_[i], 456, 80, GR)
         return Ex(d, fn, [(max(0, t1 - .35), 'string', 'string'), (t1, 'dot', 'braam' if k == 2 else 'hit')])
     return mk
 def Xhero(d, F): return person_card(d, 'sorge40', 0.05, 'MOSCOW · 1964', 'Hero of the ', 'Soviet Union', [(F('Soviet'), 'TWENTY YEARS TOO LATE')], 'BUNDESARCHIV')
@@ -273,8 +275,8 @@ def Meast(d, F): return Map46(d, 'east', [(0, 131, 49, 46, 10), (d, 128, 50.5, 4
 def Mtwo(d, F): return Map46(d, 'all', [(0, 84, 52, 128, 12), (d, 84, 52, 146, 16)], dict(USSR=0., JPN=0., MAN=0., GER=0.), labels=[LS('SOVIET UNION', (88, 62), size=56)], arrows=[dict(t=.15, d=.7, pts=[(18, 52.5), (28, 53.6), (39, 55.4)], w=46, col='white'), dict(t=F('two'), d=.7, pts=[(133, 41), (128, 48), (121, 54)], w=46, col='cyan')], marks=[dict(text='1', ll=(26, 60.5), t=.5, size=150), dict(text='2', ll=(134, 57.5), t=F('two') + .3, size=150)], kick='TWO WARS AT ONCE')
 def Msib(d, F): return Map46(d, 'east', [(0, 122, 52, 46, 16), (d, 124, 51, 38, 28)], dict(USSR=0., JPN=0., MAN=0.), labels=[LS('MANCHURIA', (125, 45), size=34)], blocks=[dict(ll=q, t=.05 + i * .08, col='red', size=(60, 40), jit=2) for i, q in enumerate(((113.5, 52), (117, 53), (120.5, 54.3), (124, 55), (127.5, 53.4), (130.5, 52), (133.5, 50.6), (136, 48.6)))], kick='LOCKED IN THE FAR EAST')
 def Msouth(d, F):
-    N_ = [[(131.5, 44), (131, 48.5), (128, 53)]]; S_ = [[(131, 30.5), (124, 20), (113, 8)], [(134, 31), (131, 18), (124, 6)], [(138, 33), (142, 20), (143, 4)]]; t1 = F('south')
-    return Map46(d, 'south', [(0, 132, 38, 64, 6), (max(.9, t1), 126, 15, 70, 14)], dict(USSR=0., JPN=0., MAN=0.), labels=[LS('SOVIET UNION', (118, 54)), LS('JAPAN', (144, 40), size=36), LS('PHILIPPINES', (127, 12), t1 + .4, size=34), LS('EAST INDIES', (114, -2), t1 + .5, size=34)], arrows=[dict(t=0., d=.3, pts=N_[0], w=36, col='cyan', out=max(.3, t1 - .5))] + [dict(t=t1 - .25 + i * .1, d=.7, pts=q, w=36, col='yellow') for i, q in enumerate(S_)])
+    N_ = [[(131.5, 44), (131, 48.5), (128, 53)]]; S_ = [[(131, 30.5), (124, 20), (113, 8)], [(134, 31), (131, 18), (124, 6)], [(138, 33), (142, 20), (143, 4)]]; t1 = F('south'); ts = F('strike')
+    return Map46(d, 'south', [(0, 132, 38, 64, 6), (ts, 126, 15, 70, 14)], dict(USSR=0., JPN=0., MAN=0.), labels=[LS('SOVIET UNION', (118, 54)), LS('JAPAN', (149.5, 37.5), size=36), LS('PHILIPPINES', (135.6, 12), ts + .1, size=30), LS('EAST INDIES', (114, 1.5), ts + .2, size=30)], arrows=[dict(t=0., d=.3, pts=N_[0], w=36, col='cyan', out=max(.3, ts - .4))] + [dict(t=t1 - .5 + i * .1, d=.6, pts=q, w=36, col='yellow') for i, q in enumerate(S_)])
 def Mtrain(d, F): p, l = pin('Moscow', MOS, 0., (-60, -70)); return Map46(d, 'all', [(0, 112, 53, 88, 12), (d, 72, 54, 100, 14)], dict(USSR=0., JPN=0., MAN=0.), pins=[p], labels=[l, LS('SIBERIA', (100, 63), size=52)], dots=[dict(t=.1 + j * .35, d=max(1.6, d - .3), pts=RAIL, n=6, col=c) for j, c in enumerate(('yellow', 'white'))], kick='AUTUMN 1941 · 9,000 KM WEST')
 def Mdep(d, F): (p, l), (q, m) = pin('Tokyo', TOK, 0., (-80, 90)), pin('Moscow', MOS, F('Moscow'), (60, -80), 'red'); return Map46(d, 'all', [(0, 100, 48, 130, 8), (d, 84, 50, 140, 14)], dict(USSR=0., JPN=0., MAN=0.), pins=[p, q], labels=[l, m], dots=[dict(t=.15, d=max(.8, F('Moscow') - .2), pts=(TOK, MOS), arc=True, bend=-.18, col='white')], kick='ONE CALL COULD SAVE HIM')
 SRC = dict(barb='BUNDESARCHIV / PUBLIC DOMAIN', stalin='WIKIMEDIA COMMONS, PUBLIC DOMAIN', hosp='EVA TILDEN, CC BY-SA 4.0', mos='O. KNORRING, CC BY-SA 3.0', grave='MIL.RU, CC BY 4.0', port='YAN.GOREV, CC BY-SA 4.0')
@@ -335,7 +337,7 @@ SC = {
  'L051': [(0, lambda d, F: Clip('V_police', d, .5, 1.1, [So('18 OCTOBER 1941', 'The police ', 'come')])), ('Sorge', lambda d, F: Still('041', d, 'punch', [Tg(.15, 'SORGE ARRESTED', .05, .12, 'red')], sfx='thud'))],
  'L052': [(0, X35), (3.0, lambda d, F: Clip('F_arrests', d, 1.5, 1.1))],
  'L053': [(0, FA('L053', L, [('Seven', 1, 'SEVEN WEEKS BEFORE', 'Pearl Harbor', Y), ('most', 1, 'THE MOST IMPORTANT', 'spy in Japan', RED)], prop=cal2, pev=(('Seven', 'page', 'paper_pin'), ('Pearl', 'page', 'paper_pin'))))],
- 'L054': [(0, Xtimeline('THE INTERROGATION', [('first', 'DAY 1', 'DENIES EVERYTHING', WH), ('week', '1 WEEK', 'CONFESSES', RED)], UP + '043.jpg')), (('confessed', 1, -.1), lambda d, F: Still('040', d, 'dolly_in', [St(.12, 'CONFESSED', .5, .5)]))],
+ 'L054': [(0, Xtimeline('THE INTERROGATION', [('first', 'DAY 1', 'DENIES EVERYTHING', WH), ('week', '1 WEEK', 'CONFESSES', RED)], UP + '043.jpg')), (('confessed', 1, -.1), lambda d, F: Still('040', d, 'dolly_in', [St(.12, 'CONFESSED', .2, .83)]))],
  'L055': [(0, lambda d, F: Still('039', d, 'crane_down', [bigk(F('whole'), 'His whole ', 'spy career', .88)]))],
  'L056': [(0, Mdep)],
  'L057': [(0, lambda d, F: Still('071', d, 'truck_right', [Tg(F('general'), 'A GENERAL\u2019S LATER ACCOUNT', .05, .12)])), ('three', lambda d, F: Still('038', d, 'dolly_in', [Tg(.1, '3 OFFERS TO TRADE HIM', .05, .12)]))],
@@ -348,7 +350,7 @@ SC = {
  'L064': [(0, lambda d, F: Still('026', d, 'dolly_in', [So('7 NOVEMBER 1944', 'He was ', 'hanged.', .3), Dark(F('hanged') + .45, .6)], (.6, .45)))],
  'L065': [(0, Xcal), ('Ozaki', lambda d, F: Still('034', d, 'dolly_out', [Tg(.15, 'OZAKI · THE SAME DAY', .05, .12, 'cyan'), Dark(max(.6, d - .75), .6)]))],
  'L066': [(0, FA('L066', L, [('Moscow', 1, 'FROM MOSCOW', 'not one word.', Y)], 'cold', prop=phone, pev=((('And', 1, .15), 'slip', 'paper_pin'),), size=96))],
- 'L067': [(0, Xask)], 'L068': [(0, Xdots(0))], 'L069': [(0, Xdots(1))], 'L070': [(0, lambda d, F: statement(d, 'Never a ', 'man.', 'TO MOSCOW', max(0, F('never')), UP + '002.jpg', 190)), (('He', 2), Xdots(2))],
+ 'L067': [(0, Xask)], 'L068': [(0, Xdots(0))], 'L069': [(0, Xdots(1))], 'L070': [(0, lambda d, F: Still('019', d, 'dolly_in', [Tg(F('Moscow') - .1, 'IN MOSCOW', .05, .12)])), ('never', lambda d, F: statement(d, 'Never a ', 'man.', 'TO MOSCOW', 0., UP + '019.jpg', 190)), (('He', 2), Xdots(2))],
  'L071': [(0, lambda d, F: Clip('F_gate', d, .8, 1.1, [Tg(F('one'), 'ONE PERSON', .05, .12)]))],
  'L072': [(0, lambda d, F: Still('070', d, 'truck_right', [Tg(F('Hanako'), 'HANAKO ISHII · HIS PARTNER', .05, .12)])), ('searched', lambda d, F: Still('032', d, 'crane_up', [So('A PRISON GRAVEYARD', 'She searched for ', 'his body')]))],
  'L073': [(0, lambda d, F: Still('069', d, 'dolly_in', [Tg(F('teeth'), 'GOLD TEETH', .05, .12)])), ('gave', lambda d, F: Arch('grave1', d, SRC['grave'], (1.02, 1.16), (.5, .45), [Tg(F('proper'), 'HIS GRAVE IN TOKYO', .05, .16)]))],

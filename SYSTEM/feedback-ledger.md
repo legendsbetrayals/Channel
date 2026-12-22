@@ -44,3 +44,13 @@
   - Music was boring: use energetic, driving tracks that change at every chapter and twist.
   - More explainers and infographics, so the story is shown, not only told.
   - The first 30–60 s must be very fast and creative, with a premium feel.
+- V46 v4 fixes (22 Dec, built and checked in `engine/v46`):
+  - Cuts come from word-level listening (`words46.py`, `cuts46.py`); each line is re-heard in the FINAL file by `gate46.py` (R01, R03, R17). The [CLAP] stays inside its own line.
+  - Presenter keyed from the 4K HLG original (`facekey4k.py`); glasses stay solid, no green left (G10).
+  - Music: 14 licensed tracks, one per chapter or twist, never repeated; each starts on its strongest stretch (G18). The last mix guard compares the voice with the loudest bed in the neighbouring 100 ms too, so no word sinks under a music swell (G25).
+  - A stamp never sits on a name, a caption or a source line: beside or under the card (X03).
+  - An explainer never opens with only a title: the first card, photo or empty slot is there from the first frame.
+  - A map label for a city outside the frame is hidden until the city is inside the frame.
+  - Check whose soldiers are in a still before using it (one "Siberia" still showed Japanese troops).
+  - Clean plates: inpaint only a thin rim under the cut-out, and use a real clean plate for large figures (no smears).
+  - Thumbnail: the red place/date stamp is redrawn at full brightness after the grade.

@@ -176,6 +176,8 @@ class Map46:
             if 'out' in l: u *= 1 - ramp(t, l['out'], .3)
             if u <= 0: continue
             x, y = S(l['ll'])[0]; dx, dy = l.get('off', (0, 0)); kd = l.get('kind', 'country')
+            if kd != 'country': u *= ramp(min(x, W - x), 10, 90)                             # a city off the frame has no label
+            if u <= 0: continue
             if kd == 'country':
                 im, pad, bs, adv = CT.word(l['text'], 'mono', l.get('size', 40), C[l.get('col', 'white')], 8); CT.over(out, im, x + dx - adv / 2 - pad, y + dy - bs + 14, u * .95)
             else:                                                                            # city: dark pill with a leader to the pin
