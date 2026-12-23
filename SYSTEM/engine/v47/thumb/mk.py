@@ -21,10 +21,11 @@ def glow(C,m,col,r=26,k=.75):
 def fit(t,w,f=AN):
     z=400
     b=ImageFont.truetype(f,z).getbbox(t);return ImageFont.truetype(f,int(z*w/(b[2]-b[0])))
-def text(C,t,x,y,w,col,f=AN,ol=14,rot=0,box=None):
+def text(C,t,x,y,w,col,f=AN,ol=14,rot=0,box=None,vs=1):
     ft=fit(t,w,f);b=ft.getbbox(t);L=Image.new('RGBA',(W,H));d=ImageDraw.Draw(L)
     if box: d.rectangle([x-36,y-26,x+b[2]-b[0]+36,y+b[3]-b[1]+26],fill=box)
     d.text((x-b[0],y-b[1]),t,font=ft,fill=col,stroke_width=0 if box else ol,stroke_fill=(12,6,4))
+    if vs!=1: L=L.transform((W,H),Image.AFFINE,(1,0,0,0,1/vs,(y-26)*(1-1/vs)),3)
     if rot: L=L.rotate(rot,3,center=(x+w/2,y+(b[3]-b[1])/2))
     sh=Image.new('L',(W,H));sh.paste(L.split()[3],(12,18));sh=sh.filter(ImageFilter.GaussianBlur(18))
     C.paste((0,0,0),mask=sh.point(lambda v:int(v*.95)));C.paste(L.convert('RGB'),mask=L.split()[3]);return b[3]-b[1]
@@ -109,9 +110,9 @@ def D():
     k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
     C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
     if '2' in sys.argv[1]:
-        text(C,'NOTHING',800,120,1000,(14,12,10),box=(255,216,0),rot=-1.2);text(C,'HE SAID',80,66,650,(255,255,255),box=(214,18,22),rot=1.5)
+        text(C,'NOTHING',806,112,1050,(14,12,10),box=(255,216,0),rot=-1.2,vs=1.36);text(C,'HE SAID',52,56,705,(255,255,255),box=(214,18,22),rot=1.5,vs=1.2)
     else: text(C,'HE SAID NOTHING',75,70,1660,(255,255,255),box=(214,18,22),rot=1.2)
-    glow(C,m,(255,110,30),30,.45);C.paste(c1,mask=m)
+    glow(C,m,(60,20,5),22,.55);C.paste(c1,mask=m)
     rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
     for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
         k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
