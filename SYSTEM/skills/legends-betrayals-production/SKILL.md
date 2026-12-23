@@ -156,7 +156,8 @@ If any section below states a different number, this table wins and that section
 | Character voices | Every real quote is a live scene in the character's own AI voice; the narrator never reads a quote (3.9) |
 | Voice edit | 0.35 s between sentences; 0.12 s at commas; 0.7–1.0 s at a `[BEAT]`; 0.08 s kept before a first word and 0.15 s after a last word |
 | Music | On for 70–80% of the runtime; a change every 45–90 s; driving and cinematic, never sad at the start or the end; at most 2 short emotional islands; 1–2 s without music before a big reveal (7.5a) |
-| Loudness | −14 LUFS integrated, true peak −1 dB; music 15–18 dB under the voice |
+| Loudness | −14 LUFS integrated, true peak −1 dB; music about 20 dB under the voice, steady |
+| Breathing pauses | Title, every chapter opening and 4–6 story moments: riser, hit on the picture change, 1.5–2.5 s of loud music, smooth fall before the first word (P01–P04) |
 | Effects | At most 6 white flashes; letterbox on 2–3 moments; never more than 2 flashes in one second |
 | Picture | Render the master natively at 2560×1440, the face-cam scaled once from its 4K source straight to that size (5.8b); upload at least 2560×1440; stills at least 2560×1440 on screen; no grain, ever |
 | Colour and type | One 3-colour palette per video; text colours fixed (6.1); six fonts only (6.2) |
@@ -166,6 +167,17 @@ If any section below states a different number, this table wins and that section
 | Topics | 4 of 5 about people who died before about 1990; 1 of 5 modern |
 
 ---
+
+## Breathing pauses and level music (creator's rule, 23 Dec 2026, video 47 review). Every video from 47 on. Wins over any older line about music or pauses.
+His words: "there should be some breathing space, some cinematic pauses for the high music"; the music "should not go loud abruptly"; "It should go loud, hit the riser and then go down, and then the narration starts"; "4, 5 or 6 places between the story as well"; "the clap thing you are doing, that's awesome. Do not disturb that."
+- **Where:** the title, every chapter opening, and 4 to 6 moments inside the story that have earned it. Each story pause has its own feeling (victory, pride, shock, betrayal, grief, justice). Choose them in the scene plan and mark them in the script as `[BREATH: feeling]`.
+- **Leave alone:** both claps, the first 45 seconds, the fast explainers and the final verdict.
+- **Shape of one pause:** last word ends; music rises smoothly for 0.5 to 1.4 s under a riser; one big hit on the exact frame the picture changes; music loud for 1.5 to 2.5 s (title 4 to 5 s); a smooth fall of about 1.1 s; back at its low level before his first word. Story pause 3 to 4 s, chapter opening about 4.6 s, title about 5 s after its trailer; 25 to 35 s in all.
+- **Picture:** the strongest shot of that moment, moving, no words on it: slow push-in, light sweep, embers, ash or dust that fit the mood, thin cinema bars, a small camera thump on the hit. Never a picture already used. The title sits on the strongest image, its second line on a second hit.
+- **Track placement:** a new cue starts on the hit, placed so that one of its own strong beats lands there.
+- **Between sentences the music stays level:** never up in the small gaps, never following single words. One steady bed about 20 dB under the voice.
+- **The voice is always clearly on top** ("make it your rule to be proper audible"). Long video: 10 dB over music and effects in 95 % of word windows, never under 6 dB. Short: music 20 dB and effects 16 dB under every word, 12 dB of clearance in 95 % of words.
+- **Engine:** `SYSTEM/engine/v47`: `HERO`, `CHX`, `TITLE`, `SWELL` in `plan47.py`; `Hero`, `Chapter`, `Title` in `scenes47.py`; `score()`, `hold()`, `pick()` in `make47.py`; gate tests P01 to P04 in `gate47.py`.
 
 ## Approved style: video 46 (Richard Sorge) v4, creator-approved 23 Dec 2026. This is the house standard for every video from 47 on.
 His words: "not a single flaw", "visualistic and engaging and ultra retentive". Where this block and the video 45 block below differ, this block wins. Everything else in the video 45 block still stands.
@@ -359,6 +371,7 @@ L012 | Then, in January 1814, Murat signed a secret deal with Austria to save hi
   - `TIMELINE`;
   - `3D`;
   - `FACE` (in the face-cam tab).
+- Add `[BREATH: feeling]` after the 4 to 6 lines that earn a breathing pause (3 to 4 s of loud music and the strongest picture, no words).
 - Add `[BEAT]` where a 0.7–1 s breathing pause is needed (after a reveal, before an act).
 - Face-cam lines keep their master ID and their place in the story: `L024 FACE | Two down. A Swedish prince and a King of Naples. And the war wasn't even over yet.`
 - Every mark used in a script is listed in 3.12.
@@ -1374,7 +1387,7 @@ The SFX approach of video 43's final version was approved as perfect: keep it.
 | Vintage portrait card | Photo-paper drop, soft slide, low hit |
 
 ### 7.3 Levels
-- Music 15–18 dB under the voice while he speaks; it rises in pauses.
+- Music about 20 dB under the voice at one steady level. It rises only in the planned breathing pauses, never in the small gaps between words or sentences.
 - **7.3a SFX level windows (creator's rule, 11 Dec 2026: some SFX too low, background textures like coins too loud), measured for every sound in code after the mix (gate G21), as the sound's short-term peak against the voice's average speech peak:**
 
 | Category | Window |
@@ -1409,7 +1422,7 @@ Music is scored to the picture, never laid on as wall-to-wall stock tracks. Sour
 6. **Reset every 60–90 s:** each re-hook gets a musical shift (new layer, key change, drop or sting) to fight mid-video drop-off.
 7. **Pre-lap and buttons:** the next act's music starts 1–2 s before the cut. Sections never fade out; they end on a button (final hit) or a hard cut.
 8. **Sound design = score:** hits, booms, whooshes, risers and ticking are chosen in the music's key and tempo so SFX and music read as one score.
-9. **Voice on top:** music auto-ducks under the voice and lifts in the gaps; verify with the levels in 7.3 (no listening by the creator).
+9. **Voice on top:** music keeps one steady low level under the story and swells only in the planned breathing pauses; verify with the levels in 7.3 (no listening by the creator).
 10. **Ending:** the finale adds one layer per dot, drops to silence before the last dot and hits on it (3.11); a held low note sits under the Betrayal Index; then the hero's motif enters softly under the comment question and carries through the tease and the end screen. No final chord and no fade before the board (3.2b).
 ### 7.5a Cinematic, dramatic, never draggy (creator's rule, 10 Dec 2026)
 Video 43's music was too sad at the start and the end; only the marching section held attention, because it had a driving pulse. So:
@@ -1591,6 +1604,10 @@ The v43 code still has the old too-fast values. Before the first render of the n
 ### 9.0b Added after video 46 (creator, 22 Dec 2026). Run with the 9.0 gate if it is saved.
 - **R17 No dead pauses inside a line.** Split every line at internal silences (38 dB below the line's peak): face-cam pauses of 0.32 s or more, narration pauses of 0.45 s or more. Jump-cut them, leaving about 0.1 s each side, with alternating face zoom. A clap or gesture lands straight after the last word, never after a wait. Measure on the timeline: the only gaps longer than 0.35 s are the planned reveal beats and the chapter cards.
 - **R18 Highlights cover the whole person.** A glow uses the solid parallax cut-out (rembg mask merged with the fg alpha, closed and filled). It selects whole people by centroid inside the box and never clips them with a rectangle. Check each glow on a test frame: no half-bodies, no straight edges.
+- **P01 Breathing pauses are there:** title, every chapter opening and 4 to 6 story moments, each with a riser, a hit on the exact frame of the picture change, and at least 1.5 s of loud music.
+- **P02 The swell is professional:** the music climbs before the hit, plays at about the level of the voice, and is back at its low level before his first word.
+- **P03 No music jumps between sentences:** outside the pauses the music gain never moves more than 3 dB within one second.
+- **P04 Claps untouched:** no swell within 2 s of either clap.
 - **R19 Mac space.** After delivery, delete this video's temporary downloads and split files from the Mac (with delete permission). Keep the original recordings, the finals and anything still needed by unfinished videos.
 
 ### 9.0 REVISION-MISTAKE GATE (creator, 21 Dec 2026): run automatically, fix, re-run, only then deliver

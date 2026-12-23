@@ -15,4 +15,6 @@ Budget: up to 6,000 Artlist credits for this video (Hassan, 23 Dec 2026). Balanc
 | 19 more moving clips (Seedance 1.0 Pro Fast) | Artlist, Unlimited | 0 |
 | **Total** | | **about 5,862 of 6,000** |
 
+The pause pictures of version 2 are free alternates from Flow (0 credits); its risers and hits are Epidemic Sound (subscription).
+
 The third voice line's price (about 15) was not shown exactly. No more paid generations for this video.

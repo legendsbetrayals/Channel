@@ -25,18 +25,27 @@ OUT = {'L001': lines['L002'][0], 'L078': lines['L079'][0]}
 for o in ov: o.t1 = min(o.t1, OUT['L001'] if o.t0 < 20 else OUT['L078'])
 # ---- transitions: every cut lands on a beat, act changes get a flash of light and a riser
 def leak(t0, col=(90, 170, 255)):
-    yy, xx = np.mgrid[:H // 8, :W // 8].astype(np.float32); g = np.exp(-((xx / (W / 8) - .2) ** 2 * 3 + (yy / (H / 8) - .3) ** 2 * 2))
-    def fn(t, fr): u = (t - t0 + .12) / .34; q = math.sin(math.pi * min(1, max(0, u))); fr += cv2.resize(np.roll(g, int(u * 90), 1), (W, H))[..., None] * np.array(col, np.float32) * q * .75
+    yy, xx = np.mgrid[:H // 8, :W // 8].astype(np.float32)
+    def fn(t, fr): u = (t - t0 + .12) / .34; q = math.sin(math.pi * min(1, max(0, u))); g = np.exp(-((xx / (W / 8) - .2 - .37 * u) ** 2 * 3 + (yy / (H / 8) - .3) ** 2 * 2)); fr += cv2.resize(g, (W, H))[..., None] * np.array(col, np.float32) * q * .75
     ov.append(Overlay(t0 - .12, t0 + .22, fn, [], 'leak'))
-for l in P.CH: leak(lines[l + '_ch'][0]); ov.append(Overlay(0, 0, lambda t, f: None, [(lines[l + '_ch'][0] - 1.1, 'riser', 'riser')], 'rise'))
+for l in P.CH: leak(lines[l + '_ch'][0])
+# ---- breathing pauses: one riser per swell, laid so that its peak lands on the hit (file, second of the peak inside the file)
+RISE = {'swell': ('c_rswell', 3.44), 'epic': ('c_repic', 6.88), 'susp': ('c_rsusp', 3.24)}
+RISER = dict(zip([a for a, *_ in P.SWELL], ['epic', 'susp', 'swell', 'swell', 'epic', 'susp', 'susp', 'swell', 'epic', 'susp', 'swell', 'swell']))
+for a, t0, h, *_ in P.SWELL: ov.append(Overlay(0, 0, lambda t, f: None, [(max(t0 - .9, h - 2.4), 'cine_rise:' + RISER[a], 'cine')], 'rise'))
 def whip(t0, sgn=1):
     """fast directional blur over the two frames each side of a cut"""
     def fn(t, fr): k = int(150 * (1 - abs(t - t0) / .10)); fr[:] = cv2.blur(fr, (k * 2 + 1, 1)) if k > 4 else fr
     ov.append(Overlay(t0 - .067, t0 + .1, fn, [(t0 - .05, 'whip', 'whoosh_cut')], 'whip'))
-k = 0
+nxt_face = lambda b: segs[segs.index(b) + 1].get('face') or segs[segs.index(b) + 1]['dur'] < 1.2      # keeps the whip rhythm of the approved cut
+k = 0; pend = False
 for a, b in zip(segs, segs[1:]):
-    if a['lid'].endswith('_ch') or b['lid'].endswith('_ch') or b['lid'] in ('END',) or a.get('face') or b.get('face') or 'TRAILER' in (a['lid'], b['lid']) or b['dur'] < 1.2 or False: continue
+    if a['lid'].endswith('_ps'):
+        if pend: whip(b['t0'])
+        pend = False; continue
+    if a['lid'].endswith('_ch') or b['lid'].endswith('_ch') or b['lid'] in ('END',) or a.get('face') or b.get('face') or (b['lid'].endswith('_ps') and nxt_face(b)) or 'TRAILER' in (a['lid'], b['lid']) or b['dur'] < 1.2 or False: continue
     k += 1
+    if b['lid'].endswith('_ps'): pend = k % 5 == 2; continue
     if k % 5 == 2: whip(b['t0'])
 # ---- emotion effects (each caused by its line, at most twice)
 def embers(t0, t1, n=70):
@@ -58,7 +67,7 @@ def shutter(t0):
     ov.append(Overlay(t0, t0 + .24, fn, [(t0, 'shutter', 'shutter')], 'shutter'))
 redring(at('L035', 'cut'), lines['L035'][1]); redring(at('L061', 'day'), lines['L061'][1]); shutter(at('L052', 'Pierre')); shutter(at('L069', 'betrayed')); embers(lines['L064'][0], lines['L067'][0] + 1.2)
 # scene sounds: every moving clip and living still has the sound of its place (name, gain, clip length)
-SCN = {'140': ('cage', .4), '141': ('walla', .4), '142': ('f_wind', .35), '143': ('f_fire', .35), '144': ('cheer', .5), '134': ('walla', .25), '097': ('steps', .4), '132': ('f_paper', .4), '095': ('f_fire', .3), '130': ('quill', .5), '092': ('f_horses', .5), '110': ('bells', .4), '128': ('f_wind', .45), '091': ('f_wind', .35), '124': ('f_wind', .5), '038': ('f_wind', .35), '036': ('steps', .55), '118': ('f_fire', .3), '088': ('f_wind', .3), '122': ('walla', .3), '034': ('gallop', .6), '087': ('walla', .3), '121': ('walla', .35), '085': ('f_fire', .3), '046': ('f_clash', .4), '032': ('f_horses', .5), '116': ('f_battle', .3), '030': ('cannon', .6), '115': ('cheer', .5), '029': ('f_battle', .55), 'scherrer': ('cheer', .35), '082': ('f_battle', .5), '044': ('f_warcry', .5), '027': ('f_horses', .5), '112': ('bells', .4), 'couro': ('bells', .4), '108': ('bells', .35), '080': ('flag', .5), '024': ('f_paper', .5), '106': ('f_fire', .3), '018': ('f_battle', .55), 'paris': ('f_arrow', .5), '105': ('f_fire', .3), '016': ('steps', .5), '014': ('gallop', .65), '013': ('f_battle', .45), '101': ('f_wind', .35), '078': ('f_clash', .5), 'vig45': ('f_battle', .3), '102': ('f_wind', .4), '010': ('f_neigh', .5), 'capture': ('f_clash', .45), '098': ('coins', .5), '077': ('f_wind', .55), '041': ('f_wind', .4), '200': ('coins', .5), '008': ('f_wind', .45), '136': ('f_fire', .25), '006': ('coins', .6), '004': ('f_paper', .4), '066': ('f_stamp', .5), '002': ('f_fire', .35), '138': ('f_fire', .25), '065': ('f_paper', .4), 'cauchon': ('f_paper', .3), '001': ('f_paper', .45), '074': ('walla', .3), '022': ('quill', .55), '062': ('walla', .25), '021': ('f_paper', .4), '060': ('walla', .4), '072': ('f_fire', .2), '058': ('walla', .5), '070': ('f_fire', .25), '214': ('quill', .5), '042': ('walla', .5), '056': ('walla', .5), 'vig10': ('walla', .35), '055': ('f_wind', .35), '068': ('f_wind', .4), '052': ('f_fire', .35), '051': ('bells', .45), '048': ('waves', .4), '079': ('f_horses', .4), '210': ('cheer', .5), 'tower': ('f_wind', .4), '208': ('walla', .3), 'romee': ('f_paper', .35), '206': ('f_paper', .6), '204': ('f_fire', .3), '212': ('steps', .55), '202': ('f_wind', .45), '126': ('coins', .5)}
+SCN = {'045': ('cheer', .6), '109': ('bells', .5), '301': ('f_wind', .6), '129': ('f_wind', .4), '049': ('waves', .4), '209': ('bells', .3), '140': ('cage', .4), '141': ('walla', .4), '142': ('f_wind', .35), '143': ('f_fire', .35), '144': ('cheer', .5), '134': ('walla', .25), '097': ('steps', .4), '132': ('f_paper', .4), '095': ('f_fire', .3), '130': ('quill', .5), '092': ('f_horses', .5), '110': ('bells', .4), '128': ('f_wind', .45), '091': ('f_wind', .35), '124': ('f_wind', .5), '038': ('f_wind', .35), '036': ('steps', .55), '118': ('f_fire', .3), '088': ('f_wind', .3), '122': ('walla', .3), '034': ('gallop', .6), '087': ('walla', .3), '121': ('walla', .35), '085': ('f_fire', .3), '046': ('f_clash', .4), '032': ('f_horses', .5), '116': ('f_battle', .3), '030': ('cannon', .6), '115': ('cheer', .5), '029': ('f_battle', .55), 'scherrer': ('cheer', .35), '082': ('f_battle', .5), '044': ('f_warcry', .5), '027': ('f_horses', .5), '112': ('bells', .4), 'couro': ('bells', .4), '108': ('bells', .35), '080': ('flag', .5), '024': ('f_paper', .5), '106': ('f_fire', .3), '018': ('f_battle', .55), 'paris': ('f_arrow', .5), '105': ('f_fire', .3), '016': ('steps', .5), '014': ('gallop', .65), '013': ('f_battle', .45), '101': ('f_wind', .35), '078': ('f_clash', .5), 'vig45': ('f_battle', .3), '102': ('f_wind', .4), '010': ('f_neigh', .5), 'capture': ('f_clash', .45), '098': ('coins', .5), '077': ('f_wind', .55), '041': ('f_wind', .4), '200': ('coins', .5), '008': ('f_wind', .45), '136': ('f_fire', .25), '006': ('coins', .6), '004': ('f_paper', .4), '066': ('f_stamp', .5), '002': ('f_fire', .35), '138': ('f_fire', .25), '065': ('f_paper', .4), 'cauchon': ('f_paper', .3), '001': ('f_paper', .45), '074': ('walla', .3), '022': ('quill', .55), '062': ('walla', .25), '021': ('f_paper', .4), '060': ('walla', .4), '072': ('f_fire', .2), '058': ('walla', .5), '070': ('f_fire', .25), '214': ('quill', .5), '042': ('walla', .5), '056': ('walla', .5), 'vig10': ('walla', .35), '055': ('f_wind', .35), '068': ('f_wind', .4), '052': ('f_fire', .35), '051': ('bells', .45), '048': ('waves', .4), '079': ('f_horses', .4), '210': ('cheer', .5), 'tower': ('f_wind', .4), '208': ('walla', .3), 'romee': ('f_paper', .35), '206': ('f_paper', .6), '204': ('f_fire', .3), '212': ('steps', .55), '202': ('f_wind', .45), '126': ('coins', .5)}
 def synth(kind, d):
     """tank / train / motorbike / clock made from noise and pulses (no licensed recording of these on disk)"""
     n = int(d * SR); r = np.random.RandomState(5); t = np.arange(n) / SR; w = r.randn(n); bp = lambda f0, f1: np.fft.irfft(np.fft.rfft(w) * ((np.fft.rfftfreq(n, 1 / SR) > f0) & (np.fft.rfftfreq(n, 1 / SR) < f1)), n)
@@ -72,12 +81,15 @@ def scene_sound(s):
 def load(p, ch=2): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).reshape(-1, ch)
 MD = V + 'mus/'
 MUSIC = [(0., MD + 'destiny.mp3', 1.), ('TRAILER', MD + 'mortus.mp3', 1.1), ('L010_ch', MD + 'mapsedge.mp3', .95), ('L018', MD + 'iamback.mp3', 1.), ('L020_ch', MD + 'eternal.mp3', 1.05), ('L025', MD + 'dynasty.mp3', 1.1), ('L030_ch', MD + 'exile.mp3', 1.), ('L034', MD + 'phantom.mp3', 1.1), ('L041', MD + 'tyrants.mp3', 1.), ('L047', MD + 'rightstuff.mp3', 1.05), ('L052_ch', MD + 'dagger.mp3', 1.), ('L059', MD + 'vertical.mp3', 1.), ('L064_ch', MD + 'impenetrable.mp3', 1.), ('L069', MD + 'frontier.mp3', 1.05), ('L079', MD + 'alphasquad.mp3', 1.05)]
-HOLES = [('L037', -.1, .2), ('L046', -.45, .1), ('L062', -.3, .2), ('L066', -.4, .1), ('L069', -.35, 0.), ('L079', -.45, .0)]
-def strong(a, need):
-    """start at the loudest stretch that is long enough, on an onset"""
+HOLES = [('L046', -.45, .1), ('L062', -.3, .2), ('L066', -.4, .1), ('L069', -.35, 0.), ('L079', -.45, .0)]
+def pick(a, need, hits):
+    """where to start a track of which `need` seconds are used: a strong onset must land on every hit (seconds from the start), the rest should be strong too"""
     e = np.sqrt((a[:len(a) // 4800 * 4800] ** 2).mean(1).reshape(-1, 4800).mean(1)); n = int(need * 10)
     if len(e) <= n + 5: return 0.
-    c = np.convolve(e, np.ones(n) / n, 'valid'); f = np.convolve(e, np.ones(40) / 40, 'valid')[:len(c)]; i = int(np.argmax(c / c.max() + .45 * f / f.max())); d = np.diff(e, prepend=0); lo = max(0, i - 8); return (lo + int(np.argmax(d[lo:i + 9]))) / 10
+    m = np.convolve(e, np.ones(n) / n, 'valid'); q = m / m.max()
+    for h in hits:
+        k = int(round(h * 10)); f = lambda i: e[i + k:i + k + 22].mean() + .8 * max(0., e[i + k:i + k + 3].mean() - (e[max(0, i + k - 6):i + k].mean() if i + k else 0)); v = np.array([f(i) for i in range(len(m))]); q = q + 1.2 * v / v.max()
+    i = int(np.argmax(q)); w = a[int(max(0, i / 10 + (hits[0] if hits else 0) - .15) * SR):int((i / 10 + (hits[0] if hits else 0) + .15) * SR)]; r = np.sqrt((w[:len(w) // 480 * 480] ** 2).mean(1).reshape(-1, 480).mean(1)); return max(0., i / 10 + (int(np.argmax(np.diff(r))) + 1) / 100 - min(.15, i / 10 + (hits[0] if hits else 0)))
 def shelf(a, ref):
     """match the long-term tone of a to ref (1/2-octave, +-7 dB), so face and voiceover sound like one microphone"""
     def sp(x): x = x.mean(1); k = 8192; w = np.hanning(k); f = [np.abs(np.fft.rfft(x[i:i + k] * w)) ** 2 for i in range(0, len(x) - k, k // 2)]; e = np.array([q.sum() for q in f]); return np.mean([q for q, v in zip(f, e) if v > np.percentile(e, 40)], 0)
@@ -85,6 +97,22 @@ def shelf(a, ref):
     n = len(a); F = np.fft.rfftfreq(n, 1 / SR); G = 10 ** (np.interp(np.log2(np.maximum(F, 20)), np.log2(c), g) / 20) * (1 / (1 + (75 / np.maximum(F, 1)) ** 6)) ** .5; return np.fft.irfft(np.fft.rfft(a, axis=0) * G[:, None], n, axis=0).astype(np.float32)
 def comp(a, th=-20, ratio=2.2):
     e = np.sqrt(np.convolve((a ** 2).mean(1), np.ones(960) / 960, 'same') + 1e-10); g = np.minimum(0, (th - 20 * np.log10(e)) * (1 - 1 / ratio)); return a * (10 ** (np.convolve(g, np.ones(960) / 960, 'same') / 20))[:, None].astype(np.float32)
+from scipy.ndimage import uniform_filter1d
+def smooth(x, sec): k = max(3, int(sec * SR / 2)); return uniform_filter1d(uniform_filter1d(np.asarray(x, np.float64), k), k).astype(np.float32)      # triangle window of `sec` seconds
+BED, PEAK = -20.5, 1.5                                                      # dB against the speaking level: under the story / in a swell
+def hold(n):
+    """1 while he tells the story, short gaps between sentences included; 0 only inside the planned swells and long gaps"""
+    m = np.ones(n, np.float32)
+    for _, a, h, b, e in P.SWELL: m[int(a * SR):int(e * SR)] = 0
+    return smooth(m, .5)
+def score(mus, R0, n):
+    """steady bed (slow leveller, 3 s) and professional swells: slow rise, hit, loud, slow fall that ends before the first word"""
+    hop = 480; m = n // hop; e = (mus[:m * hop] ** 2).mean(1).reshape(-1, hop).mean(1); w = np.hanning(301); slow = np.sqrt(np.convolve(e, w / w.sum(), 'same') / np.convolve(np.ones(m), w / w.sum(), 'same')); ref = np.median(slow[slow > 1e-4])
+    bed = np.clip(R0 * 10 ** (BED / 20) / np.maximum(slow, 1e-5), R0 * 10 ** (BED / 20) / ref * .45, R0 * 10 ** (BED / 20) / ref * 1.8); G = 20 * np.log10(bed); t = np.arange(m) * hop / SR; S_ = lambda u: (lambda v: v * v * (3 - 2 * v))(np.clip(u, 0, 1)); W_ = np.zeros(m); X_ = np.full(m, -99.)
+    for i, (nm, a, h, b, f) in enumerate(P.SWELL):
+        q = (t >= h) & (t < b); top = 20 * np.log10(R0 * 10 ** (PEAK / 20) / np.sqrt(e[q].mean() + 1e-12)); pre = (t >= h - .8) & (t < h); top0 = min(20 * np.log10(R0 * 10 ** ((PEAK - 3) / 20) / np.sqrt(e[pre].mean() + 1e-9)), top + 6)
+        w = np.where(t < h, S_((t - a) / (h - a)) if nm != 'L010_ch' else (t > a) * 1., np.where(t < b, 1, 1 - S_((t - b) / max(f - b, .01)) if f > b else (t < f) * 1.)); g = np.where(t < h, top0, top); z = (t >= a) & (t < f); G[z] = G[z] * (1 - w[z]) + g[z] * w[z]; W_[z] = w[z]
+    k = 7; G = np.convolve(np.pad(G, 3, 'edge'), np.ones(k) / k, 'valid'); g = np.interp(np.arange(n) / SR, t, G); return mus * (10 ** (g / 20)).astype(np.float32)[:, None], g.astype(np.float32)
 def audio(out):
     n = int((total + .2) * SR); voice, fxb, amb, mus = [np.zeros((n, 2), np.float32) for _ in range(4)]; rms = lambda a: float(np.sqrt((a ** 2).mean()) + 1e-9)
     raw = load(V + 'au/face_full.wav'); vo = load(V + 'src/vo.wav'); src = {'vo': vo}; cat = lambda a, k: np.concatenate([a[int(x['s'] * SR):int(x['e'] * SR)] for x in speech if x['src'] == k and not x.get('clap')])
@@ -98,8 +126,16 @@ def audio(out):
         else: q = np.abs(a).max(1); act = a[q > q.max() * .06]; a *= float(np.clip(R0 / rms(act) * .97, .2, 8))
         if x['src'] == 'voice': a = a * .98; w = np.zeros((len(a) + int(.6 * SR), 2), np.float32); w[:len(a)] = a; [w.__setitem__(slice(int(o * SR), int(o * SR) + len(a)), w[int(o * SR):int(o * SR) + len(a)] + a * g) for o, g in ((.031, .13), (.057, .10), (.093, .07), (.14, .045))]; a = w
         fi, fo = int(.012 * SR), int(.05 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(voice, a, x['t'], 1.)
-    ev = all_events(segs, ov); miss = sorted({e['sfx'] for e in ev if e['sfx'] not in RN.SFXMAP}); assert not miss, miss
+    ev = all_events(segs, ov); miss = sorted({e['sfx'] for e in ev if e['sfx'] not in RN.SFXMAP and e['sfx'] != 'cine'}); assert not miss, miss
+    cine = np.zeros((n, 2), np.float32); LV = {'c_hheavy': .25, 'c_hdeep': .22, 'c_hrev': .21, 'braam': .17, 'boom1': .16}
     for e in ev:
+        if e['sfx'] == 'cine':
+            kind, names = e['kind'].split(':')
+            for x in names.split():
+                if kind == 'cine_rise':
+                    nm, pk = RISE[x]; h = next(q[2] for q in P.SWELL if q[2] > e['t']); d = h - max(0, e['t']); a = sfx(nm)[int((pk - d) * SR):int((pk + .12) * SR)].copy(); f = int(d * .7 * SR); a[:f] *= (np.linspace(0, 1, f)[:, None] ** 1.6).astype(np.float32); f = int(.12 * SR); a[-f:] *= np.linspace(1, 0, f)[:, None]; place(cine, a / (np.abs(a).max() + 1e-6), h - d, .14)
+                else: a = sfx(x); o = np.argmax(np.abs(a).max(1) > .35); o = max(0, o - int(.01 * SR)); a = a[o:o + int(5 * SR)].copy(); a[:240] *= np.linspace(0, 1, 240)[:, None]; place(cine, a / (np.abs(a).max() + 1e-6), e['t'], LV[x])
+            continue
         nm, g = RN.SFXMAP[e['sfx']]; a = RN.sfx_cut(nm, e.get('dur')); place(fxb, a / (rms(a[:int(.25 * SR)]) * 9 + .35), max(0, e['t']), g)
     nsc = 0
     for s in segs:
@@ -109,27 +145,28 @@ def audio(out):
         if a is None: a = sfx(nm); one = nm in ('cannon', 'f_volley', 'f_stamp', 'f_neigh', 'f_arrow', 'coins', 'flag', 'f_paper', 'f_door', 'cage', 'chess', 'slide', 'braam', 'heart', 'bells'); a = (a if one else np.tile(a, (int(np.ceil(d * SR / len(a))), 1)))[:int(d * SR)].copy()
         else: a = np.repeat(a[:, None], 2, 1).astype(np.float32)
         a = a / (rms(a) * 6 + .15); f = min(len(a) // 3, int(.18 * SR)); a[:f // 3] *= np.linspace(0, 1, f // 3)[:, None]; a[-f:] *= np.linspace(1, 0, f)[:, None]; place(amb, a, s['t0'], g); nsc += 1
-    cues = [(t if isinstance(t, float) else lines[t][0], p, g) for t, p, g in MUSIC]
+    HIT = {a: h for a, _, h, *_ in P.SWELL}; cues = [(t if isinstance(t, float) else HIT.get(t, lines[t][0]) if t != 'TRAILER' else lines[t][0], p, g) for t, p, g in MUSIC]; hits = sorted(HIT.values())
     for i, (t0, p, g) in enumerate(cues):
-        t1 = cues[i + 1][0] if i + 1 < len(cues) else total; a = load(p); need = t1 - t0 + .5; s0 = strong(a, need); a = a[int(s0 * SR):int((s0 + need) * SR)].copy()
-        if len(a) < need * SR: a = np.concatenate([a, load(p)[:int(need * SR) - len(a)]])                 # only a safety net, printed below
-        a *= .16 / rms(a); fi, fo = int(.04 * SR), int((.5 if i + 1 < len(cues) else 2.5) * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(mus, a, t0, g); print('music', round(t0, 1), round(t1 - t0, 1), os.path.basename(p), 'from', round(s0, 1))
+        last = i + 1 == len(cues); t1 = total if last else cues[i + 1][0]; on, off = any(abs(t0 - h) < .02 for h in hits), any(abs(t1 - h) < .02 for h in hits); fo = 2.5 if last else .10 if off else .5; pre = 0. if on or i == 0 else .25
+        a = load(p); need = t1 - t0 + pre + (0 if off or last else .25); s0 = pick(a, need, [h - t0 + pre for h in hits if t0 - .02 < h < t1 - .1]); a = a[int(s0 * SR):int((s0 + need) * SR)].copy(); assert len(a) > need * SR - 200, (p, len(a) / SR, need)
+        a *= .16 / rms(a); fi, fo = int((.012 if on or i == 0 else .35) * SR), int(fo * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(mus, a, t0 - pre, g); print('music', round(t0, 1), round(t1 - t0, 1), os.path.basename(p), 'from', round(s0, 1))
     env = np.ones(n, np.float32)
     for l, a, b in HOLES: env[int((lines[l][0] + a) * SR):int((lines[l][0] + b) * SR)] = 0
     for l in ('L001', 'L078'): c = clap_t(l); env[int((c - .04) * SR):int(OUT[l] * SR)] = 0
-    k = int(.06 * SR); env = np.convolve(env, np.ones(k) / k, 'same'); mus *= env[:, None]
+    hole = smooth(env, .22); mus *= hole[:, None]
     sp = np.zeros(n, np.float32)
     for x in speech:
         if not x.get('clap'): sp[max(0, int((x['t'] - .05) * SR)):int((x['t'] + x['e'] - x['s'] + .02) * SR)] = 1
-    k = int(.16 * SR); sp = np.convolve(sp, np.ones(k) / k, 'same'); db = lambda a: (10 ** (a / 20)).astype(np.float32)[:, None]
-    # voice-aware gains: short-time levels keep music ~16 dB and effects >= 11 dB under every spoken word
-    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus *= db(-3.5 - 10.5 * sp); fx = fxb * .5 * db(-7 * sp) + amb * .36 * db(-7 * sp); Lf, Lm = lv(fx), lv(mus)
-    T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-17 / 20) / (Lf + 1e-6))), 1); gm = np.interp(T, np.arange(len(Lv)), np.convolve(np.minimum(1, Lw * 10 ** (-19 / 20) / (Lm + 1e-6)), np.ones(5) / 5, 'same')); fx *= (1 - sp * (1 - gf))[:, None].astype(np.float32); mus *= (1 - sp * (1 - gm))[:, None].astype(np.float32)
-    Lb, Lv = lv(fx + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-10.5 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; mus *= gl   # last guard: no spoken 50 ms with less than ~10 dB of clearance
-    mix = voice + fx + mus; w = V + 'au/'; sf.write(w + 'stem_voice.wav', voice, SR, subtype='PCM_24'); sf.write(w + 'stem_fx.wav', fx, SR, subtype='PCM_24'); sf.write(w + 'mix_raw.wav', mix, SR, subtype='FLOAT'); np.savez_compressed(w + 'levels.npz', v=Lv, f=lv(fx), m=lv(mus), sp=sp[::hop])
-    o = subprocess.run(['ffmpeg', '-i', w + 'mix_raw.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); g = -12.2 - I
+    sp = uniform_filter1d(sp, int(.16 * SR)); db = lambda a: (10 ** (a / 20)).astype(np.float32)[:, None]
+    # the music has ONE steady level under the story and rises only in the planned swells; effects stay >= 11 dB under every spoken word
+    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus, mg = score(mus, R0, n); held = hold(n); fx = fxb * .5 * db(-7 * sp) + amb * .36 * db(-7 * held); Lf, Lm = lv(fx), lv(mus)
+    T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-17 / 20) / (Lf + 1e-6))), 1); fx *= (1 - sp * (1 - gf))[:, None].astype(np.float32)
+    spw = smooth(sp, .5); cine *= (10 ** (-17 * spw / 20)).astype(np.float32)[:, None]; fx += cine
+    Lb, Lv = lv(fx + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-10.5 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; q = np.maximum(.75, nd); q = uniform_filter1d(uniform_filter1d(np.minimum.reduce([np.roll(q, k) for k in range(-6, 7)]), 13), 13); mus *= np.interp(T, np.arange(len(q)), q)[:, None].astype(np.float32)   # effects are held under every word; the music may only lean back 2.5 dB, slowly, so it never pumps
+    mix = voice + fx + mus; w = V + 'au/'; sf.write(w + 'stem_voice.wav', voice, SR, subtype='PCM_24'); sf.write(w + 'stem_fx.wav', fx, SR, subtype='PCM_24'); sf.write(w + 'mix_raw.wav', mix, SR, subtype='FLOAT'); np.savez_compressed(w + 'levels.npz', v=Lv, f=lv(fx), m=lv(mus), sp=sp[::hop], mg=mg[::hop], hole=hole[::hop], c=lv(cine))
+    o = subprocess.run(['ffmpeg', '-i', w + 'mix_raw.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); g = -13.1 - I
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w + 'mix_raw.wav', '-af', f'volume={g}dB,aresample=192000,alimiter=limit=0.74:level=false:attack=1.5:release=60,aresample=48000', '-c:a', 'pcm_s24le', out])
-    json.dump(dict(events=ev, speech=speech, lines=lines, total=total, scenes_with_sound=nsc, segs=[dict(t0=s['t0'], dur=s['dur'], kind=type(s['shot']).__name__, n=str(getattr(s['shot'], 'n', '')), lid=s['lid'], face=bool(s.get('face'))) for s in segs]), open(V + 'timeline.json', 'w'), default=str)
+    json.dump(dict(events=ev, speech=speech, lines=lines, total=total, scenes_with_sound=nsc, swells=[list(map(lambda v: v if isinstance(v, str) else float(v), x)) for x in P.SWELL], segs=[dict(t0=s['t0'], dur=s['dur'], kind=type(s['shot']).__name__, n=str(getattr(s['shot'], 'n', '')), lid=s['lid'], face=bool(s.get('face'))) for s in segs]), open(V + 'timeline.json', 'w'), default=str)
     print('events', len(ev), 'scene sounds', nsc, 'raw I', I)
 if __name__ == '__main__':
     if '--audio' in sys.argv: audio(sys.argv[2])

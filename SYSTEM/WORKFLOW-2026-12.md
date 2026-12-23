@@ -132,7 +132,7 @@ Written 22 Dec 2026 for the new project. Items marked (CHECK) were true on 21–
   - circles, arrows, dotted paths, stamps, focus, paper tear, counters.
   - Each mark lands on its spoken word, has its own sound, and is checked on a test frame.
 - **First 30–60 s:** the most creative part. Very fast cuts (1–2 s), AI clips, flashes, hits, big type and a fast trailer montage.
-- **Music:** Epidemic Sound MCP. Energetic, driving and cinematic; a new track at every chapter and twist; never sleepy. Ducked under the voice, rising under the character voice lines.
+- **Music:** Epidemic Sound MCP. Energetic, driving and cinematic; a new track at every chapter and twist; never sleepy. One steady level about 20 dB under the voice; it rises only in the planned breathing pauses (title, chapters, 4 to 6 story moments; production skill, "Breathing pauses and level music"), never in the gaps between sentences.
 - **SFX:** Epidemic Sound, plus the engine's SFX folder (from `legends-engine-v43-sound.zip`). Every element has a sound.
 
 ### 5.5 Render and delivery
