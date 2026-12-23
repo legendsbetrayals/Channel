@@ -193,7 +193,10 @@ Written 22 Dec 2026 for the new project. Items marked (CHECK) were true on 21–
   - Stills C01–C47, 22 plates and 5 Flow clips are in the Flow project (browser 1). 6 Artlist clips and 3 voice lines (Stalin: Boss; Sorge: Frederick Surrey; Moscow: Gravity) are in the Artlist library.
   - The Wikipedia archival photos need fetching again.
   - Credits: about 3,400 of 4,000 used.
-- **47 Joan of Arc, 48 Oleg Penkovsky, 49 Catherine the Great, 50 Klaus Fuchs:**
+- **47 Joan of Arc:** finished 23 Dec 2026, gate 21 of 21, waiting for Hassan's approval. Not uploaded (batch 44 to 50).
+  - Mac: `Finalized Videos/joan-of-arc-why-the-king-never-saved-her.mp4`, the `-short.mp4` and `joan-of-arc-captions.srt`; thumbnails A/B/C in `Final Thumbnails`; working files in `Claude Work/47 Joan of Arc`.
+  - Engine `SYSTEM/engine/v47/` (built on v46); package, credits, sources and gate report in `videos/47-joan-of-arc/`.
+- **48 Oleg Penkovsky, 49 Catherine the Great, 50 Klaus Fuchs:**
   - scripts written, VO recorded (in Downloads);
   - face cam inside `44 to 50 Face-cam.mov`;
   - folders exist in Claude Work;

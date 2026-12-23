@@ -14,7 +14,7 @@ WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()
 SEG = [(0., L('L002') - .02, [(0., 'face', 'L001', 0), (1.62, 'st', UP + '044.jpg', .5), (2.75, 'face', 'L001', 0)]),
        (L('L007') - .06, L('L009') - .12, [M(L('L007') - .06, '092', .52), (G('L007', 1), 'st', UP + '144.jpg', .5), M(G('L007', 2), '110', .5), (L('L008') - .02, 'st', UP + '128.jpg', .36)]),
        (L('L034') - .06, L('L037', 1) + .2, [M(L('L034') - .06, '014', .5), (L('L034') + 2.55, 'st', UP + '079.jpg', .42), (G('L035', 0), 'st', UP + '013.jpg', .5), (G('L035', 1), 'fit', 'c4', 1900), M(G('L036', 0), '101', .5), (G('L037', 0), 'st', UP + '078.jpg', .5)]),
-       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (G('L045', 1), 'st', UP + '108.jpg', .5), (G('L046', 0), 'st', UP + '136.jpg', .58), M(G('L047', 0), '006', .45), (G('L047', 1), 'fit', 'c5', 1900), (WL('L047', 'price') - .1, 'st', UP + '140.jpg', .5)])]
+       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (G('L045', 1), 'st', UP + '108.jpg', .5), (G('L046', 0), 'st', UP + '136.jpg', .58), M(G('L047', 0), '006', .45), (WL('L047', 'ten') - .1, 'fit', 'c5', 1900), (WL('L047', 'price') - .1, 'st', UP + '140.jpg', .5)])]
 C0 = {f'c{i}': 41. * i for i in range(11)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
 DUR = T + END
@@ -65,8 +65,8 @@ def frame(t):
     i = max(k for k, o in enumerate(OFF) if t >= o - 1e-6); s = SEG[i][0] + t - OFF[i]; fr = picture(i, s) * VG; k = i
     c = s - CLAP
     if i == 0 and 0 <= c < .1: fr = fr * (.35 + 6 * c) + 225 * (.65 - 6 * c)
-    nt = next((t - q for q, e in ((1.62, 2.75), (OFF[1], OFF[1] + 3.4)) if q <= t < e), None)                       # her name, big, on her first two pictures
-    if nt is not None: im, p, bs, ad = CT.word('JOAN OF ARC', 'inter', 118, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, 330 - bs + (1 - u) * 24, u)
+    nt, ny = next(((t - q, y) for q, e, y in ((1.62, 2.75, 700), (OFF[1], OFF[1] + 3.4, 330)) if q <= t < e), (None, 0))                       # her name, big, on her first two pictures
+    if nt is not None: im, p, bs, ad = CT.word('JOAN OF ARC', 'inter', 118, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, ny - bs + (1 - u) * 24, u)
     g = next((q for q in CAP if q[0] - .02 <= t < q[1]), None)
     if g:
         ws = [(w.upper(), Y if ''.join(ch for ch in w.lower() if ch.isalnum()) in KEY else WH) for w in g[2]]; sz = 112
