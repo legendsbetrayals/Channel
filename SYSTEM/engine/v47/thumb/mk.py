@@ -108,7 +108,9 @@ def D():
     src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
     k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
     C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
-    text(C,'HE SAID NOTHING',75,70,1660,(255,255,255),box=(214,18,22),rot=1.2)
+    if '2' in sys.argv[1]:
+        text(C,'NOTHING',800,120,1000,(14,12,10),box=(255,216,0),rot=-1.2);text(C,'HE SAID',80,66,650,(255,255,255),box=(214,18,22),rot=1.5)
+    else: text(C,'HE SAID NOTHING',75,70,1660,(255,255,255),box=(214,18,22),rot=1.2)
     glow(C,m,(255,110,30),30,.45);C.paste(c1,mask=m)
     rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
     for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
@@ -121,5 +123,5 @@ def D():
     arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
     d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
     n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
-    save(Image.fromarray(arr),'D')
-for k in sys.argv[1]: {'A':A,'B':B,'C':Cc,'D':D}[k]()
+    save(Image.fromarray(arr),'D2' if '2' in sys.argv[1] else 'D')
+for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D}[k]()
