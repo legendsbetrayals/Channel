@@ -12,3 +12,4 @@ Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still)
 8. BACKGROUND (23 Dec 2026): a rich dark scene from the story with fire, storm, light or smoke; never plain black.
 9. CHARACTERS: every story face shows a strong emotion; no blank faces.
 10. A/B/C (23 Dec 2026): a different caption, picture, layout and portrait in each version; never only a font colour change.
+11. TWO-CARD STYLE (his pick, 23 Dec 2026; replaces the text colours in check 4): first words white on a red card, punch word bigger in black on a yellow card, slightly tilted, behind the heads, every letter readable, cards end before the torn paper. Keep it clean: do not enlarge cards or faces until they crowd each other.

@@ -22,7 +22,7 @@ joan-of-arc-locked-out-thumbnail-C.jpg
 ## 4. THUMBNAIL TEXT
 ```text
 Options: HE OWED HER EVERYTHING | SHE WAS SOLD FOR 10,000 | HE NEVER PAID | SHE CROWNED HIM | THEY SHUT THE GATE | WHO SOLD HER?
-FINAL A: HE SAID NOTHING   B: SOLD FOR GOLD (tag PRICE: 10,000)   C: LOCKED OUT (tag BY HER OWN SIDE?)
+FINAL A (main, picked by Hassan 23 Dec): HE SAID NOTHING   B: SOLD FOR GOLD   C: LOCKED OUT
 Gap: the title says the king never saved her; A asks why he kept silent, B who took the money, C who shut the gate.
 ```
 ## 5. KEYWORDS
@@ -112,8 +112,9 @@ Same as TIMESTAMPS above. Re-check on the final edit once Joan's real voice is i
 ```
 ## 12. THUMBNAILS
 ```text
-A: Joan in chains crying out, the king smirking behind her, torch-lit hall, torn divider; Hassan with a finger to his lips.
-B: the nobleman grinning over a pile of gold, Joan staring at him, stormy night chamber; Hassan shocked, holding a gold coin.
-C: Joan in armour outside the closing drawbridge, storm and riders with torches, red text bar; Hassan on the left, pointing at her.
-Creator: three new Flow portraits (camel coat, burgundy turtleneck, leather jacket). Built with SYSTEM/engine/v47/thumb/mk.py. Phone test at 168 px passed. vidIQ score: not run (upload host blocked).
+Style for all three: story about 75 %, two cards on top (first words white on red, punch word black on yellow), torn paper, Hassan on the right inside the paper.
+A (main): Joan in chains crying out, the king smirking behind her, torch-lit hall; Hassan with a finger to his lips.
+B: the nobleman grinning over a pile of gold, Joan staring at him in chains; Hassan shocked, holding a gold coin.
+C: Joan in armour outside the closing gate, riders with torches; Hassan pointing at her.
+Built with SYSTEM/engine/v47/thumb/mk.py (D2, G, J). Phone test at 168 px passed. vidIQ score: not run (upload host blocked).
 ```

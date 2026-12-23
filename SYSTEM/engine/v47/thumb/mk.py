@@ -1,3 +1,5 @@
+# L&B two-card thumbnail style (approved 23 Dec 2026): `python3 mk.py D2` is the locked main thumbnail of video 47,
+# G and J the matching B and C; F() is the reusable layout. Parts live in in/ (not in the repo: they show his face).
 import cv2,numpy as np,sys,random
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H=2560,1440
@@ -110,9 +112,9 @@ def D():
     k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
     C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
     if '2' in sys.argv[1]:
-        text(C,'NOTHING',806,112,1050,(14,12,10),box=(255,216,0),rot=-1.2,vs=1.36);text(C,'HE SAID',52,56,705,(255,255,255),box=(214,18,22),rot=1.5,vs=1.2)
+        text(C,'NOTHING',800,120,1000,(14,12,10),box=(255,216,0),rot=-1.2);text(C,'HE SAID',80,66,650,(255,255,255),box=(214,18,22),rot=1.5)
     else: text(C,'HE SAID NOTHING',75,70,1660,(255,255,255),box=(214,18,22),rot=1.2)
-    glow(C,m,(60,20,5),22,.55);C.paste(c1,mask=m)
+    glow(C,m,(255,110,30),30,.45);C.paste(c1,mask=m)
     rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
     for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
         k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
@@ -150,4 +152,28 @@ def Ef():
     print('cut px',int(((np.array(m2)>60)&~right)[:900].sum()))
     save(C,'E')
 P=dict(d0=1850,d1=150,nx=846,ny=100,nw=950,nr=-1.0,nv=1.52,hx=46,hy=56,hw=730,hv=1.14,s=1.34,x=1672,y=-118)
-for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D,'E':Ef}[k]()
+def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95):
+    im,a=load(sc);b0=tone(im,1.12,dark,1.2);im=tone(im,1.26,.84,1.1);c1,m=place(im,a,s,x,y);C,_=place(b0,a,s,x,y)
+    if y>0:
+        src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
+        k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8);C=Image.fromarray(arr)
+    if kb: m=Image.fromarray((np.array(m)*np.clip((kb-np.arange(H))/300,0,1)[:,None]).astype(np.uint8))
+    C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,seed,keep=[m])
+    text(C,*t2[:4],(14,12,10),box=(255,216,0),rot=-1.2);text(C,*t1[:4],(255,255,255),box=(214,18,22),rot=1.5)
+    glow(C,m,(60,20,5),22,.5);C.paste(c1,mask=m)
+    rs=np.random.RandomState(seed);t=np.arange(H);e=1930-170*t/H
+    for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
+        k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
+    wd=26+14*np.interp(t/60,np.arange(40),rs.uniform(-1,1,40));X=np.arange(W)[None]
+    right=(X>e[:,None]+wd[:,None]);strip=(X>e[:,None])&~right
+    R=tone(Image.open('in/B3.png').convert('RGB').crop((1000,60,1376,768)).resize((904,1701),1).filter(ImageFilter.GaussianBlur(10)),1.2)
+    Rc=Image.new('RGB',(W,H));Rc.paste(R,(W-904,-120))
+    me,ma=load(face);me=tone(me,1.13,.9);c2,m2=place(me,ma,s2,mx,my);glow(Rc,m2,(255,90,20),40,.7);Rc.paste(c2,mask=m2)
+    print(o,'cut px',int(((np.array(m2)>60)&~right)[:850].sum()))
+    arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
+    d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
+    n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
+    save(Image.fromarray(arr),o)
+def G(): F('G','B1',2.15,-90,135,'ma0',1.13,1792,10,('SOLD FOR',70,66,760),('GOLD',920,110,860),5,kb=1300)
+def J(): F('J','C0',2.4,-150,-40,'mc4' if __import__('os').path.exists('in/mc4_a.png') else 'mc0',1.25,1745,-10,('LOCKED',70,66,900),('OUT',1090,120,640),5,dark=1.05)
+for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D,'E':Ef,'G':G,'J':J}[k]()
