@@ -69,14 +69,19 @@ for i, (nm, a, h, b, e) in enumerate(SW):
 rule('P02', 'Every swell climbs before the hit and is back under the voice before the first word', not bad, f'music in the first second of speech: {aft}; wrong: {bad}')
 mk = np.ones(len(mg), bool); tt = np.arange(len(mg)) * hp
 for _, a, h, b, e in SW: mk[(tt > a - .1) & (tt < e + .1)] = False
-mk &= z['hole'][:len(mg)] > .99; st = max((float(np.ptp(mg[i:i + 20])), round(i * hp, 1)) for i in range(0, len(mg) - 20, 2) if mk[i:i + 20].all()); wd = np.ptp(mg[mk]); rule('P03', 'Between sentences the music stays level: its gain never moves more than 3 dB in a second', st[0] <= 3, f'largest move {st[0]:.1f} dB at {st[1]} s')
+mk &= z['hole'][:len(mg)] > .99; st = max((float(np.ptp(mg[i:i + 20])), round(i * hp, 1)) for i in range(0, len(mg) - 20, 2) if mk[i:i + 20].all()); wd = np.ptp(mg[mk]); rise = []
+for a, b in zip(sp, sp[1:]):
+    u, w = a[1], b[0]
+    if w - u < .15 or not mk[int(u / hp):int(w / hp) + 1].all(): continue
+    rise.append((round(lvl(m2, u, w) - lvl(m2, max(0, u - 2), min(T, w + 2)), 1), round(u, 1)))
+rule('P03', 'Between sentences the music stays level: its gain never moves more than 3 dB in a second, and in the small gaps it is not louder than around them', st[0] <= 3 and sum(r > 3 for r, _ in rise) == 0, f'largest move {st[0]:.1f} dB at {st[1]} s; {len(rise)} gaps, median {np.median([r for r, _ in rise]):+.1f} dB against the 2 s around, loudest {sorted(rise)[-3:]}')
 ct = [e['t'] for e in EV if e['kind'] == 'clap']; near = [(q[0], round(c, 1)) for q in SW for c in ct if q[1] - 2 < c < q[4] + 2]; rule('P04', 'No swell touches the two claps', not near, f'claps at {[round(c, 1) for c in ct]}, too close: {near}')
 mt = re.findall(r"^MUSIC = \[(.*)\]$", open(V + 'code/make47.py').read(), re.M)[0]; tr = re.findall(r"'(\w+)\.mp3'", mt); rule('G18', 'A different track for each chapter and twist, none repeated', len(set(tr)) == len(tr) >= 10, f'{len(tr)} tracks: {", ".join(tr)}')
 # ---- edit
 L = [s for s in S if s['t0'] < END]; D = [s['dur'] for s in L]; pic = [s for s in L if s['kind'] in ('Still', 'Clip', 'Arch')]; rule('G3', 'Median shot under 3.5 s, pictures under 5.6 s, others under 8 s', np.median(D) < 3.5 and max(s['dur'] for s in pic if s['lid'] not in ('L005', 'L062')) < 5.6 and max(D) < 8.01, f'{len(L)} shots, median {np.median(D):.2f}, longest picture {max((s["dur"], s["lid"]) for s in pic if s["lid"] not in ("L005", "L062"))}, longest {max((s["dur"], s["lid"]) for s in L)}')
 f60 = [s for s in L if s['t0'] < 51]; rule('OPEN', 'First 50 s: a new picture every 2.3 s or faster on average', 51 / len(f60) <= 2.3, f'{len(f60)} shots in 51 s')
-# L005 and L062 are full-screen quote cards: rule X12 counts explainers, maps, counters and text templates
-xs = [0] + [s['t0'] for s in L if s['kind'] in ('Ex', 'Map47', 'Doc') or s['lid'] in ('L005', 'L062')] + [END]; g = max((b - a, a) for a, b in zip(xs, xs[1:])); rule('G22', 'Explainer, map or document at least every 20 s', g[0] <= 20.5, f'{len(xs) - 2} explainers, longest gap {g[0]:.1f}s at {g[1]:.1f}')
+# L005 and L062 are full-screen quote cards: rule X12 counts explainers, maps, counters and text templates (the chapter title is one of the six templates)
+xs = [0] + [s['t0'] for s in L if s['kind'] in ('Ex', 'Map47', 'Doc') or 'Chapter' in s['kind'] or s['lid'] in ('L005', 'L062')] + [END]; g = max((b - a, a) for a, b in zip(xs, xs[1:])); rule('G22', 'Explainer, map or document at least every 20 s', g[0] <= 20.5, f'{len(xs) - 2} explainers, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 cs = [0] + [s['t0'] for s in L if s['kind'] == 'Clip'] + [END]; g = max((b - a, a) for a, b in zip(cs, cs[1:])); rule('CLIP', 'A moving clip at least every 45 s', g[0] <= 45, f'{len(cs) - 2} clip shots, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 fs = [s['t0'] for s in L if s['face']]; fd = sum(s['dur'] for s in L if s['face']); g = max((b - a, a) for a, b in zip(fs, fs[1:])); rule('G16', 'Face-cam share and rhythm (limited by the 14 recorded lines)', fd / T > .12, f'{fd:.0f}s = {fd / T * 100:.0f} %, longest gap {g[0]:.0f}s at {g[1]:.0f}')
 u = collections.Counter(s['n'] for s in L if s['kind'] in ('Still', 'Clip', 'Arch', 'Doc') and s['lid'] != 'TRAILER' and s['n']); rule('G4', 'No still, clip or photo used for two lines (trailer flashes are the one callback)', max(u.values()) == 1, f'{len(u)} different pictures, repeated: {[k for k, q in u.items() if q > 1]}')

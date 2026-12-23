@@ -332,14 +332,18 @@ def thump(fr, u, z=.05, sh=9):
     """camera reacts to the hit: small punch and shake that settle in .4 s"""
     if not 0 <= u < .5: return fr
     k = 1 + z * math.exp(-u * 7); dx, dy = sh * math.exp(-u * 11) * math.sin(u * 80), sh * .8 * math.exp(-u * 11) * math.cos(u * 70); k = max(k, 1 + 2 * max(abs(dx) / W, abs(dy) / H)); return cv2.warpAffine(fr.astype(np.float32), np.float32([[k, 0, W / 2 * (1 - k) + dx], [0, k, H / 2 * (1 - k) + dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+SHADE = np.exp(-(((_XY[1] / (W / 8) - .5) / .34) ** 2 + ((_XY[0] / (H / 8) - .47) / .27) ** 2)); SHADE = cv2.resize(SHADE, (W, H))[..., None]
 class Chapter:
     """picture alone while the riser climbs, then hit + title, music plays, out"""
     def __init__(s, d, n, a, kw, cur, im, ld=.9): s.dur, s.x, s.ld, s.im = d, (n, a, kw, cur), ld, im; s.px = px2.Px(UP + im + '.jpg', d, 'dolly_in'); s.ev = [(0., 'chapter', 'whoosh_soft'), (ld, 'cine_hit:' + ('braam c_hheavy', 'c_hdeep', 'c_hrev c_hheavy', 'braam c_hdeep', 'c_hheavy c_hdeep')[cur], 'cine'), (ld + .25, 'chapter_text', 'whoosh_soft'), (d - .35, 'out', 'whoosh_cut')]
     def frame(s, t):
         u = t - s.ld; n, a, kw, cur = s.x; fr = thump(s.px.frame(t), u) * (lerp(.72, 1., ease(t / max(s.ld, .1))) if u < 0 else .60 + .40 * math.exp(-u * 5)); sparks(fr, t, 20 + n, 60, (255, 170, 80) if cur in (2, 4) else (225, 215, 190), (.05, .10), .01, 2, .55)
-        if 0 <= u < .30: fr = fr + 120 * (1 - u / .30) ** 2
-        leak(fr, u / 1.6, (170, 110, 50))
-        if u >= 0: CT.chapter_title(fr, u, n, a, kw, CHN, cur, .06)
+        if 0 <= u < .30: fr = fr + 55 * (1 - u / .30) ** 2
+        leak(fr, u / 1.6, (150, 95, 45))
+        if u >= 0:  # the shade behind the words is wide and soft and grows in, never a dark box that pops on
+            fr = fr * (1 - .52 * SHADE * ease(u / .45)); k = CT.panel; CT.panel = lambda *a, **q: None
+            try: CT.chapter_title(fr, u, n, a, kw, CHN, cur, .06)
+            finally: CT.panel = k
         else: bars(fr, 135 * eout(t / .5))
         return fr
 class Title:

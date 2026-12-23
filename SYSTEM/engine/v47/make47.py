@@ -26,7 +26,7 @@ for o in ov: o.t1 = min(o.t1, OUT['L001'] if o.t0 < 20 else OUT['L078'])
 # ---- transitions: every cut lands on a beat, act changes get a flash of light and a riser
 def leak(t0, col=(90, 170, 255)):
     yy, xx = np.mgrid[:H // 8, :W // 8].astype(np.float32)
-    def fn(t, fr): u = (t - t0 + .12) / .34; q = math.sin(math.pi * min(1, max(0, u))); g = np.exp(-((xx / (W / 8) - .2 - .37 * u) ** 2 * 3 + (yy / (H / 8) - .3) ** 2 * 2)); fr += cv2.resize(g, (W, H))[..., None] * np.array(col, np.float32) * q * .75
+    def fn(t, fr): u = (t - t0 + .12) / .34; q = math.sin(math.pi * min(1, max(0, u))); g = np.exp(-((xx / (W / 8) - .2 - .37 * u) ** 2 * 3 + (yy / (H / 8) - .3) ** 2 * 2)); lit = (cv2.resize(fr, (32, H), interpolation=cv2.INTER_AREA).mean((1, 2)) > 1.5)[:, None, None]; fr += cv2.resize(g, (W, H))[..., None] * np.array(col, np.float32) * q * .75 * lit  # the black bars stay black
     ov.append(Overlay(t0 - .12, t0 + .22, fn, [], 'leak'))
 for l in P.CH: leak(lines[l + '_ch'][0])
 # ---- breathing pauses: one riser per swell, laid so that its peak lands on the hit (file, second of the peak inside the file)
@@ -105,13 +105,24 @@ def hold(n):
     m = np.ones(n, np.float32)
     for _, a, h, b, e in P.SWELL: m[int(a * SR):int(e * SR)] = 0
     return smooth(m, .5)
+def calm(g):
+    """a gain that goes down in time and comes back slowly: lowest value within .6 s, then smoothed"""
+    h = 2400; k = np.minimum.reduceat(g, np.arange(0, len(g), h)); k = np.minimum.reduce([np.roll(k, q) for q in range(-12, 13)]); return np.interp(np.arange(len(g)) / h - .5, np.arange(len(k)), uniform_filter1d(uniform_filter1d(k, 9), 9)).astype(np.float32)
+def approach(n):
+    """tails of older effects do not jump up when he stops talking before a swell: they open with it, up to the hit"""
+    g = np.ones(n, np.float32)
+    for _, _, h, *_ in P.SWELL:
+        e = max([x['t'] + x['e'] - x['s'] for x in speech if x['t'] < h] + [0.])
+        if .2 < h - e < 3: i, j = int((e - .03) * SR), int(h * SR); u = np.linspace(0, 1, j - i, dtype=np.float32); g[i:j] = 10 ** (-22 * (1 - u) / 20)
+    return g[:, None]
 def score(mus, R0, n):
-    """steady bed (slow leveller, 3 s) and professional swells: slow rise, hit, loud, slow fall that ends before the first word"""
-    hop = 480; m = n // hop; e = (mus[:m * hop] ** 2).mean(1).reshape(-1, hop).mean(1); w = np.hanning(301); slow = np.sqrt(np.convolve(e, w / w.sum(), 'same') / np.convolve(np.ones(m), w / w.sum(), 'same')); ref = np.median(slow[slow > 1e-4])
+    """steady bed (slow leveller, 8 s) and professional swells: slow rise, hit, loud, slow fall that ends before the first word"""
+    hop = 480; m = n // hop; e = (mus[:m * hop] ** 2).mean(1).reshape(-1, hop).mean(1); w = np.hanning(801); slow = np.sqrt(np.convolve(e, w / w.sum(), 'same') / np.convolve(np.ones(m), w / w.sum(), 'same')); ref = np.median(slow[slow > 1e-4])
     bed = np.clip(R0 * 10 ** (BED / 20) / np.maximum(slow, 1e-5), R0 * 10 ** (BED / 20) / ref * .45, R0 * 10 ** (BED / 20) / ref * 1.8); G = 20 * np.log10(bed); t = np.arange(m) * hop / SR; S_ = lambda u: (lambda v: v * v * (3 - 2 * v))(np.clip(u, 0, 1)); W_ = np.zeros(m); X_ = np.full(m, -99.)
     for i, (nm, a, h, b, f) in enumerate(P.SWELL):
         q = (t >= h) & (t < b); top = 20 * np.log10(R0 * 10 ** (PEAK / 20) / np.sqrt(e[q].mean() + 1e-12)); pre = (t >= h - .8) & (t < h); top0 = min(20 * np.log10(R0 * 10 ** ((PEAK - 3) / 20) / np.sqrt(e[pre].mean() + 1e-9)), top + 6)
         w = np.where(t < h, S_((t - a) / (h - a)) if nm != 'L010_ch' else (t > a) * 1., np.where(t < b, 1, 1 - S_((t - b) / max(f - b, .01)) if f > b else (t < f) * 1.)); g = np.where(t < h, top0, top); z = (t >= a) & (t < f); G[z] = G[z] * (1 - w[z]) + g[z] * w[z]; W_[z] = w[z]
+    G -= 2 * np.exp(-((t - lines['L043'][1] - .22) / .5) ** 2)  # the track has its own drum hit in this short gap: leaned back 2 dB
     k = 7; G = np.convolve(np.pad(G, 3, 'edge'), np.ones(k) / k, 'valid'); g = np.interp(np.arange(n) / SR, t, G); return mus * (10 ** (g / 20)).astype(np.float32)[:, None], g.astype(np.float32)
 def audio(out):
     n = int((total + .2) * SR); voice, fxb, amb, mus = [np.zeros((n, 2), np.float32) for _ in range(4)]; rms = lambda a: float(np.sqrt((a ** 2).mean()) + 1e-9)
@@ -159,11 +170,11 @@ def audio(out):
         if not x.get('clap'): sp[max(0, int((x['t'] - .05) * SR)):int((x['t'] + x['e'] - x['s'] + .02) * SR)] = 1
     sp = uniform_filter1d(sp, int(.16 * SR)); db = lambda a: (10 ** (a / 20)).astype(np.float32)[:, None]
     # the music has ONE steady level under the story and rises only in the planned swells; effects stay >= 11 dB under every spoken word
-    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus, mg = score(mus, R0, n); held = hold(n); fx = fxb * .5 * db(-7 * sp) + amb * .36 * db(-7 * held); Lf, Lm = lv(fx), lv(mus)
-    T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-17 / 20) / (Lf + 1e-6))), 1); fx *= (1 - sp * (1 - gf))[:, None].astype(np.float32)
+    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus, mg = score(mus, R0, n); held = hold(n); am = amb * .36 * db(-7 * held); fx = fxb * .5 * db(-7 * sp); Lf, Lm = lv(fx + am), lv(mus)
+    T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-17 / 20) / (Lf + 1e-6))), 1); g1 = 1 - sp * (1 - gf); fx *= g1[:, None].astype(np.float32); am *= calm(g1)[:, None]  # background sound of a scene: one calm level, it never jumps up in a small gap
     spw = smooth(sp, .5); cine *= (10 ** (-17 * spw / 20)).astype(np.float32)[:, None]; fx += cine
-    Lb, Lv = lv(fx + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-10.5 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; q = np.maximum(.75, nd); q = uniform_filter1d(uniform_filter1d(np.minimum.reduce([np.roll(q, k) for k in range(-6, 7)]), 13), 13); mus *= np.interp(T, np.arange(len(q)), q)[:, None].astype(np.float32)   # effects are held under every word; the music may only lean back 2.5 dB, slowly, so it never pumps
-    mix = voice + fx + mus; w = V + 'au/'; sf.write(w + 'stem_voice.wav', voice, SR, subtype='PCM_24'); sf.write(w + 'stem_fx.wav', fx, SR, subtype='PCM_24'); sf.write(w + 'mix_raw.wav', mix, SR, subtype='FLOAT'); np.savez_compressed(w + 'levels.npz', v=Lv, f=lv(fx), m=lv(mus), sp=sp[::hop], mg=mg[::hop], hole=hole[::hop], c=lv(cine))
+    Lb, Lv = lv(fx + am + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-10.5 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; fx *= approach(n); am *= calm(gl[:, 0])[:, None]; fx += am; q = np.maximum(.75, nd); q = uniform_filter1d(uniform_filter1d(np.minimum.reduce([np.roll(q, k) for k in range(-6, 7)]), 13), 13); mus *= np.interp(T, np.arange(len(q)), q)[:, None].astype(np.float32)   # effects are held under every word; the music may only lean back 2.5 dB, slowly, so it never pumps
+    mix = voice + fx + mus; w = V + 'au/'; sf.write(w + 'stem_voice.wav', voice, SR, subtype='PCM_24'); sf.write(w + 'stem_amb.wav', am, SR, subtype='PCM_24'); sf.write(w + 'stem_fx.wav', fx, SR, subtype='PCM_24'); sf.write(w + 'mix_raw.wav', mix, SR, subtype='FLOAT'); np.savez_compressed(w + 'levels.npz', v=Lv, f=lv(fx), m=lv(mus), sp=sp[::hop], mg=mg[::hop], hole=hole[::hop], c=lv(cine), a=lv(am))
     o = subprocess.run(['ffmpeg', '-i', w + 'mix_raw.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); g = -13.1 - I
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w + 'mix_raw.wav', '-af', f'volume={g}dB,aresample=192000,alimiter=limit=0.74:level=false:attack=1.5:release=60,aresample=48000', '-c:a', 'pcm_s24le', out])
     json.dump(dict(events=ev, speech=speech, lines=lines, total=total, scenes_with_sound=nsc, swells=[list(map(lambda v: v if isinstance(v, str) else float(v), x)) for x in P.SWELL], segs=[dict(t0=s['t0'], dur=s['dur'], kind=type(s['shot']).__name__, n=str(getattr(s['shot'], 'n', '')), lid=s['lid'], face=bool(s.get('face'))) for s in segs]), open(V + 'timeline.json', 'w'), default=str)

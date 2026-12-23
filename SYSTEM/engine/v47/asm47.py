@@ -34,8 +34,8 @@ if __name__ == '__main__':
         only = os.environ.get('ONLY'); todo = [q for q in todo if not os.path.exists(R + 'n_%d_%d.mp4' % q)][int(sys.argv[2])::int(sys.argv[3])]
         import make47 as MK
         for a, b in todo: MK.render(MK.segs, MK.ov, R + 'x_%d.mp4' % a, a / FPS + 1e-6, b / FPS + 1e-6); os.replace(R + 'x_%d.mp4' % a, R + 'n_%d_%d.mp4' % (a, b)); print(a, b, flush=True)
-    if c == 'enc':
-        k, m = int(sys.argv[2]), int(sys.argv[3]); g = lambda q: N * q // m // 60 * 60 if q < m else N; A, B = g(k), g(k + 1); SZ = 1920 * 1080 * 3 // 2
+    if c in ('enc', 'encr'):  # encr A B out: exact frames, for patch.py
+        k, m = int(sys.argv[2]), int(sys.argv[3]); g = lambda q: N * q // m // 60 * 60 if q < m else N; A, B = (g(k), g(k + 1)) if c == 'enc' else (k, m); SZ = 1920 * 1080 * 3 // 2
         out = sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', '1920x1080', '-r', '30', '-colorspace', 'bt709', '-i', '-', '-vf', 'scale=2560:1440:flags=lanczos,unsharp=5:5:0.45:5:5:0', '-c:v', 'libx264', '-threads', os.environ.get('TH', '2'), '-preset', 'fast', '-crf', '19', '-maxrate', '6.4M', '-bufsize', '12.8M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '60', '-r', '30', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', sys.argv[4]], stdin=sp.PIPE)
         def feed(path, first, cnt):
             p = sp.Popen(['ffmpeg', '-v', 'error', '-nostdin', '-ss', '%.6f' % max(0, (first - .5) / 30), '-i', path, '-frames:v', str(cnt), '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-'], stdout=sp.PIPE, bufsize=SZ)
