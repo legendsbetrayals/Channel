@@ -68,7 +68,7 @@ Subscribe to Legends & Betrayals for cinematic deep dives into the plots, betray
 
 Credits:
 Music & Sound Effects: Epidemic Sound
-Archival Pictures: Wikimedia Commons and Bibliothèque nationale de France (public domain); photo of the tower in Rouen CC BY-SA 3.0; photo of Oleg Penkovsky: CIA
+Archival Pictures: Wikimedia Commons and Bibliothèque nationale de France (public domain); photo of Oleg Penkovsky: CIA
 Visuals: Powered by AI (Google Flow: Nano Banana, Seedance via Artlist)
 Character Voice: AI voice via Artlist
 Stories: Powered by Historical Records

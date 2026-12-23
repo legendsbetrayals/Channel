@@ -1,10 +1,18 @@
 # Credits spent: Video 47
 
+Budget: up to 6,000 Artlist credits for this video (Hassan, 23 Dec 2026). Balance before: 18,965.
+
 | What | Where | Credits |
 |---|---|---|
 | 84 stills and the creator portrait | Google Flow, Nano Banana 2.1 | 0 |
 | 15 music tracks | Epidemic Sound (subscription) | 0 |
-| 3 voice lines for Joan | Artlist, waiting for sign-in | about 12 planned |
-| 24 moving clips (Seedance 1.0 Pro Fast, Unlimited) | Artlist, waiting for sign-in | 0 planned |
+| Clip 092, Joan rides (4 s, 1080p) | Artlist, Kling 4.5 Preview | 1,160 |
+| Clip 101, the gate shuts (4 s, 1080p) | Artlist, Kling 4.5 Preview | 1,160 |
+| Clip 042, the cart in Rouen (4 s, 1080p) | Artlist, Kling 4.5 Preview | 1,160 |
+| Clip 014, the last charge (5 s, 1080p) | Artlist, Kling 4.5 Preview | 1,450 |
+| Clip 110, the crown (3 s, 1080p) | Artlist, Kling 4.5 Preview | 870 |
+| Joan's three voice lines (L005, L062, trailer), voice "Ana Rita" | Artlist, Eleven v3 | about 62 |
+| 19 more moving clips (Seedance 1.0 Pro Fast) | Artlist, Unlimited | 0 |
+| **Total** | | **about 5,862 of 6,000** |
 
-Clips to make, each from the still with the same number: 097 092 110 038 034 046 030 029 112 018 014 101 010 006 065 062 058 042 056 055 051 210 212 202
+The third voice line's price (about 15) was not shown exactly. No more paid generations for this video.

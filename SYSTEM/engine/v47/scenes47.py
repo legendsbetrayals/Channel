@@ -322,8 +322,10 @@ class Chapter:
 class Title:
     def __init__(s, d): s.dur = d; s.ev = [(0., 'title', 'braam'), (.45, 'title2', 'boom')]
     def frame(s, t): fr = grid(); crown(fr, W / 2, 200, 170 * eback(ramp(t, .1, .3)) + 1); text(fr, [('The King She Crowned', 'serif', WH)], 150, W / 2, 470, t, 0.); text(fr, [('Let Her Burn', 'key', Y, (Y, 34, 5))], 230, W / 2, 710, t, .4); mono(fr, 'LEGENDS & BETRAYALS', W / 2, 860, 40, WH, ramp(t, .7, .3), 'c', 10); return alive(fr, t, .04)
+def Snd(t0, n, sfx): return (lambda fr, t, M, px: None), [(t0, n, sfx)]   # a sound tied to an action inside a clip
+def Slam(t0): return (lambda fr, t, M, px: None), [(t0, 'gate_shuts', 'door'), (t0 + .03, 'gate_thud', 'thud')]   # the clip's doors meet on this frame
 def trailer(d):
-    it = [('029', 1.), ('092', 2.4), ('014', 1.), ('101', 2.5), ('010', 1.), ('006', 1.), ('034', 1.), ('030', 1.), ('055', 1.), ('051', 1.)]; n = len(it); T1 = d - 1.95; r = []
+    it = [('029', 1.), ('092', 2.4), ('014', 1.), ('101', 1.35), ('010', 1.), ('006', 1.), ('034', 1.), ('030', 1.), ('055', 1.), ('051', 1.)]; n = len(it); T1 = d - 1.95; r = []
     B_ = [T1 * (i / n) ** .93 for i in range(n + 1)]; B_ = [round(b * FPS) / FPS for b in B_]
     for i, (c, s) in enumerate(it): r.append((B_[i], B_[i + 1], Mv(c, B_[i + 1] - B_[i], s, 1.4, z=1.1, mv='punch' if i % 2 else 'push_diag', sfx='hit' if i % 2 else 'whoosh_cut')))
     return r + [(B_[-1], d, Title(d - B_[-1]))]
@@ -354,16 +356,16 @@ SC = {
  'L001': [(0, FA('L001', L, [('saved', 1, 'SHE SAVED', 'France.', Y)], punch=('France',), size=140)),
           ('Then', lambda d, F: Still('126', d, 'punch', [big(.35, 'SOLD', .5, .30, 260, RED)], (.5, .5), 'coins')),
           ('sold', FA('L001', RT, [('sold', 1, 'SOLD TO', 'the English.', RED)], 'red', punch=('sold', 'English'), size=116))],
- 'L002': [(0, lambda d, F: Still('134', d, 'dolly_in', [So('ROUEN · 1431', 'A trial for ', 'her life')])), ('nineteen', lambda d, F: Mv('097', d, .3, 1., [Tg(.15, '19 YEARS OLD', .05, .12)]))],
- 'L003': [(0, lambda d, F: Still('132', d, 'truck_right', [Tg(F('trap'), 'THE JUDGES', .05, .12, 'red')])), ('question', Xgrace)],
+ 'L002': [(0, lambda d, F: Still('134', d, 'dolly_in', [So('ROUEN · 1431', 'The trial of ', 'Joan of Arc')])), ('nineteen', lambda d, F: Mv('097', d, .3, 1., [Tg(.15, '19 YEARS OLD', .05, .12)])), ('trial', lambda d, F: Still('140', d, 'dolly_in', [bigk(F('her'), 'On trial for ', 'her life', .86, 120)], (.5, .6), 'cage'))],
+ 'L003': [(0, lambda d, F: Still('132', d, 'truck_right', [Tg(.15, 'THE JUDGES', .05, .12, 'red')])), ('trap', lambda d, F: Still('141', d, 'punch', [], (.5, .4), 'whoosh_soft')), ('question', Xgrace)],
  'L004': [(0, Xtrap)],
- 'L005': [(0, Vq('095', 'dolly_in', [('\u201cIf I am not, may ', 'God put me there;', ''), ('and if I am, may ', 'God so keep me.', '\u201d')], 'JOAN, AT HER TRIAL · TRANSLATION', (.8, .4)))],
- 'L006': [(0, lambda d, F: Still('130', d, 'dolly_in', [Tg(F('notaries'), 'A COURT NOTARY', .05, .12)], (.7, .4))), ('answer', lambda d, F: statement(d, 'Her answer left them ', 'stunned.', 'THE NOTARY REMEMBERS', .05, UP + '132.jpg', 150))],
- 'L007': [(0, lambda d, F: Mv('092', d, .3, 1., [So('TWO YEARS EARLIER', 'She had ', 'saved France', .4)])), ('put', lambda d, F: Mv('110', d, .5, 1., [Tg(F('king'), 'SHE MADE HIM KING', .05, .12)]))],
+ 'L005': [(0, Vq('095', 'dolly_in', [('\u201cIf I am not, may ', 'God put me there;', '')], 'JOAN, AT HER TRIAL · TRANSLATION', (.8, .4))), (3.55 - VT['L005'][0], Vq('142', 'crane_up', [('and if I am, may ', 'God so keep me.', '\u201d')], 'JOAN, AT HER TRIAL · TRANSLATION', (.5, .5)))],
+ 'L006': [(0, lambda d, F: Still('130', d, 'dolly_in', [Tg(F('notaries'), 'A COURT NOTARY', .05, .12)], (.7, .4))), ('later', lambda d, F: Still('143', d, 'truck_left', [Tg(.15, 'YEARS LATER', .05, .12)], (.5, .4))), ('answer', lambda d, F: statement(d, 'Her answer left them ', 'stunned.', 'THE NOTARY REMEMBERS', .05, UP + '132.jpg', 150))],
+ 'L007': [(0, lambda d, F: Mv('092', d, .3, 1., [So('TWO YEARS EARLIER', 'She had ', 'saved France', .4)])), ('saved', lambda d, F: Still('144', d, 'crane_up', [], (.5, .5), 'whoosh_soft')), ('put', lambda d, F: Mv('110', d, .5, 1., [Tg(F('king'), 'SHE MADE HIM KING', .05, .12)]))],
  'L008': [(0, Xnowhere)],
  'L009': [(0, FA('L009', L, [('gave', 1, 'SHE GAVE FRANCE', 'its king.', Y), ('who', 1, 'SO WHO HANDED HER', 'to her enemies?', RED)], prop=shadows, pev=((('who',), 'cards', 'paper_pin'), (('who', 1, .26), 'cards', 'paper_pin')), size=100))],
  'L010': [(0, lambda d, F: Still('091', d, 'truck_right', [So('JOAN OF ARC', 'A farmer\u2019s ', 'daughter', .3)])), ('village', Mdom)],
- 'L011': [(0, lambda d, F: Still('124', d, 'crane_up', [Tg(F('losing'), 'FRANCE IS LOSING', .05, .12, 'red')])), ('war', lambda d, F: Mv('038', d, .5, 1., [Tg(.15, 'ENGLISH LONGBOWMEN', .05, .12)], 'truck_left')), ('almost', Xwar)],
+ 'L011': [(0, lambda d, F: Still('124', d, 'crane_up', [Tg(F('losing'), 'FRANCE IS LOSING', .05, .12, 'red')])), ('war', lambda d, F: Mv('038', d, 1.35, 1., [Snd(1.0, 'bows_release', 'volley'), Tg(.15, 'ENGLISH LONGBOWMEN', .05, .12)], 'truck_left')), ('almost', Xwar)],
  'L012': [(0, Mhalf), ('ruled', lambda d, F: Still('036', d, 'dolly_in', [Tg(.15, 'PARIS · UNDER ENGLISH RULE', .05, .12, 'red')])), ('its', lambda d, F: Still('118', d, 'push_diag', [Tg(F('Burgundians'), 'THE BURGUNDIANS', .05, .12, 'orange')]))],
  'L013': [(0, lambda d, F: Still('088', d, 'dolly_in', [So('AGE 13', 'She hears ', 'voices', .3)], (.6, .4)))],
  'L014': [(0, Xorders)],
@@ -372,7 +374,7 @@ SC = {
  'L017': [(0, lambda d, F: Still('121', d, 'truck_right', [Tg(F('chronicles'), 'AS THE CHRONICLES TELL IT', .05, .12)])), ('hid', Xhide), (('she', 1), lambda d, F: Still('085', d, 'dolly_in', [R(F('to'), .60, .42, .06, .26, 'yellow', 'THE KING', (1, -1))]))],
  'L018': [(0, lambda d, F: Mv('046', d, .3, 1., [Tg(F('armour'), 'ARMOUR', .05, .12)])), (('and', 1), lambda d, F: Still('032', d, 'crane_up', [Tg(F('army'), 'AN ARMY', .05, .12, 'cyan')]))],
  'L019': [(0, FA('L019', L, [('teenage', 1, 'A TEENAGE GIRL', 'no training', Y), ('last', 1, 'HIS', 'last bet.', RED)], prop=pawn, pev=(('teenage', 'pawn', 'chess'), ('army', 'men', 'thud'))))],
- 'L020': [(0, lambda d, F: Still('116', d, 'crane_down', [Tg(F('English'), 'OUTSIDE ORLÉANS', .05, .12)])), ('besieging', lambda d, F: Mv('030', d, .4, 1.1, sfx='boom')), ('of', Xsiege)],
+ 'L020': [(0, lambda d, F: Still('116', d, 'crane_down', [Tg(F('English'), 'OUTSIDE ORLÉANS', .05, .12)])), ('besieging', lambda d, F: Mv('030', d, .05, 1., sfx='boom')), ('of', Xsiege)],
  'L021': [(0, lambda d, F: Still('115', d, 'dolly_in', [Tg(F('arrived'), 'JOAN ARRIVES', .05, .12)])), ('in', Xnine), ('was', lambda d, F: Mv('029', d, .5, 1.1, [big(F('broken'), 'BROKEN', .5, .5, 200)], sfx='boom'))],
  'L022': [(0, lambda d, F: Doc(d, 'doodle', [(0, .5, .5, 1.9), (d, .34, .45, 1.35)], (), [(.2, 'The only drawing ', 'from her lifetime'), (1.25, 'by a clerk who ', 'never saw her')], 'PARIS · 10 MAY 1429', src=SW)), ('Later', lambda d, F: Arch('scherrer', d, 'J.-J. SCHERRER, 1887, PUBLIC DOMAIN', (1.02, 1.2), (.5, .38), [bigk(F('Maid'), 'The Maid of ', 'Orléans', .86)], 'PAINTING, 1887'))],
  'L023': [(0, lambda d, F: Still('082', d, 'punch', [R(F('arrow'), .66, .575, .065, .085, 'red', 'ARROW WOUND', (1, 1))], (.55, .4), 'hit')), ('went', lambda d, F: Still('044', d, 'push_diag', [Tg(F('fight'), 'BACK IN THE FIGHT', .05, .12)]))],
@@ -386,9 +388,9 @@ SC = {
  'L031': [(0, lambda d, F: Mv('018', d, .3, 1., [Tg(F('year'), 'SEPTEMBER 1429', .05, .12)], 'truck_right')), ('failed', lambda d, F: Arch('paris', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.12), (.4, .5), [Tg(F('Paris') - .3, 'THE ATTACK ON PARIS', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('the', 2), lambda d, F: Still('105', d, 'punch', [St(F('off'), 'CALLED OFF', .24, .83)], (.5, .4)))],
  'L032': [(0, lambda d, F: Still('016', d, 'dolly_out', [Tg(F('fighting'), 'SHE KEEPS FIGHTING', .05, .12)])), ('with', Xfewer)],
  'L033': [(0, Mcomp)],
- 'L034': [(0, lambda d, F: Mv('014', d, .2, .95, [So('23 MAY 1430', 'One last ', 'charge', .3)]))],
+ 'L034': [(0, lambda d, F: Mv('014', d, .2, 1., [So('23 MAY 1430', 'One last ', 'charge', .3)]))],
  'L035': [(0, lambda d, F: Still('013', d, 'dolly_in', [Tg(F('Burgundian'), 'ENGLISH + BURGUNDIAN TROOPS', .05, .12, 'red')])), ('cut', Xtact)],
- 'L036': [(0, lambda d, F: Mv('101', d, .3, 1., [Tg(F('gate'), 'THE GATE', .05, .12, 'red')], 'push_diag'))],
+ 'L036': [(0, lambda d, F: Mv('101', d, .3, 1., [Tg(F('gate'), 'THE GATE', .05, .12, 'red'), Slam(1.62)], 'push_diag'))],
  'L037': [(0, lambda d, F: Still('078', d, 'punch', [St(F('outside'), 'SHUT OUTSIDE', .5, .86)], (.55, .4)))],
  'L038': [(0, lambda d, F: Arch('vig45', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.15), (.5, .4), [Tg(.4, 'COMPIÈGNE', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('the', 2), lambda d, F: Still('102', d, 'dolly_in', [Tg(F('captain'), "THE TOWN'S CAPTAIN", .05, .12), bigk(F('Guillaume'), 'Guillaume ', 'de Flavy', .88)])), ('Was', Xbal)],
  'L039': [(0, lambda d, F: Mv('010', d, .5, 1., [Tg(F('pulled'), 'PULLED BY HER CLOAK', .05, .12, 'red')], 'truck_left')), ('horse', lambda d, F: Arch('capture', d, 'J. E. LENEPVEU, WIKIMEDIA COMMONS', (1.03, 1.2), (.5, .4), [Tg(F('cloak') - .2, 'THE CAPTURE OF JOAN', .023, .16)], 'PAINTING, 1880s'))],
@@ -398,7 +400,7 @@ SC = {
  'L043': [(0, lambda d, F: Still('041', d, 'punch', [bigk(F('survived'), 'She ', 'survived.', .16)], (.4, .7), 'thud'))],
  'L044': [(0, lambda d, F: Still('200', d, 'dolly_in', [Tg(F('captured'), 'A CAPTURED COMMANDER', .05, .12)], (.4, .5))), ('be', Xransom)],
  'L045': [(0, lambda d, F: Still('008', d, 'truck_right', [Tg(F('expected'), 'WAITING FOR THE MONEY', .05, .12)])), ('The', Xbuyer)],
- 'L046': [(0, lambda d, F: Still('136', d, 'dolly_in', [bigk(F('never'), 'He never ', 'paid.', .86, 170)], (.6, .4), 'thud'))],
+ 'L046': [(0, lambda d, F: Still('136', d, 'dolly_in', [bigk(F('never'), 'He never ', 'paid.', .86, 170)], (.6, .4), 'whoosh_soft'))],
  'L047': [(0, lambda d, F: Mv('006', d, .4, 1., [Tg(F('English'), 'ENGLISH GOLD', .05, .12)], sfx='coins')), ('ten', Xlivres)],
  'L048': [(0, lambda d, F: Still('004', d, 'truck_left', [Tg(F('want'), 'THE ENGLISH PLAN', .05, .12, 'red')])), (('They', 2), lambda d, F: Still('066', d, 'punch', [St(F('condemned'), 'CONDEMNED', .24, .8)], (.5, .5)))],
  'L049': [(0, Xlogic), ('crown', lambda d, F: Still('002', d, 'dolly_in', [bigk(F("Charles's"), 'His crown would be ', 'cursed', .90)]))],
@@ -415,7 +417,7 @@ SC = {
  'L060': [(0, lambda d, F: Still('072', d, 'dolly_in', [So('DAYS LATER', "Back in men's ", 'clothes', .3)]))],
  'L061': [(0, lambda d, F: Mv('058', d, .3, .9, [Tg(F('English'), 'ENGLISH GUARDS', .05, .12, 'red'), bigk(F('day'), 'In her cell ', 'day and night', .90)]))],
  'L062': [(0, Vq('070', 'truck_left', [('\u201cIt is more ', 'lawful and suitable', ''), ('for me to wear ', 'man\u2019s dress,', ''), ('being ', 'with men,', ''), ('than to have a ', 'woman\u2019s dress.', '\u201d')], 'JOAN · TRIAL RECORD, TRANSLATION', (.7, .4)))],
- 'L063': [(0, lambda d, F: Still('214', d, 'dolly_in', [St(F('relapsed'), 'RELAPSED HERETIC', .64, .20)])), (('The', 1), lambda d, F: statement(d, 'The sentence: ', 'death.', 'ROUEN · MAY 1431', .05, UP + '214.jpg', 190, 'braam', .22))],
+ 'L063': [(0, lambda d, F: Still('214', d, 'dolly_in', [St(F('relapsed'), 'RELAPSED HERETIC', .57, .17)])), (('The', 1), lambda d, F: statement(d, 'The sentence: ', 'death.', 'ROUEN · MAY 1431', .05, UP + '214.jpg', 190, 'braam', .22))],
  'L064': [(0, lambda d, F: Mv('042', d, .3, 1., [So('30 MAY 1431', 'Rouen, ', 'the last morning', .3)], 'truck_right')), ('the', lambda d, F: Mv('056', d, .4, 1., [Tg(F('Old'), 'THE OLD MARKET', .05, .12)]))],
  'L065': [(0, lambda d, F: Arch('vig10', d, 'VIGILES DE CHARLES VII, BNF, PUBLIC DOMAIN', (1.02, 1.12), (.35, .4), [], 'MEDIEVAL MANUSCRIPT')), ('An', lambda d, F: Mv('055', d, .4, .9, [Tg(F('Englishman'), 'AN ENGLISHMAN IN THE CROWD', .05, .12)])), (('a', 4), lambda d, F: Still('068', d, 'dolly_in', [], (.5, .5)))],
  'L066': [(0, Xtimeline('HER WHOLE LIFE', [(.05, '13', 'HEARS VOICES', WH), (.55, '17', 'LEADS AN ARMY', WH), ('nineteen', '19', 'BURNED IN ROUEN', RED)], UP + '052.jpg', .42))],
@@ -424,7 +426,7 @@ SC = {
  'L069': [(0, Xwall(-1))],
  'L070': [(0, Xwall(0)), (('and', 1), lambda d, F: Still('079', d, 'dolly_in', [Tg(F('never'), 'MAYBE NOT ON PURPOSE', .05, .12)]))],
  'L071': [(0, Xwall(1))], 'L072': [(0, Xwall(2))], 'L073': [(0, Xwall(3))],
- 'L074': [(0, lambda d, F: Mv('210', d, .3, 1., [So('ROUEN · 1449', 'He takes the ', 'city back', .4)])), (('the', 1), lambda d, F: Arch('tower', d, 'WIKIMEDIA COMMONS, CC BY-SA 3.0', (1.0, 1.10), (.5, .18), [Tg(F('condemned') - .3, 'LAST TOWER OF ROUEN CASTLE', .023, .16)]))],
+ 'L074': [(0, lambda d, F: Mv('210', d, .3, 1., [So('ROUEN · 1449', 'He takes the ', 'city back', .4)])), (('the', 1), lambda d, F: Still('052', d, 'dolly_in', [Tg(max(.1, F('condemned') - .3), 'ROUEN CONDEMNED HER', .05, .12)], (.5, .35)))],
  'L075': [(0, Xtimeline('NINETEEN YEARS LATER', [('Nineteen', '1431', 'HER DEATH', WH), ('Charles', '1450', 'CASE REOPENED', Y)], UP + '208.jpg')), (('her', 2), lambda d, F: Still('208', d, 'dolly_in', [Tg(.3, 'HER MOTHER DEMANDS JUSTICE', .05, .12)])), ('1456', lambda d, F: Arch('romee', d, SW, (1.0, 1.12), (.55, .34), [Tg(.3, '1456', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('her', 3), lambda d, F: Still('206', d, 'punch', [St(F('null') if d > 1.5 else .5, 'NULL AND VOID', .5, .87)], (.5, .4)))],
  'L076': [(0, Xgold), (('clearing', 2), lambda d, F: Still('204', d, 'dolly_in', [bigk(F('crown'), 'Clearing ', 'his crown', .90)], (.6, .4)))],
  'L077': [(0, FA('L077', RT, [("didn't", 1, "HE DIDN'T SAVE", 'her life.', RED)])), ('But', lambda d, F: Mv('212', d, .4, 1., [bigk(F('save'), 'He saved ', 'his crown.', .88)]))],

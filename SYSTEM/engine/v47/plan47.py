@@ -91,7 +91,7 @@ class Face:
         return pieces(s.l)[-1][1] + t
     def frame(s, t):
         q = s.src(t); f = s.l; k = int(round((q - FST[f]) * FPS))
-        if s.r is None or f != s.f or k < s.i: s.close(); s.f = f; ss = max(0, k - 1) / FPS if k > 40 else 0; s.i0 = int(round(ss * FPS)); s.i = s.i0 - 1; s.r = [Reader(V + f'face/{f}_{x}.mp4', ss) for x in ('fg', 'al')]
+        if s.r is None or f != s.f or k < s.i: s.close(); s.f = f; ss = max(0, k - 45) / FPS if k > 90 else 0; s.i0 = int(round(ss * FPS)); s.i = s.i0 - 1; s.r = [Reader(V + f'face/{f}_{x}.mp4', ss) for x in ('fg', 'al')]
         while s.i < k: s.r[0].next(); s.r[1].next(); s.i += 1
         fg, al = s.r[0].last, s.r[1].last[..., :1] / 255.; u = t / max(s.dur, .1); z = (1.03 + .06 * u) if s.k == 0 else (1.10 - .06 * u)
         for p in s.punch:
