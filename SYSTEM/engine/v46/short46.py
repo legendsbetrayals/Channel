@@ -70,14 +70,42 @@ def frame(t):
         m = np.zeros((H // 8, W // 8), np.float32); cv2.rectangle(m, (int(x) // 8 - 4, (y - sz) // 8), (int(x + meas(sz)) // 8 + 4, (y + 30) // 8), 1, -1); fr *= 1 - .5 * cv2.resize(cv2.GaussianBlur(m, (0, 0), 6), (W, H))[..., None]
         for w, c in ws: im, p, bs, ad = CT.word(w, 'inter', sz, c); CT.over(fr, im, x - p, y - bs + (1 - u) * 22, u); x += ad + sz * .26
     return fr
+def lvl(x, hop=2400): n = len(x) // hop; return np.sqrt((x[:n * hop].reshape(n, hop, -1) ** 2).mean((1, 2)) + 1e-12)      # 50 ms RMS
+def band(x, lo=300, hi=6000): from scipy.signal import butter, sosfilt; return sosfilt(butter(4, [lo, hi], 'band', fs=SR, output='sos'), x, axis=0).astype(np.float32)   # what a phone speaker plays
 def audio(out):
-    vf, _ = sf.read(V + 'au/voice_fx.wav', dtype='float32'); n = int(DUR * SR); a = np.zeros((n, 2), np.float32); k = int(.03 * SR)
-    for (s0, s1, _), o in zip(SEG, OFF): q = vf[int(s0 * SR):int(s1 * SR)].copy(); q[:k] *= np.linspace(0, 1, k)[:, None]; q[-k:] *= np.linspace(1, 0, k)[:, None]; i = int(o * SR); a[i:i + len(q)] += q[:n - i]
-    import make46 as M; m = M.load(M.MUSIC[1][1]); s = M.strong(m, DUR + .5); m = m[int(s * SR):int(s * SR) + n].copy(); m *= .16 / np.sqrt((m ** 2).mean()); g = np.full(n, 10 ** (-14.5 / 20), np.float32); g[int(T * SR):] = 10 ** (-5 / 20); c = int(CLAP * SR); g[c:int(OFF[1] * SR)] = 0; g = np.convolve(g, np.ones(2400) / 2400, 'same'); m *= g[:, None]; m[-SR:] *= np.linspace(1, 0, SR)[:, None]; sf.write('/tmp/s.wav', a + m, SR, subtype='FLOAT')
-    o = subprocess.run(['ffmpeg', '-i', '/tmp/s.wav', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/s.wav', '-af', f'volume={-13.2 - I}dB,aresample=192000,alimiter=limit=0.80:level=false:attack=1.5:release=60,aresample=48000', out])
+    """Voice first: every line at one level, dense and clear; effects and music dip under every word (rule SV1, checked by check())."""
+    from scipy.ndimage import maximum_filter1d, uniform_filter1d
+    n = int(DUR * SR); k = int(.03 * SR); bus = {}
+    for name in ('voice', 'fx'):
+        src, _ = sf.read(V + f'au/{name}.wav', dtype='float32'); a = np.zeros((n, 2), np.float32)
+        for (s0, s1, _), o in zip(SEG, OFF): q = src[int(s0 * SR):int(s1 * SR)].copy(); q[:k] *= np.linspace(0, 1, k)[:, None]; q[-k:] *= np.linspace(1, 0, k)[:, None]; i = int(o * SR); a[i:i + len(q)] += q[:n - i]
+        bus[name] = a
+    v, fx = bus['voice'], bus['fx']; ci = int(CLAP * SR); sp = np.zeros(n, np.float32); gain = np.ones(n, np.float32)
+    for l, (a0, b0) in LN.items():
+        for (s0, s1, _), o in zip(SEG, OFF):
+            if s0 - .1 <= a0 and b0 <= s1 + .4:
+                a, b = int(max(0, a0 - s0 + o) * SR), min(n, int((b0 - s0 + o) * SR)); b = min(b, ci - 2400) if a < ci < b else b; r = lvl(v[a:b]); r = r[r > r.max() * .1]; gain[a:b] = .11 / np.sqrt((r ** 2).mean()); sp[a:b] = 1
+    v = v * uniform_filter1d(gain, 960)[:, None]; clap = np.zeros((n, 2), np.float32); clap[ci - 1200:ci + 14400] = v[ci - 1200:ci + 14400]; v = v - clap; clap *= min(1., .75 / max(np.abs(clap).max(), 1e-6))
+    f = lambda x, af: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', '-', '-af', af, '-f', 'f32le', '-'], input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)[:n].copy()
+    v = f(v, 'highpass=f=85,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=2'); v = np.pad(v, ((0, n - len(v)), (0, 0)))
+    import make46 as M; m = M.load(M.MUSIC[1][1]); s = M.strong(m, DUR + .5); m = m[int(s * SR):int(s * SR) + n].copy(); m *= .16 / np.sqrt((m ** 2).mean()); m[ci:int(OFF[1] * SR)] = 0; m[-SR:] *= np.linspace(1, 0, SR)[:, None]
+    wide = uniform_filter1d(maximum_filter1d(sp, int(.36 * SR)), int(.12 * SR)); db = lambda x: 10 ** (x / 20)
+    m *= (db(-9.) + (db(-24.) - db(-9.)) * wide)[:, None]; fx = fx * (db(-3.) + (db(-14.) - db(-3.)) * wide)[:, None]
+    hop = 2400; vl = np.minimum(lvl(v), lvl(band(v)) * 1.6); N = len(vl); want = db(-17.)                                 # last guard, window by window, full band and phone band
+    sw = sp[:N * hop].reshape(N, hop).min(1) > .5; loud = sw & (vl > np.percentile(vl[sw], 85) * db(-14.)); g = np.ones(N, np.float32)
+    bed = np.maximum(lvl(m + fx), lvl(band(m + fx)) * np.minimum(lvl(v) / np.maximum(lvl(band(v)), 1e-6), 3)); lim = np.where(loud, np.minimum(1, lvl(v) * want / bed), 1.); g = uniform_filter1d(-maximum_filter1d(-lim, 5), 3); bg = np.interp(np.arange(n), np.arange(N) * hop + hop / 2, g).astype(np.float32)[:, None]
+    bed = (m + fx) * bg; x = v + clap + bed; sf.write('/tmp/s.wav', x, SR, subtype='FLOAT'); np.savez('/tmp/short_bus.npz', v=v, b=bed, sp=sp)
+    o = subprocess.run(['ffmpeg', '-i', '/tmp/s.wav', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/s.wav', '-af', f'volume={-13.6 - I}dB,aresample=192000,alimiter=limit=0.80:level=false:attack=1.5:release=60,aresample=48000', out]); check()
+def check():
+    """SV1: in a Short the voice is at least 15 dB over music + effects in 95 % of the word windows and never under 10 dB, on full sound and in the band a phone speaker plays."""
+    z = np.load('/tmp/short_bus.npz'); v, b, sp = z['v'], z['b'], z['sp']; ok = True
+    for nm, fn in (('full', lambda x: x), ('phone', band)):
+        a, c = lvl(fn(v)), lvl(fn(b)); N = len(a); on = sp[:N * 2400].reshape(N, 2400).min(1) > .5; on &= a > np.percentile(a[on], 85) * 10 ** (-12 / 20); d = 20 * np.log10(a[on] / c[on]); p = (d >= 15).mean() * 100; ok &= p >= 95 and d.min() >= 10; print(f'SV1 {nm}: {p:.1f} % over 15 dB, median {np.median(d):.1f}, lowest {d.min():.1f}, {on.sum()} windows')
+    print('SV1', 'PASS' if ok else 'FAIL'); return ok
 if __name__ == '__main__':
     print('length', round(DUR, 1), 'captions', len(CAP)); fin = lambda t: np.clip(core.grade(frame(t)) if False else frame(t), 0, 255).astype(np.uint8)
-    if sys.argv[1] == '--test':
+    if sys.argv[1] == '--audio': audio(sys.argv[2])
+    elif sys.argv[1] == '--test':
         ts = np.linspace(.5, DUR - .5, 20); I = [cv2.resize(fin(t), (270, 480), interpolation=3) for t in ts]; cv2.imwrite(sys.argv[2], np.vstack([np.hstack(I[i:i + 7]) if len(I[i:i + 7]) == 7 else np.hstack(I[i:i + 7] + [I[0] * 0] * (7 - len(I[i:i + 7]))) for i in range(0, 20, 7)]))
     else:
         audio('/tmp/short.wav'); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-i', '/tmp/short.wav', '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', sys.argv[1]], stdin=subprocess.PIPE)
