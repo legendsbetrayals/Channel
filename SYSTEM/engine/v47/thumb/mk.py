@@ -131,7 +131,10 @@ def Ef():
     src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
     k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
     C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
-    rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
+    text(C,'NOTHING',P['nx'],P['ny'],P['nw'],(14,12,10),box=(255,216,0),rot=P['nr'],vs=P['nv'],ext=900)
+    text(C,'HE SAID',P['hx'],P['hy'],P['hw'],(255,255,255),box=(214,18,22),rot=1.5,vs=P['hv'])
+    glow(C,m,(60,20,5),22,.55);C.paste(c1,mask=m)
+    rs=np.random.RandomState(5);t=np.arange(H);e=P['d0']-P['d1']*t/H
     for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
         k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
     wd=26+14*np.interp(t/60,np.arange(40),rs.uniform(-1,1,40));X=np.arange(W)[None]
@@ -142,13 +145,9 @@ def Ef():
     d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
     n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
     C=Image.fromarray(arr)
-    text(C,'NOTHING',P['nx'],P['ny'],P['nw'],(14,12,10),box=(255,216,0),rot=P['nr'],vs=P['nv'],ext=900)
-    text(C,'HE SAID',P['hx'],P['hy'],P['hw'],(255,255,255),box=(214,18,22),rot=1.5,vs=P['hv'])
-    lm=np.array(m);lm[:,int(e.min())-10:]=0;m=Image.fromarray(lm);glow(C,m,(60,20,5),22,.55);C.paste(c1,mask=m)
     me,ma=load('mb2');me=tone(me,1.13,.9);s2=P['s'];c2,m2=place(me,ma,s2,P['x'],P['y'])
-    sh=P['y']+.55*1376*s2;keep=right|(np.arange(H)[:,None]<sh);M=Image.fromarray((np.array(m2)*keep).astype(np.uint8))
-    G0=C.copy();glow(C,M,(255,90,20),40,.6);g=np.array(C);g0=np.array(G0);low=(np.arange(H)[:,None]>=sh)&~right;g[low]=g0[low];C=Image.fromarray(g)
-    glow(C,M,(20,8,4),14,.6) if 0 else None
-    C.paste(c2,mask=M);save(C,'E')
-P=dict(nx=862,ny=104,nw=1040,nr=-1.0,nv=1.42,hx=46,hy=56,hw=752,hv=1.12,s=1.42,x=1680,y=-128)
+    M=Image.fromarray((np.array(m2)*right).astype(np.uint8));G0=np.array(C);glow(C,m2,(255,90,20),40,.6);C.paste(c2,mask=m2);g=np.array(C);g[~right]=G0[~right];C=Image.fromarray(g)
+    print('cut px',int(((np.array(m2)>60)&~right)[:900].sum()))
+    save(C,'E')
+P=dict(d0=1850,d1=150,nx=846,ny=100,nw=950,nr=-1.0,nv=1.52,hx=46,hy=56,hw=730,hv=1.14,s=1.34,x=1672,y=-118)
 for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D,'E':Ef}[k]()
