@@ -15,15 +15,15 @@ Scored: "Joan of Arc: Who Really Betrayed the Girl Who Saved France?" 89 | "Joan
 ## 3. FILE NAMES
 ```text
 joan-of-arc-why-the-king-never-saved-her.mp4
-joan-of-arc-he-owed-her-everything-thumbnail-A.jpg
-joan-of-arc-he-owed-her-everything-thumbnail-B.jpg
-joan-of-arc-sold-for-10000-thumbnail-C.jpg
+joan-of-arc-he-said-nothing-thumbnail-A.jpg
+joan-of-arc-sold-for-gold-thumbnail-B.jpg
+joan-of-arc-locked-out-thumbnail-C.jpg
 ```
 ## 4. THUMBNAIL TEXT
 ```text
 Options: HE OWED HER EVERYTHING | SHE WAS SOLD FOR 10,000 | HE NEVER PAID | SHE CROWNED HIM | THEY SHUT THE GATE | WHO SOLD HER?
-FINAL A: HE OWED HER EVERYTHING (yellow)   B: the same (orange)   C: SHE WAS SOLD FOR 10,000
-Gap: the title says the king never saved her; the picture shows what he owed and that he never paid.
+FINAL A: HE SAID NOTHING   B: SOLD FOR GOLD (tag PRICE: 10,000)   C: LOCKED OUT (tag BY HER OWN SIDE?)
+Gap: the title says the king never saved her; A asks why he kept silent, B who took the money, C who shut the gate.
 ```
 ## 5. KEYWORDS
 ```text
@@ -112,7 +112,8 @@ Same as TIMESTAMPS above. Re-check on the final edit once Joan's real voice is i
 ```
 ## 12. THUMBNAILS
 ```text
-Character: A and B show Joan in chains, C shows her wounded in armour; the same faces as in the video, with the crowned king looking away from her.
-Creator: a new Flow portrait, emerald sweater and black coat, holding the gold crown.
-Built with tt.py and rebuild.py (v7 template). Phone test at 168 px: the main words and all faces read.
+A: Joan in chains crying out, the king smirking behind her, torch-lit hall, torn divider; Hassan with a finger to his lips.
+B: the nobleman grinning over a pile of gold, Joan staring at him, stormy night chamber; Hassan shocked, holding a gold coin.
+C: Joan in armour outside the closing drawbridge, storm and riders with torches, red text bar; Hassan on the left, pointing at her.
+Creator: three new Flow portraits (camel coat, burgundy turtleneck, leather jacket). Built with SYSTEM/engine/v47/thumb/mk.py. Phone test at 168 px passed. vidIQ score: not run (upload host blocked).
 ```

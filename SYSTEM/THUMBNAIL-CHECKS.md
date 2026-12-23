@@ -9,3 +9,6 @@ Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still)
 5. STORY: the main character matches the video still; the scene reads in 1 second; historically right (no wrong-era objects, no swastikas, no gore).
 6. QUALITY: hands have 5 fingers, no melted objects, no warped faces, sharp at phone size.
 7. LAYOUT: bottom-right corner free for the timestamp; Hassan big and clear on the right.
+8. BACKGROUND (23 Dec 2026): a rich dark scene from the story with fire, storm, light or smoke; never plain black.
+9. CHARACTERS: every story face shows a strong emotion; no blank faces.
+10. A/B/C (23 Dec 2026): a different caption, picture, layout and portrait in each version; never only a font colour change.
