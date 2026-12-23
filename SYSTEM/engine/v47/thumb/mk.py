@@ -21,9 +21,9 @@ def glow(C,m,col,r=26,k=.75):
 def fit(t,w,f=AN):
     z=400
     b=ImageFont.truetype(f,z).getbbox(t);return ImageFont.truetype(f,int(z*w/(b[2]-b[0])))
-def text(C,t,x,y,w,col,f=AN,ol=14,rot=0,box=None,vs=1):
+def text(C,t,x,y,w,col,f=AN,ol=14,rot=0,box=None,vs=1,ext=0):
     ft=fit(t,w,f);b=ft.getbbox(t);L=Image.new('RGBA',(W,H));d=ImageDraw.Draw(L)
-    if box: d.rectangle([x-36,y-26,x+b[2]-b[0]+36,y+b[3]-b[1]+26],fill=box)
+    if box: d.rectangle([x-36,y-26,x+b[2]-b[0]+36+ext,y+b[3]-b[1]+26],fill=box)
     d.text((x-b[0],y-b[1]),t,font=ft,fill=col,stroke_width=0 if box else ol,stroke_fill=(12,6,4))
     if vs!=1: L=L.transform((W,H),Image.AFFINE,(1,0,0,0,1/vs,(y-26)*(1-1/vs)),3)
     if rot: L=L.rotate(rot,3,center=(x+w/2,y+(b[3]-b[1])/2))
@@ -125,4 +125,30 @@ def D():
     d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
     n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
     save(Image.fromarray(arr),'D2' if '2' in sys.argv[1] else 'D')
-for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D}[k]()
+def Ef():
+    im,a=load('A3');s=2.12;x,y=-70,185
+    b0=tone(im,1.12,.95,1.2);im=tone(im,1.24,.85,1.1);c1,m=place(im,a,s,x,y);C,_=place(b0,a,s,x,y)
+    src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
+    k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
+    C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
+    rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
+    for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
+        k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
+    wd=26+14*np.interp(t/60,np.arange(40),rs.uniform(-1,1,40));X=np.arange(W)[None]
+    right=(X>e[:,None]+wd[:,None]);strip=(X>e[:,None])&~right
+    R=tone(Image.open('in/B3.png').convert('RGB').crop((1000,60,1376,768)).resize((904,1701),1).filter(ImageFilter.GaussianBlur(10)),1.2)
+    Rc=Image.new('RGB',(W,H));Rc.paste(R,(W-904,-120))
+    arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
+    d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
+    n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
+    C=Image.fromarray(arr)
+    text(C,'NOTHING',P['nx'],P['ny'],P['nw'],(14,12,10),box=(255,216,0),rot=P['nr'],vs=P['nv'],ext=900)
+    text(C,'HE SAID',P['hx'],P['hy'],P['hw'],(255,255,255),box=(214,18,22),rot=1.5,vs=P['hv'])
+    lm=np.array(m);lm[:,int(e.min())-10:]=0;m=Image.fromarray(lm);glow(C,m,(60,20,5),22,.55);C.paste(c1,mask=m)
+    me,ma=load('mb2');me=tone(me,1.13,.9);s2=P['s'];c2,m2=place(me,ma,s2,P['x'],P['y'])
+    sh=P['y']+.55*1376*s2;keep=right|(np.arange(H)[:,None]<sh);M=Image.fromarray((np.array(m2)*keep).astype(np.uint8))
+    G0=C.copy();glow(C,M,(255,90,20),40,.6);g=np.array(C);g0=np.array(G0);low=(np.arange(H)[:,None]>=sh)&~right;g[low]=g0[low];C=Image.fromarray(g)
+    glow(C,M,(20,8,4),14,.6) if 0 else None
+    C.paste(c2,mask=M);save(C,'E')
+P=dict(nx=862,ny=104,nw=1040,nr=-1.0,nv=1.42,hx=46,hy=56,hw=752,hv=1.12,s=1.42,x=1680,y=-128)
+for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D,'E':Ef}[k]()
