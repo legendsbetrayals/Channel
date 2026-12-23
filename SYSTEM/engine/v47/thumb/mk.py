@@ -102,4 +102,24 @@ def Cc():
     glow(C,m2,(70,190,255),40,.75);C.paste(c2,mask=m2)
     sticker(C,'BY HER OWN SIDE?',830,1195,600,3)
     save(C,'C')
-for k in sys.argv[1]: {'A':A,'B':B,'C':Cc}[k]()
+def D():
+    im,a=load('A3');s=2.12;x,y=-70,185
+    b0=tone(im,1.12,.95,1.2);im=tone(im,1.24,.85,1.1);c1,m=place(im,a,s,x,y);C,_=place(b0,a,s,x,y)
+    src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
+    k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8)
+    C=Image.fromarray(arr);C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,3,keep=[m])
+    text(C,'HE SAID NOTHING',75,70,1660,(255,255,255),box=(214,18,22),rot=1.2)
+    glow(C,m,(255,110,30),30,.45);C.paste(c1,mask=m)
+    rs=np.random.RandomState(5);t=np.arange(H);e=1930-170*t/H
+    for wl,am in((520,50),(210,30),(90,16),(38,9),(14,5)):
+        k=rs.uniform(-1,1,H//wl+4);e=e+am*np.interp(t/wl,np.arange(len(k)),k)
+    wd=26+14*np.interp(t/60,np.arange(40),rs.uniform(-1,1,40));X=np.arange(W)[None]
+    right=(X>e[:,None]+wd[:,None]);strip=(X>e[:,None])&~right
+    R=tone(Image.open('in/B3.png').convert('RGB').crop((1000,60,1376,768)).resize((904,1701),1).filter(ImageFilter.GaussianBlur(10)),1.2)
+    Rc=Image.new('RGB',(W,H));Rc.paste(R,(W-904,-120))
+    me,ma=load('mb2');me=tone(me,1.13,.9);s2=1.14;c2,m2=place(me,ma,s2,1800,70);glow(Rc,m2,(255,90,20),40,.7);Rc.paste(c2,mask=m2)
+    arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
+    d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
+    n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
+    save(Image.fromarray(arr),'D')
+for k in sys.argv[1]: {'A':A,'B':B,'C':Cc,'D':D}[k]()
