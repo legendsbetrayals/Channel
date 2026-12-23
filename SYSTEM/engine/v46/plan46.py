@@ -15,6 +15,12 @@ VOICE = {'L031': 'L031_stalin', 'L041': 'L041_sorge', 'L059': 'L059_moscow'}
 CLAP = {'L001': (8.72, 9.17, 8.87), 'L077': (114.545, 114.99, 114.67)}            # clap piece (start, end, moment) in the face recording
 CH = {'L009': (1, 'The perfect ', 'cover.', 0, '020'), 'L022': (2, 'The ', 'warning.', 1, '021'), 'L033': (3, 'Proven ', 'right.', 2, '011'), 'L047': (4, 'The ', 'arrest.', 3, '001'), 'L056': (5, 'Unknown ', 'to us.', 4, '018')}
 CHN = ['The cover', 'The warning', 'Proven right', 'The arrest', 'Unknown to us']; CHD = 2.3; TRAIL = 6.6; ENDD = 15.0
+# ---- breathing pauses (Hassan, 23 Dec 2026): music swells, hits, plays loud, falls, and only then he speaks. All lengths are whole frames on top of the old gaps, so unchanged scenes keep their exact frames.
+CHX = {'L009': 36, 'L022': 69, 'L033': 69, 'L047': 69, 'L056': 51}; LEAD = {'L009': .5}; TRAILX = 108; TITLE = 4.9; HLEAD = .55      # extra frames per chapter card; seconds of picture before its hit
+HERO = {'L028': (82 + 13, '131', 'dread'), 'L043': (92 + 13, '132', 'victory'), 'L051': (80 + 13, '133', 'shock'), 'L062': (88 + 13, '022', 'betrayal'), 'L065': (84 + 13, '134', 'grief'), 'L075': (90 + 13, '135', 'justice')}   # line -> extra frames after it, picture, mood
+SWELL = []                                                                       # (name, start of rise, hit, start of fall, end of fall), filled by build()
+def chd(l): return CHD + CHX[l] / FPS
+def lead(l): return LEAD.get(l, .9)
 def pieces(l): return [list(p) for p in CUTS[l]['pieces']] + ([list(CLAP[l][:2])] if l in CLAP else [])
 def dur(l): return sum(b - a for a, b in pieces(l)) if l in CUTS else VD[l]
 def trim(p):
@@ -152,19 +158,24 @@ def at0(sh, off):
     if isinstance(sh, Face): sh.t0 = max(0., off)
     return sh
 def build(only=None):
-    order = sorted(list(CUTS) + list(VOICE), key=lambda k: int(k[1:])); t = 0.; speech, lines, plan = [], {}, []
+    SWELL.clear(); order = sorted(list(CUTS) + list(VOICE), key=lambda k: int(k[1:])); t = 0.; speech, lines, plan = [], {}, []
     for l in order:
-        if l in CH: plan.append((t, l + '_ch')); lines[l + '_ch'] = (t, t + CHD); t += CHD
+        if l in CH: plan.append((t, l + '_ch')); lines[l + '_ch'] = (t, t + chd(l)); SWELL.append((l + '_ch', max(t - .1, SWELL[-1][2] + 3 if l == 'L009' else 0), t + lead(l), t + chd(l) - 1.15, t + chd(l) + BEAT.get(l, 0.) - .03)); t += chd(l)
         t += BEAT.get(l, 0.); d = dur(l); lines[l] = (t, t + d); plan.append((t, l)); q = t
         if l in VOICE: a, b = VT[l]; speech.append(dict(id=l, src='voice', path=V + f'voices/{VOICE[l]}.mp3', s=a, e=b, t=t))
         else:
             for a, b in pieces(l): speech.append(dict(id=l, src=CUTS[l]['src'], s=a, e=b, t=q, clap=(l in CLAP and a == CLAP[l][0]))); q += b - a
         t += d + POSTGAP.get(l, GAP)
-        if l == 'L008': plan.append((t, 'TRAILER')); lines['TRAILER'] = (t, t + TRAIL); t += TRAIL
+        if l in HERO:
+            e = lines[l][1]; h = round((e + HLEAD) * FPS) / FPS; plan.append((h, l + '_ps')); t += HERO[l][0] / FPS; lines[l + '_ps'] = (h, t); SWELL.append((l + '_ps', e, h, t - 1.1, t - .03 + BEAT.get('L%03d' % (int(l[1:]) + 1), 0.)))
+        if l == 'L008':
+            plan.append((t, 'TRAILER')); tr = TRAIL + TRAILX / FPS; lines['TRAILER'] = (t, t + tr); SWELL.append(('TRAILER', t + 3.9, t + tr - TITLE, t + tr, t + tr))
+            t += tr
     total = t - GAP + ENDD; segs = []
     for i, (t0, l) in enumerate(plan):
         end = plan[i + 1][0] if i + 1 < len(plan) else total - ENDD
-        if l.endswith('_ch'): n, a, kw, cur, im = CH[l[:-3]]; segs.append(dict(t0=t0, dur=end - t0, lid=l, shot=Chapter(end - t0, n, a, kw, cur, im))); continue
+        if l.endswith('_ch'): n, a, kw, cur, im = CH[l[:-3]]; segs.append(dict(t0=t0, dur=end - t0, lid=l, shot=Chapter(end - t0, n, a, kw, cur, im, lead(l[:-3])))); continue
+        if l.endswith('_ps'): segs.append(dict(t0=t0, dur=end - t0, lid=l, shot=Hero(HERO[l[:-3]][1], round(end * FPS) / FPS - t0, HERO[l[:-3]][2]))); segs[-1]['dur'] = segs[-1]['shot'].dur; continue
         if l == 'TRAILER':
             for a, b, sh in trailer(end - t0): segs.append(dict(t0=t0 + a, dur=b - a, lid=l, shot=sh))
             continue

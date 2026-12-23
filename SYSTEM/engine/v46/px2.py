@@ -93,7 +93,7 @@ def match_plates(up):
     for i in range(22, 68):
         q = f(glob.glob(f'/home/claude/v46/st/raw/{i:03d}_*')[0]); c = [float((q * p).mean()) for p in P]; j = int(np.argmax(c)); o[i] = (j, round(c[j], 2))
     return o
-PLANE = {'050', '059', '077', '072', '064', '074', '073', '049', '027', '060', '069', '078', '124', '047'}                      # crowds and part-masked groups: camera move only
+PLANE = {'132', '134', '133', '050', '059', '077', '072', '064', '074', '073', '049', '027', '060', '069', '078', '124', '047'}                      # crowds and part-masked groups: camera move only
 def rebuild(k, m):
     import json; U = '/home/claude/v46/st/up'; PL = json.load(open('/home/claude/v46/plates.json'))
     for f in sorted(glob.glob(U + '/.px2/*_fg.png'))[k::m]:

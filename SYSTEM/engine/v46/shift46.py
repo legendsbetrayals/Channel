@@ -8,5 +8,6 @@ if not T.get('head'):
     for e in T['events']: e['t'] = max(0., e['t'] - HEAD)
     T['lines'] = {k: [max(0., a - HEAD), b - HEAD] for k, (a, b) in T['lines'].items()}
     for x in T['speech']: x['t'] -= HEAD
+    T['swells'] = [[q[0]] + [v - HEAD for v in q[1:]] for q in T.get('swells', [])]
     x = T['speech'][0]; x['s'] += HEAD; x['t'] = 0.
     json.dump(T, open(V + 'timeline.json', 'w'))

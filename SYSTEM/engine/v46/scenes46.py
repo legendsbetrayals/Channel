@@ -240,14 +240,70 @@ def Vq(n, mv, lines_, who, focus=(.5, .5)):
             if cur: i = cur[-1]; a, b, c = lines_[i]; text(fr, [(a, 'serif', WH)] * bool(a) + [(b, 'key', Y, (Y, 18, 3))] + ([(c, 'serif', WH)] if c else []), 84, W / 2, 900, t, k[i])
         s.an.append(q); s.ev += [(0, 'kicker', 'type_short')] + [(x, 'quote', 'type_short') for x in k]; return s
     return mk
+def sparks(fr, t, seed, n, col, vy=(.10, .16), vx=.0, size=2, a=1., soft=3):
+    """floating particles: embers rise (vy > 0), ash and dust fall or drift (vy < 0 / small)"""
+    r = np.random.RandomState(seed); g = np.zeros((H // 2, W // 2, 3), np.uint8)
+    for x, y, v, q in r.rand(n, 4): yy = (y - t * (vy[0] + vy[1] * v)) % 1.1; xx = (x + vx * t * (.5 + v) + .02 * math.sin(t * (1 + 2 * q) + q * 9)) % 1; k = .55 + .45 * q; cv2.circle(g, (int(xx * W / 2), int(yy * H / 2)), 1 + int(size * q), tuple(int(c * k) for c in col[::-1]), -1, cv2.LINE_AA)
+    fr += cv2.resize(cv2.addWeighted(g, 1, cv2.GaussianBlur(g, (0, 0), soft), 1.2, 0), (W, H)).astype(np.float32) * a
+_XY = np.mgrid[:H // 8, :W // 8].astype(np.float32)
+def leak(fr, u, col, x0=.15, y0=.2):
+    """one soft sweep of coloured light, u 0..1, drifting to the right"""
+    if not 0 < u < 1: return
+    g = np.exp(-((_XY[1] / (W / 8) - x0 - .30 * u) ** 2 * 5 + (_XY[0] / (H / 8) - y0) ** 2 * 3)); fr += cv2.resize(g, (W, H))[..., None] * np.array(col[::-1], np.float32) * math.sin(math.pi * u)
+def bars(fr, h):
+    if h >= 1: fr[:int(h)] = 0; fr[-int(h):] = 0
+def thump(fr, u, z=.05, sh=9):
+    """camera reacts to the hit: small punch and shake that settle in .4 s"""
+    if not 0 <= u < .5: return fr
+    k = 1 + z * math.exp(-u * 7); dx, dy = sh * math.exp(-u * 11) * math.sin(u * 80), sh * .8 * math.exp(-u * 11) * math.cos(u * 70); k = max(k, 1 + 2 * max(abs(dx) / W, abs(dy) / H)); return cv2.warpAffine(fr.astype(np.float32), np.float32([[k, 0, W / 2 * (1 - k) + dx], [0, k, H / 2 * (1 - k) + dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+SHADE = np.exp(-(((_XY[1] / (W / 8) - .5) / .34) ** 2 + ((_XY[0] / (H / 8) - .47) / .27) ** 2)); SHADE = cv2.resize(SHADE, (W, H))[..., None]
 class Chapter:
-    def __init__(s, d, n, a, kw, cur, im): s.dur, s.x = d, (n, a, kw, cur); s.px = px2.Px(UP + im + '.jpg', d, 'dolly_in'); s.ev = [(0., 'chapter', 'braam'), (.25, 'chapter_text', 'whoosh_soft'), (d - .35, 'out', 'whoosh_cut')]
-    def frame(s, t): fr = s.px.frame(t) * .62; n, a, kw, cur = s.x; CT.chapter_title(fr, t, n, a, kw, CHN, cur, .1); return fr
+    """picture alone while the riser climbs, then hit + title, music plays, out"""
+    def __init__(s, d, n, a, kw, cur, im, ld=.9): s.dur, s.x, s.ld, s.im = d, (n, a, kw, cur), ld, im; s.px = px2.Px(UP + im + '.jpg', d, 'dolly_in'); s.ev = [(0., 'chapter', 'whoosh_soft'), (ld, 'cine_hit:' + ('braam c_hheavy', 'c_hdeep', 'c_hrev c_hheavy', 'braam c_hdeep', 'c_hheavy c_hdeep')[cur], 'cine'), (ld + .25, 'chapter_text', 'whoosh_soft'), (d - .35, 'out', 'whoosh_cut')]
+    def frame(s, t):
+        u = t - s.ld; n, a, kw, cur = s.x; fr = thump(s.px.frame(t), u) * (lerp(.72, 1., ease(t / max(s.ld, .1))) if u < 0 else .60 + .40 * math.exp(-u * 5)); sparks(fr, t, 20 + n, 60, (255, 170, 80) if cur in (2,) else (225, 215, 190), (.05, .10), .01, 2, .55)
+        if 0 <= u < .30: fr = fr + 55 * (1 - u / .30) ** 2
+        leak(fr, u / 1.6, (150, 95, 45))
+        if u >= 0:  # the shade behind the words is wide and soft and grows in, never a dark box that pops on
+            fr = fr * (1 - .52 * SHADE * ease(u / .45)); k = CT.panel; CT.panel = lambda *a, **q: None
+            try: CT.chapter_title(fr, u, n, a, kw, CHN, cur, .06)
+            finally: CT.panel = k
+        else: bars(fr, 135 * eout(t / .5))
+        return fr
+def rain(fr, t, seed=3, n=130, a=.5):
+    """falling rain in front of the picture: thin slanted streaks at two depths"""
+    r = np.random.RandomState(seed); g = np.zeros((H // 2, W // 2), np.uint8)
+    for x, y, v, q in r.rand(n, 4): l = 26 + 46 * v; yy = ((y + t * (1.5 + 1.1 * v)) % 1.15 - .1) * H / 2; xx = (x * 1.1 - .05) * W / 2 - yy * .06; cv2.line(g, (int(xx), int(yy)), (int(xx - l * .06), int(yy + l)), int(60 + 110 * v * q), 1, cv2.LINE_AA)
+    fr += cv2.resize(g, (W, H))[..., None].astype(np.float32) * np.float32([1., .94, .86]) * a
 class Title:
-    def __init__(s, d): s.dur = d; s.ev = [(0., 'title', 'braam'), (.45, 'title2', 'boom')]
-    def frame(s, t): fr = grid(); text(fr, [('The Spy Who', 'serif', WH)], 170, W / 2, 470, t, 0.); text(fr, [('Warned Stalin', 'key', Y, (Y, 34, 5))], 220, W / 2, 710, t, .4); mono(fr, 'LEGENDS & BETRAYALS', W / 2, 860, 40, WH, ramp(t, .7, .3), 'c', 10); return alive(fr, t, .04)
+    """the name of the video over the strongest picture: hit, first line, second hit on WARNED STALIN, room for the music"""
+    K = 1.25
+    def __init__(s, d): s.dur = d; s.sh = Still('130', d, 'dolly_in', focus=(.5, .7), amt=.25); s.ev = [(0., 'cine_hit:braam c_hheavy', 'cine'), (.35, 'title', 'whoosh_soft'), (s.K, 'cine_hit:c_hdeep c_hrev', 'cine'), (s.K + .02, 'title2', 'boom')]
+    def frame(s, t):
+        fr = thump(s.sh.frame(t), t, .06, 10); u = t - s.K; fr = thump(fr, u, .05, 12); fr = np.array(fr, np.float32); rain(fr, t); g = np.clip((np.arange(H, dtype=np.float32) / H - .56) / .24, 0, 1)[:, None, None]; fr *= 1 - .86 * g * eout(ramp(t, .1, .5))
+        for v, k in ((t, 150), (u, 95)):
+            if 0 <= v < .30: fr += k * (1 - v / .30) ** 2
+        leak(fr, t / 2.2, (90, 120, 190), .8, .3); leak(fr, u / 2., (120, 26, 20), .1, .7); bars(fr, 70 * eout(t / .4))
+        text(fr, [('The Spy Who', 'serif', WH)], 104, W / 2, 800, t, .35)
+        if u > 0: z = 1 + .35 * (1 - eout(u / .16)); text(fr, [('Warned Stalin', 'key', Y, (Y, 30, 5))], int(184 * z), W / 2, 960, 9, 0)
+        return fr
+class Hero:
+    """a breathing pause in the story: one strong picture, no words, light and particles that fit its mood"""
+    MOOD = {'dread': ((230, 70, 50), 'c_hrev c_hheavy'), 'victory': ((255, 205, 120), 'c_hheavy boom1'), 'shock': ((120, 150, 255), 'c_hheavy c_hrev'), 'betrayal': ((90, 130, 220), 'c_hdeep'), 'grief': ((255, 150, 80), 'c_hrev'), 'justice': ((255, 200, 110), 'c_hdeep')}      # light sweep, hits
+    MOVE = {'grief': 'dolly_in', 'justice': 'crane_up'}
+    def __init__(s, n, d, mood): s.n, s.dur, s.mood = n, d, mood; s.sh = Still(n, d, s.MOVE.get(mood, 'dolly_in'), focus=(.4, .95) if mood == 'grief' else (.5, .5)); s.c = s.MOOD[mood]; s.ev = [(0., 'cine_hit:' + s.c[1], 'cine')]
+    def frame(s, t):
+        lk = s.c[0]; soft = s.mood in ('betrayal', 'grief', 'justice'); fr = np.array(thump(s.sh.frame(t), t, .025 if soft else .055, 4 if soft else 11), np.float32)
+        if s.mood == 'dread': sparks(fr, t + 5, 31, 90, (150, 140, 134), (-.02, -.05), .05, 2, .5, 2.); sparks(fr, t, 32, 34, (255, 110, 50), (.05, .10), .04, 2, .7); fr *= 1 - .18 * ease(t / s.dur)
+        elif s.mood == 'victory': sparks(fr, t + 5, 33, 170, (250, 250, 255), (-.16, -.22), .10, 3, .55, 2.); sparks(fr, t + 9, 36, 90, (235, 240, 255), (-.08, -.12), .06, 1, .5, 1.)
+        elif s.mood == 'shock': rain(fr, t, 5, 120, .55); fr += np.float32([235, 190, 175]) * .42 * max([0.] + [1 - (t - q) / w for q, w in ((.0, .16), (.22, .10), (1.35, .14)) if 0 <= t - q < w])
+        elif s.mood == 'betrayal': sparks(fr, t + 5, 34, 60, (200, 210, 235), (-.015, -.03), .01, 1, .35); fr *= 1 - .38 * ease(t / s.dur)
+        elif s.mood == 'grief': sparks(fr, t + 5, 35, 80, (185, 190, 195), (-.012, -.025), .01, 1, .5, 1.); fr *= 1 - .30 * ease(t / s.dur)
+        else: sparks(fr, t + 5, 37, 40, (225, 165, 50), (-.07, -.10), .06, 3, .45, 1.); sparks(fr, t, 38, 50, (255, 230, 180), (.01, .03), .01, 1, .45); fr *= 1 + .12 * ease(t / s.dur)
+        if t < .30 and s.mood != 'shock': fr += np.float32(lk[::-1]) * (.25 if soft else .45) * (1 - t / .30) ** 2
+        leak(fr, t / 2.4, tuple(v * (.22 if s.mood == 'victory' else .30 if s.mood == 'justice' else .45 if soft else .6) for v in lk), .1, .15); bars(fr, 96 * eout(t / .35) * (1 - ease((t - s.dur + .3) / .3))); return fr
 def trailer(d):
-    it = [('F_embassy', 3.0), ('F_arrests', 4.5), ('A_moto', 2.6), ('V_warships', 3.), ('F_detective', 5.2), ('A_cell', 2.), ('V_invasion', 4.2), ('F_gate', 4.), ('A_radio', 3.), ('F_telegram', 5.)]; n = len(it); T1 = d - 1.95; r = []
+    it = [('F_embassy', 3.0), ('F_arrests', 4.5), ('A_moto', 2.6), ('V_warships', 3.), ('F_detective', 5.2), ('A_cell', 2.), ('V_invasion', 4.2), ('F_gate', 4.), ('A_radio', 3.), ('F_telegram', 5.)]; n = len(it); T1 = d - TITLE; r = []
     B_ = [T1 * (i / n) ** .93 for i in range(n + 1)]; B_ = [round(b * FPS) / FPS for b in B_]
     for i, (c, s) in enumerate(it): r.append((B_[i], B_[i + 1], Clip(c, B_[i + 1] - B_[i], s, 1.4, z=1.1, sfx='hit' if i % 2 else 'whoosh_cut')))
     return r + [(B_[-1], d, Title(d - B_[-1]))]
