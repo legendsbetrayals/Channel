@@ -40,12 +40,12 @@ This is the true story of the Hundred Years' War heroine and the people who let 
 --------------------------------------------------
 TIMESTAMPS:
 00:00 - Joan of Arc: The Question Meant to Trap Her
-00:53 - The Miracle of a Farmer's Daughter
-01:50 - The Siege of Orléans and the Crown
-02:44 - The Gate of Compiègne, 1430
-04:30 - The Trial of Joan of Arc
-05:37 - The Fire in Rouen, 1431
-06:06 - Who Betrayed Joan of Arc?
+00:55 - The Miracle of a Farmer's Daughter
+01:52 - The Siege of Orléans and the Crown
+02:46 - The Gate of Compiègne, 1430
+04:32 - The Trial of Joan of Arc
+05:40 - The Fire in Rouen, 1431
+06:09 - Who Betrayed Joan of Arc?
 --------------------------------------------------
 WATCH NEXT:
 Knights Templar: burned by another king of France

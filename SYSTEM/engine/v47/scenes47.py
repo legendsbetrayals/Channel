@@ -33,7 +33,7 @@ def believe(fr, t, F, x):
     t0 = F('soldiers')
     for i in range(10): u = eout(ramp(t, t0 + i * .11, .3)); person(fr, x - 220 + (i % 5) * 110, 640 + (i // 5) * 190, 150, lerp3((96, 100, 110), Y, u))
 def debt(fr, t, F, x):                                                            # L029: the crown, tied to her
-    a, b = (x - 190, 690), (x + 190, 720); crown(fr, a[0], a[1], 250 * eback(ramp(t, F('king'), .35)) + 1); put(fr, photo('mini', 230, 270, .08, cap='JOAN'), b[0], b[1], ramp(t, F('her') - .1, .3), 3); thread(fr, (a[0] + 110, a[1] + 60), (b[0] - 120, b[1]), ramp(t, F('owes'), .5), GOLD, 7, 40)
+    a, b = (x - 190, 690), (x + 190, 720); crown(fr, a[0], a[1], 250 * eback(ramp(t, F('king'), .35)) + 1); put(fr, photo('mini', 230, 270, .08, cap='JOAN', src='15TH C. MINIATURE'), b[0], b[1], ramp(t, F('her') - .1, .3), 3); thread(fr, (a[0] + 110, a[1] + 60), (b[0] - 120, b[1]), ramp(t, F('owes'), .5), GOLD, 7, 40)
 def gate(fr, t, F, x):
     y0, y1 = 520, 900; u = ramp(t, .1, .3)
     if u <= 0: return
@@ -116,7 +116,7 @@ def siege(fr, t, t0, gone=None):
     plan_river(fr, 740, 130, t); town(fr, 700, 330, 1220, 640); cv2.rectangle(fr, (944, 640), (976, 880), (110, 118, 130), -1); mono(fr, 'ORLÉANS', 960, 500, 64, Y, 1, 'c', 4); mono(fr, 'LOIRE', 1640, 756, 44, (190, 214, 245), 1, 'c', 8)
     for i, (x, y) in enumerate(FORTS): u = ramp(t, t0 + i * .07, .25); flag(fr, x, y, u)
 def Xsiege(d, F):
-    t1 = F('six')
+    t1 = max(.3, F('six') - .35)
     def fn(fr, t):
         siege(fr, t, .05); CT.panel(fr, (0, 0, 1200, 190), r=60, feather=60, a=.8); CT.kicker(fr, 'THE SIEGE', 60 + CT.kw('THE SIEGE') / 2, 60, t, 0)
         if t > t1 - .1: n = int(math.ceil(6 * eout(ramp(t, t1 - .1, .4)))); im, p, b, a = CT.word(str(n), 'inter', 260, WH); CT.over(fr, im, 1650 - a / 2 - p, 480 - b, 1); mono(fr, 'MONTHS', 1650, 570, 60, Y, 1, 'c', 6)
@@ -147,7 +147,7 @@ def Xtact(d, F):
     def fn(fr, t):
         fr[:] = fr * .8; plan_river(fr, 600, 150, t); town(fr, 660, 760, 1260, 1130); cv2.rectangle(fr, (930, 500), (990, 770), (110, 118, 130), -1); mono(fr, 'COMPIÈGNE', 960, 960, 60, Y, 1, 'c', 4); mono(fr, 'OISE', 1660, 616, 44, (190, 214, 245), 1, 'c', 8)
         AR_ = lambda a, b, c, u: cv2.arrowedLine(fr, a, (int(lerp(a[0], b[0], u)), int(lerp(a[1], b[1], u))), c[::-1], 34, cv2.LINE_AA, tipLength=.22) if u > .05 else None
-        a = eout(ramp(t, .1, .6)); b = eout(ramp(t, .35, .6)); AR_((330, 300), (890, 440), RED, a); AR_((1600, 280), (1030, 440), OG, b); flag(fr, 290, 270, a); flag(fr, 1650, 250, b, 'bur'); mono(fr, 'ENGLISH', 290, 370, 42, WH, a, 'c', 3); mono(fr, 'BURGUNDIANS', 1640, 350, 42, WH, b, 'c', 3)
+        a = eout(ramp(t, .1, .6)); b = eout(ramp(t, .35, .6)); AR_((330, 300), (890, 440), RED, a); AR_((1600, 280), (1030, 440), OG, b); flag(fr, 290, 270, a); flag(fr, 1650, 250, b, 'bur'); mono(fr, 'ENGLISH', 290, 370, 42, WH, a, 'c', 3); mono(fr, 'BURGUNDIANS', 1710, 356, 42, WH, b, 'c', 3)
         cv2.circle(fr, (960, 330), 46, (20, 18, 18), -1, cv2.LINE_AA); cv2.circle(fr, (960, 330), 38, Y[::-1], -1, cv2.LINE_AA); mono(fr, 'JOAN', 960, 260, 50, Y, 1, 'c', 4); v = eout(ramp(t, .95, .3))
         if v > 0: cv2.line(fr, (int(960 - 120 * v), 470), (int(960 + 120 * v), 470), RED[::-1], 20, cv2.LINE_AA); mono(fr, 'CUT OFF', 1470, 880, 72, RED, v, 'c', 4)
         CT.panel(fr, (0, 0, 900, 190), r=60, feather=60, a=.8); CT.kicker(fr, 'THE TRAP CLOSES', 60 + CT.kw('THE TRAP CLOSES') / 2, 60, t, 0)
@@ -190,11 +190,11 @@ def Xbuyer(d, F):
 def Xlivres(d, F):
     t1 = F('ten'); t2 = F('price')
     def fn(fr, t):
-        CT.kicker(fr, 'THE ENGLISH PAY', W / 2, 90, t, 0); u = eout(ramp(t, t1, .8)); im, p, b, a = CT.word(f'{int(round(10000 * u)):,}', 'inter', 300, WH); CT.over(fr, im, 1240 - a / 2 - p, 430 - b, 1); text(fr, [('livres', 'key', Y, (Y, 28, 4))], 130, 1240, 610, t, F('livres'))
-        put(fr, photo('royal', 380, 380, .5, tone='', src='SOURCE: GOLD ROYAL OF CHARLES VII, WIKIMEDIA'), 440, 390, ramp(t, 0, .3), -4); n = int(60 * u)
+        CT.kicker(fr, 'THE ENGLISH PAY', W / 2, 90, t, 0); u = eout(ramp(t, t1, .8)); im, p, b, a = CT.word(f'{int(round(10000 * u)):,}', 'inter', 300, WH); CT.over(fr, im, W / 2 - a / 2 - p, 420 - b, 1); text(fr, [('livres', 'key', Y, (Y, 28, 4))], 130, W / 2, 590, t, F('livres'))
+        n = int(60 * u)
         for i in range(n): x = 200 + (i % 20) * 80; y = 880 - (i // 20) * 34 + 5 * math.sin(i * 7.); cv2.ellipse(fr, (int(x), int(y + 6)), (36, 14), 0, 0, 360, (20, 70, 110), -1, cv2.LINE_AA); cv2.ellipse(fr, (int(x), int(y)), (36, 14), 0, 0, 360, GOLD[::-1], -1, cv2.LINE_AA)
-        if t > t2: text(fr, [('the price of ', 'serif', WH), ('a royal prince', 'key', Y, (Y, 20, 3))], 92, 1240, 750, t, t2)
-    return Ex(d, fn, [(0, 'coin', 'paper_pin'), (t1, 'counter', 'counter', .8), (t1 + .1, 'coins', 'coins'), (t1 + .8, 'land', 'boom'), (t2, 'text', 'tick_big')])
+        if t > t2: text(fr, [('the price of ', 'serif', WH), ('a royal prince', 'key', Y, (Y, 20, 3))], 92, W / 2, 735, t, t2)
+    return Ex(d, fn, [(0, 'card', 'paper_pin'), (t1, 'counter', 'counter', .8), (t1 + .1, 'coins', 'coins'), (t1 + .8, 'land', 'boom'), (t2, 'text', 'tick_big')])
 def Xlogic(d, F):
     t1 = F('devil')
     def fn(fr, t):
@@ -253,15 +253,15 @@ def Xwall(k):
         return Ex(d, fn, [(i * .12, 'card', 'paper_pin') for i in range(4)] if k < 0 else [(t1, 'turn', 'braam' if k == 3 else 'hit'), (t1 + .1, 'text', 'tick_big')], 'room')
     return mk
 def Xgold(d, F):
-    t1 = F('crown') if False else F('really')
+    t1 = max(.9, F('really') - 1.0)
     def fn(fr, t):
-        CT.kicker(fr, 'WHY REOPEN THE CASE?', W / 2, 100, t, 0); u = eout(ramp(t, t1 - .4, .8)); col = lerp3((70, 66, 70), GOLD, u); put(fr, photo('mini', 380, 460, .08, cap='HER NAME'), 420, 520, ramp(t, 0, .3), -3); thread(fr, (640, 520), (1290, 520), ramp(t, .1, .5), col, 10, 50); crown(fr, 1480, 500, 380, lerp3((90, 84, 84), GOLD, u)); mono(fr, 'HIS CROWN', 1480, 745, 50, lerp3((150, 150, 155), Y, u), 1, 'c', 4); text(fr, [('Clear one, ', 'serif', WH), ('clear the other', 'key', Y, (Y, 24, 3))], 110, W / 2, 930, t, t1)
+        CT.kicker(fr, 'WHY REOPEN THE CASE?', W / 2, 100, t, 0); u = eout(ramp(t, t1 - .4, .8)); col = lerp3((70, 66, 70), GOLD, u); put(fr, photo('mini', 380, 460, .08, cap='HER NAME', src='SOURCE: 15TH C. MINIATURE, WIKIMEDIA'), 420, 520, ramp(t, 0, .3), -3); thread(fr, (640, 520), (1290, 520), ramp(t, .1, .5), col, 10, 50); crown(fr, 1480, 500, 380, lerp3((90, 84, 84), GOLD, u)); mono(fr, 'HIS CROWN', 1480, 745, 50, lerp3((150, 150, 155), Y, u), 1, 'c', 4); text(fr, [('Clear one, ', 'serif', WH), ('clear the other', 'key', Y, (Y, 24, 3))], 110, W / 2, 930, t, t1)
     return Ex(d, fn, [(0, 'photo', 'paper_pin'), (.1, 'string', 'string'), (max(0, t1 - .4), 'gold', 'riser'), (t1 + .3, 'land', 'hit')])
 def Xnowhere(d, F):
     """the girl on trial, and the king who is not there: his card empties on the word"""
     t1 = F('nowhere')
     def fn(fr, t):
-        CT.kicker(fr, 'WHO STOOD BY HER?', W / 2, 90, t, 0); put(fr, photo('mini', 420, 500, .08, cap='JOAN'), 560, 470, ramp(t, 0, .25), -2); mono(fr, 'ON TRIAL', 560, 880, 56, RED, ramp(t, .3, .25), 'c', 5)
+        CT.kicker(fr, 'WHO STOOD BY HER?', W / 2, 90, t, 0); put(fr, photo('mini', 420, 500, .08, cap='JOAN', src='SOURCE: 15TH C. MINIATURE, WIKIMEDIA'), 560, 470, ramp(t, 0, .25), -2); mono(fr, 'ON TRIAL', 560, 880, 56, RED, ramp(t, .3, .25), 'c', 5)
         thread(fr, (790, 470), (1130, 470), ramp(t, .25, .4), (120, 116, 118) if t >= t1 else Y, 10, 40)
         gone = t >= t1; put(fr, silcard(420, 500, 'THE KING') if gone else photo('karl', 420, 500, .1, cap='THE KING'), 1360, 470, ramp(t, .12, .25), 2, 1 + (.06 * (1 - ramp(t, t1, .3)) if gone else 0))
         if gone: text(fr, [('Nowhere.', 'key', Y, (Y, 24, 4))], 120, 1360, 900, t, t1)
@@ -348,7 +348,7 @@ def Mdom(d, F): p, l = pin('Domrémy', DOM, .1, (-80, 90)); return Map47(d, 'fra
 def Mhalf(d, F): p, l = pin('Paris', PAR, F('Paris'), (90, 80)); return Map47(d, 'france', [(0, 2.0, 47.0, 14.4, 0), (d, 2.0, 47.3, 12.4, 10)], dict(ENG=.02, BUR=.25, CHA=0., BRI=0.), pins=[p], labels=[l, LS('ENGLAND', (-.1, 49.0), .15), LS('BURGUNDY', (4.6, 47.2), .35), LS('CHARLES', (1.6, 45.8), .5)], kick='FRANCE · 1429')
 def Mride(d, F): (p, l), (q, m) = pin('Vaucouleurs', (5.66, 48.6), 0., (-120, -80)), pin('Chinon', CHI, F('castle') - .3, (-90, 90)); return Map47(d, 'france', [(0, 3.6, 47.8, 9.5, 8), (d, 2.6, 47.6, 9.0, 12)], dict(Z3), pins=[p, q], labels=[l, m], dots=[dict(t=.05, d=max(.9, d - .7), pts=[(5.66, 48.6), (4.6, 48.1), (3.57, 47.8), (2.63, 47.69), (1.5, 47.1), CHI], n=3, col='yellow')], kick='11 DAYS THROUGH ENEMY LAND')
 def Mreims(d, F): (p, l), (q, m) = pin('Orléans', ORL, 0., (-90, 90)), pin('Reims', REI, F('Reims') - .1, (80, -70)); return Map47(d, 'north', [(0, 2.9, 48.4, 6.2, 8), (d, 3.2, 48.6, 5.4, 14)], dict(ENG=0., BUR=0., CHA=0.), pins=[p, q], labels=[l, m], arrows=[dict(t=.1, d=max(.8, F('Reims') - .1), pts=[ORL, (2.63, 47.69), (3.57, 47.9), (4.07, 48.35), (4.36, 48.96), REI], w=24, col='yellow')], kick='JUNE TO JULY 1429')
-def Mcomp(d, F): p, l = pin('Compiègne', CMP, F('town'), (80, -80)); return Map47(d, 'north', [(0, 2.9, 48.7, 6.4, 6), (d, 2.83, 49.2, 3.6, 14)], dict(ENG=0., BUR=0., CHA=0.), pins=[p], labels=[l, LS('PARIS', PAR, 0., size=34)], arrows=[dict(t=.1, d=max(.8, F('Compiègne') - .2), pts=[(2.35, 47.75), (3.0, 48.3), (3.15, 48.95), (2.9, 49.32)], w=24, col='yellow')], kick='SPRING 1430')
+def Mcomp(d, F): p, l = pin('Compiègne', CMP, F('town'), (80, -80)); return Map47(d, 'north1430', [(0, 2.9, 48.7, 6.4, 6), (d, 2.83, 49.2, 3.6, 14)], dict(ENG=0., BUR=0., CHA=0.), pins=[p], labels=[l, LS('PARIS', PAR, 0., size=34)], arrows=[dict(t=.1, d=max(.8, F('Compiègne') - .2), pts=[(2.35, 47.75), (3.0, 48.3), (3.15, 48.95), (2.9, 49.32)], w=24, col='yellow')], kick='SPRING 1430')
 def big(t0, s, x=.5, y=.62, size=230, col=WH): return (lambda fr, t, M, px: (CT.panel(fr, (int(x * 2560) - 760, int(y * 1440) - 270, int(x * 2560) + 760, int(y * 1440) + 70), r=200, feather=100, a=.55), text(fr, [(s, 'inter', col)], size, x * W, y * H, t, t0)) if t >= t0 else None), [(t0, 'big:' + s, 'boom')]
 def bigk(t0, a, kw, y=.86, size=120): return (lambda fr, t, M, px: (CT.panel(fr, (520, int(y * 1440) - 170, 2040, int(y * 1440) + 40), r=170, feather=80, a=.7), text(fr, [(a, 'serif', WH), (kw, 'key', Y, (Y, 24, 4))], size, W / 2, y * H, t, t0)) if t >= t0 else None), [(t0, 'text', 'whoosh_soft'), (t0 + .15, 'keyword', 'tick_big')]
 SW = 'WIKIMEDIA COMMONS, PUBLIC DOMAIN'
@@ -370,17 +370,17 @@ SC = {
  'L013': [(0, lambda d, F: Still('088', d, 'dolly_in', [So('AGE 13', 'She hears ', 'voices', .3)], (.6, .4)))],
  'L014': [(0, Xorders)],
  'L015': [(0, lambda d, F: person_card(d, 'karl', F('Charles'), 'THE KING', 'Charles ', 'VII', [(F('prince'), 'A PRINCE'), (F('without'), 'WITHOUT A CROWN')], 'JEAN FOUQUET, PUBLIC DOMAIN', cy=.12)), ('holding', lambda d, F: Still('122', d, 'truck_left', [Tg(F('south'), 'SOUTH OF THE LOIRE', .05, .12, 'cyan')]))],
- 'L016': [(0, lambda d, F: Mv('034', d, .5, 1.2, [Tg(F('seventeen'), 'AGE 17', .05, .12)])), ('rode', Mride), ('told', lambda d, F: Still('087', d, 'dolly_in', [bigk(F('God'), '\u201cGod ', 'sent me.\u201d', .88)]))],
+ 'L016': [(0, lambda d, F: Mv('034', d, .5, 1.2, [Tg(F('seventeen'), 'THE RIDE TO CHINON', .05, .12)])), ('rode', Mride), ('told', lambda d, F: Still('087', d, 'dolly_in', [bigk(F('God'), '\u201cGod ', 'sent me.\u201d', .88)]))],
  'L017': [(0, lambda d, F: Still('121', d, 'truck_right', [Tg(F('chronicles'), 'AS THE CHRONICLES TELL IT', .05, .12)])), ('hid', Xhide), (('she', 1), lambda d, F: Still('085', d, 'dolly_in', [R(F('to'), .60, .42, .06, .26, 'yellow', 'THE KING', (1, -1))]))],
  'L018': [(0, lambda d, F: Mv('046', d, .3, 1., [Tg(F('armour'), 'ARMOUR', .05, .12)])), (('and', 1), lambda d, F: Still('032', d, 'crane_up', [Tg(F('army'), 'AN ARMY', .05, .12, 'cyan')]))],
  'L019': [(0, FA('L019', L, [('teenage', 1, 'A TEENAGE GIRL', 'no training', Y), ('last', 1, 'HIS', 'last bet.', RED)], prop=pawn, pev=(('teenage', 'pawn', 'chess'), ('army', 'men', 'thud'))))],
  'L020': [(0, lambda d, F: Still('116', d, 'crane_down', [Tg(F('English'), 'OUTSIDE ORLÉANS', .05, .12)])), ('besieging', lambda d, F: Mv('030', d, .05, 1., sfx='boom')), ('of', Xsiege)],
  'L021': [(0, lambda d, F: Still('115', d, 'dolly_in', [Tg(F('arrived'), 'JOAN ARRIVES', .05, .12)])), ('in', Xnine), ('was', lambda d, F: Mv('029', d, .5, 1.1, [big(F('broken'), 'BROKEN', .5, .5, 200)], sfx='boom'))],
- 'L022': [(0, lambda d, F: Doc(d, 'doodle', [(0, .5, .5, 1.9), (d, .34, .45, 1.35)], (), [(.2, 'The only drawing ', 'from her lifetime'), (1.25, 'by a clerk who ', 'never saw her')], 'PARIS · 10 MAY 1429', src=SW)), ('Later', lambda d, F: Arch('scherrer', d, 'J.-J. SCHERRER, 1887, PUBLIC DOMAIN', (1.02, 1.2), (.5, .38), [bigk(F('Maid'), 'The Maid of ', 'Orléans', .86)], 'PAINTING, 1887'))],
+ 'L022': [(0, lambda d, F: Doc(d, 'doodle', [(0, .5, .5, 1.9), (d, .34, .45, 1.35)], (), [(.2, 'The only drawing ', 'from her lifetime'), (1.25, 'by a clerk who ', 'never saw her')], 'PARIS · 10 MAY 1429', src=SW)), ('Later', lambda d, F: Arch('scherrer', d, 'J.-J. SCHERRER, 1887, PUBLIC DOMAIN', (1.02, 1.14), (.5, .5), [bigk(F('Maid'), 'The Maid of ', 'Orléans', .24)], 'PAINTING, 1887'))],
  'L023': [(0, lambda d, F: Still('082', d, 'punch', [R(F('arrow'), .66, .575, .065, .085, 'red', 'ARROW WOUND', (1, 1))], (.55, .4), 'hit')), ('went', lambda d, F: Still('044', d, 'push_diag', [Tg(F('fight'), 'BACK IN THE FIGHT', .05, .12)]))],
  'L024': [(0, FA('L024', L, [('Wounded', 1, 'WOUNDED', 'back the same day', Y), ('soldiers', 1, 'THE SOLDIERS', 'start to believe', Y)], prop=believe, pev=(('soldiers', 'light', 'counter'),), size=92))],
- 'L025': [(0, lambda d, F: Still('027', d, 'truck_left', [Tg(F('Charles'), 'THE ROAD TO REIMS', .05, .12)])), ('through', Mreims), ('where', lambda d, F: Mv('112', d, .3, 1., [Tg(F('kings'), 'WHERE KINGS ARE CROWNED', .05, .12)], 'crane_up'))],
- 'L026': [(0, lambda d, F: Arch('couro', d, 'BNF, PUBLIC DOMAIN', (1.02, 1.15), (.5, .35), [big(F('17th'), '17 JULY 1429', .5, .82, 170)], 'MEDIEVAL MANUSCRIPT')), ('Charles', lambda d, F: Still('108', d, 'dolly_in', [bigk(F('King'), 'King of ', 'France', .88)]))],
+ 'L025': [(0, lambda d, F: Still('027', d, 'truck_left', [Tg(F('Charles'), 'THE ROAD TO REIMS', .05, .12)])), ('through', Mreims), ('where', lambda d, F: Mv('112', d, .0, 1., [Tg(F('kings'), 'WHERE KINGS ARE CROWNED', .05, .12)], 'crane_up'))],
+ 'L026': [(0, lambda d, F: Arch('couro', d, 'BNF, PUBLIC DOMAIN', (1.02, 1.15), (.5, .35), [big(F('17th'), '17 JULY 1429', .5, .82, 170)], 'A FRENCH CORONATION, MANUSCRIPT')), ('Charles', lambda d, F: Still('108', d, 'dolly_in', [bigk(F('King'), 'King of ', 'France', .88)]))],
  'L027': [(0, lambda d, F: Still('080', d, 'truck_right', [Tg(F('banner'), 'HER BANNER', .05, .12)]))],
  'L028': [(0, lambda d, F: Still('024', d, 'dolly_in', [Tg(F('Charles'), 'A LETTER FROM THE KING', .05, .12)])), ('whole', Xarms)],
  'L029': [(0, FA('L029', RT, [('Remember', 1, 'REMEMBER', 'this moment.', Y), ('owes', 1, 'THE KING OWES HER', 'his crown', Y)], prop=debt, pev=(('king', 'crown', 'glow'), ('owes', 'string', 'string')), size=100))],
@@ -401,21 +401,21 @@ SC = {
  'L044': [(0, lambda d, F: Still('200', d, 'dolly_in', [Tg(F('captured'), 'A CAPTURED COMMANDER', .05, .12)], (.4, .5))), ('be', Xransom)],
  'L045': [(0, lambda d, F: Still('008', d, 'truck_right', [Tg(F('expected'), 'WAITING FOR THE MONEY', .05, .12)])), ('The', Xbuyer)],
  'L046': [(0, lambda d, F: Still('136', d, 'dolly_in', [bigk(F('never'), 'He never ', 'paid.', .86, 170)], (.6, .4), 'whoosh_soft'))],
- 'L047': [(0, lambda d, F: Mv('006', d, .4, 1., [Tg(F('English'), 'ENGLISH GOLD', .05, .12)], sfx='coins')), ('ten', Xlivres)],
- 'L048': [(0, lambda d, F: Still('004', d, 'truck_left', [Tg(F('want'), 'THE ENGLISH PLAN', .05, .12, 'red')])), (('They', 2), lambda d, F: Still('066', d, 'punch', [St(F('condemned'), 'CONDEMNED', .24, .8)], (.5, .5)))],
+ 'L047': [(0, lambda d, F: Mv('006', d, .4, 1., [Tg(F('English'), 'ENGLISH MONEY', .05, .12)], sfx='coins')), ('ten', Xlivres)],
+ 'L048': [(0, lambda d, F: Still('004', d, 'truck_left', [Tg(F('want'), 'THE ENGLISH PLAN', .05, .86, 'red')])), (('They', 2), lambda d, F: Still('066', d, 'punch', [St(F('condemned'), 'CONDEMNED', .24, .8)], (.5, .5)))],
  'L049': [(0, Xlogic), ('crown', lambda d, F: Still('002', d, 'dolly_in', [bigk(F("Charles's"), 'His crown would be ', 'cursed', .90)]))],
  'L050': [(0, Xaim), ('It', FA('L050', RT, [('attack', 1, 'AN ATTACK ON', 'his crown.', RED)], 'red', prop=target, pev=(('attack', 'target', 'hit'),), punch=('crown',)))],
  'L051': [(0, FA('L051', L, [('history', 1, 'NEW TO YOU?', 'subscribe', Y), ("There's", 1, 'THERE IS A LOT MORE', 'they left out.', Y)], prop=subbtn, pev=(('subscribe', 'sub', 'pop'),)))],
- 'L052': [(0, lambda d, F: Mv('065', d, .3, 1., [Tg(F('Pierre'), 'PIERRE CAUCHON · THE JUDGE', .05, .12, 'red')], 'dolly_in', (.5, .35))), (('a', 1), lambda d, F: Arch('cauchon', d, 'BNF LATIN 5969, PUBLIC DOMAIN', (1.0, 1.08), (.45, .42), [R(F('bishop'), .505, .33, .06, .15, 'red', 'CAUCHON', (1, -1)), R(F('English') - .1, .637, .53, .05, .13, 'yellow', 'JOAN', (1, -1))], 'MEDIEVAL MANUSCRIPT'))],
+ 'L052': [(0, lambda d, F: Mv('065', d, .3, 1., [Tg(F('Pierre'), 'PIERRE CAUCHON · THE JUDGE', .04, .88, 'red')], 'dolly_in', (.5, .35))), (('a', 1), lambda d, F: Arch('cauchon', d, 'BNF LATIN 5969, PUBLIC DOMAIN', (1.0, 1.08), (.45, .42), [R(F('bishop'), .505, .33, .06, .15, 'red', 'CAUCHON', (1, -1)), R(F('English') - .1, .637, .53, .05, .13, 'yellow', 'JOAN', (-1, 1))], 'MEDIEVAL MANUSCRIPT'))],
  'L053': [(0, Xchairs)],
- 'L054': [(0, lambda d, F: Still('001', d, 'truck_right', [Tg(F('record'), 'THE TRIAL RECORD', .05, .12)])), ('we', lambda d, F: Doc(d, 'dicta', [(0, .35, .5, .80), (d, .66, .5, .72)], (), [(.1, 'Joan of Arc, ', 'called the Maid'), (F('close'), 'Close to ', 'her own words')], 'A REAL MANUSCRIPT', src=SW))],
+ 'L054': [(0, lambda d, F: Still('001', d, 'truck_right', [Tg(F('record'), 'THE TRIAL RECORD', .05, .12)])), ('we', lambda d, F: Doc(d, 'dicta', [(0, .27, .5, .54), (max(.8, F('close') - .3), .80, .5, .54), (d, .80, .5, .52)], [(max(.6, F('close') - .6), .745, .28, .99, .9)], [(.1, 'Joan of Arc, ', 'called the Maid'), (F('close'), 'Close to ', 'her own words')], 'A REAL MANUSCRIPT', src=SW))],
  'L055': [(0, lambda d, F: Still('074', d, 'dolly_in', [Ar(F('lawyer') - .1, (.80, .24), (.63, .50), 'yellow', 'NO LAWYER')])), ('The', Xadvise), (('and', 1), lambda d, F: statement(d, 'She turned them ', 'down.', '', .1, UP + '074.jpg', 180))],
  'L056': [(0, lambda d, F: Still('022', d, 'truck_right', [Tg(F('charges'), 'EARLY CHARGES', .05, .12)])), ('her', lambda d, F: Mv('062', d, .3, 1., [Tg(F('sorcery'), 'SORCERY', .05, .12, 'red')], 'dolly_in', (.6, .4))), ('By', Xcharges)],
  'L057': [(0, lambda d, F: Still('021', d, 'crane_down', [bigk(F("men's"), "Men's ", 'clothes', .90)]))],
  'L058': [(0, FA('L058', RT, [('charge', 1, 'THE CHARGE THAT', 'killed her', RED), ('about', 1, 'WAS ABOUT', 'her clothes.', Y)], 'red', prop=clothes, pev=(('about', 'tunic', 'paper_pin'),)))],
  'L059': [(0, lambda d, F: Still('060', d, 'dolly_in', [Tg(F('fire'), 'THREATENED WITH THE FIRE', .05, .12, 'red')])), ('signed', Xsign)],
  'L060': [(0, lambda d, F: Still('072', d, 'dolly_in', [So('DAYS LATER', "Back in men's ", 'clothes', .3)]))],
- 'L061': [(0, lambda d, F: Mv('058', d, .3, .9, [Tg(F('English'), 'ENGLISH GUARDS', .05, .12, 'red'), bigk(F('day'), 'In her cell ', 'day and night', .90)]))],
+ 'L061': [(0, lambda d, F: Mv('058', d, .3, .9, [Tg(F('English'), 'ENGLISH GUARDS', .05, .12, 'red'), bigk(F('day'), 'On guard ', 'day and night', .90)]))],
  'L062': [(0, Vq('070', 'truck_left', [('\u201cIt is more ', 'lawful and suitable', ''), ('for me to wear ', 'man\u2019s dress,', ''), ('being ', 'with men,', ''), ('than to have a ', 'woman\u2019s dress.', '\u201d')], 'JOAN · TRIAL RECORD, TRANSLATION', (.7, .4)))],
  'L063': [(0, lambda d, F: Still('214', d, 'dolly_in', [St(F('relapsed'), 'RELAPSED HERETIC', .57, .17)])), (('The', 1), lambda d, F: statement(d, 'The sentence: ', 'death.', 'ROUEN · MAY 1431', .05, UP + '214.jpg', 190, 'braam', .22))],
  'L064': [(0, lambda d, F: Mv('042', d, .3, 1., [So('30 MAY 1431', 'Rouen, ', 'the last morning', .3)], 'truck_right')), ('the', lambda d, F: Mv('056', d, .4, 1., [Tg(F('Old'), 'THE OLD MARKET', .05, .12)]))],
@@ -427,7 +427,7 @@ SC = {
  'L070': [(0, Xwall(0)), (('and', 1), lambda d, F: Still('079', d, 'dolly_in', [Tg(F('never'), 'MAYBE NOT ON PURPOSE', .05, .12)]))],
  'L071': [(0, Xwall(1))], 'L072': [(0, Xwall(2))], 'L073': [(0, Xwall(3))],
  'L074': [(0, lambda d, F: Mv('210', d, .3, 1., [So('ROUEN · 1449', 'He takes the ', 'city back', .4)])), (('the', 1), lambda d, F: Still('052', d, 'dolly_in', [Tg(max(.1, F('condemned') - .3), 'ROUEN CONDEMNED HER', .05, .12)], (.5, .35)))],
- 'L075': [(0, Xtimeline('NINETEEN YEARS LATER', [('Nineteen', '1431', 'HER DEATH', WH), ('Charles', '1450', 'CASE REOPENED', Y)], UP + '208.jpg')), (('her', 2), lambda d, F: Still('208', d, 'dolly_in', [Tg(.3, 'HER MOTHER DEMANDS JUSTICE', .05, .12)])), ('1456', lambda d, F: Arch('romee', d, SW, (1.0, 1.12), (.55, .34), [Tg(.3, '1456', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('her', 3), lambda d, F: Still('206', d, 'punch', [St(F('null') if d > 1.5 else .5, 'NULL AND VOID', .5, .87)], (.5, .4)))],
+ 'L075': [(0, Xtimeline('NINETEEN YEARS LATER', [('Nineteen', '1431', 'HER DEATH', WH), ('Charles', '1450', 'CASE REOPENED', Y)], UP + '208.jpg')), (('her', 2), lambda d, F: Still('208', d, 'dolly_in', [Tg(.3, 'HER MOTHER DEMANDS JUSTICE', .05, .12)])), ('1456', lambda d, F: Arch('romee', d, SW, (1.0, 1.12), (.55, .34), [Tg(.3, 'THE 1456 RETRIAL', .023, .16)], 'MEDIEVAL MANUSCRIPT')), (('her', 3), lambda d, F: Still('206', d, 'punch', [St(F('null') if d > 1.5 else .5, 'NULL AND VOID', .5, .87)], (.5, .4)))],
  'L076': [(0, Xgold), (('clearing', 2), lambda d, F: Still('204', d, 'dolly_in', [bigk(F('crown'), 'Clearing ', 'his crown', .90)], (.6, .4)))],
  'L077': [(0, FA('L077', RT, [("didn't", 1, "HE DIDN'T SAVE", 'her life.', RED)])), ('But', lambda d, F: Mv('212', d, .4, 1., [bigk(F('save'), 'He saved ', 'his crown.', .88)]))],
  'L078': [(0, FA('L078', L, [('verdict', 1, 'SO, THE', 'verdict.', Y)], 'red', size=150))],

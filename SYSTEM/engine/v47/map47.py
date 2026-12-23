@@ -44,7 +44,7 @@ def relief():
     return _el
 class Base:
     """static canvas for a lon/lat box; terr = {territory: (colour, fill)}; each territory is its own additive layer so it can fade in"""
-    def __init__(s, lon0, lon1, lat0, lat1, cw=3600, terr=()):
+    def __init__(s, lon0, lon1, lat0, lat1, cw=3600, terr=(), pocket=None):
         s.k = math.cos(math.radians((lat0 + lat1) / 2)); s.lon0, s.lat1 = lon0, lat1; s.sc = cw / ((lon1 - lon0) * s.k); s.w, s.h = cw, int((lat1 - lat0) * s.sc)
         X = lon0 + (np.arange(s.w, dtype=np.float32) + .5) / (s.sc * s.k); Y = lat1 - (np.arange(s.h, dtype=np.float32) + .5) / s.sc; el = relief()
         mx, my = np.meshgrid((X + 8) * 200, (53 - Y) * 200); sh = cv2.remap(el, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
@@ -54,6 +54,11 @@ class Base:
             if not ps: continue
             cv2.fillPoly(land, ps, 255, cv2.LINE_AA, 3); cv2.polylines(bord, ps, True, 255, 2, cv2.LINE_AA, 3) if k != 'LAND' else None
             if k in terr: m = np.zeros((s.h, s.w), np.uint8); cv2.fillPoly(m, ps, 255, cv2.LINE_AA, 3); s.m[k] = m
+        if pocket:                                                                          # French-held Champagne and Oise towns after the 1429 march
+            pm = np.zeros((s.h, s.w), np.uint8); cv2.fillPoly(pm, [np.round(s.px(bez(pocket + pocket[:1], 240)) * 8).astype(np.int32)], 255, cv2.LINE_AA, 3)
+            for k in ('ENG', 'BUR'):
+                if k in s.m: s.m[k] = cv2.min(s.m[k], 255 - pm)
+            if 'CHA' in s.m: s.m['CHA'] = cv2.max(s.m['CHA'], pm)
         yy = np.linspace(0, 1, s.h, dtype=np.float32)[:, None, None]; sea = np.array([44, 27, 13], np.float32) * (1 - yy) + np.array([58, 37, 18], np.float32) * yy
         gr = np.zeros((s.h, s.w), np.uint8)
         for v in range(int(lon0 // 10) * 10, int(lon1) + 10, 10): x = int((v - lon0) * s.k * s.sc); cv2.line(gr, (x, 0), (x, s.h), 255, 1)
@@ -79,6 +84,7 @@ def base(key, **kw):
     return _B[key]
 T3 = {'ENG': ('red', .36), 'BUR': ('orange', .34), 'CHA': ('cyan', .30), 'BRI': ('grey', .20)}
 BASES = {'france': dict(lon0=-5.6, lon1=9.4, lat0=42.2, lat1=51.6, cw=3600, terr=T3), 'north': dict(lon0=-.6, lon1=6.6, lat0=46.6, lat1=50.6, cw=3600, terr=T3)}
+BASES['north1430'] = dict(BASES['north'], pocket=[(2.75, 48.25), (2.8, 48.75), (2.42, 49.12), (2.0, 49.32), (2.02, 49.56), (2.6, 49.55), (2.92, 49.5), (3.5, 49.68), (4.05, 49.62), (4.45, 49.3), (4.6, 48.9), (4.45, 48.45), (4.2, 48.1), (3.6, 47.85), (3.0, 47.8)])
 def bez(p, n=60):
     """smooth Catmull-Rom line through lon/lat points"""
     p = np.asarray(p, float)

@@ -1,9 +1,9 @@
 #!/bin/bash
-# final 1440p master: splices the patched stretches, upscales in 3 parallel parts, joins, adds the mix. fin.sh out.mp4
-set -e; cd /home/claude/v47/rd; Q="-c:v libx264 -preset veryfast -crf 12 -pix_fmt yuv420p"
+# final 1440p master: splices the patched stretches, upscales chunk by chunk (3 at once), joins, adds the mix.
+# fin.sh out.mp4 (all chunks) | PARTS="1 7" fin.sh out.mp4 (re-encodes only those chunks) | PARTS="0 2" fin.sh - (encodes, no join)
+set -e; cd /home/claude/v47/rd; ALL="0 1 2 3 4 5 6 7 8 9 10"
 python3 ../code/splice47.py  # patches: q_<firstframe>_<endframe>.mp4, whole-video frame numbers, inside one 1230-frame chunk
-part() { local vf="scale=2560:1440:flags=lanczos,unsharp=5:5:0.45:5:5:0"; rm -f l$1.txt; for c in $2; do echo "file '$PWD/c$c.mp4'" >> l$1.txt; done; ffmpeg -v error -y -f concat -safe 0 -i l$1.txt -an -vf "$vf" -c:v libx264 -threads ${TH:-2} -preset fast -crf 19 -maxrate 6.4M -bufsize 12.8M -profile:v high -pix_fmt yuv420p -g 60 -r 30 -colorspace bt709 -color_primaries bt709 -color_trc bt709 f$1.mp4; }
-P=${PARTS:-1 2 3}  # PARTS="3" re-encodes only that part when only its chunks changed
-case $P in *1*) part 1 "0 1 2 3" & ;; esac; case $P in *2*) part 2 "4 5 6 7" & ;; esac; case $P in *3*) part 3 "8 9 10" & ;; esac; wait
-printf "file '%s'\n" $PWD/f1.mp4 $PWD/f2.mp4 $PWD/f3.mp4 > lf.txt
+printf '%s\n' ${PARTS:-$ALL} | xargs -P 3 -I{} ffmpeg -nostdin -v error -y -i c{}.mp4 -an -vf "scale=2560:1440:flags=lanczos,unsharp=5:5:0.45:5:5:0" -c:v libx264 -threads ${TH:-2} -preset fast -crf 19 -maxrate 6.4M -bufsize 12.8M -profile:v high -pix_fmt yuv420p -g 60 -r 30 -colorspace bt709 -color_primaries bt709 -color_trc bt709 f{}.mp4
+[ "$1" = - ] && exit 0
+for c in $ALL; do echo "file '$PWD/f$c.mp4'"; done > lf.txt
 ffmpeg -v error -y -f concat -safe 0 -i lf.txt -i ../au/v47_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -cutoff 18000 -movflags +faststart -shortest "$1"; ffprobe -v error -show_entries stream=codec_type,width,height,nb_frames,duration -of csv=p=0 "$1"; ls -la "$1"

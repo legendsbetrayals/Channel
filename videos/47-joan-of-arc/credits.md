@@ -4,7 +4,7 @@ Budget: up to 6,000 Artlist credits for this video (Hassan, 23 Dec 2026). Balanc
 
 | What | Where | Credits |
 |---|---|---|
-| 84 stills and the creator portrait | Google Flow, Nano Banana 2.1 | 0 |
+| 89 stills and the creator portrait | Google Flow, Nano Banana 2.1 | 0 |
 | 15 music tracks | Epidemic Sound (subscription) | 0 |
 | Clip 092, Joan rides (4 s, 1080p) | Artlist, Kling 4.5 Preview | 1,160 |
 | Clip 101, the gate shuts (4 s, 1080p) | Artlist, Kling 4.5 Preview | 1,160 |

@@ -10,10 +10,11 @@ def M(t, n, fx, st=.3): return (t, 'cl', CL + n + '.mp4', (fx, st)) if os.path.e
 L = lambda l, k=0: LN[l][k]
 G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # start of shot k of a line in the long video
 # (story time from, to, [(from, kind, source, extra)])   kind: face | st (still: x focus) | cl (clip: x focus, start) | fit (finished 16:9 frame, crop width)
+WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()) if y.lower().startswith(w))     # when a word of a line is spoken
 SEG = [(0., L('L002') - .02, [(0., 'face', 'L001', 0), (1.62, 'st', UP + '044.jpg', .5), (2.75, 'face', 'L001', 0)]),
-       (L('L007') - .06, L('L009') - .12, [M(L('L007') - .06, '092', .52), M(G('L007', 1), '110', .5), (L('L008') - .02, 'st', UP + '128.jpg', .36)]),
+       (L('L007') - .06, L('L009') - .12, [M(L('L007') - .06, '092', .52), (G('L007', 1), 'st', UP + '144.jpg', .5), M(G('L007', 2), '110', .5), (L('L008') - .02, 'st', UP + '128.jpg', .36)]),
        (L('L034') - .06, L('L037', 1) + .2, [M(L('L034') - .06, '014', .5), (L('L034') + 2.55, 'st', UP + '079.jpg', .42), (G('L035', 0), 'st', UP + '013.jpg', .5), (G('L035', 1), 'fit', 'c4', 1900), M(G('L036', 0), '101', .5), (G('L037', 0), 'st', UP + '078.jpg', .5)]),
-       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (G('L045', 1), 'st', UP + '108.jpg', .5), (G('L046', 0), 'st', UP + '136.jpg', .58), M(G('L047', 0), '006', .45), (G('L047', 1), 'fit', 'c5', 1900)])]
+       (L('L045') - .06, L('L047', 1) + .15, [(L('L045') - .06, 'st', UP + '070.jpg', .55), (G('L045', 1), 'st', UP + '108.jpg', .5), (G('L046', 0), 'st', UP + '136.jpg', .58), M(G('L047', 0), '006', .45), (G('L047', 1), 'fit', 'c5', 1900), (WL('L047', 'price') - .1, 'st', UP + '140.jpg', .5)])]
 C0 = {f'c{i}': 41. * i for i in range(11)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
 DUR = T + END
@@ -64,6 +65,8 @@ def frame(t):
     i = max(k for k, o in enumerate(OFF) if t >= o - 1e-6); s = SEG[i][0] + t - OFF[i]; fr = picture(i, s) * VG; k = i
     c = s - CLAP
     if i == 0 and 0 <= c < .1: fr = fr * (.35 + 6 * c) + 225 * (.65 - 6 * c)
+    nt = next((t - q for q, e in ((1.62, 2.75), (OFF[1], OFF[1] + 3.4)) if q <= t < e), None)                       # her name, big, on her first two pictures
+    if nt is not None: im, p, bs, ad = CT.word('JOAN OF ARC', 'inter', 118, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, 330 - bs + (1 - u) * 24, u)
     g = next((q for q in CAP if q[0] - .02 <= t < q[1]), None)
     if g:
         ws = [(w.upper(), Y if ''.join(ch for ch in w.lower() if ch.isalnum()) in KEY else WH) for w in g[2]]; sz = 112
@@ -74,15 +77,25 @@ def frame(t):
         for w, c in ws: im, p, bs, ad = CT.word(w, 'inter', sz, c); CT.over(fr, im, x - p, y - bs + (1 - u) * 22, u); x += ad + sz * .26
     return fr
 def audio(out):
-    vf, _ = sf.read(V + 'au/voice_fx.wav', dtype='float32'); n = int(DUR * SR); a = np.zeros((n, 2), np.float32); k = int(.03 * SR)
-    for (s0, s1, _), o in zip(SEG, OFF): q = vf[int(s0 * SR):int(s1 * SR)].copy(); q[:k] *= np.linspace(0, 1, k)[:, None]; q[-k:] *= np.linspace(1, 0, k)[:, None]; i = int(o * SR); a[i:i + len(q)] += q[:n - i]
-    import make47 as M; m = M.load(M.MUSIC[1][1]); s = M.strong(m, DUR + .5); m = m[int(s * SR):int(s * SR) + n].copy(); m *= .16 / np.sqrt((m ** 2).mean()); g = np.full(n, 10 ** (-14.5 / 20), np.float32); g[int(T * SR):] = 10 ** (-5 / 20); c = int(CLAP * SR); g[c:int(OFF[1] * SR)] = 0; g = np.convolve(g, np.ones(2400) / 2400, 'same'); m *= g[:, None]; m[-SR:] *= np.linspace(1, 0, SR)[:, None]; sf.write('/tmp/s.wav', a + m, SR, subtype='FLOAT')
-    o = subprocess.run(['ffmpeg', '-i', '/tmp/s.wav', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/s.wav', '-af', f'volume={-13.2 - I}dB,aresample=192000,alimiter=limit=0.80:level=false:attack=1.5:release=60,aresample=48000', out])
+    """phone-first mix (creator's rule, 23 Dec 2026): the voice is always clearly on top. Voice evened out and lifted; music 20 dB and effects 16 dB under every spoken word; the bed only comes up where nobody speaks."""
+    n = int(DUR * SR); a, f = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32); k = int(.03 * SR); hop = 2400; db = lambda x: 10 ** (x / 20)
+    for stem, dst in (('voice', a), ('fx', f)):
+        vf, _ = sf.read(V + f'au/stem_{stem}.wav', dtype='float32')
+        for (s0, s1, _), o in zip(SEG, OFF): q = vf[int(s0 * SR):int(s1 * SR)].copy(); q[:k] *= np.linspace(0, 1, k)[:, None]; q[-k:] *= np.linspace(1, 0, k)[:, None]; i = int(o * SR); dst[i:i + len(q)] += q[:n - i]
+    c = int(CLAP * SR); sf.write('/tmp/sv.wav', a, SR, subtype='FLOAT')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/sv.wav', '-af', 'highpass=f=85,equalizer=f=3000:t=q:w=1:g=2.5,acompressor=threshold=-24dB:ratio=3:attack=6:release=120:makeup=1', '-c:a', 'pcm_f32le', '/tmp/svc.wav']); a, _ = sf.read('/tmp/svc.wav', dtype='float32'); a = np.pad(a, ((0, max(0, n - len(a))), (0, 0)))[:n]
+    lv = lambda x: np.sqrt((x[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(a); ref = np.percentile(Lv, 80); talk = Lv > ref * db(-20); sp = np.maximum.reduce([np.roll(talk, q) for q in range(-3, 6)]).astype(np.float32); T = np.arange(n) / hop - .5; up = lambda x: np.interp(T, np.arange(len(x)), x)[:, None].astype(np.float32)
+    import make47 as M; m = M.load(M.MUSIC[1][1]); s = M.strong(m, DUR + .5); m = m[int(s * SR):int(s * SR) + n].copy(); m *= ref / np.sqrt((m ** 2).mean()); g = np.where(sp > .5, db(-20), db(-11)); g[int((DUR - END) * SR) // hop:] = db(-2); g[c // hop:int(OFF[1] * SR) // hop] = 0; m *= up(np.convolve(g, np.ones(5) / 5, 'same')); m[-SR:] *= np.linspace(1, 0, SR)[:, None]
+    f *= up(np.convolve(np.where(sp > .5, db(-3), db(-1)), np.ones(3) / 3, 'same')); near = lambda x: np.maximum.reduce([np.roll(x, q) for q in (-1, 0, 1)])
+    for b, d in ((m, -20), (f, -16)): r = np.where(talk, np.minimum(1, np.maximum(Lv, ref * .35) * db(d) / (near(lv(b)) + 1e-7)), 1); b *= up(np.minimum.reduce([np.roll(r, q) for q in (-2, -1, 0, 1, 2)]))
+    w = Lv > ref * db(-12); r = 20 * np.log10(Lv[w] / (lv(m + f)[w] + 1e-7)); print(f'voice over music + effects on words: median {np.median(r):.1f} dB, 5th percentile {np.percentile(r, 5):.1f} dB, lowest {r.min():.1f} dB'); assert np.percentile(r, 5) >= 12
+    sf.write('/tmp/s.wav', a + m + f, SR, subtype='FLOAT')
+    o = subprocess.run(['ffmpeg', '-i', '/tmp/s.wav', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/s.wav', '-af', f'volume={-12.6 - I}dB,aresample=192000,alimiter=limit=0.74:level=false:attack=1.5:release=60,aresample=48000', out])
 if __name__ == '__main__':
     print('length', round(DUR, 1), 'captions', len(CAP)); fin = lambda t: np.clip(core.grade(frame(t)) if False else frame(t), 0, 255).astype(np.uint8)
     if sys.argv[1] == '--test':
         ts = np.linspace(.5, DUR - .5, 20); I = [cv2.resize(fin(t), (270, 480), interpolation=3) for t in ts]; cv2.imwrite(sys.argv[2], np.vstack([np.hstack(I[i:i + 7]) if len(I[i:i + 7]) == 7 else np.hstack(I[i:i + 7] + [I[0] * 0] * (7 - len(I[i:i + 7]))) for i in range(0, 20, 7)]))
     else:
-        audio('/tmp/short.wav'); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-i', '/tmp/short.wav', '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', sys.argv[1]], stdin=subprocess.PIPE)
+        audio('/tmp/short.wav'); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-i', '/tmp/short.wav', '-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '256k', '-cutoff', '18000', '-movflags', '+faststart', '-shortest', sys.argv[1]], stdin=subprocess.PIPE)
         for i in range(int(DUR * FPS)): p.stdin.write(fin(i / FPS).tobytes())
         p.stdin.close(); p.wait()

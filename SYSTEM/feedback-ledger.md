@@ -66,3 +66,16 @@
   - A picture never stays longer than 5 s, and no 45 s stretch passes without a moving clip (gate CLIP).
   - The project file store adds a small content-credentials box to every MP4, so checksums differ from the render; compare the streams (`ffmpeg -c copy -f md5 -`), not the file.
 - V46 v4 approved by Hassan (23 Dec 2026): "not a single flaw", "visualistic and engaging and ultra retentive"; he wants every future video like this. It is now the house standard (production skill, "Approved style: video 46"). Do not change its look, pace or sound without his ask.
+- V47 Joan of Arc, independent review (23 Dec 2026, all fixed before delivery):
+  - Look at every clip and still at full size for things that did not exist yet: a wristwatch on an armourer, a Victorian top hat in a court crowd. Crop, repaint or remake.
+  - A person's fixed marks (an eyepatch, a scar) stay on the same side in every picture; mirror the still when needed.
+  - A map drawn for one year is not reused for the next: after the 1429 march the Champagne and Oise towns are French (`pocket` in `map47.py`).
+  - The big text of an explainer lands at least 2 s before its cut, never on the last word.
+  - SOURCE lines are size 24 on a dark strip in every scene type, documents included. Photo cards on graphics carry one too.
+  - Do not name an event on an old miniature unless the source page names it ("A French coronation, manuscript").
+  - A caption matches what the picture shows ("On guard day and night" over guards outside a door).
+  - When a vertical painting is re-cropped for text, check that the main person is still in the frame.
+  - A finished Artlist clip can carry the wrong start picture: compare each clip with its still before it goes in.
+  - Encode the final AAC with an 18 kHz cutoff: it removes the overshoots that broke the true-peak limit.
+- Creator's rule, 23 Dec 2026 (about the V46 Short): his voice was too quiet and the music and effects "way louder"; "make it your rule to be proper audible". In every Short and long video the voice is clearly on top. V47 build (`short47.py`): voice evened out and lifted at 3 kHz, music 20 dB and effects 16 dB under every spoken word; the script stops if fewer than 95 % of words have 12 dB of clearance. Measured on the V47 Short: median about 20 dB.
+- V47 second review (23 Dec): men in clips by a cathedral wore modern caps; watch every clip at full size for hats, watches and glasses before it goes in. A Short names its subject in big type in the first 2 seconds.

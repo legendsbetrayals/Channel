@@ -48,7 +48,7 @@ def photo(name, w, h, cy=.35, tone='sepia', cap=None, src=None, blank=False):
         d.text((b + 2, h + b + 8), cap, font=CT.font('mono', sz), fill=(28, 24, 22))
     ss = 24
     while src and CT.font('mono_m', ss).getlength(src) > w - 4: ss -= 1
-    if src: d.text((b + 2, h + b + (58 if cap else 6)), src, font=CT.font('mono_m', ss), fill=(92, 84, 76))
+    if src: d.text((b + 2, h + b + (58 if cap else 6)), src, font=CT.font('mono_m', ss), fill=(44, 38, 34))
     c[..., :3] = np.asarray(pil)[..., ::-1]; _sp[k] = out; return out
 def paper(w, h, draw, col=(226, 214, 188), key=None):
     """paper sheet sprite; draw(d) uses PIL on it"""
@@ -109,7 +109,7 @@ class Doc:
             if cur: e = cur[-1]; text(fr, [(e[1], 'serif', WH), (e[2], 'key', Y, (Y, 20, 2))], 78, W / 2, 925, t, e[0])
         for q in s.stamps: stamp(fr, t, q[0], q[1], q[2], q[3], q[4] if len(q) > 4 else 'red', q[5] if len(q) > 5 else -9)
         if s.kick: CT.panel(fr, (0, 0, (CT.kw(s.kick) + 150) / .75, 170), r=60, feather=50, a=.8); CT.kicker(fr, s.kick, 60 + CT.kw(s.kick) / 2, 64, t, .1)
-        if s.src: mono(fr, 'SOURCE: ' + s.src, W - 40, H - 26, 20, (190, 196, 204), 1, 'r', 1)
+        if s.src: tw = CT.word('SOURCE: ' + s.src, 'mono', 24, WH, 1)[3]; fr[H - 62:H - 18, int(W - 54 - tw):W - 26] *= .35; mono(fr, 'SOURCE: ' + s.src, W - 40, H - 32, 24, (235, 238, 242), 1, 'r', 1)
         return fr
 def person_card(d, name, t_name, kick, big, kw, facts, src, side=0, col=Y, cy=.2, extra=None, bg='room'):
     """character card with the REAL photo, name and 2-3 facts that land on their words [(t, text)]"""
