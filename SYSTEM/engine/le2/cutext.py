@@ -83,14 +83,16 @@ def kicker(fr, txt, cx, y, t=10, t0=0.0, col=WH):
         yy = int(y + 58 * S); x0 = int(cx - adv / 2); cv2.rectangle(fr, (x0, yy), (int(x0 + adv * uw), yy + 3), RED[::-1], -1)
     return adv
 
+_pm = {}
 def panel(fr, box, r=200, feather=90, a=0.62):
-    """feathered blurred dark panel around text only (Story Overlay / Chapter)"""
-    H, W = fr.shape[:2]; x0, y0, x1, y1 = [int(v * S) if i else int(v * S) for i, v in enumerate(box)]
-    m = np.zeros((H // 4, W // 4), np.float32); cv2.rectangle(m, (x0 // 4, y0 // 4), (x1 // 4, y1 // 4), 1, -1)
-    m = cv2.GaussianBlur(m, (0, 0), feather * S / 4); m = cv2.resize(m, (W, H))[..., None]
-    bl = cv2.GaussianBlur(fr, (0, 0), 14)
-    fr[:] = fr * (1 - m * 0.8) + bl * m * 0.8
-    fr[:] = fr * (1 - m * a) + np.array([14, 8, 6], np.float32) * m * a
+    """feathered blurred dark panel around text only (Story Overlay / Chapter); the mask is cached and the blur runs at quarter size"""
+    H, W = fr.shape[:2]; x0, y0, x1, y1 = [int(v * S) for v in box]; k = (H, W, x0, y0, x1, y1, feather)
+    if k not in _pm:
+        m = np.zeros((H // 4, W // 4), np.float32); cv2.rectangle(m, (x0 // 4, y0 // 4), (x1 // 4, y1 // 4), 1, -1)
+        m = cv2.resize(cv2.GaussianBlur(m, (0, 0), feather * S / 4), (W, H)); q = np.where(m.max(1) > .004)[0]; p = np.where(m.max(0) > .004)[0]; b = (q[0], q[-1] + 1, p[0], p[-1] + 1); _pm[k] = (b, m[b[0]:b[1], b[2]:b[3], None])
+    (a0, a1, b0, b1), m = _pm[k]; R = fr[a0:a1, b0:b1]; h, w = R.shape[:2]
+    bl = cv2.resize(cv2.GaussianBlur(cv2.resize(R, (max(1, w // 4), max(1, h // 4)), interpolation=cv2.INTER_AREA), (0, 0), 3.5), (w, h))
+    fr[a0:a1, b0:b1] = R * (1 - m * .8) * (1 - m * a) + bl * m * .8 * (1 - m * a) + np.array([14, 8, 6], np.float32) * m * a
 
 def letterbox(fr, h=130):
     hh = int(h * S); fr[:hh] = 0; fr[-hh:] = 0
