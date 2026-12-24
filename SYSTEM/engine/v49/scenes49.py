@@ -298,6 +298,16 @@ def Xboard(k):
             if k == 1: AN.stamp(fr, t, F('copy'), 'ONLY A COPY', .5, .55, 'red', -7)
         return Ex(d, fn, [(0., 'board', 'paper_pin')] + ([(.1, 'string', 'string')] if k else []) + [(e, 'text', 'hit')] + ([(F('copy'), 'stamp', 'stamp')] if k == 1 else []), 'room')
     return mk
+def Xguard(d, F):
+    a, b = F('Peter'), F('Ropsha')
+    def fn(fr, t):
+        port(fr, 'alexei2', 560, 530, 500, 620, ramp(t, -.1, .3), -2, 'ALEXEI ORLOV', sc=1 + .012 * t); mono(fr, '1762', 1010, 330, 60, RED, 1, 'l', 4); text(fr, [('He guards ', 'serif', WH), ('Peter', 'key', Y, (Y, 22, 3))], 110, 1010, 450, t, a, 'l'); mono(fr, '1796', 1010, 640, 60, RED, ramp(t, b, .3), 'l', 4); text(fr, [('Paul ', 'serif', WH), ('sends for him', 'key', Y, (Y, 22, 3))], 110, 1010, 760, t, b, 'l')
+    return Ex(d, fn, [(0, 'photo', 'paper_pin'), (a, 'text', 'tick_big'), (b, 'text2', 'hit')], 'room')
+def Xpunish(d, F):
+    a, b = .15, F('carry')
+    def fn(fr, t):
+        put(fr, parch(1300, 780, 'ALEXEI ORLOV, 1796', ()), W / 2, 550, ramp(t, -.1, .3), 1, 1 + .012 * t); text(fr, [('Charges: ', 'serif', INK), ('none', 'key', DRED, (RED, 20, 3))], 130, 430, 480, t, a, 'l'); text(fr, [('Punishment: ', 'serif', INK), ('the crown', 'key', DRED, (RED, 20, 3))], 116, 430, 700, t, b, 'l')
+    return Ex(d, fn, [(0, 'paper', 'paper_pin'), (a, 'line', 'tick_big'), (b, 'line2', 'boom')], 'room')
 def Xindex(d, F):
     B_ = [('TRUST BROKEN', 8, F('Betrayal') + .1), ('DAMAGE', 6, F('Catherine') - .1), ('COLDNESS', 8, F('scores'))]
     def fn(fr, t):
@@ -372,7 +382,7 @@ SC = {
  'L036': [(0, lambda d, F: Still('letters3', d, 'dolly_in', [Tg(F('third'), 'A THIRD LETTER', .05, .12)])), (('the', 2), lambda d, F: Seal(Still('confess', d, 'dolly_in', [bigk(F('confess') - .1, 'It seems to ', 'confess.', .88)])))],
  'L037': [(0, lambda d, F: Still('dinner', d, 'truck_right', [Tg(F('says'), 'WHAT THE LETTER SAYS', .05, .12)])), ('fight', lambda d, F: Mv('fight', d, .3, 1., [Tg(.2, 'RECONSTRUCTION', .05, .12)], 'punch', sfx='slam')), ('Before', lambda d, F: Still('pull', d, 'truck_left', [])), ('he', lambda d, F: Still('overturned', d, 'dolly_in', [Dark(.35, .8, .45)], sfx='whoosh_soft'))],
  'L038': [(0, Xbegs)],
- 'L039': [(0, Xorig), (('The', 2), lambda d, F: Arch('rost', d, 'SHAKKO' + BY4, (1.02, 1.14), (.62, .3), [Tg(F('Count'), 'COUNT ROSTOPCHIN', .023, .86)], 'THE ONLY SOURCE')), (('a', 1), Xtimeline('WHEN DID THE COPY APPEAR?', [(.1, '1762', 'PETER DIES', RED), ('decades', 'LATER', 'DECADES PASS: A COPY', Y)])), ('Some', lambda d, F: Still('copyist', d, 'dolly_in', [St(F('doubt'), 'DOUBTED', .5, .80)]))],
+ 'L039': [(0, Xorig), (('The', 2), lambda d, F: Arch('rost', d, 'SHAKKO' + BY4, (1.02, 1.14), (.62, .3), [Tg(F('Count'), 'COUNT ROSTOPCHIN', .023, .86)], 'THE ONLY SOURCE')), (('a', 1), Xtimeline('WHEN DID THE COPY APPEAR?', [(.1, '1762', 'PETER DIES', RED), ('decades', 'LATER', 'A COPY APPEARS', Y)])), ('Some', lambda d, F: Still('copyist', d, 'dolly_in', [St(F('doubt'), 'DOUBTED', .5, .80)]))],
  'L040': [(0, FA('L040', L, [('letter', 1, 'ONE LETTER COULD', 'answer it.', Y), ('nobody', 1, 'AND NOBODY CAN', 'prove it.', RED)], 'cold', prop=qchip, pev=(('nobody', 'question', 'type_short'),), size=112))],
  'L041': [(0, 'CONT'), ('hard', lambda d, F: Still('catrule', d, 'dolly_in', [Tg(F('ten'), 'TEN YEARS LATER', .05, .12)])), ('Russia', lambda d, F: Still('whisper', d, 'truck_right', [Tg(F('rumour'), 'A RUMOUR', .05, .12, 'red')])), ('Peter', lambda d, F: statement(d, 'Peter III is ', 'alive.', 'THE RUMOUR', .05, UP + 'whisper.jpg', 190, 'boom', .2))],
  'L042': [(0, lambda d, F: Mv('pugspeak', d, .3, 1., [Tg(F('Yemelyan'), 'YEMELYAN PUGACHEV', .05, .12, 'red')])), ('announced', lambda d, F: Seal(Arch('pug', d, SW, (1.02, 1.12), (.5, .28), [], '_\u201cI AM PETER III\u201d'))), ('Peter', lambda d, F: Still('pugthrone', d, 'crane_up', [Tg(.2, 'A FALSE EMPEROR', .05, .12, 'red')])), (('he', 2), lambda d, F: Still('escaped', d, 'truck_left', [Tg(F('escaped'), 'HIS STORY: HE ESCAPED', .05, .12)]))],
@@ -380,18 +390,18 @@ SC = {
  'L044': [(0, lambda d, F: Still('court', d, 'dolly_in', [Tg(F('court'), 'HIS OWN COURT', .05, .12)])), ('and', Xnames)],
  'L045': [(0, lambda d, F: Mv('torches', d, .3, 1., [Tg(F('Volga') - .4, 'ALONG THE VOLGA, 1774', .05, .12, 'red')], 'truck_right'))],
  'L046': [(0, FA('L046', RT, [('crown', 1, 'SHE TOOK', 'his crown.', Y), ('name', 1, 'NOW HIS NAME', 'comes back.', RED)], 'red', punch=(('take', 1),), size=112))],
- 'L047': [(0, lambda d, F: Still('handed', d, 'truck_left', [Tg(F('Cossacks'), 'BETRAYED BY HIS OWN MEN', .05, .12, 'red')])), (('In', 2), lambda d, F: Still('cage', d, 'dolly_in', [Tg(F('January'), 'JANUARY 1775', .05, .12)], sfx='cage')), ('he', lambda d, F: Arch('pugexec', d, SW, (1.05, 1.18), (.5, .45), [], 'MOSCOW, 1775: OLD PRINT'))],
+ 'L047': [(0, lambda d, F: statement(d, 'Betrayed by ', 'his own men', '1774', .5, 'grid', 150, 'boom')), ('Cossacks', lambda d, F: Still('handed', d, 'truck_left', [Tg(F('handed'), 'HANDED OVER', .05, .12, 'red')])), (('In', 2), lambda d, F: Still('cage', d, 'dolly_in', [Tg(F('January'), 'JANUARY 1775', .05, .12)], sfx='cage')), ('he', lambda d, F: Arch('pugexec', d, SW, (1.05, 1.18), (.5, .45), [], 'MOSCOW, 1775: OLD PRINT'))],
  'L048': [(0, FA('L048', L, [('alive', 1, 'ONE MAN IS', 'still alive', Y), ('secret', 1, 'AND CARRYING', 'a secret.', RED)], size=120)), ('Subscribe', FA('L048', RT, [('Subscribe', 1, 'NEW TO YOU?', 'subscribe', Y)], prop=subbtn, pev=(('Subscribe', 'sub', 'pop'),)))],
  'L049': [(0, 'CONT'), ('thirty', Mgrow), ('She', lambda d, F: Arch('catold', d, SW, (1.02, 1.14), (.5, .27), [Tg(F('November'), 'SHE DIES IN 1796', .023, .86, 'red')], 'CATHERINE, 1794'))],
  'L050': [(0, lambda d, F: person_card(d, 'paul', F('Paul'), 'HER SON', 'Emperor ', 'Paul', [(F('emperor') + .1, 'EMPEROR FROM 1796')], SW, side=1, cy=.12)), ('and', lambda d, F: Still('pauldesk', d, 'dolly_in', [Tg(F('honoured'), "HIS FATHER'S MEMORY", .05, .12)])), ('father', Xpaul)],
- 'L051': [(0, lambda d, F: Mv('dig', d, .3, 1., [Tg(F('days'), 'WITHIN DAYS', .05, .12)], 'crane_down')), ('dug', lambda d, F: Seal(Still('opentomb', d, 'dolly_in', [Tg(.8, 'AFTER 34 YEARS', .05, .12, 'red')])))],
+ 'L051': [(0, lambda d, F: statement(d, 'Within ', 'days', 'NOVEMBER 1796', .02, 'grid', 210, 'boom')), ('his', lambda d, F: Mv('dig', d, .3, 1., [Tg(F('body') - .3, 'THE MONASTERY GRAVE', .05, .12)], 'crane_down')), ('from', lambda d, F: Seal(Still('opentomb', d, 'dolly_in', [Tg(.8, 'AFTER 34 YEARS', .05, .12, 'red')])))],
  'L052': [(0, lambda d, F: Mv('crowncoffin', d, .3, 1., [Tg(F('crowned'), 'CROWNED AFTER DEATH', .05, .12)])), ('set', lambda d, F: Still('twocoffins', d, 'truck_right', [])), ('then', lambda d, F: Arch('tomb3', d, 'DEROR AVI' + BY3, (1.04, 1.18), (.5, .55), [Tg(.5, 'PETER AND PAUL CATHEDRAL', .023, .86)], 'THEIR REAL TOMBS'))],
  'L053': [(0, FA('L053', RT, [('Side', 1, 'SIDE BY SIDE', 'forever.', Y), ('son', 1, 'BY ORDER OF', 'their son.', RED)], 'cold', size=124))],
  'L054': [(0, Xquestion)],
  'L055': [(0, Xboard(0))], 'L056': [(0, Xboard(1))], 'L057': [(0, Xboard(2))],
  'L058': [(0, lambda d, F: Mv('procession', d, .3, 1., [Tg(F('funeral'), 'THE FUNERAL, DECEMBER 1796', .05, .12)], 'truck_left')), ('Paul', lambda d, F: Arch('burialdet', d, SW, (1.03, 1.2), (.45, .55), [], 'A REAL DRAWING OF IT')), ('one', lambda d, F: Still('oldman', d, 'dolly_in', [Tg(F('job') - .2, 'ONE OLD MAN', .05, .12, 'red')]))],
- 'L059': [(0, lambda d, F: Seal(Still('orlovcrown', d, 'dolly_in', [bigk(max(.75, F('Orlov')), 'Alexei ', 'Orlov', .74), Susp(1.05, 9, 10)]))), ('guarded', lambda d, F: Arch('alexei2', d, SW, (1.02, 1.14), (.5, .16), [Tg(F('Ropsha') - .3, 'HE GUARDED PETER', .023, .86, 'red')], 'REAL PORTRAIT')), ('was', lambda d, F: Mv('walkbehind', d, .3, 1., [], 'dolly_out')), (('the', 2), lambda d, F: Still('crownclose', d, 'dolly_in', [bigk(F('crown') - .1, 'The dead man\u2019s ', 'crown', .88)]))],
- 'L060': [(0, FA('L060', L, [('never', 1, 'PAUL NEVER', 'charged him.', Y), ('made', 1, 'HE MADE HIM', 'carry it.', RED)], 'red', punch=('everyone',), size=112))],
+ 'L059': [(0, lambda d, F: Seal(Still('orlovcrown', d, 'dolly_in', [bigk(max(.75, F('Orlov')), 'Alexei ', 'Orlov', .74), Susp(1.05, 9, 10)]))), ('guarded', Xguard), ('was', lambda d, F: Mv('walkbehind', d, .3, 1., [], 'dolly_out')), (('the', 2), lambda d, F: Still('crownclose', d, 'dolly_in', [bigk(F('crown') - .1, 'The dead man\u2019s ', 'crown', .88)]))],
+ 'L060': [(0, FA('L060', L, [('never', 1, 'PAUL NEVER', 'charged him.', Y)], 'red', size=112)), ('He', Xpunish), (('in', 1), FA('L060', RT, [('front', 1, 'IN FRONT OF', 'everyone.', RED)], 'red', punch=('everyone',), size=112))],
  'L061': [(0, FA('L061', RT, [('who', 1, 'WHO KILLED', 'Peter III?', Y)], prop=poll, pev=(("Catherine's", 'btn', 'pop'), ('Orlov', 'btn', 'pop'), ('drunken', 'btn', 'pop')), size=100)), ('Tell', FA('L061', L, [('Tell', 1, 'YOUR VERDICT?', 'Tell me below', Y)], 'cold', size=104))],
  'L062': [(0, FA('L062', L, [('verdict', 1, 'SO, THE', 'verdict.', Y)], 'red', size=150))],
  'L063': [(0, Xindex), ('twenty-two', Xscore), ('But', Xproof)],

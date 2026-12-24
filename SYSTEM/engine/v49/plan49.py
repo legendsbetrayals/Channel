@@ -10,7 +10,7 @@ from explain import alive
 V = '/home/claude/v49/'; UP = V + 'st/up/'; CL = V + 'clips/'
 CUTS = json.load(open(V + 'cuts.json')); WT = json.load(open(V + 'words.json'))
 GAP = .11                                                                       # + .15 s air inside the cuts = ~.26 s between sentences
-PGAP = {'L035': 1.75}                                                            # near silence INSIDE the line: "eight days after the coup," ... hit ... "Peter was dead."
+PGAP = {'L035': 1.95}                                                            # near silence INSIDE the line: "eight days after the coup," ... hit ... "Peter was dead."
 HUSH = .42                                                                       # the hit lands this long before the name
 SPLIT = {'L035': (184.47, 184.76)}                                               # source seconds: end of the first part, start of the second
 for l, (a, b) in SPLIT.items(): p = CUTS[l]['pieces'][0]; CUTS[l]['pieces'] = [[p[0], a], [b, p[1]]]; WT[l] = [[w[0] + (PGAP[l] - (b - a) if w[0] > a - p[0] else 0), w[1]] for w in WT[l]]
