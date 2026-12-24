@@ -103,3 +103,17 @@ Altered or synthetic content: Yes | Thumbnail A now, B and C into Test & Compare
 End screen: left box Romanov Execution, right box best for viewer, subscribe
 Upload: after the creator's yes, together with the 44 to 50 batch
 ```
+## 11. CHAPTERS
+```text
+Same as TIMESTAMPS above, taken from the final edit.
+```
+## 12. THUMBNAILS
+```text
+@@THUMBS@@
+```
+## 13. LAUNCH SHORT
+```text
+File: catherine-the-great-short.mp4 | Title: Catherine the Great: Did She Have Her Husband Killed? #Shorts
+Description: The only confession is a copy, and nobody has seen the original. Full story on the channel. #CatherineTheGreat #RussianHistory #Shorts
+Related video: this one. Same day as the video. The creator picks the slot with the batch.
+```

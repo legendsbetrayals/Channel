@@ -8,7 +8,7 @@ def chunk(c):
     P = sorted(todo[c]); base = rd(f'{R}c{c}.mp4'); src = {}
     out = sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', '1920x1080', '-r', '30', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '12', '-pix_fmt', 'yuv420p', '-r', '30', f'{R}c{c}n.mp4'], stdin=sp.PIPE)
     for i in range(N):
-        f = base.stdout.read(SZ); assert len(f) == SZ or c == 11, (c, i)
+        f = base.stdout.read(SZ); assert len(f) == SZ or c == 10, (c, i)
         if len(f) < SZ: break
         for a, b, p in P:
             if a <= c * N + i < b:

@@ -85,7 +85,7 @@ class Px:
         if not hasattr(s, '_b'):
             m = _load(mp, 0); ys, xs = np.where(m[::4, ::4] > 128); s._b = (xs.mean() * 4 / W, min(1.0, ys.max() * 4 / H)) if len(xs) else (.5, 1.)
         return s._b
-PLANE = set('tvshop prints ch6 dread mi6room port ambush boots swap uniforms kids sweets filmbox archive2 convoy blockade u2 hallway cellwynne analysts budapest'.split())   # crowds and part-masked groups: camera move only
+PLANE = set('berlin banquet birth confess convent copyist cheer court dig field handed hide letters3 lsseal lswindow lswrite manor mistress opentomb overturned parade pauldesk peterbroken pugspeak pull toys torches title twocoffins wedding apart shout oranien kneel fight guards throne catrule cathedral coat hut whisper'.split())   # crowds and part-masked groups: camera move only
 if __name__ == '__main__':
     U = '/home/claude/v49/st/up'; k, m = int(sys.argv[1]), int(sys.argv[2])
     for f in sorted(glob.glob(U + '/*.jpg'))[k::m]:

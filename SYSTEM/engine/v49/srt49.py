@@ -1,7 +1,8 @@
 """captions.srt from the real timeline: exact script words, max 2 rows of 42 letters, timed with the heard word times"""
 import json, sys
 V = '/home/claude/v49/'; T = json.load(open(V + 'timeline.json'))['lines']; C = json.load(open(V + 'cuts.json')); W = json.load(open(V + 'words.json'))
-z = next(x for x in json.load(open(V + 'timeline.json'))['speech'] if x['id'] == 'TRAILER'); T['TRAILER'] = (z['t'], z['t'] + z['e'] - z['s'])   # the quote only, not the whole trailer
+z = next((x for x in json.load(open(V + 'timeline.json'))['speech'] if x['id'] == 'TRAILER'), None)
+if z: T['TRAILER'] = (z['t'], z['t'] + z['e'] - z['s'])   # the quote only, not the whole trailer
 Q = {'TRAILER': '"I ask you to consider me as your soldier."'}
 f = lambda s: '%02d:%02d:%02d,%03d' % (s // 3600, s % 3600 // 60, s % 60, round(s % 1 * 1000) % 1000); out = []
 for l, (a, b) in sorted(((k, v) for k, v in T.items() if k in C or k in Q), key=lambda x: x[1][0]):
@@ -15,4 +16,5 @@ for l, (a, b) in sorted(((k, v) for k, v in T.items() if k in C or k in Q), key=
         if len(s) > 42: k = min((abs(len(' '.join(w[i:m])) - len(s) / 2), m) for m in range(i + 1, j))[1]; s = ' '.join(w[i:k]) + '\n' + ' '.join(w[k:j])
         out.append([max(a, t[i]), min(b, t[j]) if j < len(w) else b, s]); i = j
 for x, y in zip(out, out[1:]): x[1] = min(max(x[1], x[0] + .8), y[0])
-open(sys.argv[1], 'w').write('\n'.join(f'{n}\n{f(a)} --> {f(b)}\n{s}\n' for n, (a, b, s) in enumerate(out, 1))); print(len(out), 'captions, shortest %.2f s, last end %.1f' % (min(b - a for a, b, _ in out), out[-1][1]))
+US = lambda s: s.replace('umour', 'umor').replace('onour', 'onor')   # US spelling in the captions
+open(sys.argv[1], 'w').write(US('\n'.join(f'{n}\n{f(a)} --> {f(b)}\n{s}\n' for n, (a, b, s) in enumerate(out, 1)))); print(len(out), 'captions, shortest %.2f s, last end %.1f' % (min(b - a for a, b, _ in out), out[-1][1]))

@@ -11,10 +11,10 @@ L = lambda l, k=0: LN[l][k]
 G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # start of shot k of a line in the long video
 # (story time from, to, [(from, kind, source, extra)])   kind: face | st (still: x focus) | cl (clip: x focus, start) | fit (finished 16:9 frame, crop width)
 WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()) if y.lower().startswith(w))     # when a word of a line is spoken
-SEG = [(0., L('L002') - .02, [(0., 'face', 'L001', 0), M(G('L001', 1), 'title2', .5), (G('L001', 2), 'face', 'L001', 0)]),
-       (L('L007') - .06, L('L008', 1) + .1, [M(L('L007') - .06, 'arrest', .66), (G('L007', 1), 'st', UP + 'door.jpg', .56), (G('L007', 2), 'fit', 'c0', 1900), M(L('L008') - .06, 'missdawn2', .4), (G('L008', 1), 'st', UP + 'cellpenk.jpg', .28), (G('L008', 2), 'st', UP + 'volga.jpg', .55)]),
-       (L('L032') - .06, L('L034') - .06, [M(L('L032') - .06, 'ch4', .5), (G('L032', 0) + .6, 'st', UP + 'mi6room.jpg', .45), (G('L033', 0), 'st', UP + 'mole2.jpg', .38), (G('L033', 1), 'fit', 'c5', 1900), (G('L033', 2), 'fit', 'c5', 1900)]),
-       (L('L038') - .06, L('L039', 1) + .15, [M(L('L038') - .06, 'followed', .5), (G('L038', 1), 'fit', 'c6', 1900), M(L('L039') - .06, 'ch5', .4)])]
+SEG = [(0., L('L002') - .02, [(0., 'face', 'L001', 0), (G('L001', 1), 'st', UP + 'throne.jpg', .53), (G('L001', 2), 'face', 'L001', 0)]),
+       (L('L003') - .06, L('L006') - .08, [M(L('L003') - .06, 'prisoner', .40), (G('L003', 1), 'st', UP + 'peterthrone.jpg', .70), M(L('L004') - .06, 'rider', .50), (G('L004', 1), 'st', UP + 'snuffed.jpg', .72), (G('L005', 0), 'fit', 'c0', 1500)]),
+       (L('L006') - .06, L('L007', 1) + .15, [(L('L006') - .06, 'st', UP + 'sign.jpg', .52), (G('L006', 1), 'st', UP + 'catrule.jpg', .5), (G('L006', 2), 'st', UP + 'couple.jpg', .14), (G('L007', 0), 'face', 'L007', 1075), (G('L007', 1), 'st', UP + 'title.jpg', .52)]),
+       (L('L036') - .06, L('L038', 1) + .15, [M(L('L036') - .06, 'letters3', .72), (G('L036', 1), 'st', UP + 'confess.jpg', .5), M(G('L037', 0), 'dinner', .45), M(G('L037', 1), 'fight', .53), M(G('L037', 2), 'pull', .55), (G('L037', 3), 'st', UP + 'overturned.jpg', .55), (G('L038', 0), 'fit', 'c6', 1500)])]
 C0 = {f'c{i}': 41. * i for i in range(12)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
 DUR = T + END
@@ -33,7 +33,7 @@ def captions():
     G.sort(key=lambda g: g[0])
     for x, y in zip(G, G[1:]): x[1] = min(x[1], y[0])
     return G
-CAP = captions(); KEY = {'secrets', 'nuclear', 'war', 'everything', 'kgb', 'arrested', 'october', '22nd', 'kennedy', 'cell', 'find', 'mi6', 'traitor', 'blake', 'soviet', 'spy', 'months', 'lead', 'arrest', 'watched'}
+CAP = captions(); KEY = {'throne', 'dead', 'eight', 'days', 'emperor', 'prisoner', 'colic', 'wife', 'great', 'husband', 'killed', 'confess', 'third', 'letter', 'fight', 'dinner', 'forgiveness', 'order', 'never', 'guards'}
 class Src:
     def __init__(s): s.r = {}; s.im = {}; s.last = {}
     def still(s, p):
@@ -44,7 +44,7 @@ class Src:
         q = s.r[key]; k = int(round(t * FPS))
         while q[1] < k: q[0].next(); q[1] += 1
         return q[0].last
-S = Src(); FC = P.Face('L001', SEG[0][1], 0, lambda fr, t: None, []); FC.k = 0
+S = Src(); FC = P.Face('L001', SEG[0][1], 0, lambda fr, t: None, []); FC.k = 0; F7 = P.Face('L007', 6., 0, lambda fr, t: None, []); F7.k = 0
 yy, xx = np.mgrid[:H // 8, :W // 8].astype(np.float32); VG = cv2.resize(1 - .45 * np.clip(((xx / (W / 8) - .5) ** 2 * 1.3 + (yy / (H / 8) - .45) ** 2 * 1.5) * 1.6, 0, 1), (W, H))[..., None]
 def crop(im, fx, z, dy=0.):
     h, w = im.shape[:2]; k = H / h * z; cx = min(max(fx * w, W / 2 / k), w - W / 2 / k); return cv2.warpAffine(im, np.float32([[k, 0, W / 2 - cx * k], [0, k, H / 2 - h / 2 * k + dy]]), (W, H), flags=cv2.INTER_LANCZOS4 if k > 1 else cv2.INTER_AREA, borderMode=cv2.BORDER_REFLECT).astype(np.float32)
@@ -52,21 +52,21 @@ def picture(i, t):
     """t = story time"""
     a, b, sh = SEG[i]; j = max(k for k, q in enumerate(sh) if t >= q[0] - 1e-4); q = sh[j]; e = sh[j + 1][0] if j + 1 < len(sh) else b; u = (t - q[0]) / (e - q[0]); z = 1.02 + .10 * u if (i + j) % 2 == 0 else 1.13 - .10 * u
     if q[1] == 'face':
-        fr = FC.frame(t); x = 1010; k = 1.78; return cv2.warpAffine(np.clip(fr, 0, 255), np.float32([[k, 0, W / 2 - x * k], [0, k, H - 1080 * k]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
+        fr, x = (FC.frame(t), 1010) if q[2] == 'L001' else (F7.frame(t - q[0]), q[3]); k = 1.78; return cv2.warpAffine(np.clip(fr, 0, 255), np.float32([[k, 0, W / 2 - x * k], [0, k, H - 1080 * k]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     if q[1] == 'st': return crop(S.still(q[2]), q[3], z)
     if q[1] == 'cl': return crop(S.vid(q[2], q[2], q[3][1], t - q[0]), q[3][0], 1.02 + .05 * u)
     f = S.vid((q[2], q[0]), V + f'rd/{q[2]}.mp4', q[0] - C0[q[2]] + .02, t - q[0]); bg = cv2.GaussianBlur(cv2.resize(f, (W // 4, H // 4)), (0, 0), 14); bg = cv2.resize(bg, (W, H)).astype(np.float32) * .45; w = q[3]; x0 = (1920 - w) // 2; g = cv2.resize(f[:, x0:x0 + w], (W, int(1080 * W / w)), interpolation=cv2.INTER_AREA); y0 = 560 - g.shape[0] // 2 + 120; bg[y0:y0 + g.shape[0]] = g; return bg
 CLAP = next(e['t'] for e in TL['events'] if e['kind'] == 'clap')
 def frame(t):
     if t >= T:                                                                       # end card
-        u = t - T; fr = crop(S.still(UP + 'cellpenk.jpg'), .28, 1.12) * .16
+        u = t - T; fr = crop(S.still(UP + 'title.jpg'), .52, 1.12) * .16
         for s, y, k, c, sz in (('FULL STORY', 860, 'inter', WH, 128), ('on the channel', 1000, 'key', Y, 118)): im, p, bs, ad = CT.word(s, k, sz, c); CT.over(fr, im, W / 2 - ad / 2 - p, y - bs + (1 - eout(u / .3)) * 30, eout((u - (y > 900) * .15) / .3))
         return fr
     i = max(k for k, o in enumerate(OFF) if t >= o - 1e-6); s = SEG[i][0] + t - OFF[i]; fr = picture(i, s) * VG; k = i
     c = s - CLAP
     if i == 0 and 0 <= c < .1: fr = fr * (.35 + 6 * c) + 225 * (.65 - 6 * c)
-    nt, ny = next(((t - q, y) for q, e, y in ((G('L001', 1), G('L001', 2), 420), (OFF[1], OFF[1] + 2., 330)) if q <= t < e), (None, 0))                       # her name, big, on her first two pictures
-    if nt is not None: im, p, bs, ad = CT.word('OLEG PENKOVSKY', 'inter', 100, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, ny - bs + (1 - u) * 24, u)
+    nt, ny = next(((t - q, y) for q, e, y in ((G('L001', 1), G('L001', 2), 420),) if q <= t < e), (None, 0))                       # her name, big, on her first two pictures
+    if nt is not None: im, p, bs, ad = CT.word('CATHERINE II', 'inter', 100, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, ny - bs + (1 - u) * 24, u)
     g = next((q for q in CAP if q[0] - .02 <= t < q[1]), None)
     if g:
         ws = [(w.upper(), Y if ''.join(ch for ch in w.lower() if ch.isalnum()) in KEY else WH) for w in g[2]]; sz = 112

@@ -20,7 +20,7 @@ def clap(l, end):
         if 0 <= u < .30: z = 1.10 + .05 * math.exp(-u * 10); dx, dy = 16 * math.exp(-u * 12) * math.sin(u * 95), 12 * math.exp(-u * 12) * math.cos(u * 80); fr[:] = cv2.warpAffine(fr, np.float32([[z, 0, W / 2 * (1 - z) + dx], [0, z, H * .4 * (1 - z) + dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
         if u > end: fr[:] = 0
     ov.append(Overlay(c - .02, c + 1.6 if l == 'L062' else c + .5, fn, [(c, 'clap', 'boom'), (c + .01, 'clap_door', 'door')], 'clap'))
-clap('L001', 9); clap('L062', .32)
+clap('L001', 9); clap('L062', .46)
 OUT = {'L001': lines['L002'][0], 'L062': lines['L063'][0]}
 for o in ov: o.t1 = min(o.t1, OUT['L001'] if o.t0 < 20 else OUT['L062'])
 # ---- transitions: every cut lands on a beat, act changes get a flash of light and a riser
