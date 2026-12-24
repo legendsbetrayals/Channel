@@ -157,12 +157,14 @@ def Ef():
     print('cut px',int(((np.array(m2)>60)&~right)[:900].sum()))
     save(C,'E')
 P=dict(d0=1850,d1=150,nx=846,ny=100,nw=950,nr=-1.0,nv=1.52,hx=46,hy=56,hw=730,hv=1.14,s=1.34,x=1672,y=-118)
-def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95,soft=False):
-    im,a=load(sc);b0=tone(im,1.12,dark,1.2);im=tone(im,1.26,.84,1.1);c1,m=place(im,a,s,x,y);C,_=place(b0,a,s,x,y)
+from cine import fl,im8,far,rim,bokeh,his,grade
+def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95,soft=False,cine=False,fc=(2190,560),bg=(7,.80)):   # fc: middle of his face; bg: blur and brightness of the far background
+    im,a=load(sc);b0=tone(im,1.12,dark,1.2);im=tone(im,1.26,.84,1.1);c1,m=place(im,a,s,x,y,.15 if cine else .5);C,_=place(b0,a,s,x,y)
     if y>0:
         src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
         k=cv2.GaussianBlur(arr[:y+120],(0,0),9);w=np.clip((y+120-np.arange(y+120))/120,0,1)[:,None,None];arr[:y+120]=(k*w+arr[:y+120]*(1-w)).astype(np.uint8);C=Image.fromarray(arr)
     if kb: m=Image.fromarray((np.array(m)*np.clip((kb-np.arange(H))/300,0,1)[:,None]).astype(np.uint8))
+    if cine: C=far(C,m,*bg);c1=im8(rim(fl(c1),m,(1.,.62,.30),(1.,.62,.30),W,.45))
     C=grad(C,1-.35*np.clip((.3-yy)/.3,0,1));C=embers(C,120,0,1850,seed,keep=[m])
     text(C,*t2[:4],(14,12,10),box=(255,216,0),rot=-1.2);text(C,*t1[:4],(255,255,255),box=(214,18,22),rot=1.5)
     glow(C,m,(60,20,5),22,.5);C.paste(c1,mask=m)
@@ -173,11 +175,17 @@ def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95,soft=False):
     right=(X>e[:,None]+wd[:,None]);strip=(X>e[:,None])&~right
     R=tone(Image.open('in/B3.png').convert('RGB').crop((1000,60,1376,768)).resize((904,1701),1).filter(ImageFilter.GaussianBlur(10)),1.2)
     Rc=Image.new('RGB',(W,H));Rc.paste(R,(W-904,-120))
-    me,ma=load(face);me=natural(me) if soft else tone(me,1.13,.9);c2,m2=place(me,ma,s2,mx,my,0 if soft else .5);glow(Rc,m2,(255,90,20),40,.7);Rc.paste(c2,mask=m2)
+    me,ma=load(face);me=natural(me) if soft else tone(me,1.13,.9);c2,m2=place(me,ma,s2,mx,my,0 if soft else .5);glow(Rc,m2,(255,90,20),40,.7)
+    if cine: Rc=im8(1-(1-fl(Rc)*.82)*(1-bokeh(seed,1950)));c2=his(c2,m2,fc)
+    Rc.paste(c2,mask=m2)
     print(o,'cut px',int(((np.array(m2)>60)&~right)[:850].sum()))
     arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
+    if cine: arr=(arr*np.where(right,1-.55*np.exp(-np.clip(X-e[:,None]-wd[:,None],0,None)/46.),1)[...,None]).astype(np.uint8)   # the torn paper throws a shadow on his card
     d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
     n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
+    if cine:   # colour over everything except the words
+        T=Image.new('RGB',(W,H));text(T,*t2[:4],(9,9,9),box=(9,9,9),rot=-1.2);text(T,*t1[:4],(9,9,9),box=(9,9,9),rot=1.5);keep=(np.array(T)[...,0]>4)&~right
+        g=grade(fl(arr),np.where(right,fl(m2),0).astype(np.float32));g[keep]=fl(arr)[keep];arr=np.array(im8(g))
     save(Image.fromarray(arr),o,Image.fromarray(np.where(right,np.array(m2),0).astype(np.uint8)) if soft else None)
 def G(): F('G','B1',2.15,-90,135,'ma0',1.13,1792,10,('SOLD FOR',70,66,760),('GOLD',920,110,860),5,kb=1300)
 def J(): F('J','C0',2.4,-150,-40,'mc4' if __import__('os').path.exists('in/mc4_a.png') else 'mc0',1.25,1745,-10,('LOCKED',70,66,900),('OUT',1090,120,640),5,dark=1.05)
