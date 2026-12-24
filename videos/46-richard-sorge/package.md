@@ -15,14 +15,14 @@ Scored: "...Stalin Pretended Not to Know" 94 (not used: the exchange story behin
 ## 3. FILE NAMES
 ```text
 richard-sorge-the-spy-who-warned-stalin.mp4
-richard-sorge-he-warned-them-they-laughed-thumbnail-A.jpg
-richard-sorge-he-warned-them-they-laughed-thumbnail-B.jpg
-richard-sorge-he-warned-moscow-twice-thumbnail-C.jpg
+richard-sorge-he-warned-them-they-laughed-thumbnail-A-cinematic.jpg
+richard-sorge-he-warned-moscow-twice-thumbnail-B-cinematic.jpg
+richard-sorge-left-to-die-thumbnail-C-cinematic.jpg
 ```
 ## 4. THUMBNAIL TEXT
 ```text
 Options: HE WARNED THEM. THEY LAUGHED | HE WARNED MOSCOW TWICE | HE KNEW THE DATE | LEFT TO HANG | THEIR BEST SPY? DENIED | HE KNEW. THEY LAUGHED
-FINAL A: HE WARNED THEM. THEY LAUGHED (yellow)   B: the same (orange)   C: HE WARNED MOSCOW TWICE
+FINAL A: HE WARNED THEM. THEY LAUGHED   B: HE WARNED MOSCOW TWICE   C: LEFT TO DIE
 Gap: the title says he was not believed; the picture says they laughed and asks "Left to hang?"
 ```
 ## 5. KEYWORDS
@@ -40,12 +40,12 @@ Months later, Sorge reports that Japan will strike south, not at Siberia. More S
 --------------------------------------------------
 TIMESTAMPS:
 00:00 - Richard Sorge: The Warning Stalin Laughed At
-00:50 - A Soviet Spy Inside the German Embassy
-02:01 - The Drunk Nobody Suspected
-03:03 - Operation Barbarossa and One Question
-04:20 - One Thread in Tokyo, 1941
-05:06 - Moscow's Answer
-06:19 - The Ring She Never Took Off
+00:54 - A Soviet Spy Inside the German Embassy
+02:05 - The Drunk Nobody Suspected
+03:13 - Operation Barbarossa and One Question
+04:35 - One Thread in Tokyo, 1941
+05:27 - Moscow's Answer
+06:48 - The Ring She Never Took Off
 --------------------------------------------------
 WATCH NEXT:
 Stalin's Great Purge: Why He Killed His Own Generals Before WW2
@@ -105,7 +105,7 @@ On my Betrayal Index, Stalin's abandonment scores 27 out of 30. Too high, or was
 Category: Education | Type: Documentary | Made for kids: No | Language and captions: English (captions.srt)
 Altered or synthetic content: Yes | Thumbnail A now, B and C into Test & Compare after it is public
 End screen: left box Stalin's Great Purge, right box best for viewer, subscribe
-Schedule: only after Hassan's yes
+Schedule: Tue 12 January 2027, 11 pm Pakistan time (SCHEDULED 24 Dec 2026) | https://youtu.be/cYTzpOnYV-k
 ```
 ## 11. CHAPTERS
 ```text

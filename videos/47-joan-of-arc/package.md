@@ -15,9 +15,9 @@ Scored: "Joan of Arc: Who Really Betrayed the Girl Who Saved France?" 89 | "Joan
 ## 3. FILE NAMES
 ```text
 joan-of-arc-why-the-king-never-saved-her.mp4
-joan-of-arc-he-said-nothing-thumbnail-A.jpg
-joan-of-arc-sold-for-gold-thumbnail-B.jpg
-joan-of-arc-locked-out-thumbnail-C.jpg
+joan-of-arc-he-said-nothing-thumbnail-A-cinematic.jpg
+joan-of-arc-sold-for-gold-thumbnail-B-cinematic.jpg
+joan-of-arc-locked-out-thumbnail-C-cinematic.jpg
 ```
 ## 4. THUMBNAIL TEXT
 ```text
@@ -104,7 +104,7 @@ On my Betrayal Index, Charles VII scores 28 out of 30, the highest yet. Cowardic
 Category: Education | Type: Documentary | Made for kids: No | Language and captions: English (captions.srt)
 Altered or synthetic content: Yes | Thumbnail A now, B and C into Test & Compare after it is public
 End screen: left box Knights Templar, right box best for viewer, subscribe
-Schedule: together with 44 to 50, only after Hassan's yes
+Schedule: Thu 14 January 2027, 11 pm Pakistan time (SCHEDULED 24 Dec 2026) | https://youtu.be/ojZvUdtfkVg
 ```
 ## 11. CHAPTERS
 ```text

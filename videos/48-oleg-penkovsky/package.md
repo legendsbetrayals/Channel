@@ -16,9 +16,9 @@ Why this one: "helped stop" is what the record supports, and it shares no word w
 ## 3. FILE NAMES
 ```text
 oleg-penkovsky-soviet-spy-who-helped-stop-a-nuclear-war.mp4
-oleg-penkovsky-they-killed-him-thumbnail-A.jpg
-oleg-penkovsky-who-sold-him-out-thumbnail-B.jpg
-oleg-penkovsky-one-call-from-war-thumbnail-C.jpg
+oleg-penkovsky-they-killed-him-thumbnail-A-cinematic.jpg
+oleg-penkovsky-who-sold-him-out-thumbnail-B-cinematic.jpg
+oleg-penkovsky-one-call-from-war-thumbnail-C-cinematic.jpg
 ```
 ## 4. THUMBNAIL TEXT
 ```text
@@ -106,7 +106,7 @@ On my Betrayal Index, George Blake scores 26 out of 30. And Penkovsky: traitor t
 Category: Education | Type: Documentary | Made for kids: No | Language and captions: English (captions.srt)
 Altered or synthetic content: Yes | Thumbnail A now, B and C into Test & Compare after it is public
 End screen: left box Cambridge Five, right box best for viewer, subscribe
-Schedule: together with 44 to 50, only after Hassan's yes
+Schedule: Sat 16 January 2027, 11 pm Pakistan time (SCHEDULED 24 Dec 2026) | https://youtu.be/0MEKeJ9xFtU
 ```
 ## 11. CHAPTERS
 ```text
