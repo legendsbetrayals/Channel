@@ -43,7 +43,13 @@ Who was Catherine the Great? How did Peter III die? Did Catherine the Great kill
 
 --------------------------------------------------
 TIMESTAMPS:
-@@CHAPTERS@@
+00:00 - Catherine the Great and the Dead Emperor
+00:45 - The Wrong Marriage
+01:30 - Peter III: The Emperor Nobody Wanted
+02:44 - The 1762 Coup: One Morning
+03:40 - The Missing Letter from Ropsha
+04:38 - The Pugachev Rebellion: A Dead Man Returns
+05:31 - Paul I: Catherine the Great's Son Remembers
 --------------------------------------------------
 WATCH NEXT:
 Romanov Execution: What Really Happened to Russia's Last Royal Family
@@ -66,8 +72,9 @@ Subscribe to Legends & Betrayals for cinematic deep dives into the plots, betray
 
 Credits:
 Music & Sound Effects: Epidemic Sound
-@@PICTURES@@
-@@VISUALS@@
+Historic Portraits: Wikimedia Commons (public domain)
+Photos: shakko (Rostopchin bust), CC BY-SA 4.0; Deror avi (Peter and Paul Cathedral), CC BY-SA 3.0; A. A. Otsup (Ropsha Palace), CC BY-SA 4.0, all via Wikimedia Commons (https://creativecommons.org/licenses/)
+Visuals: Powered by AI (Google Flow: Nano Banana; Seedance via Artlist)
 Stories: Powered by Historical Records
 
 👇 SUBSCRIBE TO SEE THE TRUTH
@@ -82,9 +89,9 @@ This video is for educational and entertainment purposes only. While based on hi
 
 #CatherineTheGreat #RussianHistory #PeterIII #Romanov #RussianEmpire #HistoryDocumentary
 ```
-## 7. TAGS (@@N@@ characters)
+## 7. TAGS (466 characters)
 ```text
-@@TAGS@@
+catherine the great, did catherine the great kill her husband, who was catherine the great, how did peter iii die, catherine ii, peter iii of russia, russian history, russian empire, romanov, house of romanov, 1762 coup, pugachev rebellion, paul i, grigory orlov, alexei orlov, the great, elle fanning, nicholas hoult, the great hulu, winter palace, 18th century, royal family, history documentary, dark history, russian tsar, royal betrayal
 ```
 ## 8. PLAYLISTS
 ```text
@@ -109,7 +116,12 @@ Same as TIMESTAMPS above, taken from the final edit.
 ```
 ## 12. THUMBNAILS
 ```text
-@@THUMBS@@
+A "HE LOST A CROWN / THEN HIS LIFE": Peter III alone in the palace, in tears, right after he gave up the throne. Victim's emotion.
+B "WHO SEALED / HIS FATE?": Catherine looks straight at you and holds the sealed letter. Mystery.
+C "8 DAYS / TO LIVE": Peter at the table with the Orlov guards all around him. Dread.
+Character: Peter III, because the video is about his death; Catherine carries B because the title question is about her.
+Your side: a new portrait made for this video, on the torn-paper card.
+Use A first. Add B and C to Test & Compare when the video is public.
 ```
 ## 13. LAUNCH SHORT
 ```text

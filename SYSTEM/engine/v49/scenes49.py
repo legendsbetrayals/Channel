@@ -155,7 +155,7 @@ def Vline(k=0): return (lambda fr, t, M, px: (CT.panel(fr, (240, 1110, 2320, 140
 def bigk(t0, a, kw, y=.86, size=120, x=.5, w=760): return (lambda fr, t, M, px: (CT.panel(fr, (int(x * 2560) - w, int(y * 1440) - 170, int(x * 2560) + w, int(y * 1440) + 40), r=170, feather=80, a=.7), text(fr, [(a, 'serif', WH), (kw, 'key', Y, (Y, 24, 4))], size, W * x, y * H, t, t0)) if t >= t0 else None), [(t0, 'text', 'whoosh_soft'), (t0 + .15, 'keyword', 'tick_big')]
 def Snd(t0, n, sfx): return (lambda fr, t, M, px: None), [(t0, n, sfx)]   # a sound tied to an action inside a clip
 def trailer(d):
-    it = [('trcarriage', 1.), ('banquet', 1.), ('cguard', 1.), ('letters3', 1.), ('snuffed', 1.), ('torches', 1.), ('handed', 1.), ('dig', 1.), ('procession', 1.), ('orlovcrown', 1.)]; n = len(it); T1 = d - TITLE; r = []
+    it = [('trcarriage', 1.), ('banquet', 1.), ('cguard', 1.), ('letters3', 1.), ('snuffed', 1.), ('torches', 1.), ('handed', 1.), ('dig', 2.6), ('procession', 1.), ('orlovcrown', 1.)]; n = len(it); T1 = d - TITLE; r = []
     B_ = [T1 * (i / n) ** .93 for i in range(n + 1)]; B_ = [round(b * FPS) / FPS for b in B_]
     for i, (c, s) in enumerate(it): r.append((B_[i], B_[i + 1], Mv(TRP.get(c, c), B_[i + 1] - B_[i], s, 1.4, [Vline()] if .5 < B_[i] < 3.6 or i == 1 else [], z=1.1, mv='punch' if i % 2 else 'push_diag', sfx='hit' if i % 2 else 'whoosh_cut')))
     return r + [(B_[-1], d, Title(d - B_[-1]))]
@@ -369,12 +369,12 @@ SC = {
  'L022': [(0, Xrumour), ('lock', lambda d, F: Still('convent', d, 'dolly_in', [Tg(F('convent'), 'LOCKED IN A CONVENT', .05, .12, 'red')], sfx='cage')), ('and', lambda d, F: Still('mistress', d, 'truck_right', [Tg(F('mistress'), 'HIS MISTRESS', .05, .12, 'red')]))],
  'L023': [(0, Xsix), ('and', lambda d, F: Mv('army', d, .3, 1., [Tg(F('against'), 'THE ARMY TURNS', .05, .12, 'red')], 'truck_left'))],
  'L024': [(0, FA('L024', RT, [('choice', 1, 'SHE HAS', 'a choice', Y), ('wait', 1, 'WAIT TO BE', 'removed', WH), ('move', 1, 'OR', 'move first.', RED)], punch=('first',), size=120))],
- 'L025': [(0, 'CONT'), ('one', lambda d, F: Mv('passek', d, .3, 1., [Tg(F('Passek'), 'CAPTAIN PASSEK, PLOTTER', .05, .12), Tg(F('arrested'), 'ARRESTED', .05, .24, 'red')], 'punch', sfx='door'))],
+ 'L025': [(0, 'CONT'), ('one', lambda d, F: Mv('passek', d, .2, .76, [Tg(F('Passek'), 'CAPTAIN PASSEK, PLOTTER', .05, .12), Tg(F('arrested'), 'ARRESTED', .05, .24, 'red')], 'punch', sfx='door'))],
  'L026': [(0, lambda d, F: Still('orlovs', d, 'dolly_in', [Tg(F('exposed'), 'THE PLOT IS EXPOSED?', .05, .12, 'red')])), ('so', Mnight)],
  'L027': [(0, lambda d, F: Still('bedroom', d, 'dolly_in', [Tg(.2, 'PETERHOF, DAWN', .05, .12)])), ('woke', lambda d, F: Seal(Still('wake', d, 'dolly_in', []))), ('and', lambda d, F: Still('alexquote', d, 'dolly_in', [Vq(F('"Everything'), F('proclaimed') - .6)]))],
  'L028': [(0, lambda d, F: Still('yard', d, 'crane_up', [Tg(F('Izmailovsky'), 'THE IZMAILOVSKY GUARDS', .05, .12)])), ('were', lambda d, F: Mv('kneel', d, .3, 1., [], 'dolly_in')), ('calling', lambda d, F: Still('cheer', d, 'punch', [big(F('empress') - .1, 'EMPRESS', .5, .86, 220, Y)], sfx='cheer'))],
  'L029': [(0, lambda d, F: Still('uniform', d, 'dolly_in', [Tg(F('uniform'), 'A GUARDS UNIFORM', .05, .12)])), ('and', Xthousands), ('to', Mmarch)],
- 'L030': [(0, lambda d, F: Still('oranien', d, 'truck_right', [Tg(F('Oranienbaum') - .2, 'ORANIENBAUM', .05, .12)])), ('He', lambda d, F: Still('peterbroken', d, 'dolly_in', [Tg(F('fight'), 'HE DOES NOT FIGHT', .05, .12)])), (('He', 2), lambda d, F: Seal(Nm(Xabdic(d, F), 'abdic')))],
+ 'L030': [(0, lambda d, F: Still('oranien', d, 'truck_right', [Tg(F('Oranienbaum') - .2, 'ORANIENBAUM', .05, .12)])), ('He', lambda d, F: Mv('peterbroken', d, .3, 1., [Tg(F('fight'), 'HE DOES NOT FIGHT', .05, .12)], 'dolly_in')), (('He', 2), lambda d, F: Seal(Nm(Xabdic(d, F), 'abdic')))],
  'L031': [(0, FA('L031', L, [('battle', 1, 'NO BATTLE', 'No blood.', Y)], size=130)), ('A', Xday), (('in', 1), FA('L031', RT, [('about', 1, 'AN EMPIRE IN ABOUT', 'one day.', Y)], punch=('day',), size=140))],
  'L032': [(0, Mropsha), ('a', lambda d, F: Arch('ropshaold', d, 'A. OTSUP' + BY4, (1.25, 1.36), (.5, .5), [], 'REAL PHOTO, BEFORE 1917')), ('and', lambda d, F: person_card(d, 'alexei', F('Alexei'), 'HIS JAILER', 'Alexei ', 'Orlov', [(F('Orlov') + .3, "BROTHER OF HER LOVER")], SW, cy=.12))],
  'L033': [(0, 'CONT'), ('Orlov', LongShot)], 'L034': None,
@@ -394,7 +394,7 @@ SC = {
  'L048': [(0, FA('L048', L, [('alive', 1, 'ONE MAN IS', 'still alive', Y), ('secret', 1, 'AND CARRYING', 'a secret.', RED)], size=120)), ('Subscribe', FA('L048', RT, [('Subscribe', 1, 'NEW TO YOU?', 'subscribe', Y)], prop=subbtn, pev=(('Subscribe', 'sub', 'pop'),)))],
  'L049': [(0, 'CONT'), ('thirty', Mgrow), ('She', lambda d, F: Arch('catold', d, SW, (1.02, 1.14), (.5, .27), [Tg(F('November'), 'SHE DIES IN 1796', .023, .86, 'red')], 'CATHERINE, 1794'))],
  'L050': [(0, lambda d, F: person_card(d, 'paul', F('Paul'), 'HER SON', 'Emperor ', 'Paul', [(F('emperor') + .1, 'EMPEROR FROM 1796')], SW, side=1, cy=.12)), ('and', lambda d, F: Still('pauldesk', d, 'dolly_in', [Tg(F('honoured'), "HIS FATHER'S MEMORY", .05, .12)])), ('father', Xpaul)],
- 'L051': [(0, lambda d, F: statement(d, 'Within ', 'days', 'NOVEMBER 1796', .02, 'grid', 210, 'boom')), ('his', lambda d, F: Mv('dig', d, .3, 1., [Tg(F('body') - .3, 'THE MONASTERY GRAVE', .05, .12)], 'crane_down')), ('from', lambda d, F: Seal(Still('opentomb', d, 'dolly_in', [Tg(.8, 'AFTER 34 YEARS', .05, .12, 'red')])))],
+ 'L051': [(0, lambda d, F: statement(d, 'Within ', 'days', 'NOVEMBER 1796', .02, 'grid', 210, 'boom')), ('his', lambda d, F: Mv('dig', d, 2.6, 1., [Tg(F('body') - .3, 'THE MONASTERY GRAVE', .05, .12)], 'crane_down')), ('from', lambda d, F: Seal(Still('opentomb', d, 'dolly_in', [Tg(.8, 'AFTER 34 YEARS', .05, .12, 'red')])))],
  'L052': [(0, lambda d, F: Mv('crowncoffin', d, .3, 1., [Tg(F('crowned'), 'CROWNED AFTER DEATH', .05, .12)])), ('set', lambda d, F: Still('twocoffins', d, 'truck_right', [])), ('then', lambda d, F: Arch('tomb3', d, 'DEROR AVI' + BY3, (1.04, 1.18), (.5, .55), [Tg(.5, 'PETER AND PAUL CATHEDRAL', .023, .86)], 'THEIR REAL TOMBS'))],
  'L053': [(0, FA('L053', RT, [('Side', 1, 'SIDE BY SIDE', 'forever.', Y), ('son', 1, 'BY ORDER OF', 'their son.', RED)], 'cold', size=124))],
  'L054': [(0, Xquestion)],
