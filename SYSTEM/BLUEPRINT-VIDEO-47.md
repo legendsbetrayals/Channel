@@ -2,6 +2,8 @@
 
 Hassan, 23 Dec 2026: "that's the video I wanted. It's perfect in all aspects now. So in future I want you to do exactly the same kind of videos." This is the reference for every later video, and for other channels that copy the style. All numbers are measured on the approved file (8:03) or read from its code.
 
+**From Video 48, `RETENTION-UPGRADES.md` adds five upgrades and replaces the separate chapter cards with short moving chapter titles.**
+
 ## 1. Order of work
 1. Listen to the raw recording at word level. Take the last full take of each script line.
 2. Cut every line on its waveform, not on the transcript's times. Hear every cut piece again and compare it with the script.

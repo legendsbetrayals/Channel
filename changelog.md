@@ -34,3 +34,7 @@ Every change to a live video, with the views at the time of the change. Check ea
 | [Sykes-Picot](https://www.youtube.com/watch?v=KENaF79-V50) | Title, description by creator | 6 | |
 
 Still to do by hand: new movie-poster thumbnails, pinned comments, "Altered or synthetic content: Yes", full playlist links.
+
+## 2026-12-24: Retention upgrades and moving chapter titles
+
+Added `SYSTEM/RETENTION-UPGRADES.md` (approved by Hassan for Video 48 on); linked from the run book and the Video 47 blueprint.

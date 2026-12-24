@@ -3,6 +3,7 @@
 This is the practical "how" for the rules in the two skills. **The skills are the law; this file is the field manual.** Where this file and a skill disagree, the skill wins and this file is fixed the same day.
 
 - Production rules: [`skills/legends-betrayals-production/SKILL.md`](skills/legends-betrayals-production/SKILL.md) (section numbers below point there).
+- Approved style with measured numbers: [`BLUEPRINT-VIDEO-47.md`](BLUEPRINT-VIDEO-47.md). Newest additions, from Video 48: [`RETENTION-UPGRADES.md`](RETENTION-UPGRADES.md).
 - SEO and upload rules: [`skills/legends-betrayals-video-package/SKILL.md`](skills/legends-betrayals-video-package/SKILL.md).
 
 Target: **one production day per video after recording**, right the first time, with no rebuilds (rules gate 14). Video 43 v4 is the reference for look, pace and sound.
