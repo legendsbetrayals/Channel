@@ -9,9 +9,9 @@ def load(n,flip=False,cut=None):
     im=Image.open(f'in/{n}.png').convert('RGB');a=Image.open(f'in/{n}_a.png').convert('L')
     if flip: im,a=im.transpose(0),a.transpose(0)
     return im,a
-def place(im,a,s,x,y):
+def place(im,a,s,x,y,sh=.5):
     sz=(int(im.width*s),int(im.height*s));c=Image.new('RGB',(W,H));m=Image.new('L',(W,H))
-    c.paste(sharp(im.resize(sz,1)),(x,y));m.paste(a.resize(sz,1),(x,y));return c,m
+    c.paste(sharp(im.resize(sz,1),sh) if sh else im.resize(sz,1),(x,y));m.paste(a.resize(sz,1),(x,y));return c,m
 def tone(im,g=1.,gam=1.,sat=1.):
     l=np.clip((np.linspace(0,1,256)**gam)*g*255,0,255).astype(np.uint8);im=im.point(list(l)*3)
     if sat!=1:
@@ -53,8 +53,13 @@ def _emb(C,n,x0,x1,seed,col):
 def grad(C,m):  # m: float darkening map low-res
     return Image.fromarray((np.array(C)*cv2.resize(m.astype(np.float32),(W,H))[...,None]).astype(np.uint8))
 yy,xx=np.mgrid[0:144,0:256]/np.array([144.,256.])[:,None,None]
-def save(C,n):
-    C.save(f'{n}_2k.png',compress_level=1);C.resize((1280,720),1).filter(ImageFilter.UnsharpMask(1,40,1)).save(f'{n}.jpg',quality=93)
+def save(C,n,face=None):   # face: mask of the presenter, left out of the last sharpening
+    C.save(f'{n}_2k.png',compress_level=1);S=C.resize((1280,720),1);O=S.filter(ImageFilter.UnsharpMask(1,40,1))
+    if face: O.paste(S,mask=face.resize((1280,720),1))
+    O.save(f'{n}.jpg',quality=95 if face else 93)
+def natural(im):
+    """presenter as in his portrait (Hassan, 24 Dec 2026: the sharpened, brightened face looked grainy and too bright): no sharpening, a touch of light, highlights rolled off"""
+    v=np.linspace(0,1,256)**.90;v=np.where(v>.66,.66+(v-.66)*.84,v);return im.point(list((v*255).astype(np.uint8))*3)
 def A():
     im,a=load('A3');s=1.98;x,y=-70,-40
     im=tone(im,1.22,.86,1.1);C,m=place(im,a,s,x,y)
@@ -152,7 +157,7 @@ def Ef():
     print('cut px',int(((np.array(m2)>60)&~right)[:900].sum()))
     save(C,'E')
 P=dict(d0=1850,d1=150,nx=846,ny=100,nw=950,nr=-1.0,nv=1.52,hx=46,hy=56,hw=730,hv=1.14,s=1.34,x=1672,y=-118)
-def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95):
+def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95,soft=False):
     im,a=load(sc);b0=tone(im,1.12,dark,1.2);im=tone(im,1.26,.84,1.1);c1,m=place(im,a,s,x,y);C,_=place(b0,a,s,x,y)
     if y>0:
         src=np.array(b0.resize((int(im.width*s),int(im.height*s)),1).crop((-x,0,W-x,y)))[::-1];arr=np.array(C);arr[:y]=src
@@ -168,12 +173,12 @@ def F(o,sc,s,x,y,face,s2,mx,my,t1,t2,seed,kb=None,dark=.95):
     right=(X>e[:,None]+wd[:,None]);strip=(X>e[:,None])&~right
     R=tone(Image.open('in/B3.png').convert('RGB').crop((1000,60,1376,768)).resize((904,1701),1).filter(ImageFilter.GaussianBlur(10)),1.2)
     Rc=Image.new('RGB',(W,H));Rc.paste(R,(W-904,-120))
-    me,ma=load(face);me=tone(me,1.13,.9);c2,m2=place(me,ma,s2,mx,my);glow(Rc,m2,(255,90,20),40,.7);Rc.paste(c2,mask=m2)
+    me,ma=load(face);me=natural(me) if soft else tone(me,1.13,.9);c2,m2=place(me,ma,s2,mx,my,0 if soft else .5);glow(Rc,m2,(255,90,20),40,.7);Rc.paste(c2,mask=m2)
     print(o,'cut px',int(((np.array(m2)>60)&~right)[:850].sum()))
     arr=np.array(C);rr=np.array(Rc);arr[right]=rr[right]
     d=np.clip(1-(e[:,None]-X)/90,0,1)*(X<e[:,None]);arr=np.clip(arr+d[...,None]**2*np.array([230,80,15]),0,255).astype(np.uint8)
     n=cv2.GaussianBlur(rs.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*30;arr[strip]=np.clip(np.array([238,222,190])+n[strip][:,None],0,255).astype(np.uint8)
-    save(Image.fromarray(arr),o)
+    save(Image.fromarray(arr),o,Image.fromarray(np.where(right,np.array(m2),0).astype(np.uint8)) if soft else None)
 def G(): F('G','B1',2.15,-90,135,'ma0',1.13,1792,10,('SOLD FOR',70,66,760),('GOLD',920,110,860),5,kb=1300)
 def J(): F('J','C0',2.4,-150,-40,'mc4' if __import__('os').path.exists('in/mc4_a.png') else 'mc0',1.25,1745,-10,('LOCKED',70,66,900),('OUT',1090,120,640),5,dark=1.05)
 for k in sys.argv[1].replace('2',''): {'A':A,'B':B,'C':Cc,'D':D,'E':Ef,'G':G,'J':J}[k]()
