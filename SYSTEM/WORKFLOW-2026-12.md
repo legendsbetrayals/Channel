@@ -196,7 +196,10 @@ Written 22 Dec 2026 for the new project. Items marked (CHECK) were true on 21–
 - **47 Joan of Arc:** finished 23 Dec 2026, gate 21 of 21, waiting for Hassan's approval. Not uploaded (batch 44 to 50).
   - Mac: `Finalized Videos/joan-of-arc-why-the-king-never-saved-her.mp4`, the `-short.mp4` and `joan-of-arc-captions.srt`; thumbnails A/B/C in `Final Thumbnails`; working files in `Claude Work/47 Joan of Arc`.
   - Engine `SYSTEM/engine/v47/` (built on v46); package, credits, sources and gate report in `videos/47-joan-of-arc/`.
-- **48 Oleg Penkovsky, 49 Catherine the Great, 50 Klaus Fuchs:**
+- **48 Oleg Penkovsky:** finished 24 Dec 2026, waiting for Hassan's approval. Not uploaded (batch 44 to 50).
+  - Mac: `Finalized Videos/oleg-penkovsky-soviet-spy-who-helped-stop-a-nuclear-war.mp4`, `oleg-penkovsky-short.mp4` and `oleg-penkovsky-captions.srt`; thumbnails A/B/C in `Final Thumbnails`; working files in `Claude Work/48 Oleg Penkovsky`.
+  - Engine `SYSTEM/engine/v48/` (built on v47); package, credits, sources and gate report in `videos/48-oleg-penkovsky/`.
+- **49 Catherine the Great, 50 Klaus Fuchs:**
   - scripts written, VO recorded (in Downloads);
   - face cam inside `44 to 50 Face-cam.mov`;
   - folders exist in Claude Work;

@@ -38,3 +38,7 @@ Still to do by hand: new movie-poster thumbnails, pinned comments, "Altered or s
 ## 2026-12-24: Retention upgrades and moving chapter titles
 
 Added `SYSTEM/RETENTION-UPGRADES.md` (approved by Hassan for Video 48 on); linked from the run book and the Video 47 blueprint.
+
+## 2026-12-24: Video 48 (Oleg Penkovsky) finished
+
+First video with the five retention upgrades and the moving chapter titles. Engine in `SYSTEM/engine/v48/`, package in `videos/48-oleg-penkovsky/`. Not uploaded: it goes out with the batch 44 to 50.

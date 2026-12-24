@@ -93,3 +93,13 @@
   - Small fixes to a finished master: `patch47.py` re-encodes only the changed stretches (about 90 s instead of 15 min).
 - V47 v2 approved by Hassan (23 Dec 2026): "Yes, now that's the video I wanted. It's perfect. It's perfect in all aspects now. So in future I want you to do exactly the same kind of videos." It is now the house standard; the full recipe with measured numbers is `SYSTEM/BLUEPRINT-VIDEO-47.md`. Do not change its look, pace or sound without his ask. At his request the recipe (not pictures, music or branding) was also written up for his channel Khyber Mind.
 - Creator's rule, 24 Dec 2026 (Video 48 on): he asked for more creativity, "maximum retention and premiumness", and whether chapter cards cost continuity. He approved five upgrades and moving chapter titles: "Okay apply all these recommendations and also update it in the skill and repo as well". Rulebook: `SYSTEM/RETENTION-UPGRADES.md`. Gate: U01 to U06.
+- V48 independent picture review (24 Dec 2026, 23 notes, all fixed). Lessons for every video:
+  - Grey "no photo" silhouettes look unfinished: show the person from behind, cut from one of our own reconstructions, with a small RECONSTRUCTION label (`BACK` in `plan48.py`).
+  - Tags never cover a face in a real photo: a tag that starts with "_" goes bottom left.
+  - Labels must say only what is proven: "one of the most watched", "his champions say", "KGB: arrested" when only the KGB record gives the date.
+  - The picture must agree with the line AND the month: a watcher beside the pram contradicted "they miss this one"; snow contradicted Cuba.
+  - Read every AI picture for modern things at full size: news captions on old televisions, colour ID badges, poles on a car roof, wrong rank badges, invented parts of famous buildings. Fix with a Flow edit of the same picture ("keep everything the same, change only ...").
+  - The last frame of a face take can have an empty cut-out: hold the frame before it (`Face.frame`).
+  - Captions include the character's quote in the trailer.
+  - Long-running Artlist tab: its cards can stay at "99 %" after the clip is done and uploads start to fail. Reload the tab after about 30 minutes (`tools` note in `SYSTEM/engine/v48/README.md`).
+  - When Artlist is busy (5 jobs at a time, shared with other work), real public-domain film of the time is a good moving clip: U.S. government films and Universal Newsreels on Wikimedia Commons. Show it in its own 4:3 frame on a dark blur of itself, with a REAL FILM tag and a SOURCE line (`Film` in `plan48.py`, prepared by `film48.sh`). Never the same stretch twice.

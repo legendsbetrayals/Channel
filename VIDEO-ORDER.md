@@ -49,7 +49,7 @@ Videos are made in this order. When writing a script, only reference videos with
 45. Che Guevara: Who Betrayed Him in Bolivia?
 46. Richard Sorge: The Spy Stalin Ignored Before Hitler Struck
 47. Joan of Arc: Why the King She Crowned Never Saved Her
-48. Oleg Penkovsky: The Spy Who Stopped Nuclear War
+48. Oleg Penkovsky: The Soviet Spy Who Helped Stop a Nuclear War
 49. Catherine the Great: How She Overthrew Her Own Husband
 50. Klaus Fuchs: The Manhattan Project Spy Who Gave Stalin the Bomb
 51. 10 Spies Who Betrayed Their Countries (Ranked)
