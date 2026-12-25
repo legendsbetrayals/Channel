@@ -5,7 +5,7 @@
 2. **Central question:** Who really sold Bengal, and what did they get for it?
 3. **Twist (midpoint):** Everyone in the plot is cheating everyone else. There are two treaties, a red one and a white one, and one of them is a lie.
 4. **Working title / thumbnail:** "The Betrayal at Plassey That Sold Bengal: Siraj ud-Daulah and Mir Jafar" / a general on horseback with his sword down, his army behind him, coins under the hooves; text "HE NEVER MOVED".
-5. **Fact-check:** see `claims.md`.
+5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
 
 **Why this length:** a heist story: the plan, the double-cross, one day of battle, and then what happened to each plotter. The aftermath is the best part, so it gets full room.
 
@@ -65,7 +65,7 @@ L008 | In 1756, the old ruler, the Nawab, died. He left it all to his favourite 
  | SCENE: FAMILY TREE: grandfather to grandson; ID: SIRAJ UD-DAULAH, NAWAB OF BENGAL (period painting, source line)
  | SFX: a drum of mourning, card drop
 
-L009 | He was proud, he had a temper, and he made enemies fast. British writers call him a monster. Remember who was writing. [S3][S5]
+L009 | He was proud, he had a temper, and he made enemies fast. British writers call him a monster, but they were on the other side. [S3] [S5]
  | SCENE: SPLIT: a cruel British engraving; a calm Indian miniature of the same man
  | SFX: pen scratch, a page torn
 
@@ -73,7 +73,7 @@ L010 FACE | His aunt wanted his throne. So did his cousin. So did the general wh
  | SCENE: FACE + side stage: three hands reaching for one cushion
  | SFX: three silk rustles
 
-L011 | That general was his great-uncle by marriage. Mir Jafar. [DOT 1: the general] [S5]
+L011 | That general had married into the family, and his name was Mir Jafar. [DOT 1: the general] [S5]
  | SCENE: ID: MIR JAFAR, PAYMASTER OF THE ARMY (period painting, source line)
  | SFX: card drop, a low string
 
@@ -81,7 +81,7 @@ L012 | And there was the British East India Company. It traded from Calcutta, ta
  | SCENE: MAP: Calcutta on the river; walls rise round a warehouse
  | SFX: hammering, ship bells
 
-L013 | He ordered them to stop. They didn't. They were also sheltering a man he accused of stealing from him. [S1][S3]
+L013 | Siraj ordered them to stop, and they didn't. They were also sheltering a man he accused of stealing from him. [S1] [S3]
  | SCENE: DOC: an order with the Nawab's seal; a British hand puts it in a drawer
  | SFX: seal, drawer
 
@@ -143,294 +143,290 @@ L027 | The deal was simple. Mir Jafar would become Nawab. In return, he'd pay th
  | SCENE: EXPLAINER: a throne on one side, a hill of silver on the other, an arrow each way
  | SFX: throne scrape, silver sliding
 
-L028 | The Company, the navy, the army, the committee and Clive himself were all on the list. [S1][S6]
- | SCENE: PRICE LIST: names and sums type out faster and faster (figures from the treaty)
- | SFX: typing, coins stacking
-
-L029 | The Company's man in the capital was smuggled into Mir Jafar's house to get it signed. They hid him in a covered chair, the kind meant for ladies. [S1]
+L028 | The Company's man in the capital was smuggled into Mir Jafar's house to get it signed. They hid him in a covered chair, the kind meant for ladies. [S1]
  | SCENE: CLIP: a curtained litter carried through a dark lane, a boot tip showing
  | SFX: bearers' feet, curtain rustle
 
-L030 | And there, Mir Jafar put one hand on the Quran, and one on the head of his own son. He swore that he'd keep the deal. [S1] [BREATH: dread]
+L029 | And there, Mir Jafar put one hand on the Quran, and one on the head of his own son. He swore that he'd keep the deal. [S1] [BREATH: dread]
  | SCENE: CLIP: two old hands in lamplight, a closed book, a boy's bowed head
  | SFX: a murmured oath, riser, hit
 
-L031 FACE | He'd already sworn loyalty to Siraj. Only one of those two promises could be true. LENS
+L030 FACE | He'd already sworn loyalty to Siraj. Only one of those two promises could be true. LENS
  | SCENE: FACE + side stage: two hands raised, back to back
  | SFX: two soft hits
 
 ## MIDPOINT — THE RED TREATY
 
-L032 | Then Omichund, the messenger, asked for his share. [S1] [METER 3]
+L031 | Then Omichund, the messenger, asked for his share. [S1] [METER 3]
  | SCENE: chapter title in wet red ink: "THE RED TREATY"; a purse is set on the table, open
  | SFX: purse, slow drip
 
-L033 | He wanted a fortune, about three million rupees, written into the treaty. Or he'd tell the Nawab everything. [S1][S2]
+L032 | He wanted a fortune, about three million rupees, written into the treaty. Or he'd tell the Nawab everything. [S1][S2]
  | SCENE: NUMBER: "3,000,000 RUPEES"; a candle moves close to a letter
  | SFX: counter roll, flame
 
-L034 | One word from him, and they'd all be dead. So Clive said yes.
+L033 | One word from him, and they'd all be dead. So Clive said yes.
  | SCENE: CLIP: a hand offered across a table, a smile in half-light
  | SFX: chair creak, a held string
 
-L035 | And he had two treaties written. One on white paper, and one on red. [S1] [DOT 3: the red treaty]
+L034 | And he had two treaties written. One on white paper, and one on red. [S1] [DOT 3: the red treaty]
  | SCENE: EXPLAINER: two sheets slide side by side; the texts scroll together
  | SFX: two paper slaps
 
-L036 | The red one promised Omichund his money. The white one was real, and his name wasn't in it. [S1] [BREATH: shock]
+L035 | The red one promised Omichund his money. The white one was real, and his name wasn't in it. [S1] [BREATH: shock]
  | SCENE: the red sheet shows his clause; the white sheet shows a gap in the same place
  | SFX: riser, hit, paper tearing slowly
 
-L037 | The British admiral wouldn't sign a lie. So somebody signed for him. [S1][S6]
+L036 | The British admiral wouldn't sign a lie. So somebody signed for him. [S1][S6]
  | SCENE: CLIP macro: a pen copies a signature, stroke by stroke
  | SFX: pen scratch, a clock
 
-L038 FACE | Years later, Parliament asked Clive about it. He said he'd do it again a hundred times. LENS
+L037 FACE | Years later, Parliament asked Clive about it. He said he'd do it again a hundred times. LENS
  | SCENE: FACE + side stage: the forged signature, magnified
  | SFX: pen, a cough in a large room
 
-L039 FACE | Everyone here is cheating somebody. Subscribe, and let's see who pays for it. [SUB] LENS
+L038 FACE | Everyone here is cheating somebody. Subscribe, and let's see who pays for it. [SUB] LENS
  | SCENE: FACE + side stage: subscribe element; four rupees spinning at once
  | SFX: soft low hit, coins
 
 ## ACT 3 — FOUR DAYS
 
-L040 | Siraj wasn't a fool. He heard the rumours, and he surrounded Mir Jafar's house. [S1][S5] [METER 4]
+L039 | Siraj wasn't a fool. He heard the rumours, and he surrounded Mir Jafar's house. [S1][S5] [METER 4]
  | SCENE: chapter title on a flooded road: "THE OATH"; CLIP: torches ringing a great house at night
  | SFX: torches, dogs, armour
 
-L041 | But he was scared, and he needed that army. So instead of arresting his general, he went to him, and asked for peace. [S1]
+L040 | But he was scared, and he needed that army. So instead of arresting Mir Jafar, he went to see him, and asked for peace. [S1]
  | SCENE: CLIP: a young man steps out of a palanquin alone, guards falling back
  | SFX: one pair of footsteps
 
-L042 | They made up. Once again, a Quran was brought. And once again, Mir Jafar swore. [S1] [BEAT]
+L041 | They made up. Once again, a Quran was brought. And once again, Mir Jafar swore. [S1] [BEAT]
  | SCENE: the same old hand on the same book, from the other side
  | SFX: the same murmured oath, lower
 
-L043 FACE | That's twice on the same book, to two enemies. Within about ten days. LENS
+L042 FACE | That's twice on the same book, to two enemies. Within about ten days. LENS
  | SCENE: FACE + side stage: the book closed, two rupees on it
  | SFX: two coins
 
-L044 | Clive was already marching. He stopped by a river with his three thousand men, and he lost his nerve. [S1][S4]
+L043 | Clive was already marching. He stopped by a river with his three thousand men, and he lost his nerve. [S1][S4]
  | SCENE: MAP: a small red block halts at a blue line in the rain
  | SFX: boots in mud, thunder
 
-L045 | The letters from Mir Jafar were vague. What if it was a trap? He asked his officers to vote. Fight now, or wait? [S1]
+L044 | The letters from Mir Jafar were vague. What if it was a trap? He asked his officers to vote. Fight now, or wait? [S1]
  | SCENE: CLIP: men round a map in a wet tent, hands going up in lamplight
  | SFX: rain on canvas, murmurs
 
-L046 | Thirteen to seven, they voted to wait. And Clive voted with them. [S1][S2]
+L045 | Thirteen to seven, they voted to wait. And Clive voted with them. [S1][S2]
  | SCENE: NUMBER: "13 – 7"; hands fall
  | SFX: two counters, a dull tap
 
-L047 | Then he went and stood under some trees on his own for about an hour. When he came back, he ordered them across the river. [S1][S2]
+L046 | Then he went and stood under some trees on his own for about an hour. When he came back, he ordered them across the river. [S1][S2]
  | SCENE: CLIP: one man in a red coat under dripping mango trees, his back to us
  | SFX: dripping leaves, a long breath, one drum
 
-L048 FACE | India's next two centuries, and it came down to one man changing his mind under a tree. LENS
+L047 FACE | India's next two centuries, and it came down to one man changing his mind under a tree. LENS
  | SCENE: FACE + side stage: a compass needle swinging
  | SFX: needle tick
 
 ## ACT 4 — THE MANGO GROVE
 
-L049 | He reached a village called Plassey, after midnight, and hid his men in a grove of mango trees. [S1] [METER 5]
+L048 | He reached a village called Plassey, after midnight, and hid his men in a grove of mango trees. [S1] [METER 5]
  | SCENE: chapter title on wet leaves: "THE MANGO GROVE"; MAP: river, grove, village
  | SFX: frogs, boots in mud
 
-L050 | In the dark, they could hear the drums. When the sun came up, they saw how many there were. [S1]
+L049 | In the dark, they could hear the drums. When the sun came up, they saw how many there were. [S1]
  | SCENE: CLIP: dawn mist lifts off an endless line of elephants and tents
  | SFX: mist, drums, elephants
 
-L051 | Horsemen, foot soldiers, and big guns on platforms pulled by white oxen. They made a half circle, almost to the river. [S1]
+L050 | Horsemen, foot soldiers, and big guns on platforms pulled by white oxen. They made a half circle, almost to the river. [S1]
  | SCENE: BATTLE BOARD: a gold crescent curls round a small green square
  | SFX: huge wooden wheels
 
-L052 | And on the end of that crescent, closest to the British, were the men of Mir Jafar. [UNBROKEN SHOT, 13 s]
+L051 | And on the end of that crescent, closest to the British, were the men of Mir Jafar. [UNBROKEN SHOT, 13 s]
  | SCENE: UNBROKEN SHOT: along the front of the army, elephant by elephant, banner by banner, until the camera stops on one still horse
  | SFX: drums and bells passing, then a single bit clinking
 
-L053 | The guns opened at eight. The British fell back into the trees. [S1]
+L052 | The guns opened at eight. The British fell back into the trees. [S1]
  | SCENE: CLIP: smoke rolls across a flat green field, branches falling
  | SFX: cannon, splintering wood
 
-L054 | Then at midday, the sky broke. It rained so hard that nobody could see. [S1]
+L053 | Then at midday, the sky broke. It rained so hard that nobody could see. [S1]
  | SCENE: CLIP: a wall of rain crosses the field
  | SFX: rain roar
 
-L055 | The British threw covers over their gunpowder. The Nawab's gunners didn't. [S1][S4]
+L054 | The British threw covers over their gunpowder. The Nawab's gunners didn't. [S1][S4]
  | SCENE: EXPLAINER: two powder barrels in section; one stays dry, one turns to mud
  | SFX: canvas snap, a hiss
 
-L056 | His one truly loyal commander charged anyway, sure that the British powder was wet too. It wasn't. He was hit, and carried back to die. [S1]
+L055 | But Mir Madan, his most loyal commander, charged anyway. He was sure that the British powder was wet too. It wasn't. He was hit, and carried back to die. [S1]
  | SCENE: CLIP: horsemen in rain ride at a dark line of trees; the trees flash
  | SFX: hooves, one volley, silence
 
-L057 FACE | His name was Mir Madan. He's the one people in Bengal still sing about. LENS
+L056 FACE | He's the one that people in Bengal still sing about. LENS
  | SCENE: FACE + side stage: a small lamp by a painted name, MIR MADAN
  | SFX: a single line of song, far off
 
-L058 | Siraj sent for Mir Jafar. The general came with an armed guard, in case. [NEAR-SILENCE]
+L057 | Siraj sent for Mir Jafar. The general came with an armed guard, in case. [NEAR-SILENCE]
  | SCENE: 3D: a tent, rain outside, a young man standing alone in lamplight
  | SFX: all music out, rain on canvas
 
-L059 | The young Nawab took off his turban, and put it on the ground in front of him. [S1] [BREATH: grief]
+L058 | The young Nawab took off his turban, and put it on the ground in front of him. [S1] [BREATH: grief]
  | SCENE: CLIP macro: a jewelled turban set down on a wet carpet
  | SFX: cloth, a soft thud, one breath
 
-L060 | That turban was his honour. Defend it, he said. [S1]
+L059 | That turban was his honour. Defend it, he said. [S1]
  | SCENE: QUOTE card (reported by Orme) over the turban
  | SFX: lamp hiss
 
-L061 | Mir Jafar put his hand on his heart, bowed, and promised to. Then he went back to his men, and wrote to Clive. Attack. [S1] [BREATH: betrayal]
+L060 | Mir Jafar put his hand on his heart, bowed, and promised to. Then he went back to his men, and wrote to Clive. Attack. [S1] [BREATH: betrayal]
  | SCENE: SPLIT: a bowing shadow; a pen in the same hand
  | SFX: silk, quill, riser, huge hit
 
-L062 FACE | That's three promises. The letter was on its way before the turban was dry. LENS
+L061 FACE | He'd promised with his hand on his heart. The letter was on its way before the turban was dry. LENS
  | SCENE: FACE + side stage: three rupees stacked, the third still wobbling
  | SFX: coin wobble
 
-L063 | Another general in the plot told Siraj to pull the army back, and rest until morning. He trusted him, and gave the order. [S1]
+L062 | Another general in the plot told Siraj to pull the army back, and rest until morning. Siraj believed him, and gave the order. [S1]
  | SCENE: BATTLE BOARD: the gold crescent turns its back; gaps open everywhere
  | SFX: a horn, confusion
 
-L064 | The British came out of the trees. Mir Jafar's block never moved, on either side. [S1]
- | SCENE: BATTLE BOARD: the red block cuts through the middle; one huge gold block stays frozen
+L063 | The British came out of the trees. Mir Jafar's men drifted off to one side, and never joined the fight. [S1]
+ | SCENE: BATTLE BOARD: the red block cuts through the middle; one huge gold block slides away and watches
  | SFX: drums fast, one block silent
 
-L065 | Siraj got on a fast camel and rode for his life. By five o'clock it was done. [S1][S2]
+L064 | Siraj got on a fast camel and rode for his life. By five o'clock it was done. [S1][S2]
  | SCENE: CLIP: a camel at full stretch into rain, small under a huge sky
  | SFX: gallop, rain fading
 
-L066 | The British lost twenty-two men. In that army of fifty thousand, about five hundred died. [S1][S4]
+L065 | The British lost twenty-two men. In that army of fifty thousand, only about five hundred were killed or wounded. [S1] [S4]
  | SCENE: NUMBER: "22" and "500", tiny under "50,000"
  | SFX: three hits, each smaller
 
-L067 FACE | It wasn't a battle. It was a delivery. LENS
+L066 FACE | It wasn't a battle. It was a delivery. LENS
  | SCENE: FACE + side stage: a receipt stamped PAID
  | SFX: stamp
 
 ## ACT 5 — THE BILL
 
-L068 | Mir Jafar was nervous when he met Clive the next morning. He jumped when the guards presented arms. Clive hugged him, and called him Nawab. [S1] [METER 6]
+L067 | Mir Jafar was nervous when he met Clive the next morning. He jumped when the guards presented arms. Clive hugged him, and called him Nawab. [S1] [METER 6]
  | SCENE: chapter title on a treasury door: "THE BILL"; ARCHIVAL: Hayman's painting of the meeting (source line)
  | SFX: muskets snapping up, a nervous laugh
 
-L069 | Siraj got away by boat, dressed as a poor man. But one night, he stopped to eat. [S1]
+L068 | Siraj got away by boat, dressed as a poor man. But one night, he stopped to eat. [S1]
  | SCENE: CLIP: a small boat among reeds, a figure in a rough cloak
  | SFX: oars, crickets
 
-L070 | A man saw him, and knew him. The story goes that Siraj had once had the man's ears cut off. [S1][S2]
+L069 | A man saw him, and knew him. The story goes that Siraj had once had the man's ears cut off. [S1][S2]
  | SCENE: CLIP: a lantern lifts toward a hooded face; the hand holding it stops
  | SFX: lantern creak, a held breath
 
-L071 | They brought him back to his own capital in chains. On July 2nd, Mir Jafar's son had him killed. [S1][S5] [BREATH: grief]
+L070 | They brought him back to his own capital in chains. On July 2nd, Mir Jafar's son had him killed. [S1][S5] [BREATH: grief]
  | SCENE: a door closes on a cell; the silver rupee on the floor goes dark
  | SFX: chain, door, one low bell
 
-L072 | His body was carried through the streets on an elephant, past the house where his mother lived. [S1]
+L071 | His body was carried through the streets on an elephant, past the house where his mother lived. [S1]
  | SCENE: CLIP: an elephant's feet in a narrow lane, shutters closing one by one (nothing else shown)
  | SFX: heavy steps, shutters, a cry cut short
 
-L073 FACE | He'd been Nawab for about fifteen months. He was in his twenties. LENS
+L072 FACE | He'd been Nawab for about fifteen months. He was in his twenties. LENS
  | SCENE: FACE + side stage: the empty cushion from the opening
  | SFX: silk settling
 
-L074 | Then came the money. The Company's share went down the river on more than seventy-five boats, with drums and flags. [S1][S5]
+L073 | Then came the money. The Company's share went down the river on more than a hundred boats, with drums and flags. [S1] [S5]
  | SCENE: CLIP: a long line of boats, chests stacked, banners up
  | SFX: drums, oars, silver shifting
 
-L075 | Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain. [S5][S6]
- | SCENE: NUMBER: "£234,000"; it stacks beside a country house
+L074 FACE | Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain. [S5][S6] LENS
+ | SCENE: FACE + side stage: NUMBER: "£234,000"; it stacks beside a country house
  | SFX: counter roll, silver
 
-L076 | When Parliament asked about it, he described walking through that treasury, between piles of gold and jewels.
+L075 | When Parliament asked about it, he described walking through that treasury, between piles of gold and jewels.
  | SCENE: 3D: a man's shadow walking between two walls of gold
  | SFX: slow footsteps, echo
 
-L077 | VOICE: CLIVE | "Mr. Chairman, at this moment, I stand astonished at my own moderation." | [S6] (reported from the inquiry, 1772–73)
+L076 | VOICE: CLIVE | "By God, Mr. Chairman, at this moment I stand astonished at my own moderation." | [S6] (as reported from the inquiry, 1772–73)
  | SCENE: his real portrait lit by gold light, a committee room behind
  | SFX: a cough, a pause, one laugh
 
 ## CONNECT THE DOTS
 
-L078 | So who sold Bengal? They all did. Now look at what they got. [REMINDER]
+L077 | So who sold Bengal? They all did. Now look at what they got. [REMINDER]
  | SCENE: the PRICE LIST returns; every name has an empty box beside it: RECEIVED
  | SFX: ledger opening
 
-L079 | Omichund went to collect his millions. One of Clive's men told him the truth. The red paper is a trick, you're to have nothing. [S1] [PAYOFF 2] [PAYOFF 3]
+L078 | Omichund went to collect his millions. One of Clive's men told him the truth. The red paper is a trick, you're to have nothing. [S1] [PAYOFF 2] [PAYOFF 3]
  | SCENE: the red treaty is held to a candle; box one: NOTHING
  | SFX: flame, paper, stamp
 
-L080 | He fainted, and Orme says that he lost his mind. Others say he recovered, and still did business. Either way, he never got paid. [S1][S2]
+L079 | He fainted, and Orme says that he lost his mind. Others say he recovered, and still did business. Either way, he never got paid. [S1][S2]
  | SCENE: CLIP: a man being helped into a covered chair, one purse left on the step
  | SFX: a purse falling, empty
 
-L081 | The bankers got their new Nawab. Six years later, another Nawab had the heads of the family killed. [S5]
+L080 | The bankers got their new Nawab. Six years later, another Nawab had the heads of the family killed. [S5]
  | SCENE: box two: a rupee cracks; DATE "1763"
  | SFX: coin cracking
 
-L082 FACE | Two down. Nobody at that table got to keep his winnings. LENS
- | SCENE: FACE + side stage: two crossed-out names on the PRICE LIST
- | SFX: two pen strokes
-
-L083 | Mir Jafar's son, the one who ordered the killing, was dead within three years. He was hit by lightning in his tent, they say. [S1][S5]
+L081 | Mir Jafar's son, the one who ordered the killing, was dead within three years. He was hit by lightning in his tent, they say. [S1][S5]
  | SCENE: CLIP: a white flash behind a tent wall; box three goes black
  | SFX: thunder
 
-L084 | And Mir Jafar got his throne. Then the British sent the bill, again and again. When he couldn't pay, they simply put his son-in-law there instead. [S2][S5] [PAYOFF 1]
+L082 | Mir Jafar did get his throne. Then the British sent the bill, again and again. When he couldn't pay, they gave the throne to his son-in-law. [S2] [S5] [PAYOFF 1]
  | SCENE: the throne slides out from under one turban and under another; box four: THE BILL
  | SFX: silver draining, throne scrape
 
-L085 FACE | He'd sold a country to become its king. He ended up as staff. LENS
+L083 | Three years later they needed him again, so they put him back. He died as Nawab, still owing them money. [S2][S5]
+ | SCENE: the same turban is set back on the throne, on a string
+ | SFX: string pulled, a dull bell
+
+L084 FACE | He'd sold a country to become its king. He ended up as staff. LENS
  | SCENE: FACE + side stage: a crown with a price tag
  | SFX: tag flick
 
-L086 | In 1765, the Company took over the taxes of Bengal. Five years later, there was a famine. By many estimates, it killed millions of people. [S5]
+L085 | In 1765, the Company took over the taxes of Bengal. Five years later, there was a famine. By many estimates, it killed millions of people. [S5]
  | SCENE: MAP: gold drains from Bengal to London; the green turns to brown
  | SFX: water draining, wind
 
-L087 | And Clive? He went home rich and hated. In 1774, he was found dead at his house in London, almost certainly by his own hand. [S5]
+L086 | And Clive? He went home rich and hated. In 1774, he was found dead at his house in London, almost certainly by his own hand. [S5]
  | SCENE: CLIP: a grand empty hall, one candle, a door ajar (nothing else shown)
  | SFX: a clock, a candle dying
 
-L088 FACE | So who sold Bengal? A handful of men who each thought that they were the clever one. Only the Company got paid. [ANSWER] LENS
+L087 FACE | Bengal was sold by a handful of men who each thought he was the clever one. And the Company kept it all. [ANSWER] LENS
  | SCENE: FACE + side stage: the PRICE LIST, every box empty but one
  | SFX: ledger slammed
 
-L089 | Today, in Bengali, Mir Jafar isn't just a name. It's a word. It means traitor. [S5]
+L088 | Today, in Bengali, Mir Jafar isn't just a name. It's a word. It means traitor. [S5]
  | SCENE: two words on a wall: MIR JAFAR = TRAITOR, paint still wet
  | SFX: brush, drip
 
-L090 | But his family lived on. Almost two hundred years later, a new country called Pakistan chose its first president. His name was Iskander Mirza. [S7]
+L089 | But his family lived on. Almost two hundred years later, a new country called Pakistan chose its first president. His name was Iskander Mirza. [S7]
  | SCENE: MAP: 1947 borders draw in; channel card for video 8; ID: ISKANDER MIRZA, real photo
  | SFX: map crack, card slide
 
-L091 | He came from the house of Mir Jafar. [S7] [BREATH: justice]
+L090 | He came from the house of Mir Jafar. [S7] [BREATH: justice]
  | SCENE: FAMILY TREE: a line runs down two centuries from the general to the president
  | SFX: line racing down, riser, hit
 
-L092 | In October 1958, he declared military rule, and put the army's chief in charge of it. Twenty days later, his own general threw him out. [S7]
+L091 | In October 1958, he declared military rule, and put the army's chief in charge of it. Twenty days later, his own general threw him out. [S7]
  | SCENE: DATE "27 OCTOBER 1958"; the silver rupee spins one last time, and lands
  | SFX: boots on stairs, a phone line going dead, coin
 
-L093 FACE | Two hundred and one years after Plassey. Same family, other side of the sword. LENS
+L092 FACE | Two hundred and one years after Plassey. Same family, other side of the sword. LENS
  | SCENE: FACE + side stage: a general on a still horse, mirrored
  | SFX: one sword being drawn
 
 ## PAYOFF
 
-L094 FACE | So, the verdict. [CLAP] LENS
+L093 FACE | So, the verdict. [CLAP] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
-L095 | On my Betrayal Index, Mir Jafar scores twenty-seven out of thirty, level with Philby and Stalin. He swore three times, and broke all of it by lunch. [S1]
+L094 | On my Betrayal Index, Mir Jafar scores twenty-seven out of thirty, level with Philby and Stalin. He swore to save his king, and sold him within days. [S1]
  | SCENE: INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 7 = 27/30; beside PHILBY 27 (video 51), STALIN 27 (video 46)
  | SFX: index stamp, ladder ticks
 
-L096 FACE | Would Bengal have fallen anyway, without him? Tell me in the comments. LENS
+L095 FACE | Would Bengal have fallen anyway, without him? Give me your answer below. LENS
  | SCENE: FACE + side stage: the frozen block on the BATTLE BOARD; COMMENT
  | SFX: wooden tap, pop
 
-L097 FACE | Next: they hunted William Wallace for seven years. Then a Scotsman opened the door. LENS
+L096 FACE | Next: they hunted William Wallace for seven years. Then a Scotsman opened the door. LENS
  | SCENE: end screen; TEASE: a wooden door in the dark, a huge sword against the wall
  | SFX: door latch, wind over a moor

@@ -5,11 +5,11 @@
 2. **Central question:** They tried the last Mughal emperor as a traitor. But who had he betrayed?
 3. **Twist (midpoint):** While his city is fighting for him, his own doctor, his in-law and his favourite wife are all talking to the enemy.
 4. **Working title / thumbnail:** "Bahadur Shah Zafar: The Last Mughal Emperor Betrayed in 1857" / the real 1858 photograph of the old emperor, a red wax seal across it; text "THE LAST EMPEROR".
-5. **Fact-check:** see `claims.md`.
+5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
 
 **Why this length:** a revolt, a siege, a surrender, a trial and a lost grave. It's a long life ending slowly, so it needs quiet moments, but the plot never stops moving.
 
-Sources: [S1] William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006) · [S2] *Proceedings of the Trial of Muhammad Bahadur Shah, Titular King of Delhi* (1858) · [S3] W. S. R. Hodson, *Twelve Years of a Soldier's Life in India* (letters, 1859) · [S4] William Howard Russell, *My Diary in India* (1860) · [S5] F. W. Buckler, "The Political Theory of the Indian Mutiny", *Transactions of the Royal Historical Society* (1922) · [S6] *Dawn* and Rana Safvi on the authorship of the famous poem
+Sources: [S1] William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006) · [S2] *Proceedings of the Trial of Muhammad Bahadur Shah, Titular King of Delhi* (1858) · [S3] W. S. R. Hodson, *Twelve Years of a Soldier's Life in India* (letters, 1859) · [S4] William Howard Russell, *My Diary in India* (1860) · [S5] F. W. Buckler, "The Political Theory of the Indian Mutiny", *Transactions of the Royal Historical Society* (1922)
 
 **Character voices (long dead):** HODSON (brisk, proud, Cambridge English), DAVIES (dry colonial officer).
 **Special moment for you:** the two lines of Urdu poetry are read by you, in Urdu, with English on screen. Nobody else on YouTube in this niche can do that naturally.
@@ -37,17 +37,17 @@ T|A pen dipped in ink → horses crossing a river of dust → a city gate forced
 N|His name was Bahadur Shah, but he signed his poems Zafar. It means victory. That wasn't how things were going. [S1] {METER 5}|chapter title in Urdu ink that turns to English: "THE EMPEROR OF ONE BALCONY"; the word ZAFAR, then VICTORY|reed pen, a dry pluck
 N|His ancestors had ruled one of the richest empires on earth. You've met some of them on this channel, killing their own brothers for it. [S1]|SHRINKING EMPIRE: all India in gold; channel card for video 35|a grand drum, card slide
 N|But for a hundred years, the East India Company had been taking it apart. Bengal first, after Plassey. Then nearly everything else. [S1]|SHRINKING EMPIRE: bites of red from the east; channel card for video 56|paper torn, piece by piece
-N|By the time he was crowned, in 1837, he was past sixty. He ruled one city by day, and by night, not much more than his own palace. [S1] {DOT 1: the empty crown}|SHRINKING EMPIRE: the gold shrinks to DELHI, then to a rectangle of walls|gold draining, a gate
-N|Watch how you got to him, if you were lucky enough to be let in. {UNBROKEN SHOT, 14 s}|UNBROKEN SHOT: from the river bank through the red gate, past courtyards and dry fountains, to a balcony and one old man with a pen|parrots, footsteps, water, a pen scratching
-N|He wrote poetry. He grew gardens. He held poetry nights that people talked about for years. And the British paid him a pension. [S1]|CLIP: lamps passed from poet to poet in a circle, dark heads nodding|soft applause, "wah, wah", a lamp set down
-F|He knew exactly what he was. But every coin and every law still pretended that the British worked for him.|FACE + side stage: a coin with his family's name; a hand counting out his allowance|coin, coins
+N|By the time he was crowned, in 1837, he was past sixty. He ruled one city, and in practice not much more than his own palace. [S1] {DOT 1: the empty crown}|SHRINKING EMPIRE: the gold shrinks to DELHI, then to a rectangle of walls|gold draining, a gate
+N|If you were lucky enough to be let in, this is the walk you took to reach him. {UNBROKEN SHOT, 14 s}|UNBROKEN SHOT: from the river bank through the red gate, past courtyards and dry fountains, to a balcony and one old man with a pen|parrots, footsteps, water, a pen scratching
+N|He wrote poetry, he grew gardens, and he held poetry nights that people talked about for years. The British paid him a pension. [S1]|CLIP: lamps passed from poet to poet in a circle, dark heads nodding|soft applause, "wah, wah", a lamp set down
+F|He knew exactly what he was. On paper, he was an emperor. In practice, he lived on a British allowance.|FACE + side stage: a crown on one side, a hand counting out coins on the other|coin, coins
 N|And they'd told him that it would end with him. When he died, his family would have to leave the palace. [S1]|DOC: a polite letter with a red seal; the palace behind it goes dark window by window|seal, shutters
 N|His youngest wife, Zinat Mahal, was fighting for one thing. She wanted her own son to be the next in line. [S1] {DOT 2: the wife}|ID: ZINAT MAHAL (real photograph, source line); a boy's hand in hers|bangles, card drop
 # ACT 2 — THE MORNING THEY CAME
 N|May 11th, 1857. He's on his balcony, and he sees dust on the far side of the river. [S1]|chapter title written in dust: "THE MORNING THEY CAME"; CLIP: a brown cloud across water|a prayer ending, far hooves
-N|It was Indian soldiers of the British army, on horseback. The night before, in Meerut, they'd killed their officers and ridden for Delhi. [S1]|MAP: Meerut to Delhi, forty miles, a red line racing through the dark|hooves, fire
+N|They were Indian soldiers of the Company's army, on horseback. The night before, in Meerut, they'd killed their officers and ridden for Delhi. [S1]|MAP: Meerut to Delhi, forty miles, a red line racing through the dark|hooves, fire
 N|They'd been told to bite open cartridges that were said to be greased with cow and pig fat. That insulted every Hindu and every Muslim in the ranks. [S1]|EXPLAINER: a paper cartridge; two circles light up around it, HINDU and MUSLIM|paper torn by teeth, two low hits
-N|But it was about a hundred other things as well. Land, pay, religion, and a hundred years of being ruled by a company. [S1]|the cartridge sits on top of a huge stack of older papers|papers piling
+N|But the anger went much deeper than one cartridge. It was land, pay, religion, and a century of being ruled by a company. [S1]|the cartridge sits on top of a huge stack of older papers|papers piling
 F|They needed a leader that Hindus and Muslims would both follow. There was only one name left. He was eighty-one.|FACE + side stage: a very old hand, a very heavy crown|crown set down
 N|He told them that he had no money and no army. He was a beggar, he said, with one foot in the grave. [S1][S2]|QUOTE card (reported) over an empty strongbox|a hollow lid
 N|They rode their horses into his private garden. And by that evening, he'd given them his blessing. [S1] {BREATH: dread}|CLIP: horses drinking from a marble channel, roses under hooves; an old hand placed on a bowed head|hooves on marble, riser, hit
@@ -58,16 +58,16 @@ F|From that moment, somebody was going to have to pay for it. And everybody knew
 N|By June, a British force was camped on a ridge outside Delhi. Tens of thousands of rebels were inside the walls. [S1] {METER 4}|chapter title across three sealed letters: "THREE LETTERS"; MAP: the ridge, the walls, two camps staring at each other|cannon in the distance, heat, flies
 N|The rebels attacked again and again, and it never worked. Somehow, the British always seemed to be ready. [S1] {REMINDER}|EXPLAINER: arrows leave the city; each time, a red block has already moved into place|drums, a muffled whistle
 N|Because of this. {NEAR-SILENCE} [BEAT]|night; a tiny roll of paper pushed into a loaf of bread|all music out, bread crust
-N|The first letter came from his doctor. Hakim Ahsanullah Khan was his physician and his closest adviser. He'd been writing to the British from the start. [S1]|LETTERS: one paper boat slides out under the city gate; ID: HAKIM AHSANULLAH KHAN (photograph, source line)|paper, water
+N|The first letter came from his doctor. Hakim Ahsanullah Khan was his closest adviser. During the siege, he was in touch with the British. [S1]|LETTERS: one paper boat slides out under the city gate; ID: HAKIM AHSANULLAH KHAN (photograph, source line)|paper, water
 N|The second was from his own family. Mirza Ilahi Bakhsh, whose daughter had married one of the emperor's sons. He was sending out reports. [S1] {DOT 4: the in-law}|LETTERS: a second boat; ID: MIRZA ILAHI BAKHSH (photograph, source line)|paper, water, a colder note
-N|And the third was from Zinat Mahal, his favourite wife. She was asking what they'd give her, if she helped. [S1] {BREATH: betrayal}|LETTERS: a third boat, perfumed paper, the same bangles|bangles, riser, huge hit
-F|His doctor. His in-law. His wife. His whole city was dying for him, and they were all writing to the other side.|FACE + side stage: a line of Urdu loses three words, one at a time|three pen strokes, scratching out
+N|And the third was from Zinat Mahal, his favourite wife. She offered to help, if the British would look after the family. [S1] {BREATH: betrayal}|LETTERS: a third boat, perfumed paper, the same bangles|bangles, riser, huge hit
+F|His whole city was dying for him, and three of the people closest to him were writing to the other side.|FACE + side stage: a line of Urdu loses three words, one at a time|three pen strokes, scratching out
 F|Subscribe, if nobody taught you this one at school. Nobody taught me all of it either. {SUB}|FACE + side stage: subscribe element, a school slate wiped half clean|soft low hit, chalk
 N|We shouldn't be too quick to judge. They'd watched the rebels loot the city, and they thought that the British would win. They were trying to stay alive. [S1]|SCALES: LOYALTY and SURVIVAL, trembling, almost level|scale creak
 N|On September 14th, the British blew in the Kashmir Gate. They fought for a week, street by street. [S1]|ARCHIVAL: Beato's real photograph of the Kashmir Gate (source line); DATE "14 SEPTEMBER 1857"|an explosion, brick falling
 N|Thousands of people were killed in those streets, and a lot of them had never touched a weapon. One young officer wrote home that he'd seen it, and that it was plain murder. [S1]|CLIP: an empty bazaar, shutters hanging, a single sandal|wind, a door swinging
 # ACT 3 — THE TOMB
-N|At night, the old man left the palace by a water gate. He never lived in it again. [S1] {METER 3}|chapter title over a red dome at dawn: "THE TOMB"; CLIP: a small boat, a lantern, high red walls sliding past|oars, a lantern creak
+N|At night, the old man left the palace by a water gate. The next time he saw it, he was a prisoner. [S1] {METER 3}|chapter title over a red dome at dawn: "THE TOMB"; CLIP: a small boat, a lantern, high red walls sliding past|oars, a lantern creak
 N|He hid at the tomb of Emperor Humayun, one of the first Mughals. The last of them went to sit with the second. [S1]|3D: a huge domed tomb; one small lamp beside a marble grave|doves, a slow echo
 N|His best general found him there, and begged him to come away. The war isn't over, he said. The country will rise for you. [S1]|CLIP: a soldier on one knee, a saddled horse behind him in the archway|a horse, urgent low voices
 N|And Ilahi Bakhsh talked him out of it. You're old, you're ill, he told him. Stay. The British will look after you. [S1] {PAYOFF 4}|the in-law's shadow leans in between the old man and the horse|whisper, the horse led away
@@ -80,42 +80,43 @@ F|He kept his life. But nobody had promised anything about his sons.|FACE + side
 N|The next day, Hodson went back. Two of the emperor's sons and a grandson were hiding in the same tomb. They asked for the same promise. He said no. [S1][S3]|CLIP: three figures in an archway, a line of riders in front of them|horses, a cough
 N|They came out anyway. He put them in a cart, and sent it toward the city. [S1][S3]|MAP: a cart icon creeps along a road to a gate|bullock bells, wheels
 N|Just before the gate, he stopped it. He told them to strip, took a carbine from one of his men, and shot all three. [S1][S3] [BEAT]|ARCHIVAL: the real Khooni Darwaza, the "bloody gate" (source line); black on the last word|three shots with a pause between them, bullock bells stop
-N|He took the rings off their hands. That night, he wrote home about it. [S1][S3]|CLIP macro: three rings on a camp table beside an inkwell|three rings set down, quill
+N|He took the rings off their hands. A few days later, he wrote home about it. [S1] [S3]|CLIP macro: three rings on a camp table beside an inkwell|three rings set down, quill
 V|HODSON|"I am not cruel, but I confess I did rejoice at the opportunity of ridding the earth of these wretches." [S3] (letter home, September 1857)|his real photograph; the three rings slide into the light in front of it|a dry voice, a clock
-N|You might hear that he had the heads brought to their father on a tray. It's a famous story, but there's no solid proof.|a covered silver tray, unopened; CAP "LEGEND"|stamp
 # ACT 4 — THE EXHIBIT
-N|They put the emperor in a small, dirty room in his own palace. British visitors came to look at him, like something in a zoo. [S1][S4] {METER 2}|chapter title on a small brass plate: "THE EXHIBIT"; 3D: a string bed, an old man's back, faces in the doorway|flies, skirts, a stifled laugh
+N|The British put the emperor in a small, dirty room in his own palace. Visitors came to look at him, like something in a zoo. [S1] [S4] {METER 2}|chapter title on a small brass plate: "THE EXHIBIT"; 3D: a string bed, an old man's back, faces in the doorway|flies, skirts, a stifled laugh
 N|One of the visitors was William Howard Russell, the most famous war reporter in the world. He worked for The Times of London. [S4]|ID: WILLIAM HOWARD RUSSELL (real photograph, source line)|card drop, notebook
 N|He saw a tiny, silent, barefoot old man. And he wondered how anybody could call him ungrateful. [S4]|CLIP: two thin bare feet on a cold floor; a notebook lowering|pencil stops
-N|We'd taken everything from his family, Russell wrote, bit by bit, until he had an empty title, and an emptier purse. [S4]|DOC: a page of Russell's diary, "an empty title" highlighted|pencil, one string
-F|That's a British reporter, in the middle of a war, saying the quiet part out loud.|FACE + side stage: a newspaper with a hole burned in it|paper catching
+N|Russell thought he was weak, even cruel. But he wrote that the family had lost everything, except an empty title and an emptier treasury. [S4]|DOC: a page of Russell's diary, "an empty title" highlighted|pencil, one string
+F|That's a British reporter, in the middle of a war, admitting what his own side had done.|FACE + side stage: a newspaper with a hole burned in it|paper catching
 N|In January 1858, they put him on trial. It was in his own palace, in the same hall where his ancestors had received ambassadors. [S1][S2]|3D: a white marble hall; the throne platform empty, a table of officers below it|boots on marble, a chair
-N|He was eighty-two. He slept through a lot of it, on a pile of cushions, and wrapped a scarf round his head like a game. [S1][S2]|CLIP: a scarf being wound and unwound by thin fingers|cloth, a drone of legal voices
-N|And the main witness against him, the man who explained all of the emperor's papers to the judges, was his own doctor. [S1][S2] {BREATH: shock}|the doctor's photograph moves from beside the bed to beside the judges|a page turned, riser, hit
-F|He'd held that man's wrist and counted his pulse for years. Then he read his private letters out to the court.|FACE + side stage: two fingers on a wrist, then on a page|heartbeat, paper
+N|He was eighty-two. He slept through a lot of it on a pile of cushions. Or he sat winding a scarf round his head, as if he was playing. [S1] [S2]|CLIP: a scarf being wound and unwound by thin fingers|cloth, a drone of legal voices
+N|And one of the key witnesses, the man who went through the emperor's papers for the judges, was his own doctor. [S1] [S2] {BREATH: shock}|the doctor's photograph moves from beside the bed to beside the judges|a page turned, riser, hit
+F|He'd looked after that man's health for years. Now he was helping the court go through his private papers.|FACE + side stage: two fingers on a wrist, then on a page|heartbeat, paper
 N|It took twenty-one days. Guilty, on every charge. Rebellion, treason and murder. [S2]|DOC: the charge sheet; GUILTY stamps down four times|four stamps
 N|Hodson's promise was still there, so they couldn't hang him. They sent him away instead. {PAYOFF 5} [S1][S2]|a noose swings out of frame; a cart rolls into it|rope, wheels
-N|On October 7th, at four in the morning, he left Delhi in a bullock cart. He never saw it again. [S1]|CLIP: a line of carts and lancers in the dark, the red walls behind|wheels, harness, one distant rooster
+N|At four in the morning on October 7th, they put him in a bullock cart. He left Delhi for good. [S1]|CLIP: a line of carts and lancers in the dark, the red walls behind|wheels, harness, one distant rooster
 # ACT 5 — RANGOON
 N|He was sent to Burma, over the sea. A handful of his family went with him, Zinat Mahal and her son included. [S1] {METER 1}|chapter title on a wooden shutter: "RANGOON"; MAP: a long dotted line over the Bay of Bengal|sea, a ship's bell
 N|She'd bargained for a throne for that boy, and she got a wooden house with a fence round it. {PAYOFF 2} [S1]|CLIP: the bangles on a bare window ledge; rain|bangles, rain
 N|They wouldn't let him have a pen, or ink, or paper. [S1]|the calligraphy motif stops in the middle of a word|a pen snapped
 F|He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing.|FACE + side stage: an empty inkwell|dry nib on stone
-N|There's a famous poem about those years. In Pakistan and India, nearly everybody knows two lines of it. I'll read them to you.|a single line of Urdu begins to write itself in the dark|sitar, very soft
-N|Kitna hai badnaseeb Zafar, dafn ke liye. Do gaz zameen bhi na mili, koo-e-yaar mein. [S6]|full Urdu calligraphy, line by line; ENGLISH: "So unlucky is Zafar: for his burial, he did not get even two yards of earth in the street of his beloved."|only the voice, and one held note
-N|Most scholars today don't think he wrote it. It isn't in any book from his lifetime. But that's how he's remembered. [S1][S6] {BREATH: grief}|the Urdu line stays; its signature fades to a question mark|the note bends, stops
+N|There's a famous poem about those years, and nearly everybody in Pakistan and India knows two lines of it.|a single line of Urdu begins to write itself in the dark|sitar, soft and slow
+N|Kitna hai badnaseeb Zafar, dafn ke liye. Do gaz zameen bhi na mili, koo-e-yaar mein. [S1]|full Urdu calligraphy, line by line; ENGLISH: "So unlucky is Zafar: for his burial, he did not get even two yards of earth in the street of his beloved."|only the voice, and one held note
+N|He was so unlucky, it says, that he couldn't even get two yards of earth in the place he loved. [S1] {BREATH: grief}|the Urdu line stays; its signature fades to a question mark|the note bends, stops
+N|Some scholars doubt that he wrote it. They say it isn't in any book from his lifetime. But that's how he's remembered. [S1]|the Urdu line stays; the name under it blurs, then holds|one last soft string
 # CONNECT THE DOTS
 N|He died on November 7th, 1862, at five in the morning. By four that afternoon, he was in the ground. [S1] {METER 0}|the opening shot returns from above: spades, bamboo fence, grey light|spades, rain on leaves
 N|The officer in charge was pleased with how it had gone.|a pen nib, the same handwriting as in the opening|quill
 V|DAVIES|"No vestige will remain to distinguish where the last of the Great Moghuls rests." [S1] (Captain Davies, report, 1862; shortened)|grass closes over the frame|a dry voice, wind
 F|So let's hold that trial again. Properly this time. Who did he betray? {REMINDER}|FACE + side stage: the marble courtroom, all the seats empty|one gavel tap
 N|He didn't start the revolt. And he'd tried to stop the killing of the prisoners. {PAYOFF 3}|COURTROOM: two papers move from the GUILTY side to the other side|two sheets sliding
-N|His doctor, his in-law and his wife had all been working for the prosecution before there was one. {PAYOFF 1, first half}|three paper boats land on the prosecutor's table|three soft taps
-N|But here's what nobody said in that hall. Treason means breaking faith with your own ruler. Who was the ruler?|the judge's chair and the prisoner's rail, side by side|music thins, one pulse
+N|His doctor and his in-law had been helping the other side. Even his wife had been making terms. {PAYOFF 1, first half}|three paper boats land on the prosecutor's table|three soft taps
+N|But here's the question that hall never settled. Treason means breaking faith with your own ruler. Who was the ruler?|the judge's chair and the prisoner's rail, side by side|music thins, one pulse
 N|In 1765, a Mughal emperor gave the East India Company the right to collect Bengal's taxes. It did it in his name, as his servant. [S5]|DOC: the grant of 1765, the emperor's seal at the top, the Company's name underneath|a heavy old seal
-N|For years after that, the Company's own coins carried a Mughal emperor's name. And on paper, that was never properly cancelled. [S1][S5]|a silver rupee turns: the emperor's name on it, struck by the Company|coin spin, ring
+N|Until 1835, the Company's own coins carried a Mughal emperor's name. And some say that bond was never properly cancelled. [S1] [S5]|a silver rupee turns: the emperor's name on it, struck by the Company|coin spin, ring
 N|So a British historian looked at it again, in 1922, and he turned the whole trial upside down. [S5] {BREATH: justice}|COURTROOM FLIP: the hall rotates; the prisoner's rail is now under the judges|stone turning, riser, huge hit
-F|Zafar couldn't betray the Company. He was its king. By their own law, the rebels were the ones sitting in judgment. {PAYOFF 1} {ANSWER}|FACE + side stage: the crown moves from the dock to the high seat|crown set down, silence
+F|His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment. {PAYOFF 1} {ANSWER}|FACE + side stage: a crown lifted from the dock toward the high seat|crown set down, silence
+N|Other historians argued back, and they still do. But nobody in that court ever answered the question. [S5]|the two chairs keep turning slowly, neither one on top|stone turning, an open note
 N|And that grave, the one nobody would ever find? In February 1991, workmen were digging a drain in Rangoon. [S1]|CLIP: a spade stops against brick; DATE "1991"|spade on brick
 N|They hit a brick grave, about eight yards from where people had been told he was. There was a man in it. {REMINDER} [S1]|EXPLAINER: two marks on a plan, WHERE THEY SAID and WHERE HE WAS|two pins, a long breath
 N|It's a shrine now. People light lamps there, and ask him for blessings. He's got a stone, and he's got his name. [S1]|ARCHIVAL: the real tomb in Yangon (source line); the calligraphy motif finishes its last word: ZAFAR|lamps lit, sitar opens to a full chord
@@ -123,5 +124,5 @@ F|They took his empire, his sons, and his pen. They worked so hard to hide him. 
 # PAYOFF
 F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, his doctor and his in-law score twenty-five out of thirty between them. They were in the room every day. [S1]|INDEX: TRUST 10 · DAMAGE 7 · COLDNESS 8 = 25/30; beside MIR JAFAR 27 (video 56), ELIZABETH 24 (video 59)|index stamp, ladder ticks
-F|Were they traitors, or just people trying to live through it? Tell me in the comments.|FACE + side stage: the three paper boats; COMMENT|water, pop
+F|Were they traitors, or just people trying to live through it? I'll be reading your answers.|FACE + side stage: the three paper boats; COMMENT|water, pop
 F|Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal.|end screen; TEASE: an elephant's eye, snow on its lashes|a low trumpet, wind

@@ -8,19 +8,19 @@
 **L010** (LENS) — His aunt wanted his throne. So did his cousin. So did the general who ran his army.  
 **L017** (LENS) — Whatever the number was, Britain now had its reason. They called it the Black Hole of Calcutta.  
 **L026** (LENS) — A banker, a middleman and a general. All they needed now was somebody with guns.  
-**L031** (LENS) — He'd already sworn loyalty to Siraj. Only one of those two promises could be true.  
-**L038** (LENS) — Years later, Parliament asked Clive about it. He said he'd do it again a hundred times.  
-**L039** (LENS) — Everyone here is cheating somebody. Subscribe, and let's see who pays for it.  
-**L043** (LENS) — That's twice on the same book, to two enemies. Within about ten days.  
-**L048** (LENS) — India's next two centuries, and it came down to one man changing his mind under a tree.  
-**L057** (LENS) — His name was Mir Madan. He's the one people in Bengal still sing about.  
-**L062** (LENS) — That's three promises. The letter was on its way before the turban was dry.  
-**L067** (LENS) — It wasn't a battle. It was a delivery.  
-**L073** (LENS) — He'd been Nawab for about fifteen months. He was in his twenties.  
-**L082** (LENS) — Two down. Nobody at that table got to keep his winnings.  
-**L085** (LENS) — He'd sold a country to become its king. He ended up as staff.  
-**L088** (LENS) — So who sold Bengal? A handful of men who each thought that they were the clever one. Only the Company got paid.  
-**L093** (LENS) — Two hundred and one years after Plassey. Same family, other side of the sword.  
-**L094** (LENS) — So, the verdict. [CLAP]  
-**L096** (LENS) — Would Bengal have fallen anyway, without him? Tell me in the comments.  
-**L097** (LENS) — Next: they hunted William Wallace for seven years. Then a Scotsman opened the door.  
+**L030** (LENS) — He'd already sworn loyalty to Siraj. Only one of those two promises could be true.  
+**L037** (LENS) — Years later, Parliament asked Clive about it. He said he'd do it again a hundred times.  
+**L038** (LENS) — Everyone here is cheating somebody. Subscribe, and let's see who pays for it.  
+**L042** (LENS) — That's twice on the same book, to two enemies. Within about ten days.  
+**L047** (LENS) — India's next two centuries, and it came down to one man changing his mind under a tree.  
+**L056** (LENS) — He's the one that people in Bengal still sing about.  
+**L061** (LENS) — He'd promised with his hand on his heart. The letter was on its way before the turban was dry.  
+**L066** (LENS) — It wasn't a battle. It was a delivery.  
+**L072** (LENS) — He'd been Nawab for about fifteen months. He was in his twenties.  
+**L074** (LENS) — Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain.  
+**L084** (LENS) — He'd sold a country to become its king. He ended up as staff.  
+**L087** (LENS) — Bengal was sold by a handful of men who each thought he was the clever one. And the Company kept it all.  
+**L092** (LENS) — Two hundred and one years after Plassey. Same family, other side of the sword.  
+**L093** (LENS) — So, the verdict. [CLAP]  
+**L095** (LENS) — Would Bengal have fallen anyway, without him? Give me your answer below.  
+**L096** (LENS) — Next: they hunted William Wallace for seven years. Then a Scotsman opened the door.  

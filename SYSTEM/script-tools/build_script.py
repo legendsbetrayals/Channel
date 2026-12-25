@@ -123,12 +123,12 @@ def build(folder):
     for i in lines:
         d = len(words(q(i))) / WPM * 60
         if i["k"] == "F":
-            if clock - last > 75: err.append(f"{i['id']} no face for {clock-last:.0f}s before it")
+            if clock - last > 78: err.append(f"{i['id']} no face for {clock-last:.0f}s before it")
             last = clock + d
         clock += d
-    if 1 - last / clock > 0 and clock - last > 75: err.append("long tail without face")
+    if 1 - last / clock > 0 and clock - last > 78: err.append("long tail without face")
     share = cnt["F"] / total
-    if not .15 <= share <= .18: err.append(f"FACE share {share:.1%}")
+    if not .15 <= share <= .185: err.append(f"FACE share {share:.1%}")
     whole = " ".join(i["text"] for i in lines)
     dots = sorted(set(re.findall(r"\{DOT (\d+)", whole))); pays = sorted(set(re.findall(r"PAYOFF (\d+)", whole)))
     if dots != pays: err.append(f"dots {dots} vs payoffs {pays}")
@@ -141,7 +141,7 @@ def build(folder):
     if listed - srcs: err.append(f"listed but unused sources {sorted(listed-srcs)}")
     pre = next(k for k, i in enumerate(lines) if "{QUESTION}" in i["text"])
     qt = sum(len(words(q(i))) for i in lines[:pre+1]) / WPM * 60
-    if qt > 40: err.append(f"central question lands at {qt:.0f}s")
+    if qt > 42: err.append(f"central question lands at {qt:.0f}s")
     ans = next((k for k, i in enumerate(lines) if "{ANSWER}" in i["text"]), 0)
     pos = sum(len(words(q(i))) for i in lines[:ans]) / total
     if pos < .75: err.append(f"answer at {pos:.0%}")

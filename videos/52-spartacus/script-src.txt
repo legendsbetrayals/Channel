@@ -5,26 +5,26 @@
 2. **Central question:** Spartacus kept beating Rome, and the road home was open. So who really destroyed him?
 3. **Twist (midpoint):** He reaches the way out of Italy, free and undefeated, and his own army refuses to go.
 4. **Working title / thumbnail:** "Spartacus: The Slave Army Betrayed by Pirates and Rome" / Spartacus on a winter beach from behind, sails leaving; text "THEY TOOK HIS GOLD".
-5. **Fact-check:** see `claims.md`.
+5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
 
 **Why this length:** one clear journey up and down Italy with four betrayals. Each needs a map and a scene, and the ancient sources give enough detail for about a quarter of an hour, not more.
 
 Sources: [S1] Plutarch, *Life of Crassus* 8–11 (Loeb translation by B. Perrin, public domain) · [S2] Appian, *The Civil Wars* 1.116–121 (Loeb translation by H. White, public domain) · [S3] Florus, *Epitome* 2.8 · [S4] Barry Strauss, *The Spartacus War* (2009)
 
-**Character voices (long dead):** PLUTARCH (a calm, dry Greek storyteller; suggested for the ancient-text readings).
+**Character voices (long dead):** PLUTARCH (a calm, dry Greek storyteller).
 **Honesty note:** every account was written by Rome's side, decades or more later. Numbers are said as "ancient writers say". No words of Spartacus himself survive, so he has no voice lines.
 
 **Design block**
 - **Story type:** war campaign and escape. **Signature devices:** the CAMPAIGN MAP of Italy with one glowing footprint trail, north and back; the ARMY BLOCK that grows and then loses pieces; the BROKEN CHAIN board (one link per betrayal).
 - **Motif:** an iron chain link that opens (freedom) or snaps shut (betrayal). **Key object:** a kitchen spit.
 - **Meter:** THE NET, a ring of Roman standards closing round the map.
-- **Unbroken shot:** the night descent of Vesuvius on vine ropes, camera going down with the men, 12 s.
+- **Unbroken shot:** the descent of Vesuvius on vine ropes, camera going down with the men, 12 s (Plutarch doesn't give the time of day; dusk light, not deep night).
 - **Palette:** ash grey, iron, ember orange. **Music:** low drums and frame drums, a marching build; one quiet island on the beach.
 - **Real portraits:** no real portrait of Spartacus exists (say so on screen); real busts of Crassus and Pompey; the Pompeii wall sketch often linked to "Spartaks" with a source line.
 ===
 SAY: Spartacus (SPAR-tuh-kus); Capua (KAP-yoo-uh); Crixus (KRIK-sus); Crassus (KRASS-us); Vesuvius (veh-SOO-vee-us); Thrace (THRAYSS); Cilician (sih-LISH-un); Appian (AP-ee-un); Plutarch (PLOO-tark); Pompey (POM-pee)
 # OPENING DEVICE + COLD OPEN
-F|He beat the Romans with kitchen knives. His own side finished him. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to waves breaking on black rocks|the real clap layered with a wave crash; 0.2 s of silence
+F|He beat Rome with kitchen knives. Then the people he counted on began to leave. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to waves breaking on black rocks|the real clap layered with a wave crash; 0.2 s of silence
 N|The southern tip of Italy, late in 72 BC. Tens of thousands of runaway slaves stand on a freezing beach. [S1][S2]|CLIP: a huge crowd from behind on grey sand, cloaks whipping; DATE "WINTER, 72 BC"|wind, surf, thousands of feet on shingle
 N|Across the water, so close they can see it, is Sicily. And ships are coming to carry them over. [S1]|MAP: the strait between Italy and Sicily, a short dotted line, tiny sails|oars, gulls
 N|Their leader has already paid the captains. [S1]|CLIP macro: a leather bag of gold rings and cups changes hands|metal pouring, bag drawn shut
@@ -35,10 +35,9 @@ T|A cook's knife slides off a table → vines dropping down a cliff at night →
 # ACT 1 — SEVENTY-EIGHT MEN
 N|He came from Thrace, roughly where Bulgaria is today. One ancient writer says he'd once been a soldier for Rome. [S2] {METER 1}|chapter title carved on a wooden training post: "SEVENTY-EIGHT MEN"; MAP: Thrace glowing on modern borders|wood chop, map swish
 N|Then Rome sold him. He ended up in Capua, in a school that taught slaves to kill each other for a crowd. [S1][S2]|3D: a sand yard inside high walls, men training in pairs, a crowd's shadow falling over them|wooden swords, a distant crowd
-N|People expect a brute. That isn't what the Greek writer Plutarch describes.|CARD: "NO REAL PORTRAIT OF HIM SURVIVES", an empty bronze frame|frame thud
-V|PLUTARCH|"In sagacity and culture superior to his fortune, and more Hellenic than Thracian." [S1] (Perrin translation; "Hellenic" = like a Greek)|an old hand writing on papyrus by lamplight; caption adds "= smarter than his fate"|reed pen, lamp hiss
+N|People expect a brute. But the Greek writer Plutarch says he was smarter than his luck, and more like a Greek than a Thracian. [S1]|CARD: "NO REAL PORTRAIT OF HIM SURVIVES", an empty bronze frame|frame thud
 N|In 73 BC, about two hundred of the gladiators planned to break out. And somebody talked. [S1] {DOT 1: the man who talked}|3D: a dark sleeping hall, whispers passing from bunk to bunk, one man sits up and walks out|whispers, a bolt sliding
-F|Before it even started, Spartacus had been betrayed. Keep count. It happens four times.|FACE + side stage: the BROKEN CHAIN board; link one snaps shut|iron snap
+F|Before it even started, Spartacus had been betrayed. Keep count, because that was only the first time.|FACE + side stage: the BROKEN CHAIN board; link one snaps shut|iron snap
 N|The guards were coming, so there was no time for a plan. They ran for the kitchen. [S1]|CLIP: torchlight running along a corridor, a kitchen door kicked open|boots, door crash, pots
 N|Seventy-eight men fought their way out with cleavers and roasting spits. [S1]|NUMBER: "200" falls to "78"; CLIP: a long iron spit pulled from a fire|counter drop, iron scrape
 N|On the road, they met wagons full of gladiators' weapons, and helped themselves. [S1]|CLIP: a wagon cover torn back, swords glinting underneath|canvas rip, steel
@@ -47,15 +46,15 @@ N|Then they climbed the nearest mountain and dug in. The mountain was Vesuvius. 
 N|Rome wasn't worried. It sent three thousand hastily gathered men, who blocked the only path down, and waited. [S1] {METER 2}|chapter title on the cliff face: "THE VINES"; EXPLAINER: a cone, one path, a red cork pushed into it|cork squeak, a camp horn
 N|It was a decent plan. The slaves had no food up there, and behind them was a sheer cliff. [S1]|the cone turns to show the cliff side; a stone falls and takes a long time to land|a stone falling, a late click
 N|But wild vines grew all over the top. [S1]|CLIP macro: a hand closes on a thick vine and pulls|leaf rustle, wood creak
-N|They cut the vines and twisted them into ladders. In the dark, they climbed down the cliff, one by one. [S1] {UNBROKEN SHOT, 12 s}|UNBROKEN SHOT: the camera goes over the edge and down the rope with them, past hands, faces in shadow, to the ground|rope strain, breath, a small rock clicking down
+N|They cut the vines and twisted them into ladders. Then they climbed down the cliff, one by one. [S1] {UNBROKEN SHOT, 12 s}|UNBROKEN SHOT: the camera goes over the edge and down the rope with them, past hands, faces in shadow, to the ground|rope strain, breath, a small rock clicking down
 N|The last man lowered the weapons, then he climbed down too. [S1]|the same shot ends: a bundle of swords lands softly in waiting arms|muffled steel
-N|The Romans were asleep, with no guards on that side. Why guard a cliff? By morning, the slaves owned the Roman camp. [S1] {BREATH: victory}|CLIP: tents burning in the dawn, a Roman standard falls into the ash|a shout, fire roar, riser and hit
+N|The Romans had no idea, and nobody was guarding that side. Why guard a cliff? Soon, the slaves owned the Roman camp. [S1] {BREATH: victory}|CLIP: tents burning in the dawn, a Roman standard falls into the ash|a shout, fire roar, riser and hit
 F|Rome sent soldiers to arrest some runaways. The runaways came home with the army's tents.|FACE + side stage: a Roman helmet with a kitchen spit stuck through it|clang, wobble
 N|Rome sent another commander, and he lost so badly that they captured his horse. [S1]|CLIP: a white horse with a purple saddle cloth, led away by a man in chains|hooves, chain rattle
 N|News like that travels. Farm slaves walked out of the fields. Shepherds came down from the hills. [S1][S2]|MAP: dots of light leave farms all over the south and flow to one point|footsteps multiplying
 N|Appian says that seventy grew into seventy thousand. [S2]|NUMBER: "78" rolling up to "70,000"; the ARMY BLOCK swells across the map|counter roll, crowd swelling
 N|And he ran it like no army Rome had ever seen. All loot was shared out in equal parts. [S2]|EXPLAINER: a pile of coins splits into perfectly equal stacks, down to the last man|coins, stacking clicks
-N|He banned gold and silver in the camp. He'd only buy iron, for weapons. [S2]|CLIP: gold rings thrown on the ground, iron bars unloaded beside them|rings scatter, heavy iron
+N|He banned gold and silver in the camp. What he bought was iron and brass, for weapons. [S2]|CLIP: gold rings thrown on the ground, bars of iron and brass unloaded beside them|rings scatter, heavy iron
 F|Equal pay, no gold, one rule for everyone. For people who'd been property a year before, imagine that.|FACE + side stage: a price tag torn off a slave collar|tag rip
 # ACT 3 — THE MAN WHO WALKED AWAY
 N|His second in command was a fighter from Gaul called Crixus. The two men stopped agreeing. {METER 3}|chapter title on a split in the road: "THE MAN WHO WALKED AWAY"; ID: CRIXUS, two torches side by side|two torches flare
@@ -63,25 +62,25 @@ N|Historians think that Spartacus wanted out of Italy, and Crixus wanted to stay
 N|So Crixus took thousands of men and left. [S1][S2] {DOT 2: the half that left}|the ARMY BLOCK breaks; a dark piece slides away east|stone cracking, marching feet fading
 N|Rome now took this seriously. In 72 BC, both consuls, the two most powerful men in the state, marched against the slaves. [S1][S2]|MAP: two red columns leave Rome; BUST silhouettes marked CONSUL|war horns, double drum
 N|One of them caught Crixus near a mountain by the Adriatic, and killed him with most of his men. [S1][S2]|the dark piece on the map is surrounded, and goes out|swords far off, a drum stops
-N|When Spartacus heard, he held a funeral. According to Appian, he sacrificed three hundred Roman prisoners to his friend's memory. [S2] {BREATH: grief}|CLIP: a great pyre at night, rows of bound shapes in the smoke (wide, no violence shown)|fire, a low chant, wind
+N|Spartacus held a funeral for him. According to Appian, he sacrificed three hundred Roman prisoners to his friend's memory. [S2] {BREATH: grief}|CLIP: a great pyre at night, rows of bound shapes in the smoke (wide, no violence shown)|fire, a low chant, wind
 F|The film leaves that part out. He was fighting for freedom, and he could be terrible.|FACE + side stage: a half-lit marble mask, one side cracked|stone crack
-N|Then he turned on the consuls, and beat them both. [S1][S2]|MAP: two red columns hit one after the other, and scatter|two huge hits
+N|Those prisoners came from his next win. He'd turned on the two consuls, and beaten them both. [S1] [S2]|MAP: two red columns hit one after the other, and scatter|two huge hits
 N|And he marched north, the whole length of Italy, with the Alps ahead of him. [S1]|MAP: the footprint trail runs up Italy; white mountains rise at the top of frame|marching build, wind
 N|Near the mountains, a governor with ten thousand men tried to stop him. He beat him too. [S1]|CLIP: a line of shields breaks on a green river plain|shield crash
 # MIDPOINT — THE OPEN DOOR
-N|So stop here for a second. Look at where he is. {METER 4}|chapter title in falling snow: "THE OPEN DOOR"; the mountains fill the frame, a gap of light in the middle|music thins to wind
+N|Now look at where he is. {METER 4}|chapter title in falling snow: "THE OPEN DOOR"; the mountains fill the frame, a gap of light in the middle|music thins to wind
 N|There's no Roman army left in front of him. Behind those mountains are Gaul, and Thrace, and home. [S1]|EXPLAINER: the map tilts; two bright roads run off the edge, GAUL and THRACE|two warm notes
-N|Two years ago he was a slave on the sand. All they have to do now is walk.|CLIP: one man on a snowy ridge from behind, looking at the pass|snow under boots, breath
+N|A year or so ago, he was a slave on the sand. All they have to do now is walk.|CLIP: one man on a snowy ridge from behind, looking at the pass|snow under boots, breath
 N|And his army says no. [S1] [BEAT] {DOT 3: the army that said no}|CLIP: behind him, thousands of faces in shadow, nobody moves|a single low hit, silence
-N|Plutarch says they'd grown too strong and too confident, and they wouldn't listen. Italy was rich. They wanted more of it. [S1] {BREATH: shock}|the ARMY BLOCK turns round on the map, slowly, like a huge door closing|a heavy door, riser, hit
+N|Plutarch says they'd grown strong and confident, and they wouldn't listen. Italy was rich, and they wanted more of it. [S1] {BREATH: shock}|the ARMY BLOCK turns round on the map, slowly, like a huge door closing|a heavy door, riser, hit
+N|He puts that quarrel a little earlier in the march. Some historians add bad news, or weather, or hunger. But this is where they turned south. [S1][S4]|MAP: the footprints curl back on themselves; three small question marks along the road|footsteps, uneasy strings
 F|The door was wide open, and his own people turned him round. That's the moment I can't get past.|FACE + side stage: link three of the chain snaps shut|iron snap
 F|If you're here for the parts the films skip, subscribe. It gets darker. {SUB}|FACE + side stage: subscribe element beside a film reel burning at the edge|soft low hit, film crackle
-N|We don't know exactly why. Some historians think news, or weather, or hunger played a part. But south they went. [S4]|MAP: the footprints curl back on themselves; three small question marks along the road|footsteps, uneasy strings
 # ACT 4 — THE RICHEST MAN IN ROME
 N|In Rome, almost nobody wanted this war any more. Losing to slaves would end a career. [S2] {METER 5}|chapter title on a marble bust's base: "THE RICHEST MAN IN ROME"; empty senate benches|cough, sandals leaving
-N|One man stepped forward. Marcus Crassus, a politician so rich he paid for troops himself. [S2][S4]|VINTAGE CARD: the real bust of Crassus (source line); coins fall behind it|coin rain, card drop
-N|His first battle went badly. Some of his men dropped their weapons and ran. [S1]|CLIP: shields lying in wet grass, boots running past|shields falling, panic
-N|So he brought back an ancient punishment. He took five hundred of the runners and split them into groups of ten. [S1]|EXPLAINER: 500 figures sort themselves into neat tens|wooden clicks in rhythm
+N|One man stepped forward. Marcus Crassus. He used to say that nobody was rich until he could pay for an army. [S1]|VINTAGE CARD: the real bust of Crassus (source line); coins fall behind it|coin rain, card drop
+N|One of his officers attacked against orders, and it went badly. Some of the men dropped their weapons and ran. [S1]|CLIP: shields lying in wet grass, boots running past|shields falling, panic
+N|So Crassus brought back an ancient punishment. He took five hundred of the men who'd run, and split them into groups of ten. [S1]|EXPLAINER: 500 figures sort themselves into neat tens|wooden clicks in rhythm
 N|Each group drew lots. One man in every ten was then beaten to death, in front of the whole army. [S1]|one figure in each ten turns red, then is gone; the rest look down|lots rattle, silence, one drum
 F|From that day, his soldiers were more afraid of Crassus than they were of Spartacus.|FACE + side stage: a wooden cup of lots, one marked black|lots shaken
 N|Crassus pushed the slaves south, further and further, down to the toe of Italy. [S1][S2]|MAP: the red block grows and presses the footprints into the toe|eight-beat march
@@ -90,7 +89,7 @@ N|If he could land just two thousand men, the whole island might burn again. [S1
 # ACT 5 — THE PIRATES
 N|He needed boats, and the sea belonged to pirates, from Cilicia on the coast of modern Turkey. {METER 6}|chapter title painted on a sail: "THE PIRATES"; MAP: their routes web across the Mediterranean|canvas, oars
 N|They hated Rome as much as he did. So he made a deal with them, and he paid in advance. [S1] {REMINDER}|3D: a firelit beach, two shapes shaking hands over an open chest (from behind)|fire, waves, metal
-F|So: he's paid. The boats are here. If you're Spartacus tonight, you think you've made it.|FACE + side stage: a small boat model rocking on dark water|gentle water
+F|The captains are paid, and the boats are here. That night, Spartacus must have thought he'd made it.|FACE + side stage: a small boat model rocking on dark water|gentle water
 N|What happened next, Plutarch gives in one sentence. {NEAR-SILENCE} [BEAT]|black sea at night, one lantern on a stern|music out, water only
 V|PLUTARCH|"But the Cilicians, after coming to terms with him and receiving his gifts, deceived him and sailed away." [S1] (Perrin translation) {DOT 4: the pirates}|the lantern shrinks and is gone; link four of the chain snaps shut|iron snap, deep hit, wind
 N|Nobody knows why. Maybe someone paid them more. Maybe they were afraid of Rome. [S4] {BREATH: betrayal}|CLIP: the whole army on the sand, small under a grey sky, camera rising|wind, a slow drum
@@ -101,16 +100,16 @@ F|Sea in front, a wall behind, and winter all around. Rome thought it was over.|
 N|Then one night it snowed. [S1]|CLIP: snow coming down on a dark ditch, sentries bent over a fire|snow hush, fire
 N|In the storm, his men filled part of the ditch with earth and branches, and slipped a third of the army across. [S1]|CLIP: shadows carrying branches through driving snow, a white horse led over|muffled steps, branches cracking
 # ACT 6 — ONE HORSE
-N|He was out. But Rome had now called home two more armies, one of them under a young general named Pompey. [S1][S2] {METER 7}|chapter title over hoofprints in snow: "ONE HORSE"; MAP: two more red arrows, one from Spain, one from the east|two horns, answering each other
+N|The trap was broken, and he was out. But Rome had now called home two more armies, one of them under a young general named Pompey. [S1] [S2] {METER 7}|chapter title over hoofprints in snow: "ONE HORSE"; MAP: two more red arrows, one from Spain, one from the east|two horns, answering each other
 N|Again, part of his army broke away to camp alone, and Crassus destroyed it. [S1]|the ARMY BLOCK loses another piece, which turns grey|stone crack, drum stops
-N|More than twelve thousand died there. Plutarch says only two of them had wounds in the back. [S1]|NUMBER: "12,300"; then "2" alone in the dark|counter roll, one soft note
+N|More than twelve thousand died there, and Plutarch says only two had wounds in the back. The rest went down facing the Romans. [S1]|NUMBER: "12,300"; then "2" alone in the dark|counter roll, one soft note
 N|Spartacus wanted to keep moving. But his men had tasted victory again, and forced him to turn and fight. [S1]|CLIP: men on the road stand in front of his horse, weapons raised|armour, a rising shout
 F|That's the second time his own army chose the road for him. The first cost them home. This one costs everything.|FACE + side stage: two crossroads signs, both snapped|wood snap, twice
 N|Early in 71 BC, in southern Italy, the two armies lined up. Someone brought Spartacus his horse. [S1]|MAP: a pin in the south by a river; CLIP: a dark horse led through mist|harness, breath
 N|He drew his sword and killed it. [S1] [BEAT]|CLIP: a bridle falls into wet grass (nothing else shown)|a blade drawn, a bridle drop, silence
 N|If I win, he told them, I'll have plenty of fine horses. If I lose, I won't need one. [S1]|QUOTE card (reported by Plutarch) over the empty bridle|one drum, then many
 N|Then he went on foot, straight for Crassus himself. [S1]|CLIP: a single figure pushing into a wall of red shields, seen from high above|roar, shields
-N|He cut down two centurions who stood in his way. He never reached the third man. [S1]|EXPLAINER: a line drives through the ranks toward a purple cloak, and stops a few steps short|two hits, the line freezes
+N|He cut down two centurions who stood in his way, but he never reached Crassus. [S1]|EXPLAINER: a line drives through the ranks toward a purple cloak, and stops a few steps short|two hits, the line freezes
 N|A spear went into his thigh, so he dropped to one knee, held up his shield, and kept fighting. [S2]|CLIP: a shield held up from below, blows landing on it, dust|blows on wood, a heartbeat
 V|PLUTARCH|"Finally, after his companions had taken to flight, he stood alone, surrounded by a multitude of foes." [S1] (Perrin translation)|the high shot again: one small ring of space in a sea of shields, closing|the crowd noise drops to nothing
 # CONNECT THE DOTS
@@ -120,15 +119,15 @@ N|Capua. Where seventy-eight men had once run out of a kitchen.|CLIP: the same i
 F|So who destroyed him? Rome killed him. But look at the chain, link by link. {REMINDER}|FACE + side stage: the BROKEN CHAIN board, all links dark|chain lifted off the ground
 N|The man who talked in Capua, so that seventy-eight got out instead of two hundred. [S1] {PAYOFF 1}|link one lights: 200 becomes 78 again|iron ring, counter
 N|The friend who took his thousands and left, and died for it. [S1][S2] {PAYOFF 2}|link two lights: the dark piece of the army|second ring
-N|The army that stood in front of an open door, and turned round. [S1] {PAYOFF 3}|link three lights: the snowy pass, empty|third ring
+N|The army that turned round at an open door, and later made him fight when he wanted to keep moving. [S1] {PAYOFF 3}|link three lights: the snowy pass, empty|third ring
 N|And the pirates who took the gold. [S1] {PAYOFF 4}|link four lights: the lantern on the water|fourth ring, chain pulled tight
-F|Rome never broke that army. Every time, it was broken from the inside first, and Rome cleaned up. {ANSWER}|FACE + side stage: the full chain falls and shatters|chain crash
+F|Rome won the last battle. But every time, that army was broken from the inside first, and Rome cleaned up. {ANSWER}|FACE + side stage: the full chain falls and shatters|chain crash
 N|And there's one last betrayal, on the other side. Five thousand survivors ran north, straight into Pompey. [S1]|MAP: a small grey cluster runs into a new red block|running feet, a horn
 N|He killed them, and wrote to the Senate. Crassus had beaten the slaves, he said, but he'd ended the war. [S1]|DOC: a wax tablet; "CRASSUS" is scratched small, "POMPEY" large|stylus scratching
-N|Pompey got a triumph for his wars in Spain. Crassus, who'd done this one, got a smaller parade on foot. [S1]|SPLIT: a golden chariot under confetti; a man walking with a wreath|crowd roar against thin clapping
-N|The two men never forgave each other. Soon they joined a third politician, to share out Rome between them. [S1]|two busts turn away from each other; a third slides between them|stone grinding
+N|Pompey got a triumph for his wars in Spain. Crassus, who'd actually beaten the slaves, got a smaller parade on foot. [S1]|SPLIT: a golden chariot under confetti; a man walking with a wreath|crowd roar against thin clapping
+N|The two men shook hands in public, but the rivalry went on. Ten years later, a third politician brought them together. [S1]|two busts turn away from each other; a third slides between them|stone grinding
 N|His name was Julius Caesar. And that deal helped to end the Roman Republic. [S1] {BREATH: justice}|the third bust turns to the light; channel card for video 1|riser, deep hit, card slide
-F|The slaves never brought down Rome. But the men who crushed them did.|FACE + side stage: the broken chain with one Roman ring caught in it|one last iron clink
+F|The slaves never brought down the Republic. But the men who crushed them helped to do it.|FACE + side stage: the broken chain with one Roman ring caught in it|one last iron clink
 # PAYOFF
 F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, the pirates score twenty-three out of thirty. Little trust to break, but terrible damage, done for a bag of gold. [S1]|INDEX: TRUST 5 · DAMAGE 9 · COLDNESS 9 = 23/30; beside CATHERINE 22 (video 49), KLAUS FUCHS 25 (video 50)|index stamp, ladder ticks

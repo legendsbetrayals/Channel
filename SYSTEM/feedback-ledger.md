@@ -44,3 +44,8 @@
   - Music was boring: use energetic, driving tracks that change at every chapter and twist.
   - More explainers and infographics, so the story is shown, not only told.
   - The first 30–60 s must be very fast and creative, with a premium feel.
+
+## Scripts 51–60 (creator, 25 Dec 2026)
+- "You have limited yourself for only 7 to 8 minutes … don't do that. It can be as long as 30 minutes and as short as like 5 minutes, but it depends solely on the topic … give me the sweet spot length." → The 7–8.5 min / 900–1,100 word limit is retired. Every script states its own length and the reason in its header ("Why this length"). FACE lines scale with it: 15–18% of the words, no gap over about 75 s.
+- "Bring total perfection in the scripting as well." → Every script gets the design block, a separate fact-check (`claims.md`), a separate bored-viewer pass (`bored-viewer.md`) and the automatic check in `SYSTEM/script-tools/build_script.py` before he sees it.
+- Lessons from the first ten: don't end every section on a one-line moral; "remember him" at most once a script; no "he was X, he was Y, and he Z" portraits in a row; a quote runs as a character voice only when its wording has been checked; disputed stories are said as "the story goes".

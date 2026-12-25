@@ -62,6 +62,9 @@ Videos are made in this order. When writing a script, only reference videos with
 58. Inca Empire: How Atahualpa Was Betrayed for a Room Full of Gold
 59. Mary Queen of Scots: Betrayed by Her Own Cousin
 60. Bahadur Shah Zafar: The Last Mughal Emperor Betrayed in 1857
+
+*(51–60: scripts written 25 Dec 2026, waiting for Hassan's approval. Files in `videos/51-…` to `videos/60-…`.)*
+
 61. Hannibal Barca: The General Rome Could Not Beat, Betrayed by Carthage
 62. Lucrezia Borgia: The Woman Accused of Betraying Her Own Family
 63. Leon Trotsky: Stalin's Assassin in Mexico

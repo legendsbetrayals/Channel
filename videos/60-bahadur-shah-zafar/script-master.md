@@ -5,11 +5,11 @@
 2. **Central question:** They tried the last Mughal emperor as a traitor. But who had he betrayed?
 3. **Twist (midpoint):** While his city is fighting for him, his own doctor, his in-law and his favourite wife are all talking to the enemy.
 4. **Working title / thumbnail:** "Bahadur Shah Zafar: The Last Mughal Emperor Betrayed in 1857" / the real 1858 photograph of the old emperor, a red wax seal across it; text "THE LAST EMPEROR".
-5. **Fact-check:** see `claims.md`.
+5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
 
 **Why this length:** a revolt, a siege, a surrender, a trial and a lost grave. It's a long life ending slowly, so it needs quiet moments, but the plot never stops moving.
 
-Sources: [S1] William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006) · [S2] *Proceedings of the Trial of Muhammad Bahadur Shah, Titular King of Delhi* (1858) · [S3] W. S. R. Hodson, *Twelve Years of a Soldier's Life in India* (letters, 1859) · [S4] William Howard Russell, *My Diary in India* (1860) · [S5] F. W. Buckler, "The Political Theory of the Indian Mutiny", *Transactions of the Royal Historical Society* (1922) · [S6] *Dawn* and Rana Safvi on the authorship of the famous poem
+Sources: [S1] William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 1857* (2006) · [S2] *Proceedings of the Trial of Muhammad Bahadur Shah, Titular King of Delhi* (1858) · [S3] W. S. R. Hodson, *Twelve Years of a Soldier's Life in India* (letters, 1859) · [S4] William Howard Russell, *My Diary in India* (1860) · [S5] F. W. Buckler, "The Political Theory of the Indian Mutiny", *Transactions of the Royal Historical Society* (1922)
 
 **Character voices (long dead):** HODSON (brisk, proud, Cambridge English), DAVIES (dry colonial officer).
 **Special moment for you:** the two lines of Urdu poetry are read by you, in Urdu, with English on screen. Nobody else on YouTube in this niche can do that naturally.
@@ -70,20 +70,20 @@ L009 | But for a hundred years, the East India Company had been taking it apart.
  | SCENE: SHRINKING EMPIRE: bites of red from the east; channel card for video 56
  | SFX: paper torn, piece by piece
 
-L010 | By the time he was crowned, in 1837, he was past sixty. He ruled one city by day, and by night, not much more than his own palace. [S1] [DOT 1: the empty crown]
+L010 | By the time he was crowned, in 1837, he was past sixty. He ruled one city, and in practice not much more than his own palace. [S1] [DOT 1: the empty crown]
  | SCENE: SHRINKING EMPIRE: the gold shrinks to DELHI, then to a rectangle of walls
  | SFX: gold draining, a gate
 
-L011 | Watch how you got to him, if you were lucky enough to be let in. [UNBROKEN SHOT, 14 s]
+L011 | If you were lucky enough to be let in, this is the walk you took to reach him. [UNBROKEN SHOT, 14 s]
  | SCENE: UNBROKEN SHOT: from the river bank through the red gate, past courtyards and dry fountains, to a balcony and one old man with a pen
  | SFX: parrots, footsteps, water, a pen scratching
 
-L012 | He wrote poetry. He grew gardens. He held poetry nights that people talked about for years. And the British paid him a pension. [S1]
+L012 | He wrote poetry, he grew gardens, and he held poetry nights that people talked about for years. The British paid him a pension. [S1]
  | SCENE: CLIP: lamps passed from poet to poet in a circle, dark heads nodding
  | SFX: soft applause, "wah, wah", a lamp set down
 
-L013 FACE | He knew exactly what he was. But every coin and every law still pretended that the British worked for him. LENS
- | SCENE: FACE + side stage: a coin with his family's name; a hand counting out his allowance
+L013 FACE | He knew exactly what he was. On paper, he was an emperor. In practice, he lived on a British allowance. LENS
+ | SCENE: FACE + side stage: a crown on one side, a hand counting out coins on the other
  | SFX: coin, coins
 
 L014 | And they'd told him that it would end with him. When he died, his family would have to leave the palace. [S1]
@@ -100,7 +100,7 @@ L016 | May 11th, 1857. He's on his balcony, and he sees dust on the far side of 
  | SCENE: chapter title written in dust: "THE MORNING THEY CAME"; CLIP: a brown cloud across water
  | SFX: a prayer ending, far hooves
 
-L017 | It was Indian soldiers of the British army, on horseback. The night before, in Meerut, they'd killed their officers and ridden for Delhi. [S1]
+L017 | They were Indian soldiers of the Company's army, on horseback. The night before, in Meerut, they'd killed their officers and ridden for Delhi. [S1]
  | SCENE: MAP: Meerut to Delhi, forty miles, a red line racing through the dark
  | SFX: hooves, fire
 
@@ -108,7 +108,7 @@ L018 | They'd been told to bite open cartridges that were said to be greased wit
  | SCENE: EXPLAINER: a paper cartridge; two circles light up around it, HINDU and MUSLIM
  | SFX: paper torn by teeth, two low hits
 
-L019 | But it was about a hundred other things as well. Land, pay, religion, and a hundred years of being ruled by a company. [S1]
+L019 | But the anger went much deeper than one cartridge. It was land, pay, religion, and a century of being ruled by a company. [S1]
  | SCENE: the cartridge sits on top of a huge stack of older papers
  | SFX: papers piling
 
@@ -150,7 +150,7 @@ L028 | Because of this. [NEAR-SILENCE] [BEAT]
  | SCENE: night; a tiny roll of paper pushed into a loaf of bread
  | SFX: all music out, bread crust
 
-L029 | The first letter came from his doctor. Hakim Ahsanullah Khan was his physician and his closest adviser. He'd been writing to the British from the start. [S1]
+L029 | The first letter came from his doctor. Hakim Ahsanullah Khan was his closest adviser. During the siege, he was in touch with the British. [S1]
  | SCENE: LETTERS: one paper boat slides out under the city gate; ID: HAKIM AHSANULLAH KHAN (photograph, source line)
  | SFX: paper, water
 
@@ -158,11 +158,11 @@ L030 | The second was from his own family. Mirza Ilahi Bakhsh, whose daughter ha
  | SCENE: LETTERS: a second boat; ID: MIRZA ILAHI BAKHSH (photograph, source line)
  | SFX: paper, water, a colder note
 
-L031 | And the third was from Zinat Mahal, his favourite wife. She was asking what they'd give her, if she helped. [S1] [BREATH: betrayal]
+L031 | And the third was from Zinat Mahal, his favourite wife. She offered to help, if the British would look after the family. [S1] [BREATH: betrayal]
  | SCENE: LETTERS: a third boat, perfumed paper, the same bangles
  | SFX: bangles, riser, huge hit
 
-L032 FACE | His doctor. His in-law. His wife. His whole city was dying for him, and they were all writing to the other side. LENS
+L032 FACE | His whole city was dying for him, and three of the people closest to him were writing to the other side. LENS
  | SCENE: FACE + side stage: a line of Urdu loses three words, one at a time
  | SFX: three pen strokes, scratching out
 
@@ -184,7 +184,7 @@ L036 | Thousands of people were killed in those streets, and a lot of them had n
 
 ## ACT 3 — THE TOMB
 
-L037 | At night, the old man left the palace by a water gate. He never lived in it again. [S1] [METER 3]
+L037 | At night, the old man left the palace by a water gate. The next time he saw it, he was a prisoner. [S1] [METER 3]
  | SCENE: chapter title over a red dome at dawn: "THE TOMB"; CLIP: a small boat, a lantern, high red walls sliding past
  | SFX: oars, a lantern creak
 
@@ -236,7 +236,7 @@ L049 | Just before the gate, he stopped it. He told them to strip, took a carbin
  | SCENE: ARCHIVAL: the real Khooni Darwaza, the "bloody gate" (source line); black on the last word
  | SFX: three shots with a pause between them, bullock bells stop
 
-L050 | He took the rings off their hands. That night, he wrote home about it. [S1][S3]
+L050 | He took the rings off their hands. A few days later, he wrote home about it. [S1] [S3]
  | SCENE: CLIP macro: three rings on a camp table beside an inkwell
  | SFX: three rings set down, quill
 
@@ -244,89 +244,89 @@ L051 | VOICE: HODSON | "I am not cruel, but I confess I did rejoice at the oppor
  | SCENE: his real photograph; the three rings slide into the light in front of it
  | SFX: a dry voice, a clock
 
-L052 | You might hear that he had the heads brought to their father on a tray. It's a famous story, but there's no solid proof.
- | SCENE: a covered silver tray, unopened; CAP "LEGEND"
- | SFX: stamp
-
 ## ACT 4 — THE EXHIBIT
 
-L053 | They put the emperor in a small, dirty room in his own palace. British visitors came to look at him, like something in a zoo. [S1][S4] [METER 2]
+L052 | The British put the emperor in a small, dirty room in his own palace. Visitors came to look at him, like something in a zoo. [S1] [S4] [METER 2]
  | SCENE: chapter title on a small brass plate: "THE EXHIBIT"; 3D: a string bed, an old man's back, faces in the doorway
  | SFX: flies, skirts, a stifled laugh
 
-L054 | One of the visitors was William Howard Russell, the most famous war reporter in the world. He worked for The Times of London. [S4]
+L053 | One of the visitors was William Howard Russell, the most famous war reporter in the world. He worked for The Times of London. [S4]
  | SCENE: ID: WILLIAM HOWARD RUSSELL (real photograph, source line)
  | SFX: card drop, notebook
 
-L055 | He saw a tiny, silent, barefoot old man. And he wondered how anybody could call him ungrateful. [S4]
+L054 | He saw a tiny, silent, barefoot old man. And he wondered how anybody could call him ungrateful. [S4]
  | SCENE: CLIP: two thin bare feet on a cold floor; a notebook lowering
  | SFX: pencil stops
 
-L056 | We'd taken everything from his family, Russell wrote, bit by bit, until he had an empty title, and an emptier purse. [S4]
+L055 | Russell thought he was weak, even cruel. But he wrote that the family had lost everything, except an empty title and an emptier treasury. [S4]
  | SCENE: DOC: a page of Russell's diary, "an empty title" highlighted
  | SFX: pencil, one string
 
-L057 FACE | That's a British reporter, in the middle of a war, saying the quiet part out loud. LENS
+L056 FACE | That's a British reporter, in the middle of a war, admitting what his own side had done. LENS
  | SCENE: FACE + side stage: a newspaper with a hole burned in it
  | SFX: paper catching
 
-L058 | In January 1858, they put him on trial. It was in his own palace, in the same hall where his ancestors had received ambassadors. [S1][S2]
+L057 | In January 1858, they put him on trial. It was in his own palace, in the same hall where his ancestors had received ambassadors. [S1][S2]
  | SCENE: 3D: a white marble hall; the throne platform empty, a table of officers below it
  | SFX: boots on marble, a chair
 
-L059 | He was eighty-two. He slept through a lot of it, on a pile of cushions, and wrapped a scarf round his head like a game. [S1][S2]
+L058 | He was eighty-two. He slept through a lot of it on a pile of cushions. Or he sat winding a scarf round his head, as if he was playing. [S1] [S2]
  | SCENE: CLIP: a scarf being wound and unwound by thin fingers
  | SFX: cloth, a drone of legal voices
 
-L060 | And the main witness against him, the man who explained all of the emperor's papers to the judges, was his own doctor. [S1][S2] [BREATH: shock]
+L059 | And one of the key witnesses, the man who went through the emperor's papers for the judges, was his own doctor. [S1] [S2] [BREATH: shock]
  | SCENE: the doctor's photograph moves from beside the bed to beside the judges
  | SFX: a page turned, riser, hit
 
-L061 FACE | He'd held that man's wrist and counted his pulse for years. Then he read his private letters out to the court. LENS
+L060 FACE | He'd looked after that man's health for years. Now he was helping the court go through his private papers. LENS
  | SCENE: FACE + side stage: two fingers on a wrist, then on a page
  | SFX: heartbeat, paper
 
-L062 | It took twenty-one days. Guilty, on every charge. Rebellion, treason and murder. [S2]
+L061 | It took twenty-one days. Guilty, on every charge. Rebellion, treason and murder. [S2]
  | SCENE: DOC: the charge sheet; GUILTY stamps down four times
  | SFX: four stamps
 
-L063 | Hodson's promise was still there, so they couldn't hang him. They sent him away instead. [PAYOFF 5] [S1][S2]
+L062 | Hodson's promise was still there, so they couldn't hang him. They sent him away instead. [PAYOFF 5] [S1][S2]
  | SCENE: a noose swings out of frame; a cart rolls into it
  | SFX: rope, wheels
 
-L064 | On October 7th, at four in the morning, he left Delhi in a bullock cart. He never saw it again. [S1]
+L063 | At four in the morning on October 7th, they put him in a bullock cart. He left Delhi for good. [S1]
  | SCENE: CLIP: a line of carts and lancers in the dark, the red walls behind
  | SFX: wheels, harness, one distant rooster
 
 ## ACT 5 — RANGOON
 
-L065 | He was sent to Burma, over the sea. A handful of his family went with him, Zinat Mahal and her son included. [S1] [METER 1]
+L064 | He was sent to Burma, over the sea. A handful of his family went with him, Zinat Mahal and her son included. [S1] [METER 1]
  | SCENE: chapter title on a wooden shutter: "RANGOON"; MAP: a long dotted line over the Bay of Bengal
  | SFX: sea, a ship's bell
 
-L066 | She'd bargained for a throne for that boy, and she got a wooden house with a fence round it. [PAYOFF 2] [S1]
+L065 | She'd bargained for a throne for that boy, and she got a wooden house with a fence round it. [PAYOFF 2] [S1]
  | SCENE: CLIP: the bangles on a bare window ledge; rain
  | SFX: bangles, rain
 
-L067 | They wouldn't let him have a pen, or ink, or paper. [S1]
+L066 | They wouldn't let him have a pen, or ink, or paper. [S1]
  | SCENE: the calligraphy motif stops in the middle of a word
  | SFX: a pen snapped
 
-L068 FACE | He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing. LENS
+L067 FACE | He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing. LENS
  | SCENE: FACE + side stage: an empty inkwell
  | SFX: dry nib on stone
 
-L069 | There's a famous poem about those years. In Pakistan and India, nearly everybody knows two lines of it. I'll read them to you.
+L068 | There's a famous poem about those years, and nearly everybody in Pakistan and India knows two lines of it.
  | SCENE: a single line of Urdu begins to write itself in the dark
- | SFX: sitar, very soft
+ | SFX: sitar, soft and slow
 
-L070 | Kitna hai badnaseeb Zafar, dafn ke liye. Do gaz zameen bhi na mili, koo-e-yaar mein. [S6]
+L069 | Kitna hai badnaseeb Zafar, dafn ke liye. Do gaz zameen bhi na mili, koo-e-yaar mein. [S1]
  | SCENE: full Urdu calligraphy, line by line; ENGLISH: "So unlucky is Zafar: for his burial, he did not get even two yards of earth in the street of his beloved."
  | SFX: only the voice, and one held note
 
-L071 | Most scholars today don't think he wrote it. It isn't in any book from his lifetime. But that's how he's remembered. [S1][S6] [BREATH: grief]
+L070 | He was so unlucky, it says, that he couldn't even get two yards of earth in the place he loved. [S1] [BREATH: grief]
  | SCENE: the Urdu line stays; its signature fades to a question mark
  | SFX: the note bends, stops
+
+L071 | Some scholars doubt that he wrote it. They say it isn't in any book from his lifetime. But that's how he's remembered. [S1]
+ | SCENE: the Urdu line stays; the name under it blurs, then holds
+ | SFX: one last soft string
 
 ## CONNECT THE DOTS
 
@@ -350,11 +350,11 @@ L076 | He didn't start the revolt. And he'd tried to stop the killing of the pri
  | SCENE: COURTROOM: two papers move from the GUILTY side to the other side
  | SFX: two sheets sliding
 
-L077 | His doctor, his in-law and his wife had all been working for the prosecution before there was one. [PAYOFF 1, first half]
+L077 | His doctor and his in-law had been helping the other side. Even his wife had been making terms. [PAYOFF 1, first half]
  | SCENE: three paper boats land on the prosecutor's table
  | SFX: three soft taps
 
-L078 | But here's what nobody said in that hall. Treason means breaking faith with your own ruler. Who was the ruler?
+L078 | But here's the question that hall never settled. Treason means breaking faith with your own ruler. Who was the ruler?
  | SCENE: the judge's chair and the prisoner's rail, side by side
  | SFX: music thins, one pulse
 
@@ -362,7 +362,7 @@ L079 | In 1765, a Mughal emperor gave the East India Company the right to collec
  | SCENE: DOC: the grant of 1765, the emperor's seal at the top, the Company's name underneath
  | SFX: a heavy old seal
 
-L080 | For years after that, the Company's own coins carried a Mughal emperor's name. And on paper, that was never properly cancelled. [S1][S5]
+L080 | Until 1835, the Company's own coins carried a Mughal emperor's name. And some say that bond was never properly cancelled. [S1] [S5]
  | SCENE: a silver rupee turns: the emperor's name on it, struck by the Company
  | SFX: coin spin, ring
 
@@ -370,40 +370,44 @@ L081 | So a British historian looked at it again, in 1922, and he turned the who
  | SCENE: COURTROOM FLIP: the hall rotates; the prisoner's rail is now under the judges
  | SFX: stone turning, riser, huge hit
 
-L082 FACE | Zafar couldn't betray the Company. He was its king. By their own law, the rebels were the ones sitting in judgment. [PAYOFF 1] [ANSWER] LENS
- | SCENE: FACE + side stage: the crown moves from the dock to the high seat
+L082 FACE | His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment. [PAYOFF 1] [ANSWER] LENS
+ | SCENE: FACE + side stage: a crown lifted from the dock toward the high seat
  | SFX: crown set down, silence
 
-L083 | And that grave, the one nobody would ever find? In February 1991, workmen were digging a drain in Rangoon. [S1]
+L083 | Other historians argued back, and they still do. But nobody in that court ever answered the question. [S5]
+ | SCENE: the two chairs keep turning slowly, neither one on top
+ | SFX: stone turning, an open note
+
+L084 | And that grave, the one nobody would ever find? In February 1991, workmen were digging a drain in Rangoon. [S1]
  | SCENE: CLIP: a spade stops against brick; DATE "1991"
  | SFX: spade on brick
 
-L084 | They hit a brick grave, about eight yards from where people had been told he was. There was a man in it. [REMINDER] [S1]
+L085 | They hit a brick grave, about eight yards from where people had been told he was. There was a man in it. [REMINDER] [S1]
  | SCENE: EXPLAINER: two marks on a plan, WHERE THEY SAID and WHERE HE WAS
  | SFX: two pins, a long breath
 
-L085 | It's a shrine now. People light lamps there, and ask him for blessings. He's got a stone, and he's got his name. [S1]
+L086 | It's a shrine now. People light lamps there, and ask him for blessings. He's got a stone, and he's got his name. [S1]
  | SCENE: ARCHIVAL: the real tomb in Yangon (source line); the calligraphy motif finishes its last word: ZAFAR
  | SFX: lamps lit, sitar opens to a full chord
 
-L086 FACE | They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is. LENS
+L087 FACE | They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is. LENS
  | SCENE: FACE + side stage: an oil lamp on green grass
  | SFX: match, flame
 
 ## PAYOFF
 
-L087 FACE | So, the verdict. [CLAP] LENS
+L088 FACE | So, the verdict. [CLAP] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
-L088 | On my Betrayal Index, his doctor and his in-law score twenty-five out of thirty between them. They were in the room every day. [S1]
+L089 | On my Betrayal Index, his doctor and his in-law score twenty-five out of thirty between them. They were in the room every day. [S1]
  | SCENE: INDEX: TRUST 10 · DAMAGE 7 · COLDNESS 8 = 25/30; beside MIR JAFAR 27 (video 56), ELIZABETH 24 (video 59)
  | SFX: index stamp, ladder ticks
 
-L089 FACE | Were they traitors, or just people trying to live through it? Tell me in the comments. LENS
+L090 FACE | Were they traitors, or just people trying to live through it? I'll be reading your answers. LENS
  | SCENE: FACE + side stage: the three paper boats; COMMENT
  | SFX: water, pop
 
-L090 FACE | Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal. LENS
+L091 FACE | Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal. LENS
  | SCENE: end screen; TEASE: an elephant's eye, snow on its lashes
  | SFX: a low trumpet, wind
