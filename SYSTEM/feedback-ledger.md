@@ -75,3 +75,5 @@
   - A drum hit of a track can fall on a soft word: `LEAN` in `make46.py` lets the music lean back there, slowly. The check then counts the lean too (P03).
   - The pauses stretch the gaps between moving clips and explainers: check both rhythm rules again on the new timeline.
 - V46 version 2 approved by Hassan (23 Dec 2026): "Yes now this is perfect". It replaced the first version on the Mac, under the same file name; use the captions, description and package in `videos/46-richard-sorge/v2/` for the upload.
+- Chrome tab groups, Hassan 25 Dec 2026: "i noticed you open many groups of yours in my chrome please close that group where your work is finished just close that group always. and rememeber that always do like this."
+  - Rule for every thread: when its browser work is finished, it closes every tab it opened, in the same turn (closing the last tab removes the group). Do it before the thread ends or pauses: a later session may not be able to see or close an old group. Never close his own tabs or another thread's group.
