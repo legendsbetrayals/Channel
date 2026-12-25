@@ -1,0 +1,184 @@
+# #51 Ten Spies Who Betrayed Their Countries — MASTER SCRIPT (v1, for the creator's approval)
+
+**5-line brief**
+1. **Logline:** Ten of the most damaging traitors of the twentieth century, ranked, and the small human mistake that ended each one.
+2. **Central question:** These people fooled whole governments for years. So what gave each one away?
+3. **Twist (midpoint):** Not one of the first five was caught by brilliant spy-hunting. It was a maid, a wife, a parcel, a confession.
+4. **Working title / thumbnail:** "10 Spies Who Betrayed Their Countries, and How Each Was Caught" / ten evidence bags on a dark wall, nine tagged, the last one empty; text "WHO GAVE THEM AWAY?".
+5. **Fact-check:** see `claims.md`.
+
+**Why this length:** ten full stories, each with its own crime and its own giveaway. Under two minutes each keeps the countdown moving; cutting more would turn it into a list of names.
+
+Sources: [S1] 1914-1918 Online, International Encyclopedia of the First World War, "Redl, Alfred" · [S2] CIA, *Studies in Intelligence*, "Notes on the Wennerström Case" (declassified) · [S3] National Security Archive, interview with Sandra Grimes (George Washington University) · [S4] *Time*, "Death of the Perfect Spy" (8 August 1994) · [S5] US Naval Institute, *Naval History*, "The Navy's Biggest Betrayal" (June 2010) and FBI History, "John Anthony Walker Jr." · [S6] MI5, "Klaus Fuchs" · [S7] The National Archives (UK) and GOV.UK history blog on George Blake; Steve Vogel, *Betrayal in Berlin* · [S8] US Department of Defense Inspector General, review of the Ana Montes case (2005); FBI History, "Ana Montes" · [S9] Ben Macintyre, *A Spy Among Friends* (2014); Hansard, 7 November 1955 · [S10] FBI affidavit, *United States v. Robert Philip Hanssen* (2001) and US Department of Justice Inspector General review (2003) · [S11] US Senate Select Committee on Intelligence, *An Assessment of the Aldrich H. Ames Espionage Case* (1994) · [S12] Sandra Grimes and Jeanne Vertefeuille, *Circle of Treason* (2012)
+
+**Real people:** Montes is alive; Ames, Hanssen, Blake, Walker, Wennerström and Vertefeuille died recently. Real photos only for all of them, or hands, backs and silhouettes. No AI faces. The only character voice is Redl (died 1913).
+
+**Design block**
+- **Story type:** ranked case files. **Signature devices:** the EVIDENCE WALL (ten numbered bags, 10 to 1, each filled with the object that gave the spy away); the RED THREAD that later joins the bags; the giveaway stamp.
+- **Motif:** a clear plastic evidence bag that seals with its own zip-and-snap sound. **Key object:** the empty bag number 1.
+- **Meter:** DAMAGE, a red bar that climbs one step per spy (mood, not a measurement).
+- **Unbroken shot:** the camera glides along the wall past bags 10 to 6 at the midpoint, one move, 12 s.
+- **Palette:** cold steel blue, evidence-tag yellow, thread red. **Music:** a new driving cue per spy, building in tempo; near-silence before number 1.
+- **Real portraits:** all ten have real photos (source lines on screen).
+===
+SAY: Redl (RAY-dul); Wennerström (VEN-er-strum); Dmitri Polyakov (dih-MEE-tree pol-ya-KOFF); Fuchs (FOOKS); Goleniewski (go-len-YEV-skee); Philby (FILL-bee); Montes (MON-tess); Hanssen (HAN-sun); Vertefeuille (VER-tuh-foy); Nizetas (nih-ZEH-tas)
+# OPENING DEVICE + COLD OPEN
+F|A maid. An ex-wife. A pocketknife. That's how you catch a master spy. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to the first evidence bag slamming on a steel table|the real clap layered with a whip-crack; 0.2 s of silence
+N|February 1994. A CIA officer drives to work in his Jaguar. [S11]|CLIP: a dark red Jaguar rolls out of a quiet Virginia street, driver unseen; DATE "21 FEBRUARY 1994"|engine purr, cold morning birds
+N|Before he reaches the corner, FBI cars box him in. [S11]|CLIP: brake lights, three cars closing from three sides, high angle|tyre squeal, doors flung open
+N|He has sold the names of America's best agents in Moscow. At least ten of them are dead. [S11]|NUMBER: "10" in white; ten small dossier photos (silhouettes) switch off one after another|ten soft clicks, a low hit on the last
+N|His name is waiting at number one. And the people who caught him were doing it for a dead man.|EVIDENCE WALL: ten numbered bags, 10 to 1; the camera rushes to bag 1, which is empty|rush, zip, one hard snap
+F|Ten traitors who fooled whole governments. So what gave each one away? {QUESTION}|FACE + side stage: the ten bags as a grid, each with a question mark|whoosh in, ten light ticks
+# TRAILER (10 s)
+T|A taxi in old Vienna → film rolls under attic boards → a fishing rod in a Moscow flat → a paper bag at the foot of a tree → a rope ladder on a prison wall → a glass of whisky in Beirut → a black Jaguar badge → silence → TITLE|hoofbeats, attic creak, reel spin, leaves, rope strain, ice in a glass, engine, silence, sonic logo
+# NUMBER TEN — THE EAGLE'S MAID
+N|Number ten. Stig Wennerström, a colonel in the Swedish Air Force. [S2] {METER 1}|chapter title inside a moving shot: gliding over a snowy airfield, "10 · THE EAGLE'S MAID" on the runway; VINTAGE CARD from his real photo|jet pass, wind
+N|He was charming and well connected, a man who seemed to know everyone. For about fifteen years, he worked for Moscow. [S2]|ARCHIVAL: Wennerström in uniform (source line); a timeline bar fills 1948 to 1963|glasses clinking, bar fill
+N|He sold Sweden's whole air defence plan, piece by piece. [S2]|MAP: Sweden with radar rings; the rings go dark one by one from north to south|radar pings fading out
+N|His own government even posted him to Washington. While he was there, he collected American secrets for Moscow as well. [S2]|MAP: Stockholm to Washington to Moscow, a triangle drawing itself in red|plane, map ticks
+N|The police suspected him for years. Suspicion wasn't proof, so they went looking for help inside his own house. [S2]|3D: a tidy villa cut open like a doll's house, one lamp moving from room to room|floorboards, a clock
+N|They asked his maid. [S2] [BEAT]|CLIP: a woman's hands in an apron, holding a feather duster, stop still|duster stops, silence
+N|She'd been polishing his medals and serving his guests. Now she was also watching him, and she heard him alone at night, listening to coded radio. [S2]|CLIP: a half-open door, a man's back at a glowing radio, her shadow on the wall|shortwave whistle, a held breath
+N|In June 1963, she searched the attic and found his secret film rolls. [S2] {DOT 1: the maid's film rolls}|CLIP macro: attic boards lift, small film canisters roll into torchlight|boards creak, canisters rattle
+N|He was arrested the next day. He got life, and was free after eleven years. [S2]|EVIDENCE BAG 10 seals around the film rolls; STAMP "THE MAID"|zip and snap, stamp
+F|He fooled generals for fifteen years. He never thought about the woman who cleaned his house.|FACE + side stage: a feather duster beside a chest of medals|soft brush, a medal clink
+# NUMBER NINE — THE KNIFE IN THE TAXI
+N|Number nine takes us to Vienna, 1913. The Austrian empire has a brilliant spy-hunter: Colonel Alfred Redl. [S1] {METER 2}|chapter title on a tram window: "9 · THE KNIFE IN THE TAXI"; VINTAGE CARD from Redl's real photo|tram bell, horse hooves
+N|There's one problem with him. For years, he has been selling his own army's secrets to Russia. [S1]|SPLIT: Redl's desk by day, his other desk by night; the same hand signs both|pen scratch, a lamp clicks off
+N|He sold the plans his army would follow if war came, down to the marching orders. [S1]|MAP: Austrian army arrows around Serbia and Russia; a copy of the map peels off and slides east|map peel, a train
+F|So the man who hunted spies for the empire was the biggest spy inside it.|FACE + side stage: a hound's silhouette turns its head and becomes a fox|a growl that turns into a soft bark
+N|That spring, a letter stuffed with cash lies unclaimed at a Vienna post office. [S1]|CLIP macro: a fat envelope in a pigeonhole, "NIKON NIZETAS" written on it|paper slide, a post office bell
+N|German intelligence spots it, and warns Vienna. So detectives wait for whoever comes. [S1]|MAP: Berlin to Vienna, a thin line racing down; two men in bowler hats beside a counter|telegraph taps
+N|They wait for weeks. Then a man in plain clothes takes the money and leaves in a taxi. [S1]|CLIP: a taxi door shuts in the rain, two detectives run out too late|door slam, running feet
+N|They lose him. And then, by pure luck, they find the same taxi again. [S1]|CLIP: the number plate of the same taxi swings back into frame under a street lamp|skid, a single bright hit
+N|They climb in, and ask the driver to take them wherever he took the last man. [S1]|CLIP: two wet detectives crammed on a back seat, the city sliding past the glass|rain, hooves, an engine cough
+N|On the back seat lies the little cover of a pocketknife. [S1] {DOT 2: the knife cover}|CLIP macro: a grey cloth sheath on a leather seat, rain light sliding over it|rain on the roof, a soft tap
+N|At his hotel, the porter holds it up. Has any guest lost this? [S1]|3D: a grand hotel lobby, a porter's gloved hand raised, guests in the background (wide)|lobby murmur falls away
+N|A man coming down the stairs says yes, it's mine. It's Colonel Redl. [S1] [BEAT]|CLIP: polished boots stop on a red stair carpet, camera tilts up to his real portrait|boots stop, one low note
+N|His fellow officers went to his room that night. They left him alone with a pistol. [S1]|CLIP: a hotel door closes on four officers' backs; a shape on the table under a cloth|door latch, a ticking clock
+N|By morning he was dead. The army lost its traitor, and every answer he could have given. [S1]|a candle is snuffed; vignette closes|breath, long low tone
+F|The best spy-hunter in the empire was caught because he wanted his knife cover back. {METER 2}|FACE + side stage: EVIDENCE BAG 9 seals around the sheath; STAMP "HIMSELF"|zip and snap, stamp
+# NUMBER EIGHT — THE GENERAL'S FISHING ROD
+N|Number eight is different, because Americans still call him a hero. {METER 3}|chapter title on a frozen river: "8 · THE GENERAL'S FISHING ROD"; ice cracks across the letters|ice crack, wind
+N|Dmitri Polyakov was a general in Soviet military intelligence. For about twenty years, he worked for the United States. [S3][S4]|VINTAGE CARD from his real photo; the red star on his collar flips to show a small blue light|card drop, metal flip
+N|In Moscow he'd pass a certain building, and send his secrets in a radio burst that lasted only seconds. [S3][S4]|EXPLAINER: a bus passes a building; a tiny pulse jumps from a coat pocket to a window|bus engine, one electronic chirp
+N|He wasn't in it for the money. He took under three thousand dollars a year. [S4]|NUMBER: "$3,000"; it shrinks beside a stack of power tools, a fishing rod and a shotgun|reel spin, tool clatter
+N|And he took most of that in tools and fishing gear. [S4]|CLIP: a fishing rod leans in a dim Moscow hallway beside a general's coat|coat rustle, reel click
+N|Years before, his little son had needed an operation in New York. Moscow said no, and the boy died. [S4] {BREATH: grief}|CLIP: an empty child's bed in 1960s light, snow at the window|a slow piano note, wind
+N|One CIA officer said he was the best source American intelligence ever had, to her knowledge. [S3]|ARCHIVAL: Sandra Grimes, real photo (source line); her words type on a card|typewriter
+N|Then, in 1980, Moscow called him home. And he went silent. [S3][S4]|MAP: New Delhi to Moscow; the line reaches Moscow and goes out|plane, then nothing
+N|In 1988, after a secret trial, the Soviets shot him. [S3][S4] [BEAT]|snow falls on a closed iron door; the red star goes dark|a door shuts far away, silence
+F|Somebody had sold him. Two people, in fact, and both of them are still to come on this list. {DOT 3: who sold the general}|FACE + side stage: EVIDENCE BAG 8 holds a fishing reel; its tag reads "SOLD BY ? AND ?"|zip, no snap yet
+# NUMBER SEVEN — THE FAMILY BUSINESS
+N|Number seven, John Walker, turned treason into a family business. {METER 4}|chapter title on the side of a grey warship: "7 · THE FAMILY BUSINESS"|ship horn, sea
+N|In October 1967, this US Navy officer walked into the Soviet Embassy in Washington, and offered to sell. [S5]|CLIP: a man's back, collar up, a heavy embassy gate; ID card with Walker's real photo|street traffic, a gate buzz
+N|He sold the keys to the Navy's secret codes. With them, Moscow could read America's messages. [S5]|EXPLAINER: a scrambled message passes through a key-shaped hole and comes out as plain English|a lock turns, letters shuffle
+N|He once joked that the shops had better security than the US Navy. [S5]|QUOTE card taped to an open ship's safe, the door swinging|safe door, a dry chuckle of strings
+N|He kept it going for seventeen years. And when he needed more secrets, he recruited his friend, his brother and his own son. [S5]|WEB: Walker's photo; three threads shoot out to three blank silhouettes: FRIEND, BROTHER, SON|three thread snaps
+N|He tried his daughter too. She was in the Army, and she said no. [S5]|the fourth thread reaches a silhouette and falls to the floor|a thread drops, one soft note
+N|But one person had known almost from the start: his wife. [S5]|3D: a kitchen at night, a woman alone at a table, a map and cash half hidden (from behind)|fridge hum, rain
+N|After the divorce, she drank, she doubted, and then, in 1984, she called the FBI. [S5]|CLIP: a hand turns the dial of a kitchen phone, stops, turns again|dial clicks, ring tone
+N|What she didn't know was that her own son was now part of it, copying secrets aboard an aircraft carrier. She found out too late. [S5]|SPLIT: her hand still on the phone; a young sailor's back at a copier below deck|copier hum, sea
+N|An agent took her story, and filed it as not worth following. [S5]|DOC: a report stamped "NO ACTION"; the drawer slides shut on it|stamp, drawer
+N|The report sat there until a supervisor happened to read it. [S5]|the same drawer opens; a finger runs down the page and stops on one line|drawer, paper, a rising tone
+N|In May 1985 he left a paper bag of Navy secrets beneath a roadside tree. The FBI was watching. [S5]|CLIP: night woods, a brown grocery bag at the foot of a pole, torch beams snap on|leaves, torches click, "FBI!" in the distance
+F|Seventeen years of treason, and he was undone by the one person he never thought to be afraid of.|FACE + side stage: EVIDENCE BAG 7 seals around a phone receiver; STAMP "THE EX-WIFE"|zip and snap, stamp
+# NUMBER SIX — THE MAN WHO CAUGHT HIMSELF
+N|Number six gave Stalin the atomic bomb. You met Klaus Fuchs in my last video. [S6] {METER 5}|chapter title burned onto a white flash: "6 · THE MAN WHO CAUGHT HIMSELF"; channel card with video 50's thumbnail|deep boom, card slide
+N|He was a refugee physicist, trusted with the design of the bomb. He passed it to a Soviet courier. [S6]|DOC: his real Los Alamos badge; a bomb cross-section folds itself into an envelope|badge clip, paper fold
+N|When the first Soviet bomb went off in 1949, the West was stunned. They'd expected to have years. [S6]|ARCHIVAL: the real first Soviet test photo (source line); a calendar flips backwards|deep boom, page flips
+N|Codebreakers found him, but their work was so secret that no court could ever hear about it. [S6]|EXPLAINER: rows of numbers become his name, then a steel shutter drops over it|number shuffle, shutter slam
+N|So MI5 sent a patient man who simply asked questions. In January 1950, Fuchs talked. [S6]|3D: two chairs in a plain room, steam from one teacup, no faces|clock, a cup set down
+N|Without that confession, he might have walked free. [S6]|EVIDENCE BAG 6 seals around a signed page; STAMP "HIMSELF"|zip and snap, stamp
+# MIDPOINT — NOBODY CAUGHT THEM
+N|Now look back along the wall. {UNBROKEN SHOT, 12 s} {REMINDER}|UNBROKEN SHOT starts: the camera glides past bag 10, the film rolls turning inside|slow glide, plastic rustle
+N|A maid. A knife cover. Two traitors we haven't met. An ex-wife. A confession.|the same shot continues: bags 9, 8, 7, 6 pass, each object lit as it is named|five separate object sounds
+F|Five spies down. And not one of them was cracked by a genius detective working alone in the dark.|FACE + side stage: a magnifying glass falls and breaks beside the five bags|glass crack
+N|These people could beat a whole secret service. What they couldn't beat was somebody who knew them. {BREATH: shock}|the five objects lift out of their bags and hang in the dark; a red thread starts to join them|riser, hit, thread pulled tight
+F|Subscribe if you like the real story behind the legend. The next five are worse. {SUB}|FACE + side stage: subscribe element; bags 5 to 1 shake|soft low hit
+# NUMBER FIVE — THE ROPE LADDER
+N|Number five. George Blake, a rising star inside MI6. [S7] {METER 6}|chapter title in chalk on a brick wall: "5 · THE ROPE LADDER"; ID from his real photo|brick scrape, card
+N|In the fifties, British and American agents dug a secret tunnel into East Berlin, to listen to Soviet phones. [S7]|EXPLAINER: a cutaway of the street, a tunnel sliding under the border, cables glowing|digging, muffled voices on a line
+N|Blake told Moscow about it before anyone picked up a shovel. [S7]|the cutaway rewinds to grass; a red eye opens underneath|tape rewind, one hit
+N|He also gave away agents by the hundred, and some were executed. [S7]|NUMBER: "HUNDREDS"; small lamps on a map of East Germany go out in clusters|clusters of switches
+N|And the strange part is that Moscow let the tunnel run for months. Shutting it down would've pointed straight at him. [S7]|SCALES: on one side the tunnel, on the other a small photo of Blake; the KGB hand tips it to Blake|metal tick, tape reels turning
+N|He was exposed by a spy from the other side, a Polish officer who came west with a head full of clues. [S7]|MAP: Warsaw to West Berlin; ID: MICHAEL GOLENIEWSKI, real photo|train, card
+N|The judge gave Blake forty-two years, one of the longest prison terms Britain had ever handed out. [S7]|NUMBER: "42 YEARS" chiselled into a stone wall|gavel, chisel
+N|Five years later, he climbed the prison wall on a rope ladder with rungs made of knitting needles, and vanished. [S7]|CLIP: rain, a high brick wall, a thin ladder unrolls; night, a figure's back|rope whip, rain, a van door
+N|He died in Moscow in 2020, on a KGB pension. [S7]|ARCHIVAL: Blake in old age (source line); EVIDENCE BAG 5 seals around a ladder rung; STAMP "A DEFECTOR"|zip and snap, stamp
+F|I told his whole story in video forty-eight. Watch that one next if you like a prison break.|FACE + side stage: channel card with video 48's real thumbnail, arrow, WATCH THIS|card slide, click
+# NUMBER FOUR — THE QUEEN OF CUBA
+N|Number four sat inside the Pentagon's own spy agency. Ana Montes was its top expert on Cuba. [S8] {METER 7}|chapter title in shortwave static: "4 · THE QUEEN OF CUBA"; ARCHIVAL: her real official photo|radio static, five spoken numbers
+N|She was also Cuba's best agent in America, for almost seventeen years. She never took a bribe. [S8]|a pay envelope slides in, is pushed back out of frame; bar fills 1984 to 2001|paper slide, bar fill
+N|Her brother worked for the FBI. So did her sister, who helped catch Cuban spies for a living. [S8]|FAMILY TREE: three silhouettes, two with FBI badges, one with a shortwave radio|badge clicks, static
+N|And she never stole a document. She memorised secrets at work, and typed them out at home. [S8]|EXPLAINER: pages dissolve into a head outline, then come out of a laptop in her flat|page flutter, keys
+N|In 1996, in the middle of a crisis with Cuba, she left work early. A colleague found that strange, and reported it. [S8]|3D: an office at dusk, one empty chair, a man looking at the clock (from behind)|clock tick, office hum
+N|She was questioned, and she passed. The file was closed. [S8]|DOC: "NO FURTHER ACTION" closes over her photo; a small paper corner stays out|folder shut
+N|Four years later, the FBI was hunting an unknown Cuban spy. The man who'd questioned her remembered that file. [S8]|the paper corner glows; a hand pulls the file back out|drawer, rising tone
+N|She was arrested ten days after the September 11th attacks. She served about twenty years. [S8]|DATE "21 SEPTEMBER 2001"; EVIDENCE BAG 4 seals around a laptop key; STAMP "A COLLEAGUE"|zip and snap, stamp
+F|One colleague had a bad feeling and wrote it down. Five years later, that note helped put her in prison.|FACE + side stage: a small yellow note, "SOMETHING'S OFF"|note peel, tap
+# NUMBER THREE — THE PERFECT GENTLEMAN
+N|Number three is the most famous of them all. Kim Philby. {METER 8}|chapter title on the smoke of a cigarette: "3 · THE PERFECT GENTLEMAN"; VINTAGE CARD from his real photo|lighter, club murmur
+N|He was the right school, the right clubs, the right accent. And from the thirties on, he was Moscow's. [S9]|SPLIT: a leather club chair and a Moscow desk; the same whisky glass on both|leather creak, ice
+N|He'd been recruited soon after Cambridge, along with four friends. By the war, one or another of them was reading almost everything Britain knew. [S9]|WEB: five student silhouettes on college steps; four threads run to London ministries; channel card for video 29|bells, thread snaps
+N|In 1944, MI6 set up a new section to fight Soviet spies. They put Philby in charge of it. [S9]|EXPLAINER: an organisation chart; the box "ANTI-SOVIET SECTION" gets his photo, and turns red|box click, a low laugh of brass
+F|Read that again in your head. Moscow's own agent was now running Britain's hunt for Moscow's agents.|FACE + side stage: a guard dog's collar with a small red star for a tag|collar jingle, low hit
+N|A year later, a Soviet officer in Istanbul offered to name a mole in London. The case landed on Philby's desk. [S9]|MAP: Istanbul to London; a letter flies the route and drops onto his blotter|paper flight, thud
+N|If that man talked, Philby was finished. So he told Moscow first, and then he took his time getting there. [S9]|CLIP: a hand turns a ringing telephone face down, a clock behind it|phone bell muffled, a slow clock
+N|When he finally walked in, the officer had already been flown home to Moscow, wrapped in bandages. [S9] {BREATH: dread}|CLIP: an airfield at dusk, a stretcher carried to a plane, a face wrapped in white (wide)|propellers, a held string note
+N|In 1955, the British government cleared Philby in Parliament. He invited the press to his mother's flat, and smiled. [S9]|ARCHIVAL: the real 1955 press conference newsreel (source line)|flashbulbs, real audio low
+N|Then an old friend heard he was writing against Israel, and got angry. [S9]|3D: a party in 1962, a woman alone by a window, a folded newspaper (from behind)|party murmur, paper crush
+N|Flora Solomon remembered a lunch, before the war. Philby had tried to recruit her. [S9] {DOT 4: the friend at lunch}|FLASHBACK: a white tablecloth, two cups, his hand moving hers aside; ID: FLORA SOLOMON, real photo|cup rattle, tape hiss
+N|She told MI5. And his closest friend in MI6 flew to Beirut to face him. [S9]|MAP: London to Beirut; ARCHIVAL: Nicholas Elliott (source line)|plane, shutter
+N|Elliott told him, "I once looked up to you, Kim. My God, how I despise you now." [S9]|QUOTE card over two whisky glasses, one of them tipped|glass tips, silence
+N|Philby confessed to part of it. Days later, on a stormy night in January 1963, he boarded a Soviet ship. [S9]|CLIP: rain on a harbour, a freighter's lights sliding away|storm, ship horn
+F|He's the only one here who was caught and still got away. His best friend left the door open.|FACE + side stage: EVIDENCE BAG 3 seals around a lunch menu; STAMP "AN OLD FRIEND"|zip and snap, stamp
+# NUMBER TWO — THE MAN WHO HUNTED HIMSELF
+N|Number two. Robert Hanssen, an FBI agent whose job was to catch Russian spies. [S10] {METER 9}|chapter title on a wet footbridge: "2 · THE MAN WHO HUNTED HIMSELF"; ARCHIVAL: his real FBI photo|rain, wood creak
+N|He offered himself to Moscow in 1979. His first big gift was a name: Dmitri Polyakov. [S10] {PAYOFF 3, first half}|the RED THREAD shoots across the wall from bag 8 to bag 2|thread whips, snap
+F|The general with the fishing rod. The Soviets had his name seven years before they arrested him.|FACE + side stage: the tag on bag 8 fills in: "SOLD BY HANSSEN AND ?"|pen scratch, low hit
+N|In 1985, he wrote to the KGB again. He named three of their officers who worked for America. [S10]|DOC: the real letter, highlighted line by line; three red circles|typing, three soft hits
+N|They paid him in cash and diamonds. He never told them who he was. [S10]|CLIP macro: small diamonds poured onto black cloth, wrapped in plastic|stones trickling
+F|Even his Russian bosses had no idea who he was. That made him almost impossible to find.|FACE + side stage: a photo frame with a blank face, "AGENT B"|frame tap, a hollow tone
+N|At home he was a strict churchgoer with six children. At work, colleagues found him odd, but nobody found him dangerous. [S10]|SPLIT: a family pew from behind; an office corridor, one man in a dark suit walking away|church bell, footsteps
+N|Then the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT]|3D: a man at a desk of files; every file opens on a mirror (from behind)|page turns, a glass ring
+N|For years they blamed the wrong man, a loyal CIA officer. [S10]|a spotlight sits on an innocent silhouette while another steps out of the edge|light hum
+N|So the FBI bought the answer. A former KGB man sold them the file for seven million dollars. [S10]|NUMBER: "$7,000,000"; a parcel crosses a table in a hotel|counter roll, parcel slide
+N|Inside was a tape of the mole's voice. Agents pressed play, and knew the voice at once. [S10]|EXPLAINER: a cassette turns; the sound wave draws itself into a profile|cassette click, muffled voice
+N|In the parcel was a rubbish bag he had once used for a drop. It had his fingerprints on it. [S10]|CLIP macro: powder dusts a black plastic bag, two prints bloom|brush, soft reveal tone
+N|In February 2001, they arrested him in a park in Virginia. He asked, "What took you so long?" [S10]|ARCHIVAL: Foxstone Park bridge (source line); DATE "18 FEBRUARY 2001"|car doors, leaves, silence
+F|To catch the traitor in the FBI, they had to pay a traitor from the KGB.|FACE + side stage: EVIDENCE BAG 2 seals around a cassette; STAMP "A KGB MAN"|zip and snap, stamp
+# NUMBER ONE — A DEAD MAN'S FRIENDS
+N|Which leaves one bag. {NEAR-SILENCE} [BEAT]|all music out; the empty bag 1 turns slowly in a single light|room tone only, plastic turning
+N|Aldrich Ames. A CIA officer in the office that ran America's spies against Moscow. [S11] {METER 10}|chapter title on an empty evidence bag: "1 · A DEAD MAN'S FRIENDS"; ARCHIVAL: his real arrest photo|one big hit, card slam
+N|In April 1985 he was drowning in debt. He walked into the Soviet Embassy and offered a few names for fifty thousand dollars. [S11]|CLIP: an embassy door in spring light, a man's back; NUMBER "$50,000"|door, counter roll
+N|He'd planned it as one clever trick: take the money, name a few people, and stop. [S11]|a calendar with one day circled; the red ink spreads to the next day, and the next|ink bleed, page turns
+N|Two months later, he gave them nearly everyone. [S11] [BEAT]|CLIP: a plastic bag of papers passed under a restaurant table, cutlery and bread above|restaurant murmur, paper weight
+N|More than ten of the best sources America had in Moscow. And one by one, they went silent. [S11]|MAP: Moscow; ten green lights blink off in rhythm|a radio channel closing, ten times
+N|One of them was a retired general who liked to fish. [S3][S11] {PAYOFF 3} {BREATH: grief}|the RED THREAD leaves bag 8 again and lands on bag 1; a fishing rod falls in slow motion|thread snap, reel spin, deep hit
+F|Hanssen gave them his name. Ames gave it again. And this time, the Soviets acted. {DOT 5: the general's friends}|FACE + side stage: the tag on bag 8 is complete: "SOLD BY HANSSEN AND AMES"|pen scratch, stamp
+N|Ames made over two million dollars. He drove a Jaguar to CIA headquarters, on a government salary. [S11]|SCALES: one side "SALARY UNDER $70,000", the other a Jaguar and a house paid in cash; the scales crash down|metal creak, crash
+N|He took two lie detector tests, and passed them. [S11]|EXPLAINER: a polygraph line stays flat, then stays flat again|pen scratching, two dull beeps
+F|New house, new teeth, new car, and nobody asked the obvious question for years. Almost nobody.|FACE + side stage: three price tags drop beside him and swing|three tag flicks, one coin
+N|A friend at the CIA was the first to say it out loud. How could Rick afford that house? [S11][S12]|3D: two coffee cups in an office kitchen, one hand pointing at a photo of a house|coffee pour, silence
+N|A small team kept digging for years. At its heart were two women, Jeanne Vertefeuille and Sandra Grimes. [S12]|ARCHIVAL: real photos of both women (source lines)|two card drops
+N|Grimes had worked on Polyakov's case for years. For her, this wasn't about spying. It was about him. [S3][S12]|her photo; behind her the fishing rod fades up out of the dark|a single low string
+N|She made a simple list. On one side, the days Ames had lunch with a Soviet diplomat. On the other, his bank deposits. [S12]|EXPLAINER: two columns fill, LUNCHES and DEPOSITS|pen ticks, coins
+N|Lunch, then money. Lunch, then money. The dates matched. [S12] {BREATH: justice}|the two columns slide together and lock; every row turns red|three locks, riser, hit
+N|Agents then went through his rubbish at night, and found a torn note about a meeting in Bogotá. [S11]|CLIP macro: gloved hands fit scraps of yellow paper together under a lamp|paper scraps, a soft click as they join
+# CONNECT THE DOTS
+N|So what gave them away? Look at the wall one last time. {REMINDER}|EVIDENCE WALL complete: all ten bags lit, the red thread hanging loose|wall lights thump on, one by one
+N|A maid turned in Wennerström. A wife turned in Walker. An old friend turned in Philby. {PAYOFF 1} {PAYOFF 4}|the thread runs bag 10, 7, 3, a face-down photo flipping at each|three thread snaps
+N|Montes had a colleague. Blake and Hanssen were sold out by men from the other side.|the thread runs 4, 5, 2; two small foreign flags flip over|three more snaps, faster
+N|And two men needed no one. Redl reached for his knife cover, and Fuchs opened his mouth. {PAYOFF 2}|bags 9 and 6 light alone, off the thread|two separate clicks
+F|Eight of them were betrayed. The other two betrayed themselves. {ANSWER}|FACE + side stage: "8" and "2" as big numbers, thread wrapped round the 8|two hits
+N|But the thread has one more knot. {BEAT}|the loose end of the thread crawls across the wall by itself|thread dragging, tension tone
+N|After his arrest, Ames sat down with the team who had caught him, Vertefeuille included. [S12]|3D: a bare interview room, two chairs facing, one briefcase (from behind)|chair scrape, strip light hum
+N|He told her that, years before, he'd offered the KGB a false name to blame for his crimes. [S12]|DOC: a blank line on a typed page; a cursor blinks on it|typewriter, one key at a time
+N|The name was hers. [S12] {PAYOFF 5}|her real photo drops onto the blank line; the thread pulls tight around all ten bags|hit, total stop, one breath
+F|He'd tried to frame the same woman who was hunting him. And she caught him anyway.|FACE + side stage: EVIDENCE BAG 1 seals around a bank slip; STAMP "A DEAD MAN'S FRIENDS"|zip and snap, the biggest stamp
+# PAYOFF
+F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
+N|On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet. He sold people for a car and a kitchen. [S11]|INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 9 = 29/30; ladder of ten: HANSSEN 28, PHILBY 27, MONTES 26, BLAKE 26, FUCHS 25, WALKER 24, POLYAKOV 22, REDL 21, WENNERSTRÖM 19|index stamp, ladder ticks
+F|One question for you. Polyakov betrayed his country and took fishing gear. Traitor or hero? Tell me in the comments.|FACE + side stage: a red star and a fishing rod on a scale; COMMENT|scale creak, pop
+F|Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus.|end screen; TEASE: a kitchen spit glowing red, Vesuvius behind|metal scrape, a crowd rising

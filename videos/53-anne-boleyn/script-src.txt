@@ -1,0 +1,155 @@
+# #53 Anne Boleyn — MASTER SCRIPT (v1, for the creator's approval)
+
+**5-line brief**
+1. **Logline:** Henry the Eighth broke with Rome to marry her. Three years later he needed her gone, and it took nineteen days.
+2. **Central question:** Who decided that Anne Boleyn had to die: her enemies, or her husband?
+3. **Twist (midpoint):** The charges fall apart on their own dates. She's accused of meeting lovers in places she wasn't.
+4. **Working title / thumbnail:** "Anne Boleyn: The Queen Destroyed by Her Own Husband" / Anne at a Tower window, a sword's reflection across the glass; text "19 DAYS".
+5. **Fact-check:** see `claims.md`.
+
+**Why this length:** a nineteen-day countdown with the queen's own recorded words from the Tower. It's the strongest documented story of the ten, so it earns real room.
+
+Sources: [S1] *Letters and Papers, Foreign and Domestic, Henry VIII*, vol. 10 (British History Online): the letters of Sir William Kingston, Constable of the Tower; the indictments; the letters of Eustace Chapuys; Cranmer's letter of 3 May 1536 · [S2] The National Archives (UK), "How to kill a queen? Preparing for the execution of Anne Boleyn in May 1536" · [S3] Edward Hall's *Chronicle* (Anne's scaffold speech) · [S4] Eric Ives, *The Life and Death of Anne Boleyn* (2004) · [S5] Tracy Borman, *Thomas Cromwell* (2014), and Historic Royal Palaces on Anne Boleyn
+
+**Character voices (all long dead):** ANNE (low, quick, dry; a slight French colour), CRANMER (gentle, frightened), CROMWELL (only one reported phrase, through Chapuys). Spelling is modernised; the words are from the letters.
+**Honesty note:** historians still argue about how much was Henry and how much was Cromwell. The script says so and shows the evidence for each.
+
+**Design block**
+- **Story type:** court intrigue and trial. **Signature devices:** the COUNTDOWN CANDLE (nineteen marks, burning down); the COURT CHESSBOARD; the DATE CHECK (accusation on one side, where Anne was on the other).
+- **Motif:** her famous pearl necklace with the letter B, a pearl falling for every ally lost, each with its own small sound. **Key object:** the French sword.
+- **Meter:** the candle (days left). Mood device, but the dates on it are real.
+- **Unbroken shot:** the barge journey from Greenwich to the Tower in one take, 14 s.
+- **Palette:** Tudor black, candle gold, blood-red velvet. **Music:** lute and low strings, then a ticking pulse; two quiet islands (the Tower letters, the scaffold).
+- **Real portraits:** the National Portrait Gallery portrait of Anne; Holbein's Henry, Cromwell and Jane Seymour; Cranmer by Flicke (source lines).
+===
+SAY: Boleyn (buh-LIN); Seymour (SEE-more); Cromwell (KROM-well); Smeaton (SMEE-tun); Chapuys (SHAP-wee); Kingston (KING-stun); Cranmer (KRAN-mer); Norris (NOR-iss); Calais (KAL-ay)
+# OPENING DEVICE + COLD OPEN
+F|The king sent for the swordsman before the verdict. That's how fair it was. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a long sword sliding out of a leather case|the real clap layered with a blade ring; 0.2 s of silence
+N|The Tower of London, May 1536. The Queen of England puts her hands round her own throat, and laughs. [S1]|CLIP: a woman in grey from behind at a barred window, her hands rising to her neck; DATE "MAY 1536"|a laugh that echoes too long, ravens
+V|ANNE|"I heard say the executioner was very good, and I have a little neck." [S1] (Kingston's letter to Cromwell, 19 May 1536)|her reflection in the dark glass, the quote typing beside it|breath, one low string
+N|Three weeks ago, she was sitting beside the king at a tournament. [S1]|the picture runs backwards: Tower to sunlight, banners, two thrones|tape rewind, trumpets
+N|This is the man who broke with the Pope, and split his own country in two, to marry her. [S4]|EXPLAINER: a map of Christendom; a crack runs round England and it drifts away from Rome|stone crack, bells going out of tune
+F|He tore up a thousand years of religion to get her. So who decided that she had to die? {QUESTION}|FACE + side stage: two chess kings facing one white queen|chess piece set down
+# TRAILER (12 s)
+T|A love letter sealed in wax → a gold crown lowered → a cradle with a girl's ribbon → a lute string snaps → a white handkerchief falls at a joust → a barge under a dark gate → a jury of lords standing → a sword under straw → TITLE|wax press, choir, a baby's cry, string snap, crowd gasp, water, chairs scraping, silence, sonic logo
+# ACT 1 — THE GIRL WHO SAID NO
+N|Anne Boleyn came home from the French court clever, stylish, and hard to impress. [S4][S5] {METER 1}|chapter title inside a ballroom move: "THE GIRL WHO SAID NO"; VINTAGE CARD: the real portrait (source line)|dance music, silk
+N|King Henry already had a wife, Catherine of Aragon. What he didn't have, after almost twenty years, was a living son. [S4]|FAMILY TREE: Henry and Catherine; small lights go out along the branch until one remains, MARY|a row of small bells stopping
+N|He wanted Anne as his mistress. She said no. [S4]|CLIP macro: a letter with the king's seal is folded and pushed back across a table|paper, a soft thud
+N|So he promised her the crown instead, and asked the Pope to cancel his marriage. The Pope wouldn't do it. [S4]|MAP: letters fly from London to Rome; each one comes back crossed out|quill, wings, stamp
+F|Most kings would've stopped there. Henry decided the Pope was the thing that had to go.|FACE + side stage: a papal key bends and snaps|metal bend, snap
+N|He made himself head of the Church in England. He took the monasteries' power, and later their land. [S4][S5]|EXPLAINER: a bishop's hat moves from ROME to HENRY; abbey roofs vanish across the map|heavy book, bells cut short
+N|Men who refused to accept it were executed. One was his own old friend, Sir Thomas More. [S5]|VINTAGE CARD: Holbein's More (source line); the candle beside him is snuffed|a candle pinched out
+N|In 1533, Anne was crowned queen. She was expecting a child, and everyone had promised the king a boy. [S4]|CLIP: a crown lowered onto dark hair, six months of velvet; a banner stitched with a prince's crown|choir, needles
+N|It was a girl. [S4] {DOT 1: the baby girl} [BEAT]|CLIP: a cradle, a ribbon, a tournament banner taken down behind it|music stops, a baby's cry
+N|They called her Elizabeth. Remember her.|the baby's hand closes round one pearl|pearl click
+# ACT 2 — THE KING LOOKS AWAY
+N|In January 1536, everything turned at once. Old Queen Catherine died, and Henry had a bad fall from his horse. [S1][S4] {METER 2}|chapter title on a tilting yard fence: "THE KING LOOKS AWAY"; DATE "JANUARY 1536"|a heavy fall, armour, a gasp
+N|Days later, on the day Catherine was buried, Anne lost a baby. It seemed to be a boy. [S1]|SPLIT: a black funeral barge; a closed bedroom door with women hurrying out|one bell, bare feet on boards
+N|An ambassador wrote what Henry was telling people. This marriage was cursed. He'd been tricked into it by witchcraft. [S1]|DOC: Chapuys's letter unrolls, one line highlighted; ID: EUSTACE CHAPUYS, THE EMPEROR'S AMBASSADOR|quill, a cold wind
+F|She'd just lost his son. And he was already telling people it was her fault.|FACE + side stage: a pearl drops off the necklace and rolls away|pearl drop, rolling
+N|His eye had moved on as well, to one of Anne's own ladies. Her name was Jane Seymour. [S1][S4]|VINTAGE CARD: Holbein's Jane Seymour (source line); she stands behind Anne in a mirror|mirror ring, soft step
+N|And Anne had made another enemy: Thomas Cromwell, the king's chief minister, the man who got things done. [S1][S4]|VINTAGE CARD: Holbein's Cromwell (source line); keys on his belt|key ring, card drop
+N|They'd once been allies. Now they were fighting over the money from the monasteries, and over which foreign king to befriend. [S4]|CHESSBOARD: a black bishop and a white queen on the same colour, then face to face|wood on wood
+N|She told him she'd like to see his head off his shoulders. He told that story himself. [S1]|CHESSBOARD: the queen slides one square toward him; he smiles in shadow|a slow slide, one tick
+F|You could threaten Thomas Cromwell. You just couldn't do it slowly.|FACE + side stage: the COUNTDOWN CANDLE is lit, nineteen marks|match strike, flame
+# ACT 3 — THE DANCER AND THE LUTE
+N|On April 24th, the government quietly set up a special court to look into treason. It named no suspects. [S1] {METER 3}|chapter title on a lute's body: "THE MUSICIAN"; DOC: the real commission's date highlighted|parchment, a single plucked string
+N|Six days later, Cromwell invited a young court musician to his house. Mark Smeaton. He probably thought he was there to play. [S1][S4]|CLIP: a young man's back with a lute case, a tall door opening for him|lute knock, door
+N|He was questioned for about a day. One later story says a knotted rope was twisted round his head. It may not be true. [S1][S4]|CLIP: a lute on the floor; behind it a door, light under it; CAP "UNPROVEN STORY"|rope creak behind wood, a string breaks
+N|What we know is what he said at the end of it. He said he'd slept with the queen. [S1]|the last lute string snaps in close-up|snap, long ring, silence
+F|One frightened musician. That confession is the only one they ever got.|FACE + side stage: five empty name plates; one fills in, SMEATON|plate click
+N|The next day was May Day. Henry and Anne watched the jousting at Greenwich together. [S1] {REMINDER}|CLIP: two thrones under a striped canopy, lances crossing in the sun|trumpets, hooves
+N|Someone brought the king a message. He stood up, left without a word, and rode to London. [S1]|CLIP: an empty throne, the canopy flapping; Anne's hand halfway to it|crowd falling quiet, one horse galloping
+N|She never saw him again. [S1][S4] {BREATH: dread} [BEAT]|the camera pulls back from Anne alone on the stand until she is one dot|riser, hit, wind
+N|On the ride he turned to one of his oldest friends, Henry Norris, and asked if he was sleeping with the queen. [S1]|CLIP: two riders from behind on a dusty road, one turning his head|hooves, harness
+N|He offered to pardon Norris if he'd confess. Norris said he'd rather die a thousand deaths than accuse her of something she hadn't done. [S1][S4]|QUOTE card (reported) between the two riders; one horse stops|a horse pulled up hard
+N|He was in the Tower the next morning. [S1]|a pearl falls; name plate two: NORRIS|pearl drop, gate
+# ACT 4 — THE BARGE
+N|On May 2nd, they came for her. Her own uncle led them. [S1] {METER 4} {DOT 2: the uncle}|chapter title on river mist: "THE BARGE"; ID: THE DUKE OF NORFOLK, HER UNCLE (real Holbein portrait)|knock on oak, boots
+F|That uncle had helped put her on the throne. Keep an eye on him.|FACE + side stage: the Norfolk portrait, his staff of office glinting|staff on stone
+N|They took her up the Thames in daylight, where everyone could see. {UNBROKEN SHOT, 14 s}|UNBROKEN SHOT: from the steps at Greenwich, along the barge, past silent faces on the bank, under the arch of the Tower|oars, water, crowd going silent, a gate
+N|At the Tower she met the man in charge of it, Sir William Kingston. He wrote down almost everything she said. [S1] {DOT 3: Kingston's letters}|the shot ends on a man's hand writing by a lamp|quill, dripping water
+N|That's why we can still hear her. She asked him a question.|the ink of the letter glows into her outline at the gate|room tone, music thin
+V|ANNE|"Mr. Kingston, shall I go into a dungeon?" [S1] (Kingston to Cromwell, May 1536)|her back, small under the stone arch|echo of a gate
+N|No, he told her. You'll stay in the rooms you had before your coronation. [S1]|3D: a painted royal chamber, a fresh fire, a barred window|fire crackle, a key
+V|ANNE|"It is too good for me. Jesu have mercy on me." [S1] (Kingston to Cromwell)|her hand on the same bed curtain she had touched as a bride|knees on wood
+N|She went down on her knees and wept. And then she started to laugh. [S1]|CLIP: shoulders shaking, seen from behind, impossible to tell which|weeping turning to laughter
+F|Three years earlier, she'd slept in that room the night before they crowned her.|FACE + side stage: the crown and the barred window side by side|a choir's echo, a bolt
+N|Then she asked him the question that mattered.|the candle beside Kingston burns down past another mark|flame flutter
+V|ANNE|"Mr. Kingston, shall I die without justice?" [S1] (Kingston to Cromwell)|a slow push to the barred window|silence, wind
+N|He said that even the poorest subject of the king has justice. She laughed at that too. [S1]|QUOTE card; behind it a single short laugh ripples the lamp flame|one laugh, flame
+N|And she talked. Alone and terrified, she went over old jokes and flirtations, trying to guess what they had on her. [S1]|EXPLAINER: her words rise from the cell as threads; women with sewing in the corner catch every one|needles, whispers
+N|One of them was a joke with Norris. You're waiting for dead men's shoes, she'd told him. If anything happened to the king, you'd want me. [S1]|QUOTE card over an empty pair of a nobleman's shoes|shoes set down, music dip
+N|It was a silly thing to say. But imagining the king's death was treason. And Kingston sent every word to Cromwell. [S1]|DOC: the letter travels from the Tower to Cromwell's desk; the joke glows red|wax seal, horse, stamp
+F|She thought she was explaining herself. She was writing the case against her.|FACE + side stage: a spool of thread winding itself into a noose shape|thread winding tight
+# MIDPOINT — THE WRONG DATES
+N|Within a week there were eight people in the Tower, and one was Anne's own brother George. [S1] {METER 5}|chapter title ticking over a calendar: "THE WRONG DATES"; eight name plates fill; five are ringed in red|plates clicking, a cell door each
+N|The charge sheet said she'd slept with five men, her brother included, and plotted to kill the king. [S1][S2]|DOC: the real indictment (National Archives, source line); names highlighted|parchment, five low hits
+N|It gave dates and places. About twenty of them. [S1][S4]|EXPLAINER: the DATE CHECK opens: a column of dates, a column of palaces|column ticks
+N|Now do what almost nobody was allowed to do in 1536. Check them.|a magnifying glass drops onto the first row|glass tap
+N|One date says that she met a lover at Westminster. That week, she was in Greenwich. She'd just given birth. [S4]|DATE CHECK: OCTOBER 1533, WESTMINSTER; the palace slides away and GREENWICH turns up; row stamped FALSE|slide, stamp
+N|Another puts her in a palace when the whole court was somewhere else. And then another. [S4]|DATE CHECK: rows flip faster and faster, each with a red stamp|stamps in accelerating rhythm
+N|The historian Eric Ives checked them all. About three-quarters of the dates can't be true. [S4] {BREATH: shock}|the whole column turns red; "3 IN 4" fills the frame|riser, hit, paper falling
+F|Three out of four. They didn't even bother to get the lies right. {DOT 4: the wrong dates}|FACE + side stage: the red column scrolling beside him|a slow dry laugh of cello
+F|Subscribe, because somebody planned this, and he couldn't help boasting about it. {SUB}|FACE + side stage: subscribe element; a hand closing an ink bottle|soft low hit
+# ACT 5 — TWENTY-SIX LORDS
+N|One man tried to help her, and it's painful to read. Thomas Cranmer, the Archbishop, owed her family everything. [S1][S4] {METER 6}|chapter title on the great hall's doors: "THE VERDICT"; ID: THOMAS CRANMER (real portrait)|oak doors, slow steps
+N|He wrote to the king the day after her arrest.|CLIP macro: a hand writes, stops, crosses out a word|quill, a stop, quill
+V|CRANMER|"I am clean amazed, for I had never better opinion of woman." [S1] (Cranmer to Henry VIII, 3 May 1536; modernised spelling)|the letter by candlelight, his shadow bent over it|quill, held breath
+N|But then he added that the king would never have gone so far unless she'd surely been guilty. [S1]|the pen adds a second line; the first one fades under it|ink scratch, pearl drop
+F|You can watch him losing his nerve in a single letter.|FACE + side stage: the page tears down the middle, line by line|slow paper tear
+N|On May 12th, four of the men were tried. Smeaton pleaded guilty. The other three said they'd done nothing. All were condemned. [S1]|CLIP: four backs at a wooden bar, one with his head down; an axe turned toward them|crowd murmur, an axe on stone
+N|That made her trial a formality. How could her lovers be guilty, and she be innocent? [S4]|CHESSBOARD: four pawns fall; the queen stands alone|four wooden falls
+N|On May 15th, Anne walked into the great hall of the Tower. Around two thousand people had come to watch. [S1][S4]|3D: a huge timber hall, packed stands, one small figure crossing the floor (from above)|crowd roar dying, one pair of footsteps
+N|Twenty-six lords were her jury. In the judge's chair sat her uncle, the Duke of Norfolk. [S1]|EXPLAINER: 26 seats in a curve; the high seat lights: HER UNCLE|chairs, a staff struck on wood
+N|She denied it all, calmly and well. People in the hall began to think she might get off. [S1][S4]|CLIP: a raised hand, a steady back; faces in the stand leaning toward each other|murmur rising, a hopeful string
+N|Then, one by one, the lords stood up. Guilty. Guilty. Guilty. [S1] {NEAR-SILENCE}|the 26 seats go red one after another|all music out, chairs scraping, a low word repeated
+N|Twenty-six times. One of them was Henry Percy, the boy she'd nearly married when she was young. [S1][S4]|the last seat; a flash of two young hands parting in sunlight|a chair, a stifled breath
+N|He said the word, and then he got up and had to be taken from the hall. [S1]|CLIP: a man held up by two others going out through a side door|stumble, door
+N|And her uncle read out the sentence. She'd be burned alive, or beheaded, as the king pleased. [S1] {BREATH: betrayal}|two shadows on the wall behind her: a flame and a blade|riser, hit, a wail of low brass
+F|Her uncle. He'd carried her into power, and he read out her death.|FACE + side stage: a family tree; the branch NORFOLK saws through the branch ANNE|saw, wood crack
+# ACT 6 — THE MERCY OF THE KING
+N|Henry was already enjoying himself. The ambassador wrote that the king was out on the river at night, with music, and ladies. [S1] {METER 7}|chapter title in river lanterns: "THE KING'S MERCY"; CLIP: a lit barge at night, laughter|lutes over water, laughter
+N|He'd never seen a prince show off his horns so cheerfully. Those were his words for a cheated husband. [S1]|DOC: Chapuys's line highlighted; a pair of antlers appears on the king's shadow|a comic pluck, then cold
+N|On May 17th, the five men were beheaded on Tower Hill. Her brother went first. [S1][S2]|CLIP: five hats laid in a row on wet planks; name plates go dark one by one|five drum strokes
+N|Smeaton had the last chance of his life to take back his confession. He told the crowd he deserved to die. [S1]|the broken lute lies on the grass; rain fills it|rain on wood
+N|When Anne heard, she was horrified. Hasn't he cleared my name? she asked. [S1][S4]|her reflection in the window, one hand flat on the glass|glass, a drawn breath
+N|The same day, the Archbishop declared that her marriage to Henry had never been valid. [S1][S2]|DOC: the marriage entry is struck through; a ring slides off the page|pen strike, ring rolling
+F|Think about it. If she was never his wife, how could she have cheated on him?|FACE + side stage: two stamps, NEVER MARRIED and ADULTERY, overlapping|two stamps, a pause
+N|Nobody in that court said it out loud.|CLIP: rows of courtiers, all looking at the floor|one cough
+N|Now came the king's gift. He was moved by pity, says the order. She wouldn't have to burn. [S1][S2]|DOC: the real writ of 18 May (source line); the word PITY highlighted|parchment, a soft false harp
+N|She'd have her head cut off, and by an expert. A swordsman, from Calais in France. [S1][S4]|MAP: Calais to Dover to London; the route draws in steel|horse, sea, blade slide
+N|But look at the timing. Calais was days away, by horse and by boat. So he'd almost certainly been sent for before the trial was over. [S4] {DOT 5: the swordsman}|EXPLAINER: two lines on one calendar: TRIAL 15 MAY and SWORDSMAN; the second starts first|calendar ticks, a clock stops
+N|The death came first. The verdict had to catch up with it. {BREATH: shock}|the two lines cross; the sword reaches the date before the judge does|riser, hit, blade ring
+# ACT 7 — THE NINETEENTH OF MAY
+N|She was ready on the 18th, and they told her it was delayed. That was cruel. [S1] {METER 8}|chapter title in dawn light: "MAY THE NINETEENTH"; the candle is on its last mark|a cock crow, a key
+N|She'd sworn on the sacrament, twice, that she'd never been unfaithful to the king. [S1]|CLIP: a chapel lamp, bread on a silver plate, two hands|quiet bell
+F|For Anne, a lie there meant hell, hours before she died. I find that hard to argue with.|FACE + side stage: a small silver plate, lit from above|a single bell
+N|On Friday, May 19th, she walked out in a dark dress with a fur collar. About a thousand people were waiting. [S1][S4]|CLIP: from behind, a grey-gowned figure and four women walking toward a low crowd|gravel, wind, ravens
+N|She could've cursed him. Her daughter was two years old, and still in his hands. So she praised him.|flash: a small hand round one pearl|pearl click, music thins
+V|ANNE|"Good Christian people, I am come hither to die, for according to the law, and by the law, I am judged to die." [S3] (Hall's Chronicle)|her outline against a white sky, faces turned up|wind, no music
+N|Then she knelt. The swordsman had hidden his sword under the straw. [S4]|CLIP macro: straw, a line of steel in it|straw, a breath
+N|Boy, he called out, bring me my sword. She turned her head to look. [S4] [BEAT]|CLIP: a white blindfold turns toward an empty stair; cut to birds bursting off the Tower|a call, wings, then nothing
+N|Nobody had thought to bring a coffin. Her ladies put her in an old chest that had been made for arrows. [S4][S5] {BREATH: grief}|CLIP: a plain long box, four women's hands on it; the necklace's last pearl falls in|lid, pearl, one bell
+F|He'd remembered the sword. Nobody remembered a coffin.|FACE + side stage: the candle goes out; smoke|flame out
+# CONNECT THE DOTS
+N|The next day, Henry was engaged to Jane Seymour. They were married before the month was out. [S1][S4]|CALENDAR: 19 MAY a sword; 20 MAY a ring; 30 MAY a crown|blade, ring, bell
+N|So who decided? Here's the case against Cromwell. {REMINDER}|CHESSBOARD: the black bishop steps into the light|piece set down
+N|He told the ambassador, to his face, that he had thought up and planned the whole affair. [S1]|DOC: Chapuys's letter, the French words "a fantasier et conspirer" underlined|quill underline, low hit
+N|The musician was questioned at his house. The gossip from the Tower went to his desk. {PAYOFF 3}|Kingston's letters stack up on Cromwell's blotter, each with a seal|paper stack
+N|But in the same talk he said something else. The king had given him the authority to do it. [S1]|the bishop's shadow stretches back across the board, to the king|a long low note
+N|A minister doesn't order a royal swordsman from another country. He doesn't seat a queen's uncle as her judge. {PAYOFF 2} {PAYOFF 5}|three objects land in front of the black king: sword, staff, seal|three hits
+N|And those wrong dates? Nobody had to fix them. There was only one reader who mattered, and he wanted to believe it. {PAYOFF 4}|the red column of dates folds itself into the king's hand|paper crush
+F|Cromwell built the trap. But he built it for a customer. Henry ordered her death. {ANSWER}|FACE + side stage: the king chess piece, casting the only shadow|piece set down, hard
+N|Four years later, Cromwell lost the king's favour too. Same charge, treason. No trial at all. [S5]|the black bishop falls; DATE "28 JULY 1540"|piece falling, axe on wood
+N|The king got married on the day he died. [S5]|SPLIT: a scaffold, wedding bells|bells over one dull thud
+N|And the son that Henry wanted so badly? Jane gave him one. He was king at nine, and dead at fifteen. [S5]|FAMILY TREE: EDWARD VI lights, flickers, goes out|small bell, stops
+N|Which left the girl. The one who'd been such a disappointment. {PAYOFF 1}|the baby's hand from Act 1 opens; the pearl is still in it|pearl roll
+N|She ruled England for forty-four years. Elizabeth the First. [S5] {BREATH: justice}|the pearl becomes one of hundreds on the Armada Portrait's gown (source line)|riser, full choir hit
+F|He killed the mother because she couldn't give him an heir. She already had.|FACE + side stage: the repaired necklace, the letter B shining|pearls gathering, one clear note
+# PAYOFF
+F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
+N|On my Betrayal Index, Henry the Eighth scores twenty-eight out of thirty, level with the king who abandoned Joan of Arc. [S1]|INDEX: TRUST 10 · DAMAGE 8 · COLDNESS 10 = 28/30; beside KING CHARLES VII 28 (video 47), ALDRICH AMES 29 (video 51)|index stamp, ladder ticks
+F|Who do you blame more: Henry, who wanted it, or Cromwell, who built it? Tell me in the comments.|FACE + side stage: the king and the bishop on a scale; COMMENT|scale tick, pop
+F|Next: the most feared man in the world dies on his wedding night. His bride is crying. Attila the Hun.|end screen; TEASE: a veiled woman by a curtained bed, torchlight|tent wind, a sob
