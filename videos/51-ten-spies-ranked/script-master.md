@@ -1,633 +1,447 @@
-# #51 Ten Spies Who Betrayed Their Countries — MASTER SCRIPT (v1, for the creator's approval)
+# #51 Ten Spies Who Betrayed Their Countries — MASTER SCRIPT (v2, for the creator's approval)
 
 **5-line brief**
-1. **Logline:** Ten of the most damaging traitors of the twentieth century, ranked, and the small human mistake that ended each one.
-2. **Central question:** These people fooled whole governments for years. So what gave each one away?
-3. **Twist (midpoint):** Not one of the first five was caught by brilliant spy-hunting. It was a maid, a wife, a parcel, a confession.
-4. **Working title / thumbnail:** "10 Spies Who Betrayed Their Countries, and How Each Was Caught" / ten evidence bags on a dark wall, nine tagged, the last one empty; text "WHO GAVE THEM AWAY?".
-5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
+1. **Logline:** The ten spies this channel has already covered, ranked, in about a minute each, and the hidden thread that ties them together.
+2. **Central question:** One of these ten gave up another one of the ten. Who was it?
+3. **Twist (midpoint):** These are not ten separate stories. The spies on the wall are linked, and one link nearly killed a man.
+4. **Working title / thumbnail:** "10 Spies Who Betrayed Their Countries (Ranked)" / ten faces on a dark wall, a red thread running from one to another; text "ONE SOLD THE OTHER".
+5. **Fact-check:** facts come from the checked scripts of the ten earlier videos, plus new checks for Arnold, Snow and the Ames and Gordievsky link (`claims.md`).
 
-**Why this length:** ten full stories, each with its own crime and its own giveaway. Under two minutes each keeps the countdown moving; cutting more would turn it into a list of names.
+**Why this length:** about a minute per spy is enough for one crime and one open question. The full story already exists as its own video, so more would repeat it.
 
-Sources: [S1] 1914-1918 Online, International Encyclopedia of the First World War, "Redl, Alfred" · [S2] CIA, *Studies in Intelligence*, "Notes on the Wennerström Case" (declassified) · [S3] National Security Archive, interview with Sandra Grimes (George Washington University) · [S4] *Time*, "Death of the Perfect Spy" (8 August 1994) · [S5] US Naval Institute, *Naval History*, "The Navy's Biggest Betrayal" (June 2010) and FBI History, "John Anthony Walker Jr." · [S6] MI5, "Klaus Fuchs" · [S7] The National Archives (UK) and GOV.UK history blog on George Blake; Steve Vogel, *Betrayal in Berlin* · [S8] US Department of Defense Inspector General, review of the Ana Montes case (2005); FBI History, "Ana Montes" · [S9] Ben Macintyre, *A Spy Among Friends* (2014); Hansard, 7 November 1955 · [S10] FBI affidavit, *United States v. Robert Philip Hanssen* (2001) and US Department of Justice Inspector General review (2003) · [S11] US Senate Select Committee on Intelligence, *An Assessment of the Aldrich H. Ames Espionage Case* (1994) · [S12] Sandra Grimes and Jeanne Vertefeuille, *Circle of Treason* (2012) · [S13] Press reports of the Wennerström case and trial, 1963–64 · [S14] Robert Asprey, *The Panther's Feast* (1959), the popular account of Redl's last day (the knife-cover story is told there, not in the archives) · [S15] Victor Cherkashin, *Spy Handler* (2005)
+**How it sends viewers to the full videos:** every spy ends on one question that only the full video answers, while that video's real thumbnail slides out of the drawer. The narration never says "go and watch it now".
+- Most endings are a bare question, so it never sounds like an advert.
+- **Clickable cards:** YouTube allows 5 per video, and only to public videos. Use them on numbers 5 to 1, so nobody is sent away in the first half. Numbers 10 to 6 show the thumbnail only.
+- **Description and pinned comment:** all ten links, in the order of the countdown. **End screen:** the Aldrich Ames video and the spy playlist.
+- **Before upload:** check that all ten videos are public.
 
-**Real people:** Montes is alive; Ames, Hanssen, Blake, Walker, Wennerström and Vertefeuille died recently. Real photos only for all of them, or hands, backs and silhouettes. No AI faces. The only character voice is Redl (died 1913).
+Sources: [S1] *Global Security and Intelligence Studies*, "Double Agent Snow" (2023), MI5 files on SNOW at the National Archives (UK), and Nigel West and Madoc Roberts, *Snow* (2011) · [S2] Robert Whymant, *Stalin's Spy* (1996), and Owen Matthews, *An Impeccable Spy* (2019) · [S3] Ben Macintyre, *The Spy and the Traitor* (2018), and the CIA's review of it in *Studies in Intelligence* (2019) · [S4] Jerrold Schecter and Peter Deriabin, *The Spy Who Saved the World* (1992), and Benjamin Fischer on the emergency signal · [S5] *Journal of the American Revolution*, "For Sale: West Point" (2014); National Constitution Center on Arnold · [S6] US National Park Service, "Boot Monument" · [S7] MI5, "Klaus Fuchs", and the checked script of video 50 · [S8] US Department of Defense Inspector General, review of the Ana Montes case (2005), and the checked script of video 44 · [S9] Ben Macintyre, *A Spy Among Friends* (2014) · [S10] FBI affidavit, *United States v. Robert Philip Hanssen* (2001) and US Department of Justice Inspector General review (2003) · [S11] US Senate Select Committee on Intelligence, *An Assessment of the Aldrich H. Ames Espionage Case* (1994) · [S12] *Smithsonian Magazine*, "Thirty Years Later, We Still Don't Truly Know Who Betrayed These Spies" (2015) · [S13] Oleg Gordievsky, "Aldrich Ames, my would-be killer", *The Spectator* (5 March 1994)
+
+**Real people:** Montes is alive; Ames, Hanssen and Gordievsky died recently. Real photos only for them, or hands, backs and silhouettes. No AI faces and no character voices in this video.
 
 **Design block**
-- **Story type:** ranked case files. **Signature devices:** the EVIDENCE WALL (ten numbered bags, 10 to 1, each filled with the object that gave the spy away); the RED THREAD that later joins the bags; the giveaway stamp.
-- **Motif:** a clear plastic evidence bag that seals with its own zip-and-snap sound. **Key object:** the empty bag number 1.
+- **Story type:** ranked case files. **Signature devices:** the CABINET (ten numbered steel drawers; each story ends with its drawer left half open and the full video's thumbnail inside); the RED THREAD that later joins the drawers.
+- **Motif:** a steel drawer that rolls and stops with a brass click. **Key object:** drawer number 1, locked.
 - **Meter:** DAMAGE, a red bar that climbs one step per spy (mood, not a measurement).
-- **Unbroken shot:** the camera glides along the wall past bags 10 to 6 at the midpoint, one move, 12 s.
-- **Palette:** cold steel blue, evidence-tag yellow, thread red. **Music:** a new driving cue per spy, building in tempo; near-silence before number 1.
-- **Real portraits:** all ten have real photos (source lines on screen).
+- **Unbroken shot:** the camera glides along the ten drawers at the midpoint, one move, 12 s.
+- **Palette:** cold steel blue, brass, thread red. **Music:** a new driving cue per spy, building in tempo; near-silence before the answer.
+- **New pictures for every scene.** Nothing is reused from the ten older videos except their real thumbnails.
 
 ---
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | A maid. An ex-wife. A pocketknife. That's how you catch a master spy. [CLAP] LENS
- | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to the first evidence bag slamming on a steel table
- | SFX: the real clap layered with a whip-crack; 0.2 s of silence
+L001 FACE | Ten spies. And one of them sold out another one on this list. [CLAP] LENS
+ | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to ten steel drawers slamming shut in a wave
+ | SFX: the real clap layered with a steel slam; 0.2 s of silence
 
-L002 | February 1994. A CIA officer drives to work in his Jaguar. [S11]
- | SCENE: CLIP: a dark red Jaguar rolls out of a quiet Virginia street, driver unseen; DATE "21 FEBRUARY 1994"
- | SFX: engine purr, cold morning birds
+L002 | Moscow, 1985. A KGB colonel is called home for a promotion. [S3]
+ | SCENE: CLIP: a Soviet airliner lands at dusk, a man's back on the steps; DATE "MOSCOW, MAY 1985"
+ | SFX: jet whine, cold wind
 
-L003 | Before he reaches the corner, FBI cars box him in. [S11]
- | SCENE: CLIP: brake lights, three cars closing from three sides, high angle
- | SFX: tyre squeal, doors flung open
+L003 | He's spent eleven years spying for Britain. And somebody has given him away. [S3]
+ | SCENE: a KGB file opens on a silhouette; a red ring closes around it
+ | SFX: paper, a heartbeat starts
 
-L004 | He has sold the names of America's best agents in Moscow. At least ten of them are dead. [S11]
- | SCENE: NUMBER: "10" in white; ten small dossier photos (silhouettes) switch off one after another
- | SFX: ten soft clicks, a low hit on the last
+L004 | One of the people who sold him is on this list too. [DOT 1: who named the colonel]
+ | SCENE: CABINET: ten numbered drawers in the dark; a red thread hangs from one of them
+ | SFX: ten brass clicks, thread pulled tight
 
-L005 | His name is waiting at number one. And one of the women who caught him had spent years on a dead man's case.
- | SCENE: EVIDENCE WALL: ten numbered bags, 10 to 1; the camera rushes to bag 1, which is empty
- | SFX: rush, zip, one hard snap
-
-L006 FACE | Ten traitors who fooled whole governments. So what gave each one away? [QUESTION] LENS
- | SCENE: FACE + side stage: the ten bags as a grid, each with a question mark
- | SFX: whoosh in, ten light ticks
+L005 FACE | So as we count down, ask yourself: which of these spies gave up the other? [QUESTION] LENS
+ | SCENE: FACE + side stage: ten question marks, two of them turn red
+ | SFX: whoosh in, two low hits
 
 ## TRAILER (10 s)
 
-T1 | A taxi in old Vienna → film rolls under attic boards → a fishing rod in a Moscow flat → a paper bag at the foot of a tree → a rope ladder on a prison wall → a glass of whisky in Beirut → a dark red Jaguar badge → silence → TITLE
- | SFX: hoofbeats, attic creak, reel spin, leaves, rope strain, ice in a glass, engine, silence, sonic logo
+T1 | A radio in a prison cell → a motorbike skids in Tokyo → a car boot closes → a box of sweets in a park → a general runs for the river → a tower on the steppe glows → numbers on a shortwave radio → a ship leaves Beirut in the rain → a bag under a footbridge → silence → TITLE
+ | SFX: morse, skid, boot slam, paper, hooves, boom, static, ship horn, leaves, silence, sonic logo
 
-## NUMBER TEN — THE EAGLE'S MAID
+## NUMBER TEN — PAID BY BOTH SIDES
 
-L007 | Number ten. Stig Wennerström, a colonel in the Swedish Air Force. [S2] [METER 1]
- | SCENE: chapter title inside a moving shot: gliding over a snowy airfield, "10 · THE EAGLE'S MAID" on the runway; VINTAGE CARD from his real photo
- | SFX: jet pass, wind
+L006 | Number ten. Arthur Owens, a Welsh battery salesman with a taste for money. [S1] [METER 1]
+ | SCENE: chapter title across a row of old batteries: "10 · PAID BY BOTH SIDES"; VINTAGE CARD from his real photo
+ | SFX: sparks, a till bell
 
-L008 | He was charming and well connected, a man who seemed to know everyone. For about fifteen years, he worked for Moscow. [S2]
- | SCENE: ARCHIVAL: Wennerström in uniform (source line); a timeline bar fills 1948 to 1963
- | SFX: glasses clinking, bar fill
+L007 | Before the war, German intelligence hired him as their man in Britain. [S1]
+ | SCENE: MAP: Hamburg to London, a thin line; a spy hat icon drops on Wales, then slides to London
+ | SFX: map ticks, a train
 
-L009 | He sold Sweden's air defence plans, piece by piece. [S2]
- | SCENE: MAP: Sweden with radar rings; the rings go dark one by one from north to south
- | SFX: radar pings fading out
+L008 | When war broke out, MI5 locked him up. Then it made him radio Germany from his cell, as if nothing had happened. [S1]
+ | SCENE: CLIP: a bare cell, a hand on a morse key, a uniformed guard's shadow behind
+ | SFX: morse taps, keys jangling
 
-L010 | His own government even posted him to Washington. While he was there, he collected American secrets for Moscow as well. [S2]
- | SCENE: MAP: Stockholm to Washington to Moscow, a triangle drawing itself in red
- | SFX: plane, map ticks
+L009 | They called him Snow. He was the first of many German spies that Britain turned around. [S1]
+ | SCENE: EXPLAINER: one white dot flips from red to blue, then other dots flip after it
+ | SFX: soft flips, building
 
-L011 | The police suspected him for years. Suspicion wasn't proof, so they went looking for help inside his own house. [S2]
- | SCENE: 3D: a tidy villa cut open like a doll's house, one lamp moving from room to room
- | SFX: floorboards, a clock
+L010 | In 1941, MI5 let him fly to Lisbon to meet his German boss. He came back claiming that the Germans knew everything. [S1]
+ | SCENE: MAP: London to Lisbon and back; the returning line turns from blue to red
+ | SFX: propellers, a tone going sour
 
-L012 | They asked his maid. [S2] [BEAT]
- | SCENE: CLIP: a woman's hands in an apron, holding a feather duster, stop still
- | SFX: duster stops, silence
+L011 | Britain locked him up again, without a trial, for the rest of the war. [S1]
+ | SCENE: CLIP: a grey moorland prison in fog, a gate closing
+ | SFX: wind, iron gate
 
-L013 | She cleaned his house, and now she was watching him too. She heard him alone, listening to coded radio. [S13]
- | SCENE: CLIP: a half-open door, a man's back at a glowing radio, her shadow on the wall
- | SFX: shortwave whistle, a held breath
+L012 FACE | Had he sold out Britain as well? His full video opens the case. LENS
+ | SCENE: FACE + side stage: drawer 10 rolls half open; inside, the real thumbnail of the Agent Snow video
+ | SFX: drawer roll, brass click
 
-L014 | In June 1963, she searched the attic and found his secret film rolls. [S13] [DOT 1: the maid's film rolls]
- | SCENE: CLIP macro: attic boards lift, small film canisters roll into torchlight
- | SFX: boards creak, canisters rattle
+## NUMBER NINE — THE SPY NOBODY CLAIMED
 
-L015 | He was arrested the next day. He got life, and was free after eleven years. [S13]
- | SCENE: EVIDENCE BAG 10 seals around the film rolls; STAMP "THE MAID"
- | SFX: zip and snap, stamp
+L013 | Number nine was right about Hitler, and nobody listened. Richard Sorge. [S2] [METER 2]
+ | SCENE: chapter title on wet Tokyo neon: "9 · THE SPY NOBODY CLAIMED"; VINTAGE CARD from his real photo
+ | SFX: rain, a jazz horn far away
 
-L016 FACE | He fooled generals for fifteen years. He never thought about the woman who cleaned his house. LENS
- | SCENE: FACE + side stage: a feather duster beside a chest of medals
- | SFX: soft brush, a medal clink
+L014 | He was a German reporter in Tokyo, with a Nazi Party card and a desk inside the German embassy. [S2]
+ | SCENE: 3D: an embassy office at night, a party card on the blotter, a hat on the stand
+ | SFX: typewriter, clock
 
-## NUMBER NINE — THE KNIFE IN THE TAXI
+L015 | And he worked for Moscow. [S2]
+ | SCENE: the party card turns over; the back is Soviet red
+ | SFX: card flip, low hit
 
-L017 | Number nine takes us to Vienna, 1913. Colonel Alfred Redl had been one of the Austrian empire's best spy-hunters. [S1] [METER 2]
- | SCENE: chapter title on a tram window: "9 · THE KNIFE IN THE TAXI"; VINTAGE CARD from Redl's real photo
- | SFX: tram bell, horse hooves
+L016 | In the spring of 1941, he warned Stalin that Hitler was about to invade. Stalin didn't believe him. [S2]
+ | SCENE: DOC: a radio message on Stalin's desk; a pencil strokes it out
+ | SFX: pencil scrape
 
-L018 | There's one problem with him. For years, he has been selling his own army's secrets to Russia. [S1]
- | SCENE: SPLIT: Redl's desk by day, his other desk by night; the same hand signs both
- | SFX: pen scratch, a lamp clicks off
+L017 | On June 22nd, more than three million German soldiers crossed the border. [S2]
+ | SCENE: NUMBER: "3,000,000+" over a border line that breaks along its whole length
+ | SFX: engines, counter roll, crack
 
-L019 | He sold mobilisation plans, the instructions his army would follow if war came. [S1]
- | SCENE: MAP: Austrian army arrows around Serbia and Russia; a copy of the map peels off and slides east
- | SFX: map peel, a train
+L018 | That autumn, Japan caught him. According to a Japanese general, Tokyo then offered three times to trade him back. [S2]
+ | SCENE: three chess pawns slide across a map from Tokyo to Moscow, and stop
+ | SFX: three slides, silence
 
-L020 FACE | So the man who hunted spies for the empire was the biggest spy inside it. LENS
- | SCENE: FACE + side stage: a hound's silhouette turns its head and becomes a fox
- | SFX: a growl that turns into a soft bark
+L019 FACE | So what did Moscow say? If the general was right, it's the coldest line in his video. LENS
+ | SCENE: FACE + side stage: drawer 9 half open; the real thumbnail of the Sorge video; an empty reply slip in front of it
+ | SFX: drawer roll, brass click
 
-L021 | That spring, a letter stuffed with cash lies unclaimed at a Vienna post office. [S1]
- | SCENE: CLIP macro: a fat envelope in a pigeonhole, "NIKON NIZETAS" written on it
- | SFX: paper slide, a post office bell
+## NUMBER EIGHT — THE MAN IN THE BOOT
 
-L022 | German intelligence spots it, and warns Vienna. So detectives wait for whoever comes. [S1]
- | SCENE: MAP: Berlin to Vienna, a thin line racing down; two men in bowler hats beside a counter
- | SFX: telegraph taps
+L020 | Number eight is the colonel from the opening. Oleg Gordievsky. [S3] [METER 3]
+ | SCENE: chapter title on a frosted car window: "8 · THE MAN IN THE BOOT"; ARCHIVAL: his real photo
+ | SFX: car heater, a wiper
 
-L023 | They wait for weeks. Then a man in plain clothes takes the money and leaves in a taxi. [S1]
- | SCENE: CLIP: a taxi door shuts in the rain, two detectives run out too late
- | SFX: door slam, running feet
+L021 | He was born into a KGB family. But he watched the Berlin Wall go up. Then Soviet tanks crushed Prague, and it disgusted him. [S3]
+ | SCENE: SPLIT: a wall rising brick by brick; tank tracks crossing a tram line
+ | SFX: bricks, tank rumble
 
-L024 | They lose him. And then, by pure luck, they find the same taxi again. [S1]
- | SCENE: CLIP: the number plate of the same taxi swings back into frame under a street lamp
- | SFX: skid, a single bright hit
+L022 | So when British intelligence approached him, he said yes. By 1985, he was about to run the KGB's London station, while working for MI6. [S3]
+ | SCENE: EXPLAINER: a ladder inside the Soviet embassy; the man at the top casts a Union Jack shadow
+ | SFX: rungs, a quiet brass note
 
-L025 | They climb in, and ask the driver to take them wherever he took the last man. [S1]
- | SCENE: CLIP: two wet detectives crammed on a back seat, the city sliding past the glass
- | SFX: rain, hooves, an engine cough
+L023 | Then came the telegram: come home. In Moscow they drugged him, questioned him, and let him go, just to watch him. [S3]
+ | SCENE: CLIP macro: a glass of brandy tilts, the light in it goes cloudy; a lens iris closes
+ | SFX: glass, breath, camera shutter
 
-L026 | The way the story's told, the cover of a pocketknife was lying on the back seat. [S14] [DOT 2: the knife cover]
- | SCENE: CLIP macro: a grey cloth sheath on a leather seat, rain light sliding over it
- | SFX: rain on the roof, a soft tap
+L024 | His way out began with a plastic shopping bag, on a street corner in Moscow. [S3] [BREATH: dread]
+ | SCENE: CLIP: a man's hand holds a supermarket bag on a grey street, traffic blurs past
+ | SFX: traffic falls away, one pulse
 
-L027 | At his hotel, the porter holds it up. Has any guest lost this? [S1]
- | SCENE: 3D: a grand hotel lobby, a porter's gloved hand raised, guests in the background (wide)
- | SFX: lobby murmur falls away
+L025 | He crossed the Soviet border in the boot of a car, with sniffer dogs outside. [S3]
+ | SCENE: CLIP: a dark car boot from inside, a thin line of light, a dog's shadow crossing it
+ | SFX: dog panting, boots on gravel
 
-L028 | A man comes forward and says yes, it's mine. It's Colonel Redl. [S14] [BEAT]
- | SCENE: CLIP: polished boots stop on a lobby's marble floor, camera tilts up to his real portrait
- | SFX: boots stop, one low note
+L026 FACE | So what stopped the dogs? I promise you won't guess it. LENS
+ | SCENE: FACE + side stage: drawer 8 half open; the real thumbnail of the Gordievsky video; a dog's nose at the gap
+ | SFX: sniffing, drawer roll, brass click
 
-L029 | His fellow officers went to his room that night. They left him alone with a pistol. [S1]
- | SCENE: CLIP: a hotel door closes on four officers' backs; a shape on the table under a cloth
- | SFX: door latch, a ticking clock
+L027 | Somebody told the KGB about him. Remember that.
+ | SCENE: the red thread comes out of drawer 8 and disappears up into the dark
+ | SFX: thread dragging, tension tone
 
-L030 | By morning he was dead. The army lost its traitor, and every answer he could have given. [S1]
- | SCENE: a candle is snuffed; vignette closes
- | SFX: breath, long low tone
+## NUMBER SEVEN — THE BOX OF SWEETS
 
-L031 FACE | If the story's true, the empire's best spy-hunter was caught because he wanted his knife cover back. [METER 2] LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 9 seals around the sheath; STAMP "HIMSELF"
- | SFX: zip and snap, stamp
+L028 | Number seven. Oleg Penkovsky, a Soviet colonel who volunteered to spy for the West. [S4] [METER 4]
+ | SCENE: chapter title on a park bench: "7 · THE BOX OF SWEETS"; VINTAGE CARD from his real trial photo
+ | SFX: children far away, birds
 
-## NUMBER EIGHT — THE GENERAL'S FISHING ROD
+L029 | In a Moscow park, he handed a box of sweets to a young British mother and her children. [S4]
+ | SCENE: CLIP: a small paper box passes from a gloved hand to a child's mitten
+ | SFX: paper rustle, a laugh
 
-L032 | Number eight is different, because Americans still call him a hero. [METER 3]
- | SCENE: chapter title on a frozen river: "8 · THE GENERAL'S FISHING ROD"; ice cracks across the letters
- | SFX: ice crack, wind
+L030 | Under the sweets were rolls of film. [S4]
+ | SCENE: CLIP macro: sweets lift away one by one, a tiny film can underneath
+ | SFX: sweets rattle, one bright tick
 
-L033 | Dmitri Polyakov was a general in Soviet military intelligence. For about twenty years, he worked for the United States. [S3][S4]
- | SCENE: VINTAGE CARD from his real photo; the red star on his collar flips to show a small blue light
- | SFX: card drop, metal flip
+L031 | He photographed thousands of pages. Among them were the manuals for the missiles Moscow would send to Cuba. [S4]
+ | SCENE: NUMBER: "5,000+ PHOTOGRAPHS"; the frames assemble into the outline of a missile
+ | SFX: shutter bursts, metal
 
-L034 | In Moscow he'd ride past the American embassy, and send his secrets in a radio burst that lasted only seconds. [S3] [S4]
- | SCENE: EXPLAINER: a Moscow tram passes the American embassy; a tiny pulse jumps from a coat pocket to a window
- | SFX: tram bell, one electronic chirp
+L032 | In October 1962, with the world on the edge of nuclear war, those manuals helped Kennedy's experts see what they were facing. [S4]
+ | SCENE: EXPLAINER: a spy-plane photo and a manual page slide over each other and match
+ | SFX: paper slide, two locks
 
-L035 | He wasn't in it for the money. He took no more than three thousand dollars a year. [S4]
- | SCENE: NUMBER: "$3,000"; it shrinks beside a stack of power tools, a fishing rod and a shotgun
- | SFX: reel spin, tool clatter
+L033 | By then, the KGB was already closing in on him. [S4]
+ | SCENE: a park map; camera icons switch on around one bench
+ | SFX: five shutters, a heartbeat
 
-L036 | And he took most of that in tools and fishing gear. [S4]
- | SCENE: CLIP: a fishing rod leans in a dim Moscow hallway beside a general's coat
- | SFX: coat rustle, reel click
+L034 | He had an emergency code that meant a Soviet attack was coming. After his arrest, somebody used it. [S4]
+ | SCENE: a black telephone on a night desk; its cord runs off into the dark
+ | SFX: three rings, breathing on the line
 
-L037 | Years before, his little son had fallen gravely ill. A KGB officer later said that Moscow refused to let American doctors treat him. The boy died. [S15] [BREATH: grief]
- | SCENE: CLIP: an empty child's bed in 1960s light, snow at the window
- | SFX: a slow piano note, wind
+L035 FACE | In the wrong hands, that code could've started a war. His full video shows who answered the call. LENS
+ | SCENE: FACE + side stage: drawer 7 half open; the real thumbnail of the Penkovsky video; an old phone ringing inside
+ | SFX: phone ring, drawer roll, brass click
 
-L038 | Sandra Grimes worked on his case at the CIA. She called him the best source American intelligence ever had, to her knowledge. [S3]
- | SCENE: ARCHIVAL: Sandra Grimes, real photo (source line); her words type on a card
- | SFX: typewriter
+## NUMBER SIX — THE HERO WITH NO NAME
 
-L039 | Then, in 1980, Moscow called him home. And he went silent. [S3][S4]
- | SCENE: MAP: New Delhi to Moscow; the line reaches Moscow and goes out
- | SFX: plane, then nothing
+L036 | Number six is far older than the KGB. But no list of traitors is complete without him. Benedict Arnold, 1780. [METER 5]
+ | SCENE: chapter title carved into a wooden fort gate: "6 · THE HERO WITH NO NAME"; VINTAGE CARD from his portrait engraving
+ | SFX: drums, a gate creak
 
-L040 | In 1988, after a secret trial, the Soviets shot him. [S3][S4] [BEAT]
- | SCENE: snow falls on a closed iron door; the red star goes dark
- | SFX: a door shuts far away, silence
+L037 | He'd been one of Washington's boldest generals, badly wounded at Saratoga. [S5]
+ | SCENE: CLIP: smoke over a field, a horse goes down, a blue coat in the grass (wide)
+ | SFX: musket crackle, a horse, wind
 
-L041 FACE | Somebody had sold him. Two people, in fact, and both of them are still to come on this list. [DOT 3: who sold the general] LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 8 holds a fishing reel; its tag reads "SOLD BY ? AND ?"
- | SFX: zip, no snap yet
+L038 | But he was in debt, passed over and bitter. So he offered to sell the British the fort at West Point. [S5]
+ | SCENE: SCALES: on one side a chest of medals, on the other a purse; the purse sinks
+ | SFX: coins, metal creak
 
-## NUMBER SEVEN — THE FAMILY BUSINESS
+L039 | The price was twenty thousand pounds and a British command. [S5]
+ | SCENE: NUMBER: "£20,000" stamped across a plan of the fort
+ | SFX: counter roll, stamp
 
-L042 | Number seven, John Walker, turned treason into a family business. [METER 4]
- | SCENE: chapter title on the side of a grey warship: "7 · THE FAMILY BUSINESS"
- | SFX: ship horn, sea
+L040 | Then a British officer was stopped on the road, with the plans hidden under his stockings. [S5]
+ | SCENE: CLIP macro: folded papers drawn out from a riding boot in torchlight
+ | SFX: leather, paper, a held breath
 
-L043 | In October 1967, this US Navy officer walked into the Soviet Embassy in Washington, and offered to sell. [S5]
- | SCENE: CLIP: a man's back, collar up, a heavy embassy gate; ID card with Walker's real photo
- | SFX: street traffic, a gate buzz
+L041 | Arnold heard the news at breakfast, with Washington on his way to the house. He ran for his boat. [S5]
+ | SCENE: MAP: a house on the Hudson; one dot rides in from the road, another slips away on the river
+ | SFX: hooves, oars, rising strings
 
-L044 | He sold the keys to the Navy's secret codes. With them, Moscow could read America's messages. [S5]
- | SCENE: EXPLAINER: a scrambled message passes through a key-shaped hole and comes out as plain English
- | SFX: a lock turns, letters shuffle
+L042 | At Saratoga there's a monument to his wounded leg. It calls him the most brilliant soldier in the army, and never gives his name. [S6]
+ | SCENE: ARCHIVAL: the real Boot Monument (source line); the camera searches the inscription and stops on nothing
+ | SFX: wind, a chisel stops
 
-L045 | He once joked that the shops had better security than the US Navy. [S5]
- | SCENE: QUOTE card taped to an open ship's safe, the door swinging
- | SFX: safe door, a dry chuckle of strings
+L043 FACE | Arnold got away. The man with the papers wasn't so lucky. LENS
+ | SCENE: FACE + side stage: drawer 6 half open; the real thumbnail of the Benedict Arnold video
+ | SFX: drawer roll, brass click
 
-L046 | He kept it going for seventeen years. And when he needed more secrets, he recruited his friend, his brother and his own son. [S5]
- | SCENE: WEB: Walker's photo; three threads shoot out to three blank silhouettes: FRIEND, BROTHER, SON
- | SFX: three thread snaps
+## MIDPOINT — THE THREAD
 
-L047 | He tried his daughter too. She was in the Army, and she said no. [S5]
- | SCENE: the fourth thread reaches a silhouette and falls to the floor
- | SFX: a thread drops, one soft note
+L044 | Now look along the cabinet. [UNBROKEN SHOT, 12 s] [REMINDER]
+ | SCENE: UNBROKEN SHOT starts: the camera glides past drawers 10 to 6, light spilling from each gap
+ | SFX: slow glide, steel hum
 
-L048 | But one person had known almost from the start: his wife. [S5]
- | SCENE: 3D: a kitchen at night, a woman alone at a table, a map and cash half hidden (from behind)
- | SFX: fridge hum, rain
+L045 | Five drawers open. Five still shut. And they're not ten separate stories.
+ | SCENE: the same shot continues to drawers 5, 4, 3, 2, 1; the red thread runs behind all of them
+ | SFX: thread sliding on steel
 
-L049 | After the divorce, she drank, she doubted, and then, in 1984, she called the FBI. [S5]
- | SCENE: CLIP: a hand turns the dial of a kitchen phone, stops, turns again
- | SFX: dial clicks, ring tone
+L046 | One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB. [BREATH: shock]
+ | SCENE: the thread snaps tight between three pairs of drawers
+ | SFX: riser, three thread snaps, hit
 
-L050 | What she didn't know was that her own son was now part of it, copying secrets aboard an aircraft carrier. She found out too late. [S5]
- | SCENE: SPLIT: her hand still on the phone; a young sailor's back at a copier below deck
- | SFX: copier hum, sea
-
-L051 | An agent took her story, and filed it as not worth following. [S5]
- | SCENE: DOC: a report stamped "NO ACTION"; the drawer slides shut on it
- | SFX: stamp, drawer
-
-L052 | The report sat there until a supervisor happened to read it. [S5]
- | SCENE: the same drawer opens; a finger runs down the page and stops on one line
- | SFX: drawer, paper, a rising tone
-
-L053 | In May 1985, Walker left a paper bag of Navy secrets beneath a roadside tree, and the FBI was watching. [S5]
- | SCENE: CLIP: night woods, a brown grocery bag at the foot of a pole, torch beams snap on
- | SFX: leaves, torches click, "FBI!" in the distance
-
-L054 FACE | He kept it going for seventeen years, and it took one phone call from his ex-wife to end it. LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 7 seals around a phone receiver; STAMP "THE EX-WIFE"
- | SFX: zip and snap, stamp
-
-## NUMBER SIX — THE MAN WHO CAUGHT HIMSELF
-
-L055 | Number six helped give Stalin the atomic bomb. You met Klaus Fuchs in my last video. [S6] [METER 5]
- | SCENE: chapter title burned onto a white flash: "6 · THE MAN WHO CAUGHT HIMSELF"; channel card with video 50's thumbnail
- | SFX: deep boom, card slide
-
-L056 | He was a refugee physicist, trusted with the design of the bomb. He passed it to a Soviet courier. [S6]
- | SCENE: DOC: his real Los Alamos badge; a bomb cross-section folds itself into an envelope
- | SFX: badge clip, paper fold
-
-L057 | When the first Soviet bomb went off in 1949, the West was stunned. They'd expected to have years. [S6]
- | SCENE: ARCHIVAL: the real first Soviet test photo (source line); a calendar flips backwards
- | SFX: deep boom, page flips
-
-L058 | Codebreakers found him, but their work was so secret that no court could ever hear about it. [S6]
- | SCENE: EXPLAINER: rows of numbers become his name, then a steel shutter drops over it
- | SFX: number shuffle, shutter slam
-
-L059 | So MI5 sent a patient man who simply asked questions. In January 1950, Fuchs talked. [S6]
- | SCENE: 3D: two chairs in a plain room, steam from one teacup, no faces
- | SFX: clock, a cup set down
-
-L060 | Without that confession, he might have walked free. [S6]
- | SCENE: EVIDENCE BAG 6 seals around a signed page; STAMP "HIMSELF"
- | SFX: zip and snap, stamp
-
-## MIDPOINT — NOBODY CAUGHT THEM
-
-L061 | Now look back along the wall. [UNBROKEN SHOT, 12 s] [REMINDER]
- | SCENE: UNBROKEN SHOT starts: the camera glides past bag 10, the film rolls turning inside
- | SFX: slow glide, plastic rustle
-
-L062 | A maid. A knife cover. Two traitors we haven't met. An ex-wife. A confession.
- | SCENE: the same shot continues: bags 9, 8, 7, 6 pass, each object lit as it is named
- | SFX: five separate object sounds
-
-L063 FACE | Five spies down, and not one of them was finished off by a brilliant detective. Even the codebreakers needed Fuchs to talk. LENS
- | SCENE: FACE + side stage: a magnifying glass falls and breaks beside the five bags
- | SFX: glass crack
-
-L064 | These people could beat a whole secret service. What they couldn't beat was the people close to them, or themselves. [BREATH: shock]
- | SCENE: the five objects lift out of their bags and hang in the dark; a red thread starts to join them
- | SFX: riser, hit, thread pulled tight
-
-L065 FACE | Subscribe if you like the real story behind the legend. The next five are worse. [SUB] LENS
- | SCENE: FACE + side stage: subscribe element; bags 5 to 1 shake
+L047 FACE | Subscribe if you like seeing how these stories connect. The top five are worse. [SUB] LENS
+ | SCENE: FACE + side stage: subscribe element; drawers 5 to 1 shake
  | SFX: soft low hit
 
-## NUMBER FIVE — THE ROPE LADDER
+## NUMBER FIVE — THE QUIET MAN
 
-L066 | Number five. George Blake, a rising star inside MI6. [S7] [METER 6]
- | SCENE: chapter title in chalk on a brick wall: "5 · THE ROPE LADDER"; ID from his real photo
- | SFX: brick scrape, card
+L048 | Number five helped Stalin get the atomic bomb early, perhaps by a year or two. Klaus Fuchs. [S7] [METER 6]
+ | SCENE: chapter title burned onto a white flash: "5 · THE QUIET MAN"; VINTAGE CARD from his real Los Alamos badge
+ | SFX: deep boom, badge clip
 
-L067 | In the fifties, British and American agents dug a secret tunnel into East Berlin, to listen to Soviet phones. [S7]
- | SCENE: EXPLAINER: a cutaway of the street, a tunnel sliding under the border, cables glowing
- | SFX: digging, muffled voices on a line
+L049 | He was a refugee from Hitler, and one of the physicists who helped build America's bomb. [S7]
+ | SCENE: 3D: a desert laboratory at night, one window lit, a chalk equation on the glass
+ | SFX: desert wind, chalk
 
-L068 | Blake told Moscow about it before anyone picked up a shovel. [S7]
- | SCENE: the cutaway rewinds to grass; a red eye opens underneath
- | SFX: tape rewind, one hit
+L050 | In New Mexico, he handed over an envelope with the bomb's design. [S7]
+ | SCENE: CLIP: two men's hands over a car door, an envelope, a small bridge behind
+ | SFX: car door, paper
 
-L069 | He claimed that he gave away agents by the hundred. The real number is disputed, but some were executed. [S7]
- | SCENE: NUMBER: "HUNDREDS?" with the words HIS OWN CLAIM; small lamps on a map of East Germany go out in clusters
- | SFX: clusters of switches
+L051 | Earlier, in England, a woman called Sonya carried his secrets. Years before, she'd worked in China with Sorge, our number nine. [S7] [DOT 2: the shared helper]
+ | SCENE: WEB: the red thread runs from drawer 5 through a woman's silhouette to drawer 9
+ | SFX: thread whip, snap
 
-L070 | And the strange part is that Moscow let the tunnel run for months. Shutting it down would've pointed straight at him. [S7]
- | SCENE: SCALES: on one side the tunnel, on the other a small photo of Blake; the KGB hand tips it to Blake
- | SFX: metal tick, tape reels turning
+L052 | Codebreakers worked out who he was. But the code was so secret that they could never show it in court. [S7]
+ | SCENE: EXPLAINER: rows of numbers turn into a face, then a steel shutter drops
+ | SFX: number shuffle, shutter slam
 
-L071 | He was exposed by a spy from the other side, a Polish officer who came west with a head full of clues. [S7]
- | SCENE: MAP: Warsaw to West Berlin; ID: MICHAEL GOLENIEWSKI, real photo
- | SFX: train, card
+L053 | So the only man who could convict Klaus Fuchs was Klaus Fuchs. [S7]
+ | SCENE: two chairs in a plain room, Fuchs's photo pinned above both of them
+ | SFX: clock, one low note
 
-L072 | The judge gave Blake forty-two years, one of the longest prison terms Britain had ever handed out. [S7]
- | SCENE: NUMBER: "42 YEARS" chiselled into a stone wall
- | SFX: gavel, chisel
-
-L073 | Five years later, he climbed the prison wall on a rope ladder with rungs made of knitting needles, and vanished. [S7]
- | SCENE: CLIP: rain, a high brick wall, a thin ladder unrolls; night, a figure's back
- | SFX: rope whip, rain, a van door
-
-L074 | He died in Moscow in 2020, on a KGB pension. [S7]
- | SCENE: ARCHIVAL: Blake in old age (source line); EVIDENCE BAG 5 seals around a ladder rung; STAMP "A DEFECTOR"
- | SFX: zip and snap, stamp
-
-L075 FACE | I told his whole story in video forty-eight, and it'll still be there when we've finished this list. LENS
- | SCENE: FACE + side stage: channel card with video 48's real thumbnail, arrow, WATCH THIS
- | SFX: card slide, click
+L054 FACE | How they got him to talk is the best part of his video. LENS
+ | SCENE: FACE + side stage: drawer 5 half open; the real thumbnail of the Fuchs video; two teacups in front of it
+ | SFX: cup set down, drawer roll, brass click
 
 ## NUMBER FOUR — THE QUEEN OF CUBA
 
-L076 | Number four sat inside the Pentagon's own spy agency. Ana Montes was its top expert on Cuba. [S8] [METER 7]
+L055 | Number four sat inside the Pentagon's own spy agency. Ana Montes, its top expert on Cuba. [S8] [METER 7]
  | SCENE: chapter title in shortwave static: "4 · THE QUEEN OF CUBA"; ARCHIVAL: her real official photo
  | SFX: radio static, five spoken numbers
 
-L077 | She was one of the most damaging spies Cuba ever had in America, for almost seventeen years. She never took a bribe. [S8]
- | SCENE: a pay envelope slides in, is pushed back out of frame; bar fills 1984 to 2001
- | SFX: paper slide, bar fill
+L056 | Colleagues called her the Queen of Cuba. And for almost seventeen years, she worked for Cuba. [S8]
+ | SCENE: a paper crown on an office desk; its shadow is a Cuban flag
+ | SFX: paper crackle, low brass
 
-L078 | Her brother worked for the FBI. So did her sister, who helped catch Cuban spies for a living. [S8]
+L057 | She never carried a document out. She memorised secrets at work, and typed them out at home. [S8]
+ | SCENE: EXPLAINER: pages dissolve into the outline of a head, then print out of a laptop
+ | SFX: page flutter, keys
+
+L058 | Her brother worked for the FBI. Her sister did too, and she helped catch Cuban spies. [S8]
  | SCENE: FAMILY TREE: three silhouettes, two with FBI badges, one with a shortwave radio
  | SFX: badge clicks, static
 
-L079 | And she never stole a document. She memorised secrets at work, and typed them out at home. [S8]
- | SCENE: EXPLAINER: pages dissolve into a head outline, then come out of a laptop in her flat
- | SFX: page flutter, keys
+L059 | In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family. [S8] [BREATH: shock]
+ | SCENE: 3D: a holiday dinner table, one chair lit from above (no faces)
+ | SFX: cutlery stops, one deep hit
 
-L080 | In 1996, in the middle of a crisis with Cuba, she left work early. A colleague found that strange, and reported it. [S8]
- | SCENE: 3D: an office at dusk, one empty chair, a man looking at the clock (from behind)
- | SFX: clock tick, office hum
+L060 | She'd fooled her agency and her own family. Then something she'd bought helped give her away. [S8]
+ | SCENE: DOC: a shopping receipt with one line blacked out
+ | SFX: till roll, marker squeak
 
-L081 | She was questioned, and she passed. The file was closed. [S8]
- | SCENE: DOC: "NO FURTHER ACTION" closes over her photo; a small paper corner stays out
- | SFX: folder shut
-
-L082 | Four years later, the FBI was hunting an unknown Cuban spy. A travel list turned up her name, and her old questioner remembered it. [S8]
- | SCENE: the paper corner glows; a hand pulls the file back out
- | SFX: drawer, rising tone
-
-L083 | She was arrested ten days after the September 11th attacks. She served about twenty years. [S8]
- | SCENE: DATE "21 SEPTEMBER 2001"; EVIDENCE BAG 4 seals around a laptop key; STAMP "A COLLEAGUE"
- | SFX: zip and snap, stamp
-
-L084 FACE | One colleague had a bad feeling and wrote it down. Five years later, that note helped put her in prison. LENS
- | SCENE: FACE + side stage: a small yellow note, "SOMETHING'S OFF"
- | SFX: note peel, tap
+L061 FACE | So what had she bought? It was sitting in her flat. LENS
+ | SCENE: FACE + side stage: drawer 4 half open; the real thumbnail of the Ana Montes video; a question mark in shortwave static
+ | SFX: static, drawer roll, brass click
 
 ## NUMBER THREE — THE PERFECT GENTLEMAN
 
-L085 | Number three is the most famous of them all. Kim Philby. [METER 8]
- | SCENE: chapter title on the smoke of a cigarette: "3 · THE PERFECT GENTLEMAN"; VINTAGE CARD from his real photo
+L062 | Number three. Kim Philby: the right school, the right clubs, the right accent. [S9] [METER 8]
+ | SCENE: chapter title on cigarette smoke: "3 · THE PERFECT GENTLEMAN"; VINTAGE CARD from his real photo
  | SFX: lighter, club murmur
 
-L086 | He was the right school, the right clubs, the right accent. And from the thirties on, he was Moscow's. [S9]
- | SCENE: SPLIT: a leather club chair and a Moscow desk; the same whisky glass on both
- | SFX: leather creak, ice
-
-L087 | He'd been recruited soon after Cambridge, one of five. By the war, they were passing Moscow a flood of British secrets. [S9]
- | SCENE: WEB: five student silhouettes on college steps; four threads run to London ministries; channel card for video 29
+L063 | He was one of five Cambridge men who spied for Moscow from inside the British establishment. [S9]
+ | SCENE: WEB: five student silhouettes on college steps; five threads run to London
  | SFX: bells, thread snaps
 
-L088 | In 1944, MI6 set up a new section to fight Soviet spies. They put Philby in charge of it. [S9]
- | SCENE: EXPLAINER: an organisation chart; the box "ANTI-SOVIET SECTION" gets his photo, and turns red
+L064 | MI6 even put him in charge of hunting Soviet spies. [S9]
+ | SCENE: EXPLAINER: an organisation chart; the box "ANTI-SOVIET SECTION" gets his photo and turns red
  | SFX: box click, a low laugh of brass
 
-L089 FACE | Think about what that means. Moscow's own agent was now running Britain's hunt for Moscow's agents. LENS
- | SCENE: FACE + side stage: a guard dog's collar with a small red star for a tag
- | SFX: collar jingle, low hit
-
-L090 | A year later, a Soviet officer in Istanbul offered to name a mole in London. The case landed on Philby's desk. [S9]
- | SCENE: MAP: Istanbul to London; a letter flies the route and drops onto his blotter
+L065 | In 1945, a Soviet officer in Istanbul offered to name the moles in London. The offer landed on Philby's desk. [S9]
+ | SCENE: MAP: Istanbul to London; a letter flies the route and drops onto a blotter
  | SFX: paper flight, thud
 
-L091 | If that man talked, Philby was finished. So he warned Moscow first, and then he took his time travelling to Istanbul. [S9]
+L066 | He warned Moscow first. Then he took his time getting there. [S9]
  | SCENE: CLIP: a hand turns a ringing telephone face down, a clock behind it
- | SFX: phone bell muffled, a slow clock
+ | SFX: bell muffled, a slow clock
 
-L092 | When he finally walked in, the officer had already been flown home to Moscow, wrapped in bandages. [S9] [BREATH: dread]
+L067 | Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again. [S9] [BREATH: dread]
  | SCENE: CLIP: an airfield at dusk, a stretcher carried to a plane, a face wrapped in white (wide)
  | SFX: propellers, a held string note
 
-L093 | Ten years later, people did suspect him. But in 1955 the British government cleared him in Parliament. So he invited the press round, and smiled. [S9]
- | SCENE: ARCHIVAL: the real 1955 press conference newsreel (source line)
- | SFX: flashbulbs, real audio low
+L068 | It took an old acquaintance, and one of his closest friends, to end it. [S9]
+ | SCENE: SPLIT: a woman's gloved hands on a teacup; a man's back at a Beirut window
+ | SFX: cup, ceiling fan
 
-L094 | Then an old friend heard he was writing against Israel, and got angry. [S9]
- | SCENE: 3D: a party in 1962, a woman alone by a window, a folded newspaper (from behind)
- | SFX: party murmur, paper crush
-
-L095 | Flora Solomon remembered a lunch, before the war. Philby had tried to recruit her. [S9] [DOT 4: the friend at lunch]
- | SCENE: FLASHBACK: a white tablecloth, two cups, his hand moving hers aside; ID: FLORA SOLOMON, real photo
- | SFX: cup rattle, tape hiss
-
-L096 | She told MI5. And his closest friend in MI6 flew to Beirut to face him. [S9]
- | SCENE: MAP: London to Beirut; ARCHIVAL: Nicholas Elliott (source line)
- | SFX: plane, shutter
-
-L097 | Elliott told him, "I once looked up to you, Kim. My God, how I despise you now." [S9]
- | SCENE: QUOTE card over two whisky glasses, one of them tipped
- | SFX: glass tips, silence
-
-L098 | Philby confessed to part of it. Days later, on a stormy night in January 1963, he boarded a Soviet ship. [S9]
- | SCENE: CLIP: rain on a harbour, a freighter's lights sliding away
- | SFX: storm, ship horn
-
-L099 FACE | Blake needed a rope ladder to get away. Philby confessed to his old friend, and then he simply caught a ship. LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 3 seals around a lunch menu; STAMP "AN OLD FRIEND"
- | SFX: zip and snap, stamp
+L069 FACE | That last meeting, friend against friend, is in our Cambridge Five video. LENS
+ | SCENE: FACE + side stage: drawer 3 half open; the real thumbnail of the Cambridge Five video; two whisky glasses
+ | SFX: ice in a glass, drawer roll, brass click
 
 ## NUMBER TWO — THE MAN WHO HUNTED HIMSELF
 
-L100 | Number two. Robert Hanssen, an FBI agent whose job was to catch Russian spies. [S10] [METER 9]
- | SCENE: chapter title on a wet footbridge: "2 · THE MAN WHO HUNTED HIMSELF"; ARCHIVAL: his real FBI photo
- | SFX: rain, wood creak
+L070 | Number two said that Philby's book was what started him. Robert Hanssen. [S10] [PAYOFF 3] [DOT 3: Philby's book] [METER 9]
+ | SCENE: chapter title on a wet footbridge: "2 · THE MAN WHO HUNTED HIMSELF"; ARCHIVAL: his real FBI photo; the thread jumps from drawer 3 to drawer 2
+ | SFX: rain, thread whip, snap
 
-L101 | He offered himself to Moscow in 1979. His first big gift was a name: Dmitri Polyakov. [S10] [PAYOFF 3, first half]
- | SCENE: the RED THREAD shoots across the wall from bag 8 to bag 2
- | SFX: thread whips, snap
+L071 | He was an FBI agent whose job was to catch Russian spies. He sold secrets to Moscow for more than twenty years, on and off. [S10]
+ | SCENE: SPLIT: a badge on a belt; the same hand tapes a parcel under a bridge
+ | SFX: badge click, tape pull
 
-L102 FACE | The general with the fishing rod. The Soviets had his name seven years before they arrested him. LENS
- | SCENE: FACE + side stage: the tag on bag 8 fills in: "SOLD BY HANSSEN AND ?"
- | SFX: pen scratch, low hit
-
-L103 | In 1985, he wrote to the KGB again. He named three of their officers who worked for America. [S10]
- | SCENE: DOC: the real letter, highlighted line by line; three red circles
- | SFX: typing, three soft hits
-
-L104 | They paid him in cash and diamonds. He never told them who he was, and that made him almost impossible to find. [S10]
- | SCENE: CLIP macro: small diamonds poured onto black cloth, wrapped in plastic
+L072 | They paid him in cash and diamonds. He never told them his name. [S10]
+ | SCENE: CLIP macro: small diamonds poured onto black cloth
  | SFX: stones trickling
 
-L105 | At home he was a strict churchgoer with six children. His own brother-in-law, another FBI agent, raised a warning about him. A supervisor dismissed it. [S10]
- | SCENE: SPLIT: a family pew from behind; an office corridor, one man in a dark suit walking away
- | SFX: church bell, footsteps
+L073 | One letter from him named three KGB officers who were working for America. Another traitor had already named two of them. Those two were executed. [S10]
+ | SCENE: DOC: the real letter; three red circles, and two of them go dark
+ | SFX: typing, three hits, two lights out
 
-L106 | Then the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT]
+L074 | Later, the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT]
  | SCENE: 3D: a man at a desk of files; every file opens on a mirror (from behind)
  | SFX: page turns, a glass ring
 
-L107 | For years they blamed the wrong man, a loyal CIA officer. [S10]
- | SCENE: a spotlight sits on an innocent silhouette while another steps out of the edge
- | SFX: light hum
-
-L108 | So the FBI bought the answer. A former KGB man sold them the file for seven million dollars. [S10]
- | SCENE: NUMBER: "$7,000,000"; a parcel crosses a table in a hotel
+L075 | Years later, after chasing the wrong man, the FBI bought the mole's secret file. It cost around seven million dollars. [S10]
+ | SCENE: NUMBER: "$7,000,000"; a parcel crosses a hotel table
  | SFX: counter roll, parcel slide
 
-L109 | Inside was a tape of the mole's voice. One agent was sure that he knew it, but it took time to put a name to it. [S10]
- | SCENE: EXPLAINER: a cassette turns; the sound wave draws itself into a profile
- | SFX: cassette click, muffled voice
+L076 FACE | So what was in that parcel? A tape, and a bin bag. That's all it took. LENS
+ | SCENE: FACE + side stage: drawer 2 half open; the real thumbnail of the Hanssen video; a black bag in front of it
+ | SFX: bag rustle, drawer roll, brass click
 
-L110 | In the parcel was a rubbish bag he had once used for a drop. It had his fingerprints on it. [S10]
- | SCENE: CLIP macro: powder dusts a black plastic bag, two prints bloom
- | SFX: brush, soft reveal tone
+## NUMBER ONE — THE NAME
 
-L111 | In February 2001, they arrested him in a park in Virginia. He asked, "What took you so long?" [S10]
- | SCENE: ARCHIVAL: Foxstone Park bridge (source line); DATE "18 FEBRUARY 2001"
- | SFX: car doors, leaves, silence
+L077 | Which leaves one drawer, and one question. [NEAR-SILENCE] [BEAT]
+ | SCENE: all music out; drawer 1 alone in a single light, the red thread shut inside it
+ | SFX: room tone only
 
-L112 FACE | To catch the traitor in the FBI, they had to pay a traitor from the KGB. LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 2 seals around a cassette; STAMP "A KGB MAN"
- | SFX: zip and snap, stamp
+L078 | Number one worked in the CIA office that ran America's spies against Moscow. Aldrich Ames. [S11] [METER 10]
+ | SCENE: chapter title on the face of a steel drawer: "1 · THE NAME"; ARCHIVAL: his real arrest photo
+ | SFX: one big hit, drawer slam
 
-## NUMBER ONE — A DEAD MAN'S FRIENDS
+L079 | In 1985 he was drowning in debt. So he sold the Soviets a few names for fifty thousand dollars. [S11]
+ | SCENE: NUMBER: "$50,000"; bank notes land on a pile of unpaid bills
+ | SFX: counter roll, paper thuds
 
-L113 | Which leaves one bag. [NEAR-SILENCE] [BEAT]
- | SCENE: all music out; the empty bag 1 turns slowly in a single light
- | SFX: room tone only, plastic turning
-
-L114 | Aldrich Ames. A CIA officer in the office that ran America's spies against Moscow. [S11] [METER 10]
- | SCENE: chapter title on an empty evidence bag: "1 · A DEAD MAN'S FRIENDS"; ARCHIVAL: his real arrest photo
- | SFX: one big hit, card slam
-
-L115 | In April 1985 he was drowning in debt. He walked into the Soviet Embassy and offered a few names for fifty thousand dollars. [S11]
- | SCENE: CLIP: an embassy door in spring light, a man's back; NUMBER "$50,000"
- | SFX: door, counter roll
-
-L116 | He'd planned it as one clever trick: take the money, name a few people, and stop. [S11]
- | SCENE: a calendar with one day circled; the red ink spreads to the next day, and the next
- | SFX: ink bleed, page turns
-
-L117 | Two months later, he gave them nearly everyone. [S11] [BEAT]
- | SCENE: CLIP: a plastic bag of papers passed under a restaurant table, cutlery and bread above
+L080 | Then, two months later, he handed over nearly everyone. [S11]
+ | SCENE: CLIP: a plastic bag of papers passed under a restaurant table, bread and cutlery above
  | SFX: restaurant murmur, paper weight
 
-L118 | More than ten of the best sources America had in Moscow. And one by one, they went silent. [S11]
+L081 | At least ten of them were executed. [S11] [BREATH: grief]
  | SCENE: MAP: Moscow; ten green lights blink off in rhythm
  | SFX: a radio channel closing, ten times
 
-L119 | One of them was a retired general who liked to fish. [S3][S11] [PAYOFF 3] [BREATH: grief]
- | SCENE: the RED THREAD leaves bag 8 again and lands on bag 1; a fishing rod falls in slow motion
- | SFX: thread snap, reel spin, deep hit
+L082 | And one of the names was a KGB colonel who'd been spying for the British in London. [S3] [S12] [BEAT]
+ | SCENE: the thread pulls out of drawer 1 and flies across the cabinet to drawer 8
+ | SFX: thread whips the length of the wall, deep hit
 
-L120 FACE | Hanssen gave them his name. Ames gave it again. And this time, the Soviets acted. [DOT 5: the general's friends] LENS
- | SCENE: FACE + side stage: the tag on bag 8 is complete: "SOLD BY HANSSEN AND AMES"
- | SFX: pen scratch, stamp
+L083 FACE | Oleg Gordievsky. Number one sold number eight to the KGB. [ANSWER] [PAYOFF 1] LENS
+ | SCENE: FACE + side stage: drawers 1 and 8 side by side, the thread tight between them
+ | SFX: two locks, one hit
 
-L121 | Ames made over two million dollars. He drove a Jaguar to CIA headquarters, on a government salary. [S11]
- | SCENE: SCALES: one side "SALARY UNDER $70,000", the other a Jaguar and a house paid in cash; the scales crash down
+L084 | But was he the first? Moscow called Gordievsky home weeks before the day Ames says he named him. [S12]
+ | SCENE: TIMELINE: "17 MAY: CALLED HOME"; "13 JUNE: THE LIST"; the gap between them glows
+ | SFX: two clock ticks, a questioning note
+
+L085 | Maybe Ames got his dates wrong. Or maybe another traitor got there first, and has never been found. [S12]
+ | SCENE: an eleventh drawer with no number shows for a moment at the edge of the dark
+ | SFX: a drawer rattles, silence
+
+L086 | He bought a house and a Jaguar with that money. It still took nearly nine years to catch him. [S11]
+ | SCENE: SCALES: "SALARY" on one side, a Jaguar and a house on the other; they crash down
  | SFX: metal creak, crash
 
-L122 | He took two lie detector tests, and passed them. [S11]
- | SCENE: EXPLAINER: a polygraph line stays flat, then stays flat again
- | SFX: pen scratching, two dull beeps
-
-L123 FACE | New house, new teeth, new car, and nobody asked the obvious question for years. Almost nobody. LENS
- | SCENE: FACE + side stage: three price tags drop beside him and swing
- | SFX: three tag flicks, one coin
-
-L124 | A friend at the CIA was the first to say it out loud. How could Ames afford that house? [S11] [S12]
- | SCENE: 3D: two coffee cups in an office kitchen, one hand pointing at a photo of a house
- | SFX: coffee pour, silence
-
-L125 | A small team kept digging for years. At its heart were two women, Jeanne Vertefeuille and Sandra Grimes. [S12]
- | SCENE: ARCHIVAL: real photos of both women (source lines)
- | SFX: two card drops
-
-L126 | Grimes had worked on Polyakov's case for years. To her, he was the best of them all. [S3] [S12]
- | SCENE: her photo; behind her the fishing rod fades up out of the dark
- | SFX: a single low string
-
-L127 | She made a simple list. On one side, the days Ames had lunch with a Soviet diplomat. On the other, his bank deposits. [S12]
- | SCENE: EXPLAINER: two columns fill, LUNCHES and DEPOSITS
- | SFX: pen ticks, coins
-
-L128 | Lunch, then money. Lunch, then money. The dates matched. [S12] [BREATH: justice]
- | SCENE: the two columns slide together and lock; every row turns red
- | SFX: three locks, riser, hit
-
-L129 | Agents then went through his rubbish at night, and found a torn note about a meeting in Bogotá. [S11]
- | SCENE: CLIP macro: gloved hands fit scraps of yellow paper together under a lamp
- | SFX: paper scraps, a soft click as they join
+L087 FACE | How they finally got him is in his full video. LENS
+ | SCENE: FACE + side stage: drawer 1 half open; the real thumbnail of the Aldrich Ames video; a car key in front of it
+ | SFX: key jingle, drawer roll, brass click
 
 ## CONNECT THE DOTS
 
-L130 | So what gave them away? Look at the wall one last time. [REMINDER]
- | SCENE: EVIDENCE WALL complete: all ten bags lit, the red thread hanging loose
- | SFX: wall lights thump on, one by one
+L088 | Sorge's helper ran Fuchs. Philby's book inspired Hanssen. [REMINDER] [PAYOFF 2]
+ | SCENE: all ten drawers lit; the thread lights up from 9 to 5, then from 3 to 2
+ | SFX: lights thump on, two thread snaps
 
-L131 | A maid turned in Wennerström. A wife turned in Walker. An old friend turned in Philby. [PAYOFF 1] [PAYOFF 4]
- | SCENE: the thread runs bag 10, 7, 3, a face-down photo flipping at each
- | SFX: three thread snaps
+L089 | But one link is stranger than all of them. After his escape, Gordievsky went to Washington to tell American intelligence what he knew. [S13]
+ | SCENE: MAP: London to Washington; the slack thread lifts and follows the plane
+ | SFX: jet, tension tone
 
-L132 | Montes had a colleague. Blake and Hanssen were sold out by men from the other side.
- | SCENE: the thread runs 4, 5, 2; two small foreign flags flip over
- | SFX: three more snaps, faster
-
-L133 | Polyakov was sold by two other men on this wall. And Ames was caught by the team who'd lost Polyakov. [S12]
- | SCENE: the thread joins bag 8 to 2 and 1, then turns back on bag 1 itself
- | SFX: two snaps, then one slow pull
-
-L134 | And two men finished the job themselves. Redl reached for his knife cover, and Fuchs opened his mouth. [PAYOFF 2]
- | SCENE: bags 9 and 6 light alone, off the thread
- | SFX: two separate clicks
-
-L135 FACE | So eight of them were given away by somebody else. The other two gave themselves away. [ANSWER] LENS
- | SCENE: FACE + side stage: "8" and "2" as big numbers, thread wrapped round the 8
- | SFX: two hits
-
-L136 | But the thread has one more knot. [BEAT]
- | SCENE: the loose end of the thread crawls across the wall by itself
- | SFX: thread dragging, tension tone
-
-L137 | After his arrest, the team who'd caught Ames got to question him, Vertefeuille included. And this came out. [S12]
- | SCENE: 3D: a bare interview room, two chairs facing, one briefcase (from behind)
+L090 | Several times, a quiet, friendly man from the CIA sat across the table and listened. [S13]
+ | SCENE: 3D: a plain meeting room, two chairs facing, a glass of water between them (from behind)
  | SFX: chair scrape, strip light hum
 
-L138 | Years before, the KGB had asked him who else could take the blame for his crimes. He'd given them a name. [S12]
- | SCENE: DOC: a blank line on a typed page; a cursor blinks on it
- | SFX: typewriter, one key at a time
-
-L139 | The name was hers. [S12] [PAYOFF 5]
- | SCENE: her real photo drops onto the blank line; the thread pulls tight around all ten bags
+L091 | Gordievsky liked him. It was Aldrich Ames. [S13] [BREATH: betrayal]
+ | SCENE: Ames's real photo drops onto the empty chair; every thread on the wall goes tight
  | SFX: hit, total stop, one breath
 
-L140 FACE | He'd tried to frame one of the women who was going to catch him. And she caught him anyway. LENS
- | SCENE: FACE + side stage: EVIDENCE BAG 1 seals around a bank slip; STAMP "A DEAD MAN'S FRIENDS"
- | SFX: zip and snap, the biggest stamp
+L092 FACE | He sat facing the man he'd sold to the KGB, and never showed a thing. LENS
+ | SCENE: FACE + side stage: two empty chairs, the red thread tied between them
+ | SFX: thread creak, one low note
 
 ## PAYOFF
 
-L141 FACE | So, the verdict. [CLAP] LENS
+L093 FACE | So, the verdict. [CLAP] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
-L142 | On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet. He sold people for a car and a house. [S11]
- | SCENE: INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 9 = 29/30; ladder of ten: HANSSEN 28, PHILBY 27, MONTES 26, BLAKE 26, FUCHS 25, WALKER 24, POLYAKOV 22, REDL 21, WENNERSTRÖM 19
+L094 | On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet.
+ | SCENE: INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 9 = 29/30; ladder of ten: HANSSEN 28, PHILBY 27, MONTES 26, FUCHS 25, ARNOLD 24, PENKOVSKY 20, GORDIEVSKY 19, SORGE 17, SNOW 16
  | SFX: index stamp, ladder ticks
 
-L143 FACE | One question for you. Polyakov betrayed his country and took fishing gear. Was he a traitor or a hero? I'll be reading the answers. LENS
- | SCENE: FACE + side stage: a red star and a fishing rod on a scale; COMMENT
- | SFX: scale creak, pop
+L095 FACE | Who's your number one? Tell me why. All ten full stories are linked below. LENS
+ | SCENE: FACE + side stage: the ten drawers as a small ladder, an arrow pointing down
+ | SFX: ten light ticks, pop
 
-L144 FACE | Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. LENS
- | SCENE: end screen; TEASE: a kitchen spit glowing red, Vesuvius behind
+L096 FACE | Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. LENS
+ | SCENE: end screen: left box the Aldrich Ames video, right box the spy playlist; TEASE: a kitchen spit glowing red
  | SFX: metal scrape, a crowd rising

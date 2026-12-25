@@ -63,6 +63,8 @@ Videos are made in this order. When writing a script, only reference videos with
 59. Mary Queen of Scots: Betrayed by Her Own Cousin
 60. Bahadur Shah Zafar: The Last Mughal Emperor Betrayed in 1857
 
+*(51 is now a fast countdown of ten spies we already have full videos on: Snow, Sorge, Gordievsky, Penkovsky, Arnold, Fuchs, Montes, Philby, Hanssen, Ames. Proposed as later full videos, waiting for Hassan's yes: Polyakov, Blake, Walker, Redl, Wennerström; research in `videos/parked-five-unknown-spies/`.)*
+
 *(51–60: scripts written 25 Dec 2026, waiting for Hassan's approval. Files in `videos/51-…` to `videos/60-…`.)*
 
 61. Hannibal Barca: The General Rome Could Not Beat, Betrayed by Carthage
