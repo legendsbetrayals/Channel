@@ -9,20 +9,30 @@ C = dict(red=(235, 40, 45), cyan=(90, 215, 255), yellow=(255, 214, 10), white=(2
 USSR = 'RUS UKR BLR EST LVA LTU MDA GEO ARM AZE KAZ UZB TKM KGZ TJK'.split(); CSR = ['CZE', 'SVK']; YUG = 'SVN HRV BIH SRB MNE MKD KOS'.split()
 IGB = [(10.95, 54.6), (10.9, 53.95), (10.6, 53.4), (11.5, 53.05), (10.9, 52.85), (11.0, 52.2), (10.6, 51.75), (10.2, 51.4), (9.95, 50.85), (10.1, 50.5), (10.8, 50.35), (11.4, 50.5), (11.9, 50.35), (12.1, 50.3), (12.5, 50.2)]      # inner German border, approximate
 _g = None
-def geo():
-    """countries as they were in 1962: {code: [rings]}"""
+E33 = [(14.0, 54.2), (17.9, 55.1), (18.1, 54.83), (17.95, 54.35), (17.3, 54.0), (17.4, 53.55), (16.8, 53.2), (15.95, 52.95), (15.75, 52.45), (15.95, 52.1), (16.3, 51.85), (16.8, 51.65), (17.5, 51.6), (18.1, 51.25), (18.4, 50.95), (18.9, 50.6), (18.75, 50.2), (18.3, 49.85), (14, 49.8)]      # Pomerania and Silesia, east border of 1933, approximate
+P33 = [(19.2, 54.6), (18.9, 53.95), (19.1, 53.65), (19.7, 53.35), (20.7, 53.2), (21.6, 53.45), (22.4, 53.75), (22.85, 54.4), (22.9, 55.4), (19.2, 55.4)]      # East Prussia, approximate
+def germany33(d, de, rus, Polygon):
+    """one Germany with its borders of 1933"""
+    from shapely.ops import unary_union
+    pol = d['POL']; e, p = Polygon(E33).buffer(0), Polygon(P33).buffer(0); got = pol.intersection(unary_union([e, p])); d = dict(d); d.pop('FRG'); d.pop('GDR')
+    d['DE33'] = unary_union([g.buffer(.02) for g in (de, got, rus.intersection(p))]).buffer(-.02); d['POL'] = pol.difference(got); d['USSR'] = d['USSR'].difference(p); return d
+def geo(year=1962):
+    """countries as they were in 1962 (or 1933): {code: [rings]}"""
     global _g
-    if _g is not None: return _g
-    pk = G + 'geo62.pkl'
-    if os.path.exists(pk): _g = pickle.load(open(pk, 'rb')); return _g
+    _g = _g or {}
+    if year in _g: return _g[year]
+    pk = G + f'geo{year}b.pkl'
+    if os.path.exists(pk): _g[year] = pickle.load(open(pk, 'rb')); return _g[year]
     from shapely.geometry import shape, Polygon
     from shapely.ops import unary_union
     raw = {}
     for f in json.load(open(G + 'ne_50m_admin_0_countries.geojson'))['features']: p = f['properties']; raw.setdefault(p.get('ADM0_A3') or p.get('adm0_a3'), []).append(shape(f['geometry']).buffer(0))
-    raw = {k: unary_union(v) for k, v in raw.items()}; j = lambda ks: unary_union([raw.pop(k).buffer(.012) for k in ks if k in raw]).buffer(-.012); d = {'USSR': j(USSR), 'CSR': j(CSR), 'YUG': j(YUG)}
+    raw = {k: unary_union(v) for k, v in raw.items()}; raw0 = dict(raw); j = lambda ks: unary_union([raw.pop(k).buffer(.012) for k in ks if k in raw]).buffer(-.012); d = {'USSR': j(USSR), 'CSR': j(CSR), 'YUG': j(YUG)}
     de = raw.pop('DEU'); east = Polygon(IGB + [(16, 50), (16, 55), (10.95, 55)]).buffer(0); d['GDR'] = de.intersection(east); d['FRG'] = de.difference(east); d.update(raw)
+    can = d['CAN']; nf = can.intersection(unary_union([Polygon([(-59.6, 47.4), (-57.3, 51.0), (-55.9, 52.0), (-52, 52), (-52, 46), (-59.6, 46.9)]), Polygon([(-57.1, 51.35), (-57.1, 52), (-63.8, 52), (-66.4, 52.6), (-67.2, 53.6), (-66.7, 54.8), (-64.7, 54.9), (-63.9, 56), (-64.6, 60.4), (-60, 61), (-52, 53), (-55.6, 51.7)])])); d['NFL'], d['CAN'] = nf, can.difference(nf)      # Newfoundland joined Canada in 1949
+    if year == 1933: d = germany33(d, de, raw0['RUS'], Polygon)
     def rings(s): return [np.array(p.exterior.coords, np.float64) for p in (s.geoms if hasattr(s, 'geoms') else [s]) if getattr(p, 'area', 0) > .004]
-    _g = {k: rings(v) for k, v in d.items()}; pickle.dump(_g, open(pk, 'wb')); return _g
+    _g[year] = {k: rings(v) for k, v in d.items()}; pickle.dump(_g[year], open(pk, 'wb')); return _g[year]
 def tex(h, w):
     """quiet paper-like land texture (no real height data in this workspace, so no invented mountains)"""
     r = np.random.RandomState(4); o = np.zeros((h, w), np.float32)
@@ -30,10 +40,10 @@ def tex(h, w):
     return .80 + .40 * o
 class Base:
     """static canvas for a lon/lat box; terr = {code: (colour, fill)}; each territory is its own additive layer so it can fade in"""
-    def __init__(s, lon0, lon1, lat0, lat1, cw=3600, terr=(), lines=()):
+    def __init__(s, lon0, lon1, lat0, lat1, cw=3600, terr=(), lines=(), year=1962):
         s.k = math.cos(math.radians((lat0 + lat1) / 2)); s.lon0, s.lat1 = lon0, lat1; s.sc = cw / ((lon1 - lon0) * s.k); s.w, s.h = cw, int((lat1 - lat0) * s.sc)
         land = np.zeros((s.h, s.w), np.uint8); bord = np.zeros((s.h, s.w), np.uint8); s.m = {}
-        for k, rs in geo().items():
+        for k, rs in geo(year).items():
             ps = [np.round(s.px(r) * 8).astype(np.int32) for r in rs if s.near(r)]
             if not ps: continue
             cv2.fillPoly(land, ps, 255, cv2.LINE_AA, 3); cv2.polylines(bord, ps, True, 255, 2, cv2.LINE_AA, 3)
@@ -61,7 +71,7 @@ def base(key, **kw):
 NM = [(-109.05, 37), (-103.0, 37), (-103.04, 32), (-106.62, 32.0), (-106.53, 31.78), (-108.2, 31.78), (-108.2, 31.33), (-109.05, 31.33), (-109.05, 37)]        # New Mexico
 RIO = [(-106.0, 38.4), (-105.75, 37.4), (-105.7, 36.4), (-106.07, 36.05), (-106.15, 35.8), (-106.3, 35.6), (-106.65, 35.1), (-106.85, 34.4), (-106.9, 33.8), (-107.2, 33.1), (-106.75, 32.3), (-106.5, 31.75), (-105.0, 30.6)]      # Rio Grande, simplified
 BASES = {'europe': dict(lon0=-16, lon1=52, lat0=38, lat1=64, cw=3800, terr={'USSR': ('red', .30), 'GBR': ('cyan', .32), 'GDR': ('red', .42)}),
-         'germany': dict(lon0=-16, lon1=40, lat0=40, lat1=62, cw=3600, terr={'FRG': ('red', .36), 'GDR': ('red', .36), 'GBR': ('cyan', .34)}),
+         'germany': dict(lon0=-16, lon1=40, lat0=40, lat1=62, cw=3600, year=1933, terr={'DE33': ('red', .36), 'GBR': ('cyan', .34)}),
          'atlantic': dict(lon0=-128, lon1=46, lat0=8, lat1=70, cw=3800, terr={'GBR': ('cyan', .5), 'CAN': ('yellow', .22), 'USA': ('cyan', .24), 'USSR': ('red', .3)}),
          'asia': dict(lon0=24, lon1=180, lat0=14, lat1=74, cw=3800, terr={'USSR': ('red', .30), 'JPN': ('orange', .40)}),
          'japan': dict(lon0=118, lon1=152, lat0=22, lat1=46, cw=3400, terr={'JPN': ('red', .36)}),

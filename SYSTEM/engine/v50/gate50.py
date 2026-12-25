@@ -15,11 +15,11 @@ bl, fr = re.findall(r'black_start:([\d.]+)', fz), re.findall(r'freeze_start: ([\
 I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', ld)[-1]); TP = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', ld)[-1]); rule('G12', 'Loudness -14 LUFS +-1, true peak under -1 dB', abs(I + 14) <= 1 and TP <= -1, f'{I} LUFS, {TP} dBTP')
 # ---- voice: every line re-heard in the final file
 import zt
-y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', F, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); nz = lambda w: re.sub('[^a-z0-9]', '', w.lower()); cuts = json.load(open(V + 'cuts.json')); low, ag, dup, ends, again2 = [], [], [], [], []
+y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', F, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); nz = lambda w: re.sub('[^a-z0-9]', '', w.lower()); cuts = json.load(open(V + 'cuts.json')); low, ag, dup, ends, again2, same = [], [], [], [], [], []
 def spoken(h):
     """numbers heard as words -> the digits of the script"""
     t = ' '.join(h)
-    for a, b in (('nineteen thirty three', '1933'), ('nineteen forty one', '1941'), ('nineteen forty two', '1942'), ('nineteen forty four', '1944'), ('nineteen forty five', '1945'), ('nineteen forty nine', '1949'), ('nineteen fifty three', '1953'), ('nineteen fifty', '1950'), ('twenty ninth', '29th'), ('twenty seventh', '27th'), ('march first', 'march 1st'), ('twenty five', 'twentyfive'))): t = t.replace(a, b)
+    for a, b in (('nineteen thirty three', '1933'), ('nineteen forty one', '1941'), ('nineteen forty two', '1942'), ('nineteen forty four', '1944'), ('nineteen forty five', '1945'), ('nineteen forty nine', '1949'), ('nineteen fifty three', '1953'), ('nineteen fifty', '1950'), ('twenty ninth', '29th'), ('twenty seventh', '27th'), ('march first', 'march 1st'), ('twenty five', 'twentyfive')): t = t.replace(a, b)
     return t.split()
 def second(q, s):
     """a line heard under 80 % is listened to again in the FINAL file with other window edges and in two halves; the best hearing counts"""
@@ -32,18 +32,21 @@ for l, x in cuts.items():
     t0, t1 = LN[l]; q0 = q = y[max(0, int((t0 - .15) * 16000)):int((t1 + .12) * 16000)]; q = np.r_[np.zeros(6400, np.float32), q / (np.abs(q).max() + 1e-6) * .6, np.zeros(6400, np.float32)]
     h = spoken([nz(w) for _, w in HEARD[l] if nz(w)]); s = [nz(w) for w in x['text'].split() if nz(w)]; j, k = ''.join(s), ''.join(h); r = difflib.SequenceMatcher(None, j, k).ratio()
     if r < .80: h = second(q0, s); k = ''.join(h); r = difflib.SequenceMatcher(None, j, k).ratio(); again2.append((l, ' '.join(h)))
-    if r < .80: low.append((l, round(r, 2), ' '.join(h)))
-    if 'again' in h: ag.append(l)
+    if r < .80:   # a short line the recogniser hears in exactly the same way in his untouched recording is complete: the listener mishears it, the edit did not cut it
+        p = [q for q in TL['speech'] if q['id'] == l and not q.get('clap')]; w0 = zt.load(V + {'face': 'au/face_full.wav', 'vo': 'src/vo.wav'}[p[0]['src']])[int((p[0]['s'] - .15) * 16000):int((p[-1]['e'] + .02) * 16000)]; h0 = spoken([nz(w) for _, w in zt.words(np.r_[np.zeros(6400, np.float32), w0 / (np.abs(w0).max() + 1e-6) * .6, np.zeros(6400, np.float32)])]); same.append((l, ' '.join(h0)))
+        if r < .75 or h0 != h: low.append((l, round(r, 2), ' '.join(h)))
+    if h.count('again') > s.count('again'): ag.append(l)
     if len(k) > len(j) * 1.35: dup.append((l, ' '.join(h)))
     f, e = difflib.SequenceMatcher(None, s[0], h[0] if h else '').ratio(), difflib.SequenceMatcher(None, s[-1], h[-1] if h else '').ratio()
     if min(f, e) < .45: ends.append((l, s[0], h[:1], s[-1], h[-1:]))
-rule('R01', 'Each line heard in the final file matches the script (letters)', not low, f'{len(cuts)} lines, under 80 %: {low}; heard twice: {again2}'); rule('R03', 'No restart, repeated part or spoken "again"', not ag and not dup, f'again {ag}, too long {dup}'); json.dump(ends, open(V + 'ends.json', 'w'))
+rule('R01', 'Each line heard in the final file matches the script (letters)', not low, f'{len(cuts)} lines, under 80 %: {low}; heard twice: {again2}; misheard the same way in the raw recording: {same}'); rule('R03', 'No restart, repeated part or spoken "again"', not ag and not dup, f'again {ag}, too long {dup}'); json.dump(ends, open(V + 'ends.json', 'w'))
 # R02 by measurement: nothing is spoken in the source just outside a cut, and speech starts within 0.30 s of the cut-in and ends within 0.35 s of the cut-out
+LEV = {}   # speaking level of the whole line: a piece that holds only a breath is measured against the line, not against itself
 src = {k: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V + p, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32) for k, p in (('face', 'au/face_full.wav'), ('vo', 'src/vo.wav'))}; bad = []; dead = []
 for x in TL['speech']:
     if x['src'] not in src or x.get('clap'): continue
     a = src[x['src']]; e = lambda u, v: float(np.sqrt((a[max(0, int(u * 16000)):int(v * 16000)] ** 2).mean() + 1e-12)); on = lambda u, v: [i for i in range(int((v - u) / .02)) if e(u + i * .02, u + i * .02 + .02) > lev * 10 ** (-26 / 20)]
-    lev = np.percentile([e(u, u + .02) for u in np.arange(x['s'], x['e'] - .02, .02)], 90); out = max(e(x['s'] - .06, x['s'] - .01), e(x['e'] + .01, x['e'] + .06)); o = 20 * np.log10(out / lev)
+    lev = np.percentile([e(u, u + .02) for u in np.arange(x['s'], x['e'] - .02, .02)], 90); LEV[x['id']] = max(lev, LEV.get(x['id'], 0)); out = max(e(x['s'] - .06, x['s'] - .01), e(x['e'] + .01, x['e'] + .06)); o = 20 * np.log10(out / LEV[x['id']])
     if o > -20: bad.append((x['id'], round(o)))
     k = on(x['s'], x['e'])
     if k[0] * .02 > .30 or (x['e'] - x['s']) - k[-1] * .02 > (.35 if x['src'] == 'face' else .45): dead.append((x['id'], round(k[0] * .02, 2), round(x['e'] - x['s'] - k[-1] * .02, 2)))
@@ -84,7 +87,8 @@ f60 = [s for s in L if s['t0'] < 51]; rule('OPEN', 'First 50 s: a new picture ev
 xs = [0] + [s['t0'] for s in L if s['kind'] in ('Ex', 'Map50', 'Decode', 'LongShot', 'Title') or 'Chapter' in s['kind']] + [END]; g = max((b - a, a) for a, b in zip(xs, xs[1:])); rule('G22', 'Explainer, map, code-wall reveal or title graphic (chapter and main title) at least every 20 s', g[0] <= 20.5, f'{len(xs) - 2} explainers, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 cs = [0] + [s['t0'] for s in L if s.get('clip')] + [END]; g = max((b - a, a) for a, b in zip(cs, cs[1:])); rule('CLIP', 'A moving clip at least every 45 s', g[0] <= 45, f'{len(cs) - 2} clip shots, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 fs = [s['t0'] for s in L if s['face']]; fd = sum(s['dur'] for s in L if s['face']); g = max((b - a, a) for a, b in zip(fs, fs[1:])); rule('G16', 'Face-cam share and rhythm (limited by the recorded lines)', fd / T > .12, f'{fd:.0f}s = {fd / T * 100:.0f} %, longest gap {g[0]:.0f}s at {g[1]:.0f}')
-u = collections.Counter(s['n'] for s in L if s['kind'] in ('Still', 'Clip', 'Arch', 'Doc', 'Neg', 'Hero', 'Chapter', 'Title', 'LongShot') and s['lid'] != 'TRAILER' and s['n']); rule('G4', 'No still, clip or photo used for two lines (trailer flashes are the one callback)', max(u.values()) == 1, f'{len(u)} different pictures, repeated: {[k for k, q in u.items() if q > 1]}')
+OWN = {'santafe'}   # this clip is its own footage, not the still of the same name moving
+u = collections.Counter(s['n'] + ('_clip' if s.get('clip') and s['n'] in OWN else '') for s in L if s['kind'] in ('Still', 'Clip', 'Arch', 'Doc', 'Neg', 'Hero', 'Chapter', 'Title', 'LongShot') and s['lid'] != 'TRAILER' and s['n']); rule('G4', 'No still, clip or photo used for two lines (trailer flashes are the one callback)', max(u.values()) == 1, f'{len(u)} different pictures, repeated: {[k for k, q in u.items() if q > 1]}')
 et = sorted({0.} | {e['t'] for e in EV if e['t'] < END}); g = max((b - a, a) for a, b in zip(et, et[1:])); rule('G11', 'Something new for eye or ear at least every 5 s', g[0] <= 5, f'longest {g[0]:.1f}s at {g[1]:.1f}')
 # ---- keyed presenter: green left on the edges, lip sync by construction
 gr = []

@@ -12,8 +12,8 @@ G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # st
 # (story time from, to, [(from, kind, source, extra)])   kind: face | st (still: x focus) | cl (clip: x focus, start) | fit (finished 16:9 frame, crop width)
 WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()) if y.lower().startswith(w))     # when a word of a line is spoken
 SEG = [(0., L('L002') - .10, [(0., 'face', 'L001', 0), M(G('L001', 1), 'steppeblast', .5), (G('L001', 2), 'face', 'L001', 0)]),
-       (L('L024') - .06, L('L026', 1) + .12, [(L('L024') - .06, 'st', UP + 'buick.jpg', .30), (G('L024', 1), 'st', UP + 'key.jpg', .5), (G('L024', 2), 'fit', 'c4', 1880), (G('L025', 0), 'st', UP + 'hospital.jpg', .5), (G('L025', 1), 'fit', 'c4', 1880), M(G('L025', 2), 'road', .52), (G('L025', 3), 'st', UP + 'hosproom.jpg', .30), (G('L026', 0), 'face', 'L026', 0)]),
-       (L('L028') - .06, L('L028', 1) + .12, [(L('L028') - .06, 'st', UP + 'packet.jpg', .5), (G('L028', 1), 'fit', 'c5', 1300)]),
+       (L('L024') - .06, L('L026', 1) + .12, [(L('L024') - .06, 'st', UP + 'buick.jpg', .30), (G('L024', 1), 'st', UP + 'key.jpg', .5), (G('L024', 2), 'fit', 'c4', 1880), (G('L025', 0), 'st', UP + 'hospital.jpg', .5), (G('L025', 1), 'fit', 'c4', 1880), (G('L025', 2), 'st', UP + 'road.jpg', .52), (G('L025', 3), 'st', UP + 'hosproom.jpg', .30), (G('L026', 0), 'face', 'L026', 0)]),
+       (L('L028') - .06, L('L028', 1) + .12, [(L('L028') - .06, 'st', UP + 'hand.jpg', .5), (G('L028', 1), 'fit', 'c5', 1300)]),
        (L('L008') - .06, L('L008', 1) + .05, [(L('L008') - .06, 'face', 'L008', 0)])]
 C0 = {f'c{i}': 41. * i for i in range(12)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a

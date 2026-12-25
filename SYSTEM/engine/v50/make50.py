@@ -81,7 +81,7 @@ def scene_sound(s):
 def load(p, ch=2): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).reshape(-1, ch)
 MD = V + 'mus/'
 MUSIC = [(0., MD + 'ignitionprotocol.mp3', 1.), ('TRAILER', MD + 'launchsequence.mp3', 1.1), ('L009_ch', MD + 'turningstones.mp3', 1.), ('L015_ch', MD + 'codeofviolence.mp3', 1.), ('L019', MD + 'digitaltitan.mp3', 1.), ('L021_ch', MD + 'heliosignites.mp3', 1.), ('L025', MD + 'moments.mp3', 1.), ('L029_ps', MD + 'majestica.mp3', 1.05), ('L031_ch', MD + 'deadlock.mp3', 1.), ('L034_ps', MD + 'replicants.mp3', 1.), ('L038_ch', MD + 'dox.mp3', 1.), ('L041_ps', MD + 'devilsown.mp3', 1.), ('L045_ch', MD + 'invictus.mp3', 1.), (lines['L057'][0] - .42, MD + 'thelegendbegins.mp3', 1.05), ('L062', MD + 'neonblitz.mp3', 1.05)]
-HOLES = [('L057', -2.12, -.42), ('L053', -.35, 0.), ('L062', -.35, 0.)]      # the first one is the near silence before the betrayal
+HOLES = [('L057', -2.12, -.42), ('L053', -.35, 0.), ('L062', -.35, 0.), ('L061', -.40, 0.)]      # the first one is the near silence before the betrayal
 def pick(a, need, hits):
     """where to start a track of which `need` seconds are used: a strong onset must land on every hit (seconds from the start), the rest should be strong too"""
     e = np.sqrt((a[:len(a) // 4800 * 4800] ** 2).mean(1).reshape(-1, 4800).mean(1)); n = int(need * 10)
@@ -169,7 +169,8 @@ def audio(out):
         if not x.get('clap'): sp[max(0, int((x['t'] - .05) * SR)):int((x['t'] + x['e'] - x['s'] + .02) * SR)] = 1
     sp = uniform_filter1d(sp, int(.16 * SR)); db = lambda a: (10 ** (a / 20)).astype(np.float32)[:, None]
     # the music has ONE steady level under the story and rises only in the planned swells; effects stay >= 11 dB under every spoken word
-    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus, mg = score(mus, R0, n); held = hold(n); am = amb * .36 * db(-7 * held); fx = fxb * .5 * db(-7 * sp); Lf, Lm = lv(fx + am), lv(mus)
+    hop = 2400; lv = lambda a: np.sqrt((a[:n // hop * hop] ** 2).mean(1).reshape(-1, hop).mean(1)); Lv = lv(voice); Lw = np.convolve(np.maximum(Lv, R0 * .25), np.ones(7) / 7, 'same'); mus, mg = score(mus, R0, n);
+    held = hold(n); am = amb * .36 * db(-7 * held); fx = fxb * .5 * db(-7 * sp); Lf, Lm = lv(fx + am), lv(mus)
     T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-17 / 20) / (Lf + 1e-6))), 1); g1 = 1 - sp * (1 - gf); fx *= g1[:, None].astype(np.float32); am *= calm(g1)[:, None]  # background sound of a scene: one calm level, it never jumps up in a small gap
     spw = smooth(sp, .5); cine *= (10 ** (-17 * spw / 20)).astype(np.float32)[:, None]; fx += cine
     Lb, Lv = lv(fx + am + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-10.5 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; fx *= approach(n); am *= calm(gl[:, 0])[:, None]; fx += am; q = np.maximum(.75, nd); q = uniform_filter1d(uniform_filter1d(np.minimum.reduce([np.roll(q, k) for k in range(-6, 7)]), 13), 13); mus *= np.interp(T, np.arange(len(q)), q)[:, None].astype(np.float32)   # effects are held under every word; the music may only lean back 2.5 dB, slowly, so it never pumps

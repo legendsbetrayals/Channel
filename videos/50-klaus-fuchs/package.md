@@ -43,10 +43,17 @@ Who was Klaus Fuchs? How was Klaus Fuchs caught? His confession led the FBI to H
 
 --------------------------------------------------
 TIMESTAMPS:
-@@CHAPTERS@@
+00:00 - Klaus Fuchs and the Secret Proof
+01:00 - The Refugee
+01:45 - The Courier in Banbury
+02:26 - Los Alamos: The Secret City
+03:42 - Venona: Proof Nobody Could Use
+04:34 - Klaus Fuchs and MI5's Friendly Chats
+05:28 - The Chain Reaction of Names
 --------------------------------------------------
 WATCH NEXT:
-@@NEXT@@
+The Cambridge Five: the friends who sold out British intelligence
+https://www.youtube.com/watch?v=qpPqP0a3r_M
 
 WATCH MORE ON LEGENDS & BETRAYALS:
 • Greatest Traitors in History: https://www.youtube.com/playlist?list=PLVl9aBiTjyjE
@@ -66,8 +73,9 @@ Subscribe to Legends & Betrayals for cinematic deep dives into the plots, betray
 
 Credits:
 Music & Sound Effects: Epidemic Sound
-@@PICTURES@@
-@@VISUALS@@
+Archive Photos & Film: Los Alamos National Laboratory; US National Archives; US Department of Energy; National Security Agency; US Navy; US Army; The National Archives (UK); Charles Levy; Roger Higgins; Associated Press; US Department of Justice
+Photos: GFHund (Rudolf Peierls), CC BY 3.0; RexxS (Birmingham University), CC BY-SA 3.0; STFC (Harwell), CC BY-SA 2.0; The wub (Old Bailey), CC BY-SA 4.0; Bundesarchiv 183-51829-0004 (Rossendorf), CC BY-SA 3.0 DE; Yan.gorev (Richard Sorge monument), CC BY-SA 4.0, all via Wikimedia Commons (https://creativecommons.org/licenses/)
+Visuals: Powered by AI (Google Flow: Nano Banana; Kling and Seedance via Artlist)
 Stories: Powered by Historical Records
 
 👇 SUBSCRIBE TO SEE THE TRUTH
@@ -82,9 +90,9 @@ This video is for educational and entertainment purposes only. While based on hi
 
 #KlausFuchs #ManhattanProject #Oppenheimer #ColdWar #AtomicBomb #SpyDocumentary #HistoryDocumentary
 ```
-## 7. TAGS (@@N@@ characters)
+## 7. TAGS (463 characters)
 ```text
-@@TAGS@@
+klaus fuchs, klaus fuchs spy, klaus fuchs oppenheimer, who was klaus fuchs, manhattan project, oppenheimer, atomic bomb, los alamos, trinity test, atomic spy, harry gold, soviet atomic bomb, venona project, cold war documentary, cold war, rosenberg, richard feynman, rudolf peierls, david greenglass, atomic secrets, mi5, stalin, history documentary, dark history, how was klaus fuchs caught, plutonium bomb, soviet courier, santa fe, betrayal
 ```
 ## 8. PLAYLISTS
 ```text
@@ -109,7 +117,12 @@ Same as TIMESTAMPS above, taken from the final edit.
 ```
 ## 12. THUMBNAILS
 ```text
-@@THUMBS@@
+A "HE LENT HIS CAR / HE STOLE THE BOMB": the real photo of Fuchs over the desert road and the car. You hold a car key.
+B "HE GAVE STALIN / THE BOMB": the real photo of Fuchs in front of the explosion. You hold handcuffs.
+C "KIND FRIEND / STALIN'S SPY": his real Los Alamos badge photo in front of the open safe. You hold a sealed envelope.
+Character: Klaus Fuchs, only from real photos, because this is a modern person (no AI face).
+Your side: a new portrait for each version, on the torn-paper card.
+Use A first. Add B and C to Test & Compare when the video is public.
 ```
 ## 13. LAUNCH SHORT
 ```text
