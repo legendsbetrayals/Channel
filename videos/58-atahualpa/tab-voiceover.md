@@ -4,7 +4,8 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Atahualpa (ah-tah-WAHL-pah); Inca (ING-kuh); Pizarro (pih-ZAR-oh); Cajamarca (kah-hah-MAR-kah); Cuzco (KOOS-koh); Huascar (WASS-kar); Almagro (al-MAH-groh); Hernando de Soto (air-NAN-doh day SOH-toh); Quito (KEE-toh); Francisca (fran-THEES-kah)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
@@ -40,9 +41,9 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L025** — A priest walked out alone, with a cross and a prayer book. He told the emperor to accept his God and his king.  
 **L026** — Atahualpa took the book. He'd never seen one. He looked at it, and he threw it on the ground.  
 **L027** — The Inca version is different. They'd offered the stranger a golden cup first, and he'd poured the drink away. So who insulted who?  
-**L028** — The priest ran back, and Pizarro gave the signal. [BEAT]  
+**L028** — *(QUIET + SLOW. The quietest line in the video)* The priest ran back, and Pizarro gave the signal. [BEAT]  
 *(L029: PIZARRO's voice, not you)*  
-**L030** — Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run.  
+**L030** — *(NORMAL, then LOW + SLOW at the end)* Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run.  
 **L031** — His nobles held up the litter with their hands. When one was cut down, another stepped in, and none of them left him.  
 **L032** — In about two hours, thousands of Incas were dead. Not one Spaniard was.  
 **L034** — That night, they had dinner. Pizarro had kept his promise. The emperor sat next to him, in borrowed clothes.  
@@ -55,7 +56,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L038** — Pizarro agreed. A clerk wrote it down, as a formal promise. Pay, and you go free.  
 **L039** — And the gold came. Llamas, day after day, over the mountains from every temple in the empire.  
 **L040** — In Cuzco, the Temple of the Sun was covered in it. They pulled seven hundred sheets of gold off the walls.  
-**L041** — There was a garden there with corn made of gold, on silver stalks.  
+**L041** — *(QUIET + SLOW. Almost no voice)* There was a garden there with corn made of gold, on silver stalks.  
 **L042** — All of it went into furnaces. Nine of them, burning day and night.  
 **L044** — And while the room filled up, something strange happened. They began to like him.  
 **L045** — The story goes that he learned to play chess. He picked up some Spanish too. Hernando de Soto, one of the captains, became his friend.  
@@ -65,7 +66,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 
 **L047** — But Atahualpa was no saint, and he had a problem. His brother was still alive.  
 **L048** — If the Spanish got hold of Huascar, they'd have a second emperor to play with. And Huascar had said that he'd pay even more gold.  
-**L049** — So from his prison, Atahualpa sent an order. And his own brother was murdered on the road.  
+**L049** — *(LOW + SLOW. Cold, no anger)* So from his prison, Atahualpa sent an order. And his own brother was murdered on the road.  
 
 ### ACT 4 — THE LAST HAND'S WIDTH
 
@@ -77,11 +78,11 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L058** — You're always joking with me, he told Pizarro.  
 **L059** — How would I dare? he asked. You've got me in chains. If anybody came, you'd kill me first.  
 **L060** — Pizarro sent Hernando de Soto to look for this army. It was his job to find out if it was real.  
-**L061** — And while the emperor's friend was out of town, they killed him. [BEAT]  
+**L061** — *(NORMAL, then LOW + SLOW at the end)* And while the emperor's friend was out of town, they killed him. [BEAT]  
 **L062** — If there was a trial, it took less than a day. Treason, they said, and killing his brother, and worshipping idols. They'd burn him.  
 **L064** — For an Inca, burning was worse than death. Without a body, there was no next life.  
 **L065** — So the priest offered him a deal. Be baptised, and we'll strangle you instead.  
-**L066** — He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533.  
+**L066** — *(QUIET + SLOW. Almost no voice)* He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533.  
 **L067** — People said that Pizarro cried.  
 
 ### CONNECT THE DOTS
@@ -92,13 +93,13 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L071** — Even the King of Spain wasn't happy. You can't have soldiers putting a king on trial.  
 **L072** — So he'd paid, and there was no army. Why kill him?  
 **L073** — The invitation to dinner was a trap. The written promise was a way to keep the gold coming.  
-**L075** — And what happened to the winners?  
+**L075** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* And what happened to the winners?  
 **L076** — Pizarro and his partner Almagro fell out over who owned Cuzco. In 1538, Pizarro's brother had Almagro strangled in prison.  
 **L077** — Same method they'd used on the emperor.  
 **L078** — Three years later, Almagro's friends came for Pizarro. He was having lunch at home in Lima. They broke in and killed him.  
 **L080** — And the fortune? This is the part I love. Pizarro had a daughter, Francisca. Her mother was an Inca princess, Atahualpa's own half-sister.  
 **L081** — She was sent to Spain as a teenager. And with her brothers and uncles dead or in prison, she became the heir to the Pizarro money.  
-**L082** — There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone.  
+**L082** — *(NORMAL. Calm and firm)* There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone.  
 
 ### PAYOFF
 

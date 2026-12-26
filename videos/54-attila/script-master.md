@@ -26,7 +26,7 @@ Sources: [S1] Priscus of Panium, fragments (translation by J. B. Bury, public do
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | His guards broke down the door. The groom was dead. The bride was crying. [CLAP] LENS
+L001 FACE | His guards broke down the door. The groom was dead. The bride was crying. [CLAP] [SAY: LOW. Three short pictures, softest on "crying"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a wooden door splintering inward
  | SFX: the real clap layered with cracking wood; 0.2 s of silence
 
@@ -38,7 +38,7 @@ L003 | Last night he got married again. His men shout his name, and nobody answe
  | SCENE: CLIP: a fist on a carved door, feast cups on the floor
  | SFX: three knocks, silence
 
-L004 | Inside, he's lying on his back, covered in blood. There isn't a wound on him. [S2] [BEAT]
+L004 | Inside, he's lying on his back, covered in blood. There isn't a wound on him. [S2] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: 3D: a curtained bed from the foot, one hand hanging, dark stain on linen (no face, no gore)
  | SFX: cloth, a fly, one low note
 
@@ -46,7 +46,7 @@ L005 | Beside him sits his bride, under her veil, with her head down, weeping. [
  | SCENE: CLIP: a red veil, a bowed head, shoulders moving
  | SFX: muffled sobbing
 
-L006 FACE | No wound. One witness. And a whole empire that wanted him dead. So who killed Attila? [QUESTION] LENS
+L006 FACE | No wound. One witness. And a whole empire that wanted him dead. So who killed Attila? [QUESTION] [SAY: NORMAL. Slow down on "who killed Attila"] LENS
  | SCENE: FACE + side stage: the SUSPECT BOARD: BRIDE, EMPIRE, BODY
  | SFX: three cloth folds lifted
 
@@ -73,7 +73,7 @@ L010 | In 447 he tore through the Balkans, and city after city went down. He now
  | SCENE: MAP: red arrows spread through the Balkans, cities going dark; TRIBUTE COUNTER: 2,100
  | SFX: hooves, bells stopping, gold crash
 
-L011 FACE | That's about three-quarters of a ton of gold, every year, to one man, for staying home. LENS
+L011 FACE | That's about three-quarters of a ton of gold, every year, to one man, for staying home. [SAY: BRIGHT. Amazed, dry on "staying home"] LENS
  | SCENE: FACE + side stage: a stack of gold bars rising to his shoulder
  | SFX: bars stacking
 
@@ -97,7 +97,7 @@ L016 | A prophet had told him that this boy would save the family after its fall
  | SCENE: CLIP: smoke over bones in a fire bowl, the boy's shadow on the wall
  | SFX: bones crackling
 
-L017 FACE | He owned more gold than some countries, and he let every guest see him drink from wood. LENS
+L017 FACE | He owned more gold than some countries, and he let every guest see him drink from wood. [SAY: NORMAL. Slow down on "from wood"] LENS
  | SCENE: FACE + side stage: the wooden cup, turning
  | SFX: cup scrape
 
@@ -123,15 +123,15 @@ L022 | You could live like this too, he told him. Do you ever stand guard at Att
  | SCENE: QUOTE card (reported by Priscus) over two cups and one lamp
  | SFX: a whisper, lamp hiss
 
-L023 | I do, said Edeco. We take turns, on certain nights. [S1] [BEAT]
+L023 | I do, said Edeco. We take turns, on certain nights. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: the lamp moves; the shadow of a door falls across the table
  | SFX: a long quiet note
 
-L024 | So kill him, said the eunuch. Come back here, and you'll be rich for life. [S1] [BREATH: shock]
+L024 | So kill him, said the eunuch. Come back here, and you'll be rich for life. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: a hand lays a small knife beside the bread
  | SFX: riser, hit
 
-L025 FACE | The Roman Empire had just hired Attila's own bodyguard to murder him. While it was discussing peace. LENS
+L025 FACE | The Roman Empire had just hired Attila's own bodyguard to murder him. While it was discussing peace. [SAY: LOW + SLOW. Flat on "discussing peace"] LENS
  | SCENE: FACE + side stage: an olive branch with a blade inside it
  | SFX: leaf rustle, blade
 
@@ -153,7 +153,7 @@ L029 | And Priscus, the honest diplomat, rode along with the murderers. Nobody t
 
 ## MIDPOINT — THE BODYGUARD
 
-L030 | They reached Attila's camp. And something was wrong. [METER 4] [NEAR-SILENCE] [BEAT]
+L030 | They reached Attila's camp. And something was wrong. [METER 4] [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: chapter title across a tent wall lit from inside: "THE BODYGUARD"; a huge shadow sits still
  | SFX: music out, tent canvas breathing
 
@@ -161,11 +161,11 @@ L031 | Attila shouted at the interpreter in front of everyone. I'd put you on a 
  | SCENE: the shadow stands; the lamp flares
  | SFX: a roar, a chair thrown back
 
-L032 | He knew. He'd known from the start. Edeco had gone straight home and told him everything. [S1] [DOT 3: the loyal bodyguard] [BREATH: betrayal]
+L032 | He knew. He'd known from the start. Edeco had gone straight home and told him everything. [S1] [DOT 3: the loyal bodyguard] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: the BAG OF GOLD's route rewinds, all the way back to one man kneeling in a tent
  | SFX: tape rewind, riser, huge hit
 
-L033 FACE | The one man who'd been offered a fortune to betray Attila had turned it down. He'll matter again before the end. LENS
+L033 FACE | The one man who'd been offered a fortune to betray Attila had turned it down. He'll matter again before the end. [SAY: NORMAL. Firm, slower on "matter again"] LENS
  | SCENE: FACE + side stage: Edeco's helmet, a gold coin sliding off it
  | SFX: coin slide, drop
 
@@ -177,7 +177,7 @@ L035 | Attila didn't kill anyone. He announced that the Romans could buy nothing
  | SCENE: EXPLAINER: a law on a tablet: NO SLAVES, NO HORSES, NO GOODS; one gap is left: SO WHY BRING GOLD?
  | SFX: chisel, a trap being set
 
-L036 FACE | He's just made it impossible to explain the money. If you like a trap this good, subscribe. [SUB] LENS
+L036 FACE | He's just made it impossible to explain the money. If you like a trap this good, subscribe. [SUB] [SAY: BRIGHT. Enjoy the trap] LENS
  | SCENE: FACE + side stage: subscribe element; a trap's jaws open
  | SFX: soft low hit, spring creak
 
@@ -201,7 +201,7 @@ L041 | You were born noble, and so was I, ran the message. But you pay me tribut
  | SCENE: QUOTE card (paraphrased from Priscus) reflected in the marble floor
  | SFX: low brass, one drum
 
-L042 FACE | He never drew his sword. He just let Rome see its own hand in the bag. LENS
+L042 FACE | He never drew his sword. He just let Rome see its own hand in the bag. [SAY: LOW. Calm and pleased, like Attila] LENS
  | SCENE: FACE + side stage: the empty bag swinging
  | SFX: leather creak
 
@@ -235,7 +235,7 @@ L049 | And in Constantinople, there was a new emperor, a tough old soldier calle
  | SCENE: TRIBUTE COUNTER: 2,100 falls to 0; the real coin of MARCIAN (source line)
  | SFX: counter falling, scale crashing
 
-L050 FACE | So Attila threatened to come back and destroy him. That was the plan for 453. LENS
+L050 FACE | So Attila threatened to come back and destroy him. That was the plan for 453. [SAY: LOW + SLOW. Drop on "destroy him"] LENS
  | SCENE: FACE + side stage: a calendar page, 453, circled in red
  | SFX: quill, a slow drum
 
@@ -257,7 +257,7 @@ L054 | By morning, he was dead.
  | SCENE: the cup lies on its side, dark wine spreading over the boards
  | SFX: a drip, a drone cut short
 
-L055 FACE | So. Three suspects. Let's do this properly. LENS
+L055 FACE | So. Three suspects. Let's do this properly. [SAY: BRIGHT. Quick, like rolling up your sleeves] LENS
  | SCENE: FACE + side stage: the SUSPECT BOARD, three empty scales
  | SFX: three scales settling
 
@@ -285,7 +285,7 @@ L061 | One modern scholar argues that Marcian finished what the eunuch started, 
  | SCENE: DOC: a chronicle page; one line glows underneath another, half erased
  | SFX: page scrape, a hidden note
 
-L062 FACE | A fellow historian who reviewed that theory wasn't convinced. It's a clever idea, with no hard proof. LENS
+L062 FACE | A fellow historian who reviewed that theory wasn't convinced. It's a clever idea, with no hard proof. [SAY: NORMAL. Fair, slower on "no hard proof"] LENS
  | SCENE: FACE + side stage: a chain of evidence with the middle link missing
  | SFX: chain, a gap
 
@@ -305,13 +305,13 @@ L066 | Some doctors today think it was his throat, a burst vein from years of he
  | SCENE: the BODY scale sinks to the floor; the wooden cup lands on it
  | SFX: scale drop, cup
 
-L067 FACE | Most historians go with that. The scourge of God, killed by his own wedding party. [ANSWER] LENS
+L067 FACE | Most historians go with that. The scourge of God, killed by his own wedding party. [ANSWER] [SAY: LOW. Slow down on "his own wedding party"] LENS
  | SCENE: FACE + side stage: the wooden cup dripping one last drop
  | SFX: drip
 
 ## CONNECT THE DOTS
 
-L068 | At his funeral, his best riders circled the body and sang for him. [BREATH: grief]
+L068 | At his funeral, his best riders circled the body and sang for him. [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: horsemen galloping round a silk tent at dusk, from high above
  | SFX: hooves in a circle, chanting
 
@@ -331,7 +331,7 @@ L072 | The prophet got the fall right, but not the rescue. His sons fought over 
  | SCENE: MAP: the Hun empire splits in three, then into dust
  | SFX: three cracks, wind
 
-L073 FACE | He'd survived Rome, and assassins, and the biggest battle of his age. Then his own sons tore down what he'd built. LENS
+L073 FACE | He'd survived Rome, and assassins, and the biggest battle of his age. Then his own sons tore down what he'd built. [SAY: QUIET. Sad, drop on "his own sons"] LENS
  | SCENE: FACE + side stage: a bow snapped in three pieces
  | SFX: three cracks
 
@@ -347,17 +347,17 @@ L076 | In 475, Orestes put his boy on the throne in Italy, and that boy became t
  | SCENE: the real coin of ROMULUS AUGUSTULUS (source line); DATE "475"
  | SFX: coin spin, thin trumpets
 
-L077 | The next year, a soldier took his crown. His name was Odoacer. Many historians think his father was this same Edeco. Others doubt it. [S5] [S6] [BREATH: shock]
+L077 | The next year, a soldier took his crown. His name was Odoacer. Many historians think his father was this same Edeco. Others doubt it. [S5] [S6] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the two small figures step onto the map of Italy; one lifts the crown from the other
  | SFX: riser, crown on stone, huge hit
 
-L078 FACE | Rome tried to buy one Hun with a bag of gold. A generation later, it may have been his son who switched off the Western Empire. LENS
+L078 FACE | Rome tried to buy one Hun with a bag of gold. A generation later, it may have been his son who switched off the Western Empire. [SAY: LOW + SLOW. Let "switched off" land] LENS
  | SCENE: FACE + side stage: the BAG OF GOLD tips over; a small crown rolls out
  | SFX: crown rolling, stop
 
 ## PAYOFF
 
-L079 FACE | So, the verdict. [CLAP] LENS
+L079 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -365,10 +365,10 @@ L080 | On my Betrayal Index, the plot from Constantinople scores twenty out of t
  | SCENE: INDEX: TRUST 7 · DAMAGE 4 · COLDNESS 9 = 20/30; beside THE PIRATES 23 (video 52), CATHERINE 22 (video 49)
  | SFX: index stamp, ladder ticks
 
-L081 FACE | The bride, the empire, or the wine? Give me your suspect below. LENS
+L081 FACE | The bride, the empire, or the wine? Give me your suspect below. [SAY: BRIGHT. Count them out: bride, empire, wine] LENS
  | SCENE: FACE + side stage: the three scales; COMMENT
  | SFX: three taps, pop
 
-L082 FACE | Next: Rome whips a queen. She burns three cities. Boudica. LENS
+L082 FACE | Next: Rome whips a queen. She burns three cities. Boudica. [SAY: LOW, then HARD on "burns three cities"] LENS
  | SCENE: end screen; TEASE: a torn blue-green cloak, a city on fire behind it
  | SFX: whip crack over black, fire

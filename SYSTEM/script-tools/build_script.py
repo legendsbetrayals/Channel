@@ -16,6 +16,7 @@ Source format (fields split by "|"):
   V|NAME|"quote" note|shot|sfx        a real quote in the character's AI voice
   T|montage|sfx                       trailer, no narration
 Marks inside a line: [S1] sources, [BEAT], and {DIRECTION} notes such as
+{SAY: LOW + SLOW. Drop on "sold"} (how to say it; every F line needs one)
 {DOT 1: the sheath} {PAYOFF 1} {BREATH: grief} {METER 3} {REMINDER} {SUB}.
 """
 import re, sys, pathlib
@@ -29,6 +30,16 @@ def spoken(t):
     t = re.sub(r"\{[^}]*\}", "", t)
     t = re.sub(r"\[S\d+\]", "", t)
     return re.sub(r"\s+", " ", t).strip()
+
+def cue(t):
+    """How to say the line: {SAY: LOW + SLOW. Drop on "sold"}"""
+    m = re.search(r"\{SAY: ([^}]*)\}", t)
+    return m.group(1) if m else ""
+
+LEGEND = ("**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. "
+          "QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. "
+          "The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. "
+          "Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  ")
 
 def bare(t): return re.sub(r"\[[A-Z]+\]", "", spoken(t)).strip()
 
@@ -86,21 +97,21 @@ def build(folder):
           + '. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  ',
           f"**Say these names like this:** {say}  ",
           "Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  ",
-          "**[BEAT]** = one full breath of silence.", ""]
+          "**[BEAT]** = one full breath of silence.  ", LEGEND, ""]
     seen_vo = []
     for i in items:
         if i["k"] == "H": vo += ["", f"### {i['text']}", ""]
-        elif i["k"] == "N": vo.append(f"**{i['id']}** — {spoken(i['text'])}  "); seen_vo.append(i["id"])
+        elif i["k"] == "N": vo.append(f"**{i['id']}** — " + (f"*({cue(i['text'])})* " if cue(i["text"]) else "") + f"{spoken(i['text'])}  "); seen_vo.append(i["id"])
         elif i["k"] == "V": vo.append(f"*({i['id']}: {i['who']}'s voice, not you)*  ")
     vo = [l for j, l in enumerate(vo) if not (l.startswith("### ") and all(not x.startswith("**L") for x in vo[j+1:j+1+next((m for m, y in enumerate(vo[j+1:]) if y.startswith('### ')), len(vo))]))]
     (folder / "tab-voiceover.md").write_text("\n".join(vo) + "\n", encoding="utf-8")
     # ---------- face-cam tab ----------
     fc = [f"# {folder.name}: face-cam tab", "",
           '**Recording notes (every video):** green screen lit evenly by its own light; stand 1.5–2 m in front of it. One soft key light at about 45°, a small light behind you for a rim. Dark plain matte clothes, nothing green or shiny. Hands empty. 1 s of silence before and after each line. After a mistake: pause, say **"again"**, restart the line. **[CLAP]** = after the last word, one sharp clap with both hands in frame at chest height, then hold still for 1 second.  ',
-          "**Camera:** iPhone 4K, highest bitrate setting you have, focus and exposure locked on your face (long-press on your face).  ", ""]
+          "**Camera:** iPhone 4K, highest bitrate setting you have, focus and exposure locked on your face (long-press on your face).  ", LEGEND, ""]
     seen_fc = []
     for i in lines:
-        if i["k"] == "F": fc.append(f"**{i['id']}** (LENS) — {spoken(i['text'])}  "); seen_fc.append(i["id"])
+        if i["k"] == "F": fc.append(f"**{i['id']}** *({cue(i['text'])})* — {spoken(i['text'])}  "); seen_fc.append(i["id"])
     (folder / "tab-facecam.md").write_text("\n".join(fc) + "\n", encoding="utf-8")
     # ---------- checks ----------
     lens = []
@@ -114,6 +125,7 @@ def build(folder):
                 if w > 22: err.append(f"{i['id']} sentence of {w} words")
         if i["k"] == "F" and "[CLAP]" not in i["text"] and not 6 <= len(words(t)) <= 27: err.append(f"{i['id']} FACE {len(words(t))} words")
         if i["k"] == "N" and len(words(t)) > 34: err.append(f"{i['id']} line of {len(words(t))} words")
+        if i["k"] == "F" and not cue(i["text"]): err.append(f"{i['id']} FACE line has no {{SAY: ...}} cue")
         if "@" in t: err.append(f"{i['id']} has @")
         if re.search(r"\b(very|really|basically|interestingly|in the end|to sum up|thanks for watching|important to note)\b", t, re.I) and i["k"] != "V":
             err.append(f"{i['id']} kill-list word: {t[:60]}")

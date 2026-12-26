@@ -26,7 +26,7 @@ Sources: [S1] *Letters and Papers, Foreign and Domestic, Henry VIII*, vol. 10 (B
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | In less than three weeks, a queen of England went from the royal box to the executioner. [CLAP] LENS
+L001 FACE | In less than three weeks, a queen of England went from the royal box to the executioner. [CLAP] [SAY: LOW. Slow down on "to the executioner"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a long sword sliding out of a leather case
  | SFX: the real clap layered with a blade ring; 0.2 s of silence
 
@@ -46,7 +46,7 @@ L005 | This is the man who broke with the Pope, and split his own country in two
  | SCENE: EXPLAINER: a map of Christendom; a crack runs round England and it drifts away from Rome
  | SFX: stone crack, bells going out of tune
 
-L006 FACE | He tore up a thousand years of religion to get her. So who decided that she had to die? [QUESTION] LENS
+L006 FACE | He tore up a thousand years of religion to get her. So who decided that she had to die? [QUESTION] [SAY: NORMAL. Slow down on "had to die"] LENS
  | SCENE: FACE + side stage: two chess kings facing one white queen
  | SFX: chess piece set down
 
@@ -73,7 +73,7 @@ L010 | So he promised her the crown instead, and asked the Pope to cancel his ma
  | SCENE: MAP: letters fly from London to Rome; each one comes back crossed out
  | SFX: quill, wings, stamp
 
-L011 FACE | Most kings would've stopped there. Henry decided the Pope was the thing that had to go. LENS
+L011 FACE | Most kings would've stopped there. Henry decided the Pope was the thing that had to go. [SAY: BRIGHT. A little amused, firm on "had to go"] LENS
  | SCENE: FACE + side stage: a papal key bends and snaps
  | SFX: metal bend, snap
 
@@ -89,7 +89,7 @@ L014 | In 1533, Anne was crowned queen. She was expecting a child, and everyone 
  | SCENE: CLIP: a crown lowered onto dark hair, six months of velvet; a banner stitched with a prince's crown
  | SFX: choir, needles
 
-L015 | It was a girl. [S4] [DOT 1: the baby girl] [BEAT]
+L015 | It was a girl. [S4] [DOT 1: the baby girl] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: a cradle, a ribbon, a tournament banner taken down behind it
  | SFX: music stops, a baby's cry
 
@@ -111,7 +111,7 @@ L019 | An ambassador picked up a secret. Henry had told someone, in confidence, 
  | SCENE: DOC: Chapuys's letter unrolls, one line highlighted; ID: EUSTACE CHAPUYS, THE EMPEROR'S AMBASSADOR
  | SFX: quill, a cold wind
 
-L020 FACE | That report is dated the same day she lost the baby. He was already looking for a way out. LENS
+L020 FACE | That report is dated the same day she lost the baby. He was already looking for a way out. [SAY: LOW + SLOW. Cold on "a way out"] LENS
  | SCENE: FACE + side stage: a pearl drops off the necklace and rolls away
  | SFX: pearl drop, rolling
 
@@ -131,7 +131,7 @@ L024 | She told him she'd like to see his head off his shoulders. He told that s
  | SCENE: CHESSBOARD: the queen slides one square toward him; he smiles in shadow
  | SFX: a slow slide, one tick
 
-L025 FACE | If you were going to threaten Thomas Cromwell, you had to finish him before he got started on you. LENS
+L025 FACE | If you were going to threaten Thomas Cromwell, you had to finish him before he got started on you. [SAY: LOW. A warning, steady eyes] LENS
  | SCENE: FACE + side stage: the COUNTDOWN CANDLE is lit, nineteen marks
  | SFX: match strike, flame
 
@@ -153,7 +153,7 @@ L029 | What we know is what he said at the end of it. He said he'd slept with th
  | SCENE: the last lute string snaps in close-up
  | SFX: snap, long ring, silence
 
-L030 FACE | One frightened musician. That confession is the only one they ever got. LENS
+L030 FACE | One frightened musician. That confession is the only one they ever got. [SAY: QUIET. Sad, slow on "only one"] LENS
  | SCENE: FACE + side stage: five empty name plates; one fills in, SMEATON
  | SFX: plate click
 
@@ -165,7 +165,7 @@ L032 | Suddenly the king stood up, left without a word, and rode to London. Hard
  | SCENE: CLIP: an empty throne, the canopy flapping; Anne's hand halfway to it
  | SFX: crowd falling quiet, one horse galloping
 
-L033 | She never saw him again. [S1][S4] [BREATH: dread] [BEAT]
+L033 | She never saw him again. [S1][S4] [BREATH: dread] [BEAT] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: the camera pulls back from Anne alone on the stand until she is one dot
  | SFX: riser, hit, wind
 
@@ -187,7 +187,7 @@ L037 | On May 2nd, they came for her. Her own uncle led them. [S1] [METER 4] [DO
  | SCENE: chapter title on river mist: "THE BARGE"; ID: THE DUKE OF NORFOLK, HER UNCLE (real Holbein portrait)
  | SFX: knock on oak, boots
 
-L038 FACE | That uncle had helped put her on the throne. Keep an eye on him. LENS
+L038 FACE | That uncle had helped put her on the throne. Keep an eye on him. [SAY: LOW. Slow down on "keep an eye on him"] LENS
  | SCENE: FACE + side stage: the Norfolk portrait, his staff of office glinting
  | SFX: staff on stone
 
@@ -243,7 +243,7 @@ L051 | It was a silly thing to say. But imagining the king's death was treason. 
  | SCENE: DOC: the letter travels from the Tower to Cromwell's desk; the joke glows red
  | SFX: wax seal, horse, stamp
 
-L052 FACE | She thought she was explaining herself. She was writing the case against her. LENS
+L052 FACE | She thought she was explaining herself. She was writing the case against her. [SAY: LOW + SLOW. Drop on "against her"] LENS
  | SCENE: FACE + side stage: a spool of thread winding itself into a noose shape
  | SFX: thread winding tight
 
@@ -273,15 +273,15 @@ L058 | Another puts her in a palace when the whole court was somewhere else. And
  | SCENE: DATE CHECK: rows flip faster and faster, each with a red stamp
  | SFX: stamps in accelerating rhythm
 
-L059 | The historian Eric Ives checked them all. About three-quarters of the dates can't be true. [S4] [BREATH: shock]
+L059 | The historian Eric Ives checked them all. About three-quarters of the dates can't be true. [S4] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the whole column turns red; "3 IN 4" fills the frame
  | SFX: riser, hit, paper falling
 
-L060 FACE | They were about to kill a queen, and they didn't even bother to get the lies right. [DOT 4: the wrong dates] LENS
+L060 FACE | They were about to kill a queen, and they didn't even bother to get the lies right. [DOT 4: the wrong dates] [SAY: HARD. Angry, but don't shout] LENS
  | SCENE: FACE + side stage: the red column scrolling beside him
  | SFX: a slow dry laugh of cello
 
-L061 FACE | Subscribe, because somebody planned this, and he couldn't help boasting about it. [SUB] LENS
+L061 FACE | Subscribe, because somebody planned this, and he couldn't help boasting about it. [SUB] [SAY: BRIGHT. Then a dry smile on "boasting"] LENS
  | SCENE: FACE + side stage: subscribe element; a hand closing an ink bottle
  | SFX: soft low hit
 
@@ -295,7 +295,7 @@ L063 | On May 12th, they tried the four men who weren't her brother. Smeaton ple
  | SCENE: CLIP: four backs at a wooden bar, one with his head down; an axe turned toward them
  | SFX: crowd murmur, an axe on stone
 
-L064 FACE | That made her own trial a formality. How could her lovers be guilty, and she be innocent? [S4] LENS
+L064 FACE | That made her own trial a formality. How could her lovers be guilty, and she be innocent? [S4] [SAY: NORMAL. Just reason it out] LENS
  | SCENE: FACE + side stage: CHESSBOARD: four pawns fall; the queen stands alone
  | SFX: four wooden falls
 
@@ -311,11 +311,11 @@ L067 | She denied it all, and she had an answer for every charge. At her brother
  | SCENE: CLIP: a raised hand, a steady back; faces in the stand leaning toward each other
  | SFX: murmur rising, a hopeful string
 
-L068 | Then, one by one, the lords stood up. Guilty. Guilty. Guilty. [S1] [NEAR-SILENCE]
+L068 | Then, one by one, the lords stood up. Guilty. Guilty. Guilty. [S1] [NEAR-SILENCE] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: the 26 seats go red one after another
  | SFX: all music out, chairs scraping, a low word repeated
 
-L069 FACE | Twenty-six times. One of them was Henry Percy, the boy she'd nearly married when she was young. [S1][S4] LENS
+L069 FACE | Twenty-six times. One of them was Henry Percy, the boy she'd nearly married when she was young. [S1][S4] [SAY: LOW + SLOW. Soft on "nearly married"] LENS
  | SCENE: FACE + side stage: the last seat; a flash of two young hands parting in sunlight
  | SFX: a chair, a stifled breath
 
@@ -323,7 +323,7 @@ L070 | He said the word, and then he got up and had to be taken from the hall. [
  | SCENE: CLIP: a man held up by two others going out through a side door
  | SFX: stumble, door
 
-L071 | And her uncle read out the sentence. She'd be burned alive, or beheaded, as the king pleased. [S1] [BREATH: betrayal]
+L071 | And her uncle read out the sentence. She'd be burned alive, or beheaded, as the king pleased. [S1] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: two shadows on the wall behind her: a flame and a blade
  | SFX: riser, hit, a wail of low brass
 
@@ -353,7 +353,7 @@ L077 | The same day, the Archbishop declared that her marriage to Henry had neve
  | SCENE: DOC: the marriage entry is struck through; a ring slides off the page
  | SFX: pen strike, ring rolling
 
-L078 FACE | Think about it. If she was never his wife, how could she have cheated on him? LENS
+L078 FACE | Think about it. If she was never his wife, how could she have cheated on him? [SAY: NORMAL. Puzzled, as if working it out aloud] LENS
  | SCENE: FACE + side stage: two stamps, NEVER MARRIED and ADULTERY, overlapping
  | SFX: two stamps, a pause
 
@@ -373,7 +373,7 @@ L082 | But look at the timing. Calais was days away, by horse and by boat. So he
  | SCENE: EXPLAINER: two lines on one calendar: TRIAL 15 MAY and SWORDSMAN; the second starts first
  | SFX: calendar ticks, a clock stops
 
-L083 FACE | The death seems to have come first. The verdict had to catch up with it. [BREATH: shock] LENS
+L083 FACE | The death seems to have come first. The verdict had to catch up with it. [BREATH: shock] [SAY: LOW + SLOW. Two flat facts, no emotion] LENS
  | SCENE: FACE + side stage: the two lines cross; the sword reaches the date before the judge does
  | SFX: riser, hit, blade ring
 
@@ -387,7 +387,7 @@ L085 | She'd sworn on the sacrament, twice, that she'd never been unfaithful to 
  | SCENE: CLIP: a chapel lamp, bread on a silver plate, two hands
  | SFX: quiet bell
 
-L086 FACE | For Anne, a lie there meant hell, hours before she died. I find that hard to argue with. LENS
+L086 FACE | For Anne, a lie there meant hell, hours before she died. I find that hard to argue with. [SAY: QUIET. Serious and slow, no acting] LENS
  | SCENE: FACE + side stage: a small silver plate, lit from above
  | SFX: a single bell
 
@@ -407,15 +407,15 @@ L090 | Then she knelt. One old chronicle says that the swordsman had hidden his 
  | SCENE: CLIP macro: straw, a line of steel in it
  | SFX: straw, a breath
 
-L091 | In that story, he calls out for his sword, and she turns her head to look. [S4] [BEAT]
+L091 | In that story, he calls out for his sword, and she turns her head to look. [S4] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: a white blindfold turns toward an empty stair; cut to birds bursting off the Tower
  | SFX: a call, wings, then nothing
 
-L092 | Her ladies had to put her in an old chest that had been made for arrows. [S4] [S5] [BREATH: grief]
+L092 | Her ladies had to put her in an old chest that had been made for arrows. [S4] [S5] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: a plain long box, four women's hands on it; the necklace's last pearl falls in
  | SFX: lid, pearl, one bell
 
-L093 FACE | Henry had remembered to send for the sword. Nobody had remembered a coffin. LENS
+L093 FACE | Henry had remembered to send for the sword. Nobody had remembered a coffin. [SAY: QUIET. Slowest line in the video, soft on "a coffin"] LENS
  | SCENE: FACE + side stage: the candle goes out; smoke
  | SFX: flame out
 
@@ -449,7 +449,7 @@ L100 | And those wrong dates? It seems nobody worried about them. The only reade
  | SCENE: the red column of dates folds itself into the king's hand
  | SFX: paper crush
 
-L101 FACE | Historians still argue over who led. My verdict: Cromwell built the trap, but Henry ordered her death. [ANSWER] LENS
+L101 FACE | Historians still argue over who led. My verdict: Cromwell built the trap, but Henry ordered her death. [ANSWER] [SAY: HARD. This is your judgment, slow on "ordered her death"] LENS
  | SCENE: FACE + side stage: the king chess piece, casting the only shadow
  | SFX: piece set down, hard
 
@@ -469,17 +469,17 @@ L105 | Which left the girl. The one who'd been such a disappointment. [PAYOFF 1]
  | SCENE: the baby's hand from Act 1 opens; the pearl is still in it
  | SFX: pearl roll
 
-L106 | She ruled England for forty-four years. Elizabeth the First. [S5] [BREATH: justice]
+L106 | She ruled England for forty-four years. Elizabeth the First. [S5] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: the pearl becomes one of hundreds on the Armada Portrait's gown (source line)
  | SFX: riser, full choir hit
 
-L107 FACE | He threw the mother away because he wanted a son. She'd already given him his greatest heir. LENS
+L107 FACE | He threw the mother away because he wanted a son. She'd already given him his greatest heir. [SAY: NORMAL. Then proud on "greatest heir"] LENS
  | SCENE: FACE + side stage: the repaired necklace, the letter B shining
  | SFX: pearls gathering, one clear note
 
 ## PAYOFF
 
-L108 FACE | So, the verdict. [CLAP] LENS
+L108 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -487,10 +487,10 @@ L109 | On my Betrayal Index, Henry the Eighth scores twenty-eight out of thirty,
  | SCENE: INDEX: TRUST 10 · DAMAGE 8 · COLDNESS 10 = 28/30; beside KING CHARLES VII 28 (video 47), ALDRICH AMES 29 (video 51)
  | SFX: index stamp, ladder ticks
 
-L110 FACE | If you'd been one of those twenty-six lords, with Henry waiting for your answer, would you have said guilty? Tell me below. LENS
+L110 FACE | If you'd been one of those twenty-six lords, with Henry waiting for your answer, would you have said guilty? Tell me below. [SAY: LOW. Slow down on "said guilty"] LENS
  | SCENE: FACE + side stage: the king and the bishop on a scale; COMMENT
  | SFX: scale tick, pop
 
-L111 FACE | Next: the most feared man in the world dies on his wedding night. His bride is crying. Attila the Hun. LENS
+L111 FACE | Next: the most feared man in the world dies on his wedding night. His bride is crying. Attila the Hun. [SAY: LOW, then faster. Say "Attila the Hun" slowly] LENS
  | SCENE: end screen; TEASE: a veiled woman by a curtained bed, torchlight
  | SFX: tent wind, a sob

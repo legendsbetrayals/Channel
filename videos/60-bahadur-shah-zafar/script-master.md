@@ -27,7 +27,7 @@ Sources: [S1] William Dalrymple, *The Last Mughal: The Fall of a Dynasty, Delhi 
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | The last emperor of India gave himself up for one promise. [CLAP] LENS
+L001 FACE | The last emperor of India gave himself up for one promise. [CLAP] [SAY: LOW + SLOW. Drop on "one promise"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a jewelled sword laid across two open palms
  | SFX: the real clap layered with a sword set down; 0.2 s of silence
 
@@ -39,7 +39,7 @@ L003 | They pour lime in, so the body will disappear. They lay the grass back on
  | SCENE: CLIP macro: turf pressed flat by a boot
  | SFX: lime hiss, a boot on wet grass
 
-L004 | An officer writes that soon, nobody will be able to tell where he is. [S1] [BEAT]
+L004 | An officer writes that soon, nobody will be able to tell where he is. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: a pen writes; the ink fades as we watch
  | SFX: quill, wind
 
@@ -47,7 +47,7 @@ L005 | His family had ruled India for over three hundred years. They built the T
  | SCENE: the wet grass dissolves into the white dome at sunrise
  | SFX: a single sitar note opening out
 
-L006 FACE | A court had found him guilty of treason. But he was the emperor. So who exactly had he betrayed? [QUESTION] LENS
+L006 FACE | A court had found him guilty of treason. But he was the emperor. So who exactly had he betrayed? [QUESTION] [SAY: NORMAL. Puzzled, slower on "betrayed"] LENS
  | SCENE: FACE + side stage: a crown on the prisoner's side of a courtroom rail
  | SFX: a gavel, an echo
 
@@ -82,7 +82,7 @@ L012 | He wrote poetry, he grew gardens, and he held poetry nights that people t
  | SCENE: CLIP: lamps passed from poet to poet in a circle, dark heads nodding
  | SFX: soft applause, "wah, wah", a lamp set down
 
-L013 FACE | He knew exactly what he was. On paper, he was an emperor. In practice, he lived on a British allowance. LENS
+L013 FACE | He knew exactly what he was. On paper, he was an emperor. In practice, he lived on a British allowance. [SAY: NORMAL. Dry on "British allowance"] LENS
  | SCENE: FACE + side stage: a crown on one side, a hand counting out coins on the other
  | SFX: coin, coins
 
@@ -112,7 +112,7 @@ L019 | But the anger went much deeper than one cartridge. It was land, pay, reli
  | SCENE: the cartridge sits on top of a huge stack of older papers
  | SFX: papers piling
 
-L020 FACE | They needed a leader that Hindus and Muslims would both follow. There was only one name left. He was eighty-one. LENS
+L020 FACE | They needed a leader that Hindus and Muslims would both follow. There was only one name left. He was eighty-one. [SAY: LOW. Soft on "eighty-one"] LENS
  | SCENE: FACE + side stage: a very old hand, a very heavy crown
  | SFX: crown set down
 
@@ -120,7 +120,7 @@ L021 | He told them that he had no money and no army. He was a beggar, he said, 
  | SCENE: QUOTE card (reported) over an empty strongbox
  | SFX: a hollow lid
 
-L022 | They rode their horses into his private garden. And by that evening, he'd given them his blessing. [S1] [BREATH: dread]
+L022 | They rode their horses into his private garden. And by that evening, he'd given them his blessing. [S1] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: CLIP: horses drinking from a marble channel, roses under hooves; an old hand placed on a bowed head
  | SFX: hooves on marble, riser, hit
 
@@ -132,7 +132,7 @@ L024 | Five days later, fifty-two prisoners were taken into his own palace yard 
  | SCENE: CLIP: a big tree in a courtyard, crows lifting off it
  | SFX: crows, one bell
 
-L025 FACE | From that moment, somebody was going to have to pay for it. And everybody knew whose house it was. LENS
+L025 FACE | From that moment, somebody was going to have to pay for it. And everybody knew whose house it was. [SAY: LOW + SLOW. Drop on "whose house it was"] LENS
  | SCENE: FACE + side stage: a palace gate, a red mark on it
  | SFX: a slow drip
 
@@ -146,7 +146,7 @@ L027 | The rebels attacked again and again, and it never worked. Somehow, the Br
  | SCENE: EXPLAINER: arrows leave the city; each time, a red block has already moved into place
  | SFX: drums, a muffled whistle
 
-L028 | Because of this. [NEAR-SILENCE] [BEAT]
+L028 | Because of this. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: night; a tiny roll of paper pushed into a loaf of bread
  | SFX: all music out, bread crust
 
@@ -158,15 +158,15 @@ L030 | The second was from his own family. Mirza Ilahi Bakhsh, whose daughter ha
  | SCENE: LETTERS: a second boat; ID: MIRZA ILAHI BAKHSH (photograph, source line)
  | SFX: paper, water, a colder note
 
-L031 | And the third was from Zinat Mahal, his favourite wife. She offered to help, if the British would look after the family. [S1] [BREATH: betrayal]
+L031 | And the third was from Zinat Mahal, his favourite wife. She offered to help, if the British would look after the family. [S1] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: LETTERS: a third boat, perfumed paper, the same bangles
  | SFX: bangles, riser, huge hit
 
-L032 FACE | His whole city was dying for him, and three of the people closest to him were writing to the other side. LENS
+L032 FACE | His whole city was dying for him, and three of the people closest to him were writing to the other side. [SAY: LOW + SLOW. Bitter on "the other side"] LENS
  | SCENE: FACE + side stage: a line of Urdu loses three words, one at a time
  | SFX: three pen strokes, scratching out
 
-L033 FACE | Subscribe, if nobody taught you this one at school. Nobody taught me all of it either. [SUB] LENS
+L033 FACE | Subscribe, if nobody taught you this one at school. Nobody taught me all of it either. [SUB] [SAY: QUIET. Personal, this one is yours] LENS
  | SCENE: FACE + side stage: subscribe element, a school slate wiped half clean
  | SFX: soft low hit, chalk
 
@@ -200,7 +200,7 @@ L040 | And Ilahi Bakhsh talked him out of it. You're old, you're ill, he told hi
  | SCENE: the in-law's shadow leans in between the old man and the horse
  | SFX: whisper, the horse led away
 
-L041 FACE | Then he sent word to the British, to tell them exactly where to come. LENS
+L041 FACE | Then he sent word to the British, to tell them exactly where to come. [SAY: LOW + SLOW. Drop on "where to come"] LENS
  | SCENE: FACE + side stage: a finger on a map
  | SFX: a single tap
 
@@ -216,11 +216,11 @@ L044 | Hodson gave his word. And he added that if anybody tried a rescue, he'd s
  | SCENE: QUOTE card (Hodson's own report) over a hand on a pistol
  | SFX: a click, silence
 
-L045 | So the last Mughal emperor handed over his swords. [S1] [BREATH: grief]
+L045 | So the last Mughal emperor handed over his swords. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: two jewelled swords passed out through a curtain, into a gloved hand
  | SFX: steel, silk, one long drone
 
-L046 FACE | He kept his life. But nobody had promised anything about his sons. LENS
+L046 FACE | He kept his life. But nobody had promised anything about his sons. [SAY: LOW + SLOW. Coldest on "his sons"] LENS
  | SCENE: FACE + side stage: two swords, and three empty scabbards
  | SFX: steel, three soft hits
 
@@ -232,7 +232,7 @@ L048 | They came out anyway. He put them in a cart, and sent it toward the city.
  | SCENE: MAP: a cart icon creeps along a road to a gate
  | SFX: bullock bells, wheels
 
-L049 | Just before the gate, he stopped it. He told them to strip, took a carbine from one of his men, and shot all three. [S1][S3] [BEAT]
+L049 | Just before the gate, he stopped it. He told them to strip, took a carbine from one of his men, and shot all three. [S1][S3] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: ARCHIVAL: the real Khooni Darwaza, the "bloody gate" (source line); black on the last word
  | SFX: three shots with a pause between them, bullock bells stop
 
@@ -262,7 +262,7 @@ L055 | Russell thought he was weak, even cruel. But he wrote that the family had
  | SCENE: DOC: a page of Russell's diary, "an empty title" highlighted
  | SFX: pencil, one string
 
-L056 FACE | That's a British reporter, in the middle of a war, admitting what his own side had done. LENS
+L056 FACE | That's a British reporter, in the middle of a war, admitting what his own side had done. [SAY: HARD. Slow, no anger needed] LENS
  | SCENE: FACE + side stage: a newspaper with a hole burned in it
  | SFX: paper catching
 
@@ -274,11 +274,11 @@ L058 | He was eighty-two. He slept through a lot of it on a pile of cushions. Or
  | SCENE: CLIP: a scarf being wound and unwound by thin fingers
  | SFX: cloth, a drone of legal voices
 
-L059 | And one of the key witnesses, the man who went through the emperor's papers for the judges, was his own doctor. [S1] [S2] [BREATH: shock]
+L059 | And one of the key witnesses, the man who went through the emperor's papers for the judges, was his own doctor. [S1] [S2] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the doctor's photograph moves from beside the bed to beside the judges
  | SFX: a page turned, riser, hit
 
-L060 FACE | He'd looked after that man's health for years. Now he was helping the court go through his private papers. LENS
+L060 FACE | He'd looked after that man's health for years. Now he was helping the court go through his private papers. [SAY: LOW. Hurt, slower on "private papers"] LENS
  | SCENE: FACE + side stage: two fingers on a wrist, then on a page
  | SFX: heartbeat, paper
 
@@ -308,7 +308,7 @@ L066 | They wouldn't let him have a pen, or ink, or paper. [S1]
  | SCENE: the calligraphy motif stops in the middle of a word
  | SFX: a pen snapped
 
-L067 FACE | He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing. LENS
+L067 FACE | He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing. [SAY: QUIET. Slowest line in the video, soft on "nothing"] LENS
  | SCENE: FACE + side stage: an empty inkwell
  | SFX: dry nib on stone
 
@@ -320,7 +320,7 @@ L069 | Kitna hai badnaseeb Zafar, dafn ke liye. Do gaz zameen bhi na mili, koo-e
  | SCENE: full Urdu calligraphy, line by line; ENGLISH: "So unlucky is Zafar: for his burial, he did not get even two yards of earth in the street of his beloved."
  | SFX: only the voice, and one held note
 
-L070 | He was so unlucky, it says, that he couldn't even get two yards of earth in the place he loved. [S1] [BREATH: grief]
+L070 | He was so unlucky, it says, that he couldn't even get two yards of earth in the place he loved. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: the Urdu line stays; its signature fades to a question mark
  | SFX: the note bends, stops
 
@@ -342,7 +342,7 @@ L074 | VOICE: DAVIES | "No vestige will remain to distinguish where the last of 
  | SCENE: grass closes over the frame
  | SFX: a dry voice, wind
 
-L075 FACE | So let's hold that trial again. Properly this time. Who did he betray? [REMINDER] LENS
+L075 FACE | So let's hold that trial again. Properly this time. Who did he betray? [REMINDER] [SAY: HARD. Lean in, firm on "properly"] LENS
  | SCENE: FACE + side stage: the marble courtroom, all the seats empty
  | SFX: one gavel tap
 
@@ -366,11 +366,11 @@ L080 | Until 1835, the Company's own coins carried a Mughal emperor's name. And 
  | SCENE: a silver rupee turns: the emperor's name on it, struck by the Company
  | SFX: coin spin, ring
 
-L081 | So a British historian looked at it again, in 1922, and he turned the whole trial upside down. [S5] [BREATH: justice]
+L081 | So a British historian looked at it again, in 1922, and he turned the whole trial upside down. [S5] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: COURTROOM FLIP: the hall rotates; the prisoner's rail is now under the judges
  | SFX: stone turning, riser, huge hit
 
-L082 FACE | His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment. [PAYOFF 1] [ANSWER] LENS
+L082 FACE | His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment. [PAYOFF 1] [ANSWER] [SAY: NORMAL. Build it, firm on "sitting in judgment"] LENS
  | SCENE: FACE + side stage: a crown lifted from the dock toward the high seat
  | SFX: crown set down, silence
 
@@ -390,13 +390,13 @@ L086 | It's a shrine now. People light lamps there, and ask him for blessings. H
  | SCENE: ARCHIVAL: the real tomb in Yangon (source line); the calligraphy motif finishes its last word: ZAFAR
  | SFX: lamps lit, sitar opens to a full chord
 
-L087 FACE | They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is. LENS
+L087 FACE | They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is. [SAY: QUIET first, then HARD on "we still know where he is"] LENS
  | SCENE: FACE + side stage: an oil lamp on green grass
  | SFX: match, flame
 
 ## PAYOFF
 
-L088 FACE | So, the verdict. [CLAP] LENS
+L088 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -404,10 +404,10 @@ L089 | On my Betrayal Index, his doctor and his in-law score twenty-five out of 
  | SCENE: INDEX: TRUST 10 · DAMAGE 7 · COLDNESS 8 = 25/30; beside MIR JAFAR 27 (video 56), ELIZABETH 24 (video 59)
  | SFX: index stamp, ladder ticks
 
-L090 FACE | Were they traitors, or just people trying to live through it? I'll be reading your answers. LENS
+L090 FACE | Were they traitors, or just people trying to live through it? I'll be reading your answers. [SAY: NORMAL. Kind, no judgment] LENS
  | SCENE: FACE + side stage: the three paper boats; COMMENT
  | SFX: water, pop
 
-L091 FACE | Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal. LENS
+L091 FACE | Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal. [SAY: BRIGHT, then LOW on "wouldn't save him"] LENS
  | SCENE: end screen; TEASE: an elephant's eye, snow on its lashes
  | SFX: a low trumpet, wind

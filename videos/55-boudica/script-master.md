@@ -27,7 +27,7 @@ Sources: [S1] Tacitus, *Annals* 14.29–39 (Church and Brodribb translation, pub
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | Her husband made Rome his heir. Rome came for everything. [CLAP] LENS
+L001 FACE | Her husband made Rome his heir. Rome came for everything. [CLAP] [SAY: NORMAL first, then LOW + SLOW on "everything"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a wax seal cracking in half
  | SFX: the real clap layered with a seal snapping; 0.2 s of silence
 
@@ -43,11 +43,11 @@ L004 | A few months earlier, she'd been one of Rome's friends. [S1]
  | SCENE: the fire runs backwards into a quiet green farmland, a tall woman seen from behind
  | SFX: tape rewind, skylarks
 
-L005 | Then Rome took her kingdom, and had her whipped. [S1] [BEAT]
+L005 | Then Rome took her kingdom, and had her whipped. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: a gold neck ring hits a stone floor and spins
  | SFX: metal ringing, one crack over black
 
-L006 FACE | Her family had done everything Rome asked. So why did Rome do this to them? [QUESTION] LENS
+L006 FACE | Her family had done everything Rome asked. So why did Rome do this to them? [QUESTION] [SAY: LOW. Slow down on "do this to them"] LENS
  | SCENE: FACE + side stage: a rolled will with a Roman eagle standing on it
  | SFX: parchment, claw scrape
 
@@ -74,11 +74,11 @@ L010 | He thought that would keep them safe.
  | SCENE: the seal presses down; the torc shines beside it
  | SFX: seal press, one warm note
 
-L011 FACE | He made the emperor his co-heir, so nobody would dare touch his girls. It was a good idea. LENS
+L011 FACE | He made the emperor his co-heir, so nobody would dare touch his girls. It was a good idea. [SAY: NORMAL. Kind, softer on "a good idea"] LENS
  | SCENE: FACE + side stage: two small torcs under a Roman shield
  | SFX: shield tap
 
-L012 | It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs. [S1] [BREATH: shock]
+L012 | It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the word DAUGHTERS is scratched off the will
  | SFX: scratching, riser, hit
 
@@ -90,11 +90,11 @@ L014 | Soldiers plundered the country. Officials' slaves plundered his house. Th
  | SCENE: ID: CATUS DECIANUS, IMPERIAL TAX CHIEF; a hand counting on an abacus
  | SFX: abacus beads
 
-L015 | Boudica was whipped. Her daughters were raped. [S1] [NEAR-SILENCE] [BEAT]
+L015 | Boudica was whipped. Her daughters were raped. [S1] [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: black screen; three torcs lie on a cold floor in one line of light
  | SFX: no music, wind through a doorway
 
-L016 FACE | They did that to the family of an ally. In peacetime, over a will. LENS
+L016 FACE | They did that to the family of an ally. In peacetime, over a will. [SAY: LOW + SLOW. Hold your anger in] LENS
  | SCENE: FACE + side stage: the largest torc, bent
  | SFX: metal bending slowly
 
@@ -128,11 +128,11 @@ L023 | He sent two hundred men, without proper weapons. [S1] [DOT 2: the money m
  | SCENE: NUMBER: "200" beside the ARMY BLOCK of the tribes, which fills the frame
  | SFX: a few footsteps against thousands
 
-L024 FACE | The man who lit the fire sent two hundred men to put it out. LENS
+L024 FACE | The man who lit the fire sent two hundred men to put it out. [SAY: LOW. Dry and cold] LENS
  | SCENE: FACE + side stage: a small bucket beside a wall of flame
  | SFX: a drip, a hiss
 
-L025 | The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days. [S1] [BREATH: justice]
+L025 | The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: FIRE MAP: Colchester ignites; 3D: the temple doors, smoke underneath
  | SFX: battering, fire roar, riser and hit
 
@@ -162,15 +162,15 @@ L031 | People there must have seen his helmets, and hoped they were saved.
  | SCENE: CLIP: townspeople running toward a line of tired riders
  | SFX: running feet, a cheer
 
-L032 | He looked at the town, and he counted his men. Then he did the sum. [S1] [BEAT]
+L032 | He looked at the town, and he counted his men. Then he did the sum. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: EXPLAINER: two columns on a wax tablet, MEN and ENEMY; the stylus stops
  | SFX: stylus scratches, stops
 
-L033 | He decided to leave London to her, to save the rest of the province. [S1] [BREATH: betrayal] [DOT 3: the city he left]
+L033 | He decided to leave London to her, to save the rest of the province. [S1] [BREATH: betrayal] [DOT 3: the city he left] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: the riders turn round; the crowd's faces turn with them
  | SFX: a cheer dying, riser, hit
 
-L034 FACE | They were crying and begging him to stay. He gave the signal to march. LENS
+L034 FACE | They were crying and begging him to stay. He gave the signal to march. [SAY: QUIET. Slow, coldest on "gave the signal"] LENS
  | SCENE: FACE + side stage: a hand lowering, a trumpet
  | SFX: one flat trumpet call
 
@@ -186,11 +186,11 @@ L037 | Tacitus puts the dead at about seventy thousand. That number can't be che
  | SCENE: NUMBER: "70,000?" with the question mark kept on screen
  | SFX: counter roll, slows, one bell
 
-L038 FACE | Rome had been cruel to her, and she was cruel to everyone in those towns. The merchants of London hadn't been holding the whip. LENS
+L038 FACE | Rome had been cruel to her, and she was cruel to everyone in those towns. The merchants of London hadn't been holding the whip. [SAY: LOW + SLOW. Take no side, soft on "holding the whip"] LENS
  | SCENE: FACE + side stage: the torc and the eagle, both burned black
  | SFX: embers
 
-L039 FACE | If you want history without the pretty version, subscribe. Now comes the last battle. [SUB] LENS
+L039 FACE | If you want history without the pretty version, subscribe. Now comes the last battle. [SUB] [SAY: BRIGHT. Then drop on "the last battle"] LENS
  | SCENE: FACE + side stage: subscribe element, sparks passing behind it
  | SFX: soft low hit
 
@@ -232,15 +232,15 @@ L048 | Then the Romans came forward in a wedge, and her front line broke. People
  | SCENE: EXPLAINER: a red wedge splits the blue mass; it flows back
  | SFX: wood splitting
 
-L049 | And behind them were the wagons. [PAYOFF 4] [BEAT]
+L049 | And behind them were the wagons. [PAYOFF 4] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: the curve of carts, seen from the crowd's side, no gap anywhere
  | SFX: all the noise stops against wood
 
-L050 | They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that. [S1] [BREATH: grief]
+L050 | They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: NUMBER: "80,000?" and "400?"; a small shoe by a wheel
  | SFX: a slow horn, wind
 
-L051 FACE | She'd picked the day, and he'd picked the field. The field won. LENS
+L051 FACE | She'd picked the day, and he'd picked the field. The field won. [SAY: HARD. Short, flat on "the field won"] LENS
  | SCENE: FACE + side stage: the funnel shape, closing
  | SFX: wooden gate shut
 
@@ -258,7 +258,7 @@ L054 | The daughters disappear from the story. Nobody even wrote down their name
  | SCENE: two small torcs fade from the family tree, no names beneath them
  | SFX: two notes, silence
 
-L055 FACE | Rome's best historian recorded what was done to them, and never asked what they were called. LENS
+L055 FACE | Rome's best historian recorded what was done to them, and never asked what they were called. [SAY: QUIET. Slow, sad on "what they were called"] LENS
  | SCENE: FACE + side stage: two blank name plates
  | SFX: two soft taps
 
@@ -288,7 +288,7 @@ L061 | They hadn't wanted the loan, says Dio. And then he called it all in at on
  | SCENE: a huge hand closes over the green map and pulls
  | SFX: coins dragged back, a drain
 
-L062 FACE | She was whipped over money. Taxes, a loan, and a kingdom that looked easy to take. [ANSWER] LENS
+L062 FACE | She was whipped over money. Taxes, a loan, and a kingdom that looked easy to take. [ANSWER] [SAY: LOW + SLOW. One word at a time: taxes, loan, kingdom] LENS
  | SCENE: FACE + side stage: the will, the abacus and a coin, in a row
  | SFX: three hits
 
@@ -304,7 +304,7 @@ L065 | He looked at the killing, and wrote to the emperor. Remove this governor,
  | SCENE: DOC: a letter leaves London for Rome
  | SFX: quill, horse, sea
 
-L066 | Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped. [S1] [BREATH: justice]
+L066 | Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: FIRE MAP: the last flame goes out; green comes back
  | SFX: rain on embers, riser, a gentle hit
 
@@ -316,13 +316,13 @@ L068 | It's his. The tax man who asked Rome to stop. His wife put it up, and she
  | SCENE: the names on the stone light up: CLASSICIANUS, then his wife JULIA PACATA
  | SFX: chisel, one warm note
 
-L069 FACE | The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. LENS
+L069 FACE | The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. [SAY: QUIET. Soft on "the city she'd burned"] LENS
  | SCENE: FACE + side stage: the ash layer with the tombstone standing in it
  | SFX: stone settling in ash
 
 ## PAYOFF
 
-L070 FACE | So, the verdict. [CLAP] LENS
+L070 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -330,10 +330,10 @@ L071 | On my Betrayal Index, Rome's treatment of Boudica's family scores twenty-
  | SCENE: INDEX: TRUST 9 · DAMAGE 9 · COLDNESS 8 = 26/30; beside HENRY VIII 28 (video 53), THE PIRATES 23 (video 52)
  | SFX: index stamp, ladder ticks
 
-L072 FACE | The general left London to burn, and he won the war. Would you have made the same choice? LENS
+L072 FACE | The general left London to burn, and he won the war. Would you have made the same choice? [SAY: NORMAL. A real question, no easy answer] LENS
  | SCENE: FACE + side stage: a torc and a burning street on a scale; COMMENT
  | SFX: scale creak, pop
 
-L073 FACE | Next: a battle that was lost before it began, because the general had already been bought. Plassey. LENS
+L073 FACE | Next: a battle that was lost before it began, because the general had already been bought. Plassey. [SAY: LOW. Slow down on "already been bought"] LENS
  | SCENE: end screen; TEASE: a wet cannon under a tarpaulin, a silk turban on the ground
  | SFX: rain, a turban falling

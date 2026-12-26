@@ -4,7 +4,8 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Boleyn (buh-LIN); Seymour (SEE-more); Cromwell (KROM-well); Smeaton (SMEE-tun); Chapuys (SHAP-wee); Kingston (KING-stun); Cranmer (KRAN-mer); Norris (NOR-iss); Calais (KAL-ay)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
@@ -25,7 +26,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L012** — He made himself head of the Church in England. He took the monasteries' power, and later their land.  
 **L013** — Men who refused to accept it were executed. One was his own old friend, Sir Thomas More.  
 **L014** — In 1533, Anne was crowned queen. She was expecting a child, and everyone had promised the king a boy.  
-**L015** — It was a girl. [BEAT]  
+**L015** — *(LOW. Let the last words fall)* It was a girl. [BEAT]  
 **L016** — They called her Elizabeth, and she isn't finished with this story.  
 
 ### ACT 2 — THE KING LOOKS AWAY
@@ -46,7 +47,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L029** — What we know is what he said at the end of it. He said he'd slept with the queen.  
 **L031** — The next day was May Day. Henry and Anne watched the jousting at Greenwich together.  
 **L032** — Suddenly the king stood up, left without a word, and rode to London. Hardly anyone watching knew why.  
-**L033** — She never saw him again. [BEAT]  
+**L033** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* She never saw him again. [BEAT]  
 **L034** — On the ride he turned to one of his oldest friends, Henry Norris, and asked if he was sleeping with the queen.  
 **L035** — By one account, he offered Norris a pardon if he'd confess. Norris swore that she was innocent.  
 **L036** — He was in the Tower the next morning.  
@@ -76,7 +77,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L056** — Now do what almost nobody was allowed to do in 1536. Check them.  
 **L057** — One date says that she met a lover at Westminster. But she was in Greenwich, still recovering from the birth.  
 **L058** — Another puts her in a palace when the whole court was somewhere else. And then another.  
-**L059** — The historian Eric Ives checked them all. About three-quarters of the dates can't be true.  
+**L059** — *(NORMAL, then LOW + SLOW at the end)* The historian Eric Ives checked them all. About three-quarters of the dates can't be true.  
 
 ### ACT 5 — TWENTY-SIX LORDS
 
@@ -85,9 +86,9 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L065** — On May 15th, Anne walked into the great hall of the Tower. Around two thousand people had come to watch.  
 **L066** — Twenty-six lords were her jury. In the judge's chair sat her uncle, the Duke of Norfolk.  
 **L067** — She denied it all, and she had an answer for every charge. At her brother's trial, people bet ten to one he'd go free.  
-**L068** — Then, one by one, the lords stood up. Guilty. Guilty. Guilty.  
+**L068** — *(QUIET + SLOW. The quietest line in the video)* Then, one by one, the lords stood up. Guilty. Guilty. Guilty.  
 **L070** — He said the word, and then he got up and had to be taken from the hall.  
-**L071** — And her uncle read out the sentence. She'd be burned alive, or beheaded, as the king pleased.  
+**L071** — *(LOW + SLOW. Cold, no anger)* And her uncle read out the sentence. She'd be burned alive, or beheaded, as the king pleased.  
 
 ### ACT 6 — THE MERCY OF THE KING
 
@@ -110,8 +111,8 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L088** — She could've cursed him. But her daughter was two years old, and still in his hands. So she praised him.  
 *(L089: ANNE's voice, not you)*  
 **L090** — Then she knelt. One old chronicle says that the swordsman had hidden his sword under the straw.  
-**L091** — In that story, he calls out for his sword, and she turns her head to look. [BEAT]  
-**L092** — Her ladies had to put her in an old chest that had been made for arrows.  
+**L091** — *(LOW. Let the last words fall)* In that story, he calls out for his sword, and she turns her head to look. [BEAT]  
+**L092** — *(QUIET + SLOW. Almost no voice)* Her ladies had to put her in an old chest that had been made for arrows.  
 
 ### CONNECT THE DOTS
 
@@ -126,7 +127,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L103** — The king got married on the day he died.  
 **L104** — And the son that Henry wanted so badly? Jane gave him one. He was king at nine, and dead at fifteen.  
 **L105** — Which left the girl. The one who'd been such a disappointment.  
-**L106** — She ruled England for forty-four years. Elizabeth the First.  
+**L106** — *(NORMAL. Calm and firm)* She ruled England for forty-four years. Elizabeth the First.  
 
 ### PAYOFF
 

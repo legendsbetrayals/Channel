@@ -4,7 +4,8 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts; take one real break in the middle, then re-read the last line before you go on. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Darnley (DARN-lee); Rizzio (RIT-see-oh); Bothwell (BOTH-wul); Moray (MUR-ee); Walsingham (WAWL-sing-um); Babington (BAB-ing-tun); Gifford (GIFF-erd); Phelippes (FILL-ips); Paulet (PAW-let); Fotheringhay (FOTH-er-ing-gay); Chartley (CHART-lee)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
@@ -12,7 +13,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L002** — England, July 1586. A prisoner is writing a letter in code.  
 **L003** — This is Mary, Queen of Scots. She's been a queen since she was six days old, and a prisoner for eighteen years.  
 **L004** — The letter is rolled up, put in a tiny waterproof case, and hidden inside a barrel of beer.  
-**L005** — She thinks it's safe. But a man in London is about to decode it, and draw a little gallows on it. [BEAT]  
+**L005** — *(LOW. Let the last words fall)* She thinks it's safe. But a man in London is about to decode it, and draw a little gallows on it. [BEAT]  
 
 
 
@@ -26,7 +27,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L013** — He drank, he sulked, and he wanted to be king in his own right. She said no. So he blamed her friend, an Italian secretary called David Rizzio.  
 **L014** — One night in March 1566, she was at supper with a few friends. She was six months pregnant.  
 **L015** — Darnley came up the private stairs and put his arm round her. Behind him came men in armour.  
-**L016** — They dragged Rizzio off her skirts, and stabbed him in the next room. More than fifty wounds.  
+**L016** — *(LOW + SLOW. Cold, no anger)* They dragged Rizzio off her skirts, and stabbed him in the next room. More than fifty wounds.  
 
 ### ACT 2 — THE HOUSE THAT BLEW UP
 
@@ -34,11 +35,11 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L019** — Eight months later, at two in the morning, the house where Darnley was staying in Edinburgh exploded.  
 **L020** — They found him in the garden in his nightshirt, without a mark from the blast. He'd been strangled, or smothered, trying to get away.  
 **L021** — Most people blamed one man. James Hepburn, Earl of Bothwell, a hard man with a lot of friends.  
-**L022** — Three months after the explosion, she married him. [BEAT]  
+**L022** — *(LOW. Let the last words fall)* Three months after the explosion, she married him. [BEAT]  
 **L024** — Historians still argue about it. But Scotland had decided. Her own lords raised an army against her.  
 **L025** — She gave herself up on the battlefield, and Bothwell was allowed to ride away. He died years later in a Danish prison.  
 **L026** — They locked her in a castle in the middle of a lake. And they put a paper in front of her. Give up the crown, or die.  
-**L027** — She'd just miscarried twins. She signed.  
+**L027** — *(QUIET + SLOW. Almost no voice)* She'd just miscarried twins. She signed.  
 **L028** — And the man who took over Scotland in the name of her baby was the Earl of Moray. Her own half-brother.  
 **L029** — That's a husband, a second husband and a brother. She's twenty-four years old.  
 
@@ -47,7 +48,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L030** — She got out. A boy stole the keys, she put on a servant's dress, and they rowed her across. Within days, she had an army.  
 **L031** — She lost the battle in under an hour. So she had one choice left. Sail back to France, or go south.  
 **L032** — Her friends begged her to choose France. But Elizabeth had once sent her a diamond ring, and promised her help.  
-**L033** — On May 16th, 1568, she crossed to England in a fishing boat. She thought she'd be there for a few weeks.  
+**L033** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* On May 16th, 1568, she crossed to England in a fishing boat. She thought she'd be there for a few weeks.  
 **L035** — Elizabeth had a problem. If she helped Mary, she'd be arming her own rival. If she let her go, France or Spain would. So she did neither.  
 **L036** — There was a hearing about the murder, and Moray brought a box of love letters. He said they were Mary's, and she wasn't allowed to see them.  
 **L037** — Elizabeth's verdict was that nothing had been proved, against anyone. Moray went home with a loan. Mary stayed a prisoner.  
@@ -62,13 +63,13 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L044** — The man behind him was Sir Francis Walsingham, Elizabeth's spymaster. He'd been waiting years for Mary to write one letter that could kill her.  
 **L046** — There was a new law. Anyone who plotted to kill Elizabeth could be put to death, even a queen.  
 **L047** — All he needed was her handwriting on a murder plot. But she was cut off now, with no letters in or out.  
-**L048** — So Walsingham gave her a postman. [BEAT]  
+**L048** — *(QUIET + SLOW. The quietest line in the video)* So Walsingham gave her a postman. [BEAT]  
 
 ### MIDPOINT — THE BARREL
 
 **L049** — His name was Gilbert Gifford, a young Catholic, training to be a priest. Walsingham's men had caught him in the port of Rye, and turned him.  
 **L050** — He told Mary's people that he'd found a way in. Beer was delivered to the house every week, and he had a friend at the brewery.  
-**L051** — But look at who was standing at every single stop.  
+**L051** — *(NORMAL, then LOW + SLOW at the end)* But look at who was standing at every single stop.  
 **L052** — Watch one letter go.  
 **L053** — At that desk sat Thomas Phelippes, the best codebreaker in England. He copied it, sealed it up again, and sent it on its way.  
 **L054** — The brewer was paid by Mary, and by her jailer. And then he asked for more money.  
@@ -85,7 +86,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L064** — Then he did something else. He forged a few extra lines at the bottom, in her cipher. They asked Babington for the names of the six.  
 **L065** — It nearly ruined everything. Babington got suspicious, or frightened, and he ran.  
 **L066** — He cut his hair and hid in the woods outside London. He rubbed walnut juice on his face, to look like a farm worker. He lasted about ten days.  
-**L067** — He confessed to all of it. He and thirteen others were hanged, and some of them were cut open while they were still alive.  
+**L067** — *(QUIET + SLOW. Almost no voice)* He confessed to all of it. He and thirteen others were hanged, and some of them were cut open while they were still alive.  
 
 ### ACT 6 — THE SON
 
@@ -94,7 +95,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L070** — In October, she was put on trial at Fotheringhay Castle, in front of about forty lords. She had no lawyer, and she wasn't shown the evidence.  
 **L071** — She told them that she wasn't English, so she couldn't be a traitor. And she reminded them that the world was bigger than England.  
 **L073** — Her last hope was James. He was the King of Scots now, a grown man of twenty. He could threaten war to save his mother.  
-**L074** — He'd been taken from her when he was ten months old. He'd been taught to hate her. And that July, he'd signed a treaty with Elizabeth.  
+**L074** — *(LOW + SLOW. Cold, no anger)* He'd been taken from her when he was ten months old. He'd been taught to hate her. And that July, he'd signed a treaty with Elizabeth.  
 **L075** — She was writing to be rescued. The same month, her son was selling his friendship to her jailer, for a yearly pension.  
 
 ### ACT 7 — A CLEAN PAIR OF HANDS
@@ -114,7 +115,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L088** — There were about three hundred people in the great hall. She came in slowly, all in black, with a crucifix in her hand.  
 **L089** — Her women took off the black dress. Underneath, she was wearing dark red. It's the Catholic colour for a martyr.  
 **L091** — She knelt, and said a prayer out loud in English, over the crucifix. Then they tied a cloth over her eyes.  
-**L092** — The executioner missed. It took a second stroke, and then a bit more. [BEAT]  
+**L092** — *(QUIET + SLOW. Almost no voice)* The executioner missed. It took a second stroke, and then a bit more. [BEAT]  
 **L093** — He bent down and held up her head. Her headdress fell away, and some say a wig came with it. Her own hair was cropped short, and grey.  
 **L094** — Then someone noticed that her skirts were moving. It was her little dog. It had been hiding there the whole time, and it wouldn't leave her.  
 
@@ -128,7 +129,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L101** — And a son, who took the money.  
 **L103** — Now for that bloodline. Elizabeth died in 1603, and she'd never had a child. So they had to look for the next in line.  
 **L104** — It was James. Mary's boy got both crowns.  
-**L105** — He had his mother's body brought to Westminster Abbey. He gave her a tomb across the aisle from Elizabeth's. And he made it bigger.  
+**L105** — *(NORMAL. Calm and firm)* He had his mother's body brought to Westminster Abbey. He gave her a tomb across the aisle from Elizabeth's. And he made it bigger.  
 **L106** — Elizabeth has no descendants. But every king and queen of Britain since that day has come from Mary.  
 
 ### PAYOFF

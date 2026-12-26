@@ -29,11 +29,11 @@ Sources: [S1] *Global Security and Intelligence Studies*, "Double Agent Snow" (2
 ===
 SAY: Owens (OH-enz); Sorge (ZOR-geh); Gordievsky (gor-dee-EFF-skee); Penkovsky (pen-KOFF-skee); André (AHN-dray); Fuchs (FOOKS); Montes (MON-tess); Philby (FILL-bee); Hanssen (HAN-sun)
 # OPENING DEVICE + COLD OPEN
-F|Ten spies. And one of them sold out another one on this list. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to ten steel drawers slamming shut in a wave|the real clap layered with a steel slam; 0.2 s of silence
+F|Ten spies. And one of them sold out another one on this list. [CLAP] {SAY: HARD. Clean and confident, stop dead before the clap}|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to ten steel drawers slamming shut in a wave|the real clap layered with a steel slam; 0.2 s of silence
 N|Moscow, 1985. A KGB colonel is called home for a promotion. [S3]|CLIP: a Soviet airliner lands at dusk, a man's back on the steps; DATE "MOSCOW, MAY 1985"|jet whine, cold wind
 N|He's spent eleven years spying for Britain. And somebody has given him away. [S3]|a KGB file opens on a silhouette; a red ring closes around it|paper, a heartbeat starts
 N|One of the people who sold him is on this list too. {DOT 1: who named the colonel}|CABINET: ten numbered drawers in the dark; a red thread hangs from one of them|ten brass clicks, thread pulled tight
-F|So as we count down, ask yourself: which of these spies gave up the other? {QUESTION}|FACE + side stage: ten question marks, two of them turn red|whoosh in, two low hits
+F|So as we count down, ask yourself: which of these spies gave up the other? {QUESTION} {SAY: NORMAL. Slow down on "gave up the other"}|FACE + side stage: ten question marks, two of them turn red|whoosh in, two low hits
 # TRAILER (10 s)
 T|A radio in a prison cell → a motorbike skids in Tokyo → a car boot closes → a box of sweets in a park → a general runs for the river → a tower on the steppe glows → numbers on a shortwave radio → a ship leaves Beirut in the rain → a bag under a footbridge → silence → TITLE|morse, skid, boot slam, paper, hooves, boom, static, ship horn, leaves, silence, sonic logo
 # NUMBER TEN — PAID BY BOTH SIDES
@@ -43,7 +43,7 @@ N|When war broke out, MI5 locked him up. Then it made him radio Germany from his
 N|They called him Snow. He was the first of many German spies that Britain turned around. [S1]|EXPLAINER: one white dot flips from red to blue, then other dots flip after it|soft flips, building
 N|In 1941, MI5 let him fly to Lisbon to meet his German boss. He came back claiming that the Germans knew everything. [S1]|MAP: London to Lisbon and back; the returning line turns from blue to red|propellers, a tone going sour
 N|Britain locked him up again, without a trial, for the rest of the war. [S1]|CLIP: a grey moorland prison in fog, a gate closing|wind, iron gate
-F|Had he sold out Britain as well? His full video opens the case.|FACE + side stage: drawer 10 rolls half open; inside, the real thumbnail of the Agent Snow video|drawer roll, brass click
+F|Had he sold out Britain as well? His full video opens the case. {SAY: LOW. A doubt, eyebrows still}|FACE + side stage: drawer 10 rolls half open; inside, the real thumbnail of the Agent Snow video|drawer roll, brass click
 # NUMBER NINE — THE SPY NOBODY CLAIMED
 N|Number nine was right about Hitler, and nobody listened. Richard Sorge. [S2] {METER 2}|chapter title on wet Tokyo neon: "9 · THE SPY NOBODY CLAIMED"; VINTAGE CARD from his real photo|rain, a jazz horn far away
 N|He was a German reporter in Tokyo, with a Nazi Party card and a desk inside the German embassy. [S2]|3D: an embassy office at night, a party card on the blotter, a hat on the stand|typewriter, clock
@@ -51,15 +51,15 @@ N|And he worked for Moscow. [S2]|the party card turns over; the back is Soviet r
 N|In the spring of 1941, he warned Stalin that Hitler was about to invade. Stalin didn't believe him. [S2]|DOC: a radio message on Stalin's desk; a pencil strokes it out|pencil scrape
 N|On June 22nd, more than three million German soldiers crossed the border. [S2]|NUMBER: "3,000,000+" over a border line that breaks along its whole length|engines, counter roll, crack
 N|That autumn, Japan caught him. According to a Japanese general, Tokyo then offered three times to trade him back. [S2]|three chess pawns slide across a map from Tokyo to Moscow, and stop|three slides, silence
-F|So what did Moscow say? If the general was right, it's the coldest line in his video.|FACE + side stage: drawer 9 half open; the real thumbnail of the Sorge video; an empty reply slip in front of it|drawer roll, brass click
+F|So what did Moscow say? If the general was right, it's the coldest line in his video. {SAY: LOW + SLOW. Drop on "coldest line"}|FACE + side stage: drawer 9 half open; the real thumbnail of the Sorge video; an empty reply slip in front of it|drawer roll, brass click
 # NUMBER EIGHT — THE MAN IN THE BOOT
 N|Number eight is the colonel from the opening. Oleg Gordievsky. [S3] {METER 3}|chapter title on a frosted car window: "8 · THE MAN IN THE BOOT"; ARCHIVAL: his real photo|car heater, a wiper
 N|He was born into a KGB family. But he watched the Berlin Wall go up. Then Soviet tanks crushed Prague, and it disgusted him. [S3]|SPLIT: a wall rising brick by brick; tank tracks crossing a tram line|bricks, tank rumble
 N|So when British intelligence approached him, he said yes. By 1985, he was about to run the KGB's London station, while working for MI6. [S3]|EXPLAINER: a ladder inside the Soviet embassy; the man at the top casts a Union Jack shadow|rungs, a quiet brass note
 N|Then came the telegram: come home. In Moscow they drugged him, questioned him, and let him go, just to watch him. [S3]|CLIP macro: a glass of brandy tilts, the light in it goes cloudy; a lens iris closes|glass, breath, camera shutter
-N|His way out began with a plastic shopping bag, on a street corner in Moscow. [S3] {BREATH: dread}|CLIP: a man's hand holds a supermarket bag on a grey street, traffic blurs past|traffic falls away, one pulse
+N|His way out began with a plastic shopping bag, on a street corner in Moscow. [S3] {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|CLIP: a man's hand holds a supermarket bag on a grey street, traffic blurs past|traffic falls away, one pulse
 N|He crossed the Soviet border in the boot of a car, with sniffer dogs outside. [S3]|CLIP: a dark car boot from inside, a thin line of light, a dog's shadow crossing it|dog panting, boots on gravel
-F|So what stopped the dogs? I promise you won't guess it.|FACE + side stage: drawer 8 half open; the real thumbnail of the Gordievsky video; a dog's nose at the gap|sniffing, drawer roll, brass click
+F|So what stopped the dogs? I promise you won't guess it. {SAY: BRIGHT. Almost a smile, like a dare}|FACE + side stage: drawer 8 half open; the real thumbnail of the Gordievsky video; a dog's nose at the gap|sniffing, drawer roll, brass click
 N|Somebody told the KGB about him. Remember that.|the red thread comes out of drawer 8 and disappears up into the dark|thread dragging, tension tone
 # NUMBER SEVEN — THE BOX OF SWEETS
 N|Number seven. Oleg Penkovsky, a Soviet colonel who volunteered to spy for the West. [S4] {METER 4}|chapter title on a park bench: "7 · THE BOX OF SWEETS"; VINTAGE CARD from his real trial photo|children far away, birds
@@ -69,7 +69,7 @@ N|He photographed thousands of pages. Among them were the manuals for the missil
 N|In October 1962, with the world on the edge of nuclear war, those manuals helped Kennedy's experts see what they were facing. [S4]|EXPLAINER: a spy-plane photo and a manual page slide over each other and match|paper slide, two locks
 N|By then, the KGB was already closing in on him. [S4]|a park map; camera icons switch on around one bench|five shutters, a heartbeat
 N|He had an emergency code that meant a Soviet attack was coming. After his arrest, somebody used it. [S4]|a black telephone on a night desk; its cord runs off into the dark|three rings, breathing on the line
-F|In the wrong hands, that code could've started a war. His full video shows who answered the call.|FACE + side stage: drawer 7 half open; the real thumbnail of the Penkovsky video; an old phone ringing inside|phone ring, drawer roll, brass click
+F|In the wrong hands, that code could've started a war. His full video shows who answered the call. {SAY: LOW. Slow down on "started a war"}|FACE + side stage: drawer 7 half open; the real thumbnail of the Penkovsky video; an old phone ringing inside|phone ring, drawer roll, brass click
 # NUMBER SIX — THE HERO WITH NO NAME
 N|Number six is far older than the KGB. But no list of traitors is complete without him. Benedict Arnold, 1780. {METER 5}|chapter title carved into a wooden fort gate: "6 · THE HERO WITH NO NAME"; VINTAGE CARD from his portrait engraving|drums, a gate creak
 N|He'd been one of Washington's boldest generals, badly wounded at Saratoga. [S5]|CLIP: smoke over a field, a horse goes down, a blue coat in the grass (wide)|musket crackle, a horse, wind
@@ -78,12 +78,12 @@ N|The price was twenty thousand pounds and a British command. [S5]|NUMBER: "£20
 N|Then a British officer was stopped on the road, with the plans hidden under his stockings. [S5]|CLIP macro: folded papers drawn out from a riding boot in torchlight|leather, paper, a held breath
 N|Arnold heard the news at breakfast, with Washington on his way to the house. He ran for his boat. [S5]|MAP: a house on the Hudson; one dot rides in from the road, another slips away on the river|hooves, oars, rising strings
 N|At Saratoga there's a monument to his wounded leg. It calls him the most brilliant soldier in the army, and never gives his name. [S6]|ARCHIVAL: the real Boot Monument (source line); the camera searches the inscription and stops on nothing|wind, a chisel stops
-F|Arnold got away. The man with the papers wasn't so lucky.|FACE + side stage: drawer 6 half open; the real thumbnail of the Benedict Arnold video|drawer roll, brass click
+F|Arnold got away. The man with the papers wasn't so lucky. {SAY: QUIET. Let "wasn't so lucky" fall away}|FACE + side stage: drawer 6 half open; the real thumbnail of the Benedict Arnold video|drawer roll, brass click
 # MIDPOINT — THE THREAD
 N|Now look along the cabinet. {UNBROKEN SHOT, 12 s} {REMINDER}|UNBROKEN SHOT starts: the camera glides past drawers 10 to 6, light spilling from each gap|slow glide, steel hum
 N|Five drawers open. Five still shut. And they're not ten separate stories.|the same shot continues to drawers 5, 4, 3, 2, 1; the red thread runs behind all of them|thread sliding on steel
-N|One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB. {BREATH: shock}|the thread snaps tight between three pairs of drawers|riser, three thread snaps, hit
-F|Subscribe if you like seeing how these stories connect. The top five are worse. {SUB}|FACE + side stage: subscribe element; drawers 5 to 1 shake|soft low hit
+N|One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB. {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|the thread snaps tight between three pairs of drawers|riser, three thread snaps, hit
+F|Subscribe if you like seeing how these stories connect. The top five are worse. {SUB} {SAY: BRIGHT. Friendly, then drop on "worse"}|FACE + side stage: subscribe element; drawers 5 to 1 shake|soft low hit
 # NUMBER FIVE — THE QUIET MAN
 N|Number five helped Stalin get the atomic bomb early, perhaps by a year or two. Klaus Fuchs. [S7] {METER 6}|chapter title burned onto a white flash: "5 · THE QUIET MAN"; VINTAGE CARD from his real Los Alamos badge|deep boom, badge clip
 N|He was a refugee from Hitler, and one of the physicists who helped build America's bomb. [S7]|3D: a desert laboratory at night, one window lit, a chalk equation on the glass|desert wind, chalk
@@ -91,52 +91,52 @@ N|In New Mexico, he handed over an envelope with the bomb's design. [S7]|CLIP: t
 N|Earlier, in England, a woman called Sonya carried his secrets. Years before, she'd worked in China with Sorge, our number nine. [S7] {DOT 2: the shared helper}|WEB: the red thread runs from drawer 5 through a woman's silhouette to drawer 9|thread whip, snap
 N|Codebreakers worked out who he was. But the code was so secret that they could never show it in court. [S7]|EXPLAINER: rows of numbers turn into a face, then a steel shutter drops|number shuffle, shutter slam
 N|So the only man who could convict Klaus Fuchs was Klaus Fuchs. [S7]|two chairs in a plain room, Fuchs's photo pinned above both of them|clock, one low note
-F|How they got him to talk is the best part of his video.|FACE + side stage: drawer 5 half open; the real thumbnail of the Fuchs video; two teacups in front of it|cup set down, drawer roll, brass click
+F|How they got him to talk is the best part of his video. {SAY: NORMAL. Lean in, as if to a friend}|FACE + side stage: drawer 5 half open; the real thumbnail of the Fuchs video; two teacups in front of it|cup set down, drawer roll, brass click
 # NUMBER FOUR — THE QUEEN OF CUBA
 N|Number four sat inside the Pentagon's own spy agency. Ana Montes, its top expert on Cuba. [S8] {METER 7}|chapter title in shortwave static: "4 · THE QUEEN OF CUBA"; ARCHIVAL: her real official photo|radio static, five spoken numbers
 N|Colleagues called her the Queen of Cuba. And for almost seventeen years, she worked for Cuba. [S8]|a paper crown on an office desk; its shadow is a Cuban flag|paper crackle, low brass
 N|She never carried a document out. She memorised secrets at work, and typed them out at home. [S8]|EXPLAINER: pages dissolve into the outline of a head, then print out of a laptop|page flutter, keys
 N|Her brother worked for the FBI. Her sister did too, and she helped catch Cuban spies. [S8]|FAMILY TREE: three silhouettes, two with FBI badges, one with a shortwave radio|badge clicks, static
-N|In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family. [S8] {BREATH: shock}|3D: a holiday dinner table, one chair lit from above (no faces)|cutlery stops, one deep hit
+N|In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family. [S8] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|3D: a holiday dinner table, one chair lit from above (no faces)|cutlery stops, one deep hit
 N|She'd fooled her agency and her own family. Then something she'd bought helped give her away. [S8]|DOC: a shopping receipt with one line blacked out|till roll, marker squeak
-F|So what had she bought? It was sitting in her flat.|FACE + side stage: drawer 4 half open; the real thumbnail of the Ana Montes video; a question mark in shortwave static|static, drawer roll, brass click
+F|So what had she bought? It was sitting in her flat. {SAY: NORMAL. Curious, slower on "sitting in her flat"}|FACE + side stage: drawer 4 half open; the real thumbnail of the Ana Montes video; a question mark in shortwave static|static, drawer roll, brass click
 # NUMBER THREE — THE PERFECT GENTLEMAN
 N|Number three. Kim Philby: the right school, the right clubs, the right accent. [S9] {METER 8}|chapter title on cigarette smoke: "3 · THE PERFECT GENTLEMAN"; VINTAGE CARD from his real photo|lighter, club murmur
 N|He was one of five Cambridge men who spied for Moscow from inside the British establishment. [S9]|WEB: five student silhouettes on college steps; five threads run to London|bells, thread snaps
 N|MI6 even put him in charge of hunting Soviet spies. [S9]|EXPLAINER: an organisation chart; the box "ANTI-SOVIET SECTION" gets his photo and turns red|box click, a low laugh of brass
 N|In 1945, a Soviet officer in Istanbul offered to name the moles in London. The offer landed on Philby's desk. [S9]|MAP: Istanbul to London; a letter flies the route and drops onto a blotter|paper flight, thud
 N|He warned Moscow first. Then he took his time getting there. [S9]|CLIP: a hand turns a ringing telephone face down, a clock behind it|bell muffled, a slow clock
-N|Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again. [S9] {BREATH: dread}|CLIP: an airfield at dusk, a stretcher carried to a plane, a face wrapped in white (wide)|propellers, a held string note
+N|Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again. [S9] {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|CLIP: an airfield at dusk, a stretcher carried to a plane, a face wrapped in white (wide)|propellers, a held string note
 N|It took an old acquaintance, and one of his closest friends, to end it. [S9]|SPLIT: a woman's gloved hands on a teacup; a man's back at a Beirut window|cup, ceiling fan
-F|That last meeting, friend against friend, is in our Cambridge Five video.|FACE + side stage: drawer 3 half open; the real thumbnail of the Cambridge Five video; two whisky glasses|ice in a glass, drawer roll, brass click
+F|That last meeting, friend against friend, is in our Cambridge Five video. {SAY: LOW. Slow down on "friend against friend"}|FACE + side stage: drawer 3 half open; the real thumbnail of the Cambridge Five video; two whisky glasses|ice in a glass, drawer roll, brass click
 # NUMBER TWO — THE MAN WHO HUNTED HIMSELF
 N|Number two said that Philby's book was what started him. Robert Hanssen. [S10] {PAYOFF 3} {DOT 3: Philby's book} {METER 9}|chapter title on a wet footbridge: "2 · THE MAN WHO HUNTED HIMSELF"; ARCHIVAL: his real FBI photo; the thread jumps from drawer 3 to drawer 2|rain, thread whip, snap
 N|He was an FBI agent whose job was to catch Russian spies. He sold secrets to Moscow for more than twenty years, on and off. [S10]|SPLIT: a badge on a belt; the same hand tapes a parcel under a bridge|badge click, tape pull
 N|They paid him in cash and diamonds. He never told them his name. [S10]|CLIP macro: small diamonds poured onto black cloth|stones trickling
 N|One letter from him named three KGB officers who were working for America. Another traitor had already named two of them. Those two were executed. [S10]|DOC: the real letter; three red circles, and two of them go dark|typing, three hits, two lights out
-N|Later, the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT]|3D: a man at a desk of files; every file opens on a mirror (from behind)|page turns, a glass ring
+N|Later, the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT] {SAY: LOW. Let the last words fall}|3D: a man at a desk of files; every file opens on a mirror (from behind)|page turns, a glass ring
 N|Years later, after chasing the wrong man, the FBI bought the mole's secret file. It cost around seven million dollars. [S10]|NUMBER: "$7,000,000"; a parcel crosses a hotel table|counter roll, parcel slide
-F|So what was in that parcel? A tape, and a bin bag. That's all it took.|FACE + side stage: drawer 2 half open; the real thumbnail of the Hanssen video; a black bag in front of it|bag rustle, drawer roll, brass click
+F|So what was in that parcel? A tape, and a bin bag. That's all it took. {SAY: NORMAL. Short stops: tape, bin bag, that's all}|FACE + side stage: drawer 2 half open; the real thumbnail of the Hanssen video; a black bag in front of it|bag rustle, drawer roll, brass click
 # NUMBER ONE — THE NAME
-N|Which leaves one drawer, and one question. {NEAR-SILENCE} [BEAT]|all music out; drawer 1 alone in a single light, the red thread shut inside it|room tone only
+N|Which leaves one drawer, and one question. {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|all music out; drawer 1 alone in a single light, the red thread shut inside it|room tone only
 N|Number one worked in the CIA office that ran America's spies against Moscow. Aldrich Ames. [S11] {METER 10}|chapter title on the face of a steel drawer: "1 · THE NAME"; ARCHIVAL: his real arrest photo|one big hit, drawer slam
 N|In 1985 he was drowning in debt. So he sold the Soviets a few names for fifty thousand dollars. [S11]|NUMBER: "$50,000"; bank notes land on a pile of unpaid bills|counter roll, paper thuds
 N|Then, two months later, he handed over nearly everyone. [S11]|CLIP: a plastic bag of papers passed under a restaurant table, bread and cutlery above|restaurant murmur, paper weight
-N|At least ten of them were executed. [S11] {BREATH: grief}|MAP: Moscow; ten green lights blink off in rhythm|a radio channel closing, ten times
-N|And one of the names was a KGB colonel who'd been spying for the British in London. [S3] [S12] [BEAT]|the thread pulls out of drawer 1 and flies across the cabinet to drawer 8|thread whips the length of the wall, deep hit
-F|Oleg Gordievsky. Number one sold number eight to the KGB. {ANSWER} {PAYOFF 1}|FACE + side stage: drawers 1 and 8 side by side, the thread tight between them|two locks, one hit
+N|At least ten of them were executed. [S11] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|MAP: Moscow; ten green lights blink off in rhythm|a radio channel closing, ten times
+N|And one of the names was a KGB colonel who'd been spying for the British in London. [S3] [S12] [BEAT] {SAY: LOW. Let the last words fall}|the thread pulls out of drawer 1 and flies across the cabinet to drawer 8|thread whips the length of the wall, deep hit
+F|Oleg Gordievsky. Number one sold number eight to the KGB. {ANSWER} {PAYOFF 1} {SAY: LOW + SLOW. One sentence at a time, cold on "sold"}|FACE + side stage: drawers 1 and 8 side by side, the thread tight between them|two locks, one hit
 N|But was he the first? Moscow called Gordievsky home weeks before the day Ames says he named him. [S12]|TIMELINE: "17 MAY: CALLED HOME"; "13 JUNE: THE LIST"; the gap between them glows|two clock ticks, a questioning note
 N|Maybe Ames got his dates wrong. Or maybe another traitor got there first, and has never been found. [S12]|an eleventh drawer with no number shows for a moment at the edge of the dark|a drawer rattles, silence
 N|He bought a house and a Jaguar with that money. It still took nearly nine years to catch him. [S11]|SCALES: "SALARY" on one side, a Jaguar and a house on the other; they crash down|metal creak, crash
-F|How they finally got him is in his full video.|FACE + side stage: drawer 1 half open; the real thumbnail of the Aldrich Ames video; a car key in front of it|key jingle, drawer roll, brass click
+F|How they finally got him is in his full video. {SAY: BRIGHT. Pick up speed}|FACE + side stage: drawer 1 half open; the real thumbnail of the Aldrich Ames video; a car key in front of it|key jingle, drawer roll, brass click
 # CONNECT THE DOTS
 N|Sorge's helper ran Fuchs. Philby's book inspired Hanssen. {REMINDER} {PAYOFF 2}|all ten drawers lit; the thread lights up from 9 to 5, then from 3 to 2|lights thump on, two thread snaps
 N|But one link is stranger than all of them. After his escape, Gordievsky went to Washington to tell American intelligence what he knew. [S13]|MAP: London to Washington; the slack thread lifts and follows the plane|jet, tension tone
 N|Several times, a quiet, friendly man from the CIA sat across the table and listened. [S13]|3D: a plain meeting room, two chairs facing, a glass of water between them (from behind)|chair scrape, strip light hum
-N|Gordievsky liked him. It was Aldrich Ames. [S13] {BREATH: betrayal}|Ames's real photo drops onto the empty chair; every thread on the wall goes tight|hit, total stop, one breath
-F|He sat facing the man he'd sold to the KGB, and never showed a thing.|FACE + side stage: two empty chairs, the red thread tied between them|thread creak, one low note
+N|Gordievsky liked him. It was Aldrich Ames. [S13] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|Ames's real photo drops onto the empty chair; every thread on the wall goes tight|hit, total stop, one breath
+F|He sat facing the man he'd sold to the KGB, and never showed a thing. {SAY: LOW + SLOW. Almost a whisper on "never showed a thing"}|FACE + side stage: two empty chairs, the red thread tied between them|thread creak, one low note
 # PAYOFF
-F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
+F|So, the verdict. [CLAP] {SAY: HARD. Three firm words, then the clap}|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet.|INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 9 = 29/30; ladder of ten: HANSSEN 28, PHILBY 27, MONTES 26, FUCHS 25, ARNOLD 24, PENKOVSKY 20, GORDIEVSKY 19, SORGE 17, SNOW 16|index stamp, ladder ticks
-F|Who's your number one? Tell me why. All ten full stories are linked below.|FACE + side stage: the ten drawers as a small ladder, an arrow pointing down|ten light ticks, pop
-F|Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus.|end screen: left box the Aldrich Ames video, right box the spy playlist; TEASE: a kitchen spit glowing red|metal scrape, a crowd rising
+F|Who's your number one? Tell me why. All ten full stories are linked below. {SAY: BRIGHT. Talk to one friend}|FACE + side stage: the ten drawers as a small ladder, an arrow pointing down|ten light ticks, pop
+F|Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. {SAY: LOW, then faster. Say "Spartacus" slowly}|end screen: left box the Aldrich Ames video, right box the spy playlist; TEASE: a kitchen spit glowing red|metal scrape, a crowd rising

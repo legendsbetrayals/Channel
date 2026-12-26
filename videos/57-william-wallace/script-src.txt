@@ -24,11 +24,11 @@ Sources: [S1] Fiona Watson, "The Hunt for William Wallace", *History Today*, and
 ===
 SAY: Menteith (men-TEETH); Comyn (KUM-in); Falkirk (FALL-kirk); Dumbarton (dum-BAR-tun); Robroyston (rob-ROY-stun); Lübeck (LOO-bek); Arbroath (ar-BROHTH); Cressingham (KRESS-ing-um); Berwick (BERR-ik)
 # OPENING DEVICE + COLD OPEN
-F|Braveheart left out the man who sold William Wallace. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to an iron latch lifting in the dark|the real clap layered with an iron latch; 0.2 s of silence
+F|Braveheart left out the man who sold William Wallace. [CLAP] {SAY: HARD. Slow down on "sold William Wallace"}|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to an iron latch lifting in the dark|the real clap layered with an iron latch; 0.2 s of silence
 N|August 1305, near Glasgow. The most wanted man in Britain is asleep. [S1][S4]|CLIP: embers in a small stone room, a huge shape under a cloak; MAP pin; DATE "AUGUST 1305"|embers, slow breathing, rain far off
 N|For seven years, the English have hunted him with armies. He's beaten them, he's hidden from them, and he's never bent the knee. [S1]|HUNT MAP: red lines cross Scotland again and again and miss|hooves passing, fading
-N|Tonight, there are men outside. They've come to sell him to the English. And they're Scots. [S1][S4] [BEAT]|CLIP: mailed hands on wet grass, a lantern covered with a cloak|a breath, wet leather
-F|The strongest king in Britain couldn't find him. So who gave Wallace away? {QUESTION}|FACE + side stage: a wax seal with no name on it|a seal pressed, slow peel
+N|Tonight, there are men outside. They've come to sell him to the English. And they're Scots. [S1][S4] [BEAT] {SAY: LOW. Let the last words fall}|CLIP: mailed hands on wet grass, a lantern covered with a cloak|a breath, wet leather
+F|The strongest king in Britain couldn't find him. So who gave Wallace away? {QUESTION} {SAY: LOW. Slow down on "gave Wallace away"}|FACE + side stage: a wax seal with no name on it|a seal pressed, slow peel
 # TRAILER (9 s)
 T|A bridge breaking under horsemen → arrows falling like hail → a letter with a French seal → a king's finger moving down a list of lords → a servant with a lantern → a crown made of leaves → five roads out of London → TITLE|timber cracking, a hiss, wax, a tapping finger, footsteps, leaves, hooves, silence, sonic logo
 # ACT 1 — NOBODY
@@ -36,13 +36,13 @@ N|First, forget the blue face paint, and forget the French princess. She was a s
 N|He was a younger son from a family of minor landowners. In his world, that made him close to nobody. [S1][S5]|FAMILY TREE of Scotland's great lords, with one tiny name in the corner; CARD "NO PORTRAIT FROM LIFE EXISTS"|heavy names dropping, then a tap
 N|In 1296, King Edward the First of England invaded Scotland. He took its king, its crown, and its holy stone. [S1]|MAP: England's red moves north; three objects slide south|siege engines, stone dragged
 N|Then he made the Scottish lords swear loyalty to him, and seal it in wax. Hundreds did. [S1] {DOT 1: the seals}|EXPLAINER: a long parchment unrolls, wax seals stamping down it like rain|dozens of wax stamps
-F|The big men of Scotland had already signed, and the nobody hadn't. That's going to matter.|FACE + side stage: a row of seals with one empty string|a string swinging
+F|The big men of Scotland had already signed, and the nobody hadn't. That's going to matter. {SAY: NORMAL. Then low on "going to matter"}|FACE + side stage: a row of seals with one empty string|a string swinging
 N|In May 1297, Wallace killed the English sheriff of Lanark. By autumn he was leading an army. [S1][S4]|MAP: one spark at Lanark becomes a trail to Stirling|a shout, fire spreading
 N|In September, at Stirling, he faced thousands of English soldiers across one narrow bridge. [S1]|3D: a thin wooden bridge over brown water, armoured riders two by two|hooves on timber
 N|He let about half of them cross. Then he attacked. [S1]|EXPLAINER: red dots stream over the line; at the halfway mark a blue wall drops|count of hooves, a horn
-N|The rest could only watch from the other side. It was one of the worst defeats an English army ever had in Scotland. [S1] {BREATH: victory}|CLIP: riders turning on a broken bridge, water full of shields|timber breaking, riser, hit, water
+N|The rest could only watch from the other side. It was one of the worst defeats an English army ever had in Scotland. [S1] {BREATH: victory} {SAY: BRIGHT. Faster and rising}|CLIP: riders turning on a broken bridge, water full of shields|timber breaking, riser, hit, water
 N|The Scots knighted him, and made him Guardian of Scotland. The nobody was now running the country. [S1] [S5]|the tiny name in the corner grows until it fills the tree; a seal stamps GUARDIAN|sword on shoulder, seal
-F|And the great lords had to take orders from a man they wouldn't have invited to dinner.|FACE + side stage: a long table, one plain stool at its head|chairs scraping back
+F|And the great lords had to take orders from a man they wouldn't have invited to dinner. {SAY: BRIGHT. Enjoy the joke}|FACE + side stage: a long table, one plain stool at its head|chairs scraping back
 # ACT 2 — SEVEN YEARS
 N|It lasted ten months. In July 1298, Edward came north himself, and at Falkirk his archers broke the Scottish line. [S1] {METER 4}|chapter title over falling arrows: "SEVEN YEARS"; EXPLAINER: rings of spears with gaps opening|arrow storm, spears falling
 N|Wallace got away. But he'd lost, so he gave up the top job, and his place was shared by two great lords. [S1]|two seals stamp over his: BRUCE and COMYN|two stamps
@@ -51,59 +51,59 @@ N|We have the letter that the French king wrote for him. It asks his men in Rome
 N|So for a while, he was a diplomat, with a king's letter in his bag. It's not the part that people put on posters.|FILM vs FACT card: a shouting face; a man waiting in a corridor with papers|a roar cut off, a clock ticking
 N|Then France made its own peace with England, and Scotland was alone. [S1] {REMINDER}|MAP: a bright line between Paris and Edinburgh is cut; another is tied from Paris to London|string cut, seal
 N|In February 1304, nearly all of Scotland's leaders surrendered to Edward. [S1]|EXPLAINER: blue shields on the map turn over, one after another, showing red backs|shields flipping like dominoes
-F|They all got terms. They kept their land and their lives. There was one name left off the deal.|FACE + side stage: a long list, the last line blank|quill stops
+F|They all got terms. They kept their land and their lives. There was one name left off the deal. {SAY: LOW + SLOW. Drop on "one name"}|FACE + side stage: a long list, the last line blank|quill stops
 N|Edward put it in writing himself.|CLIP: an old, tall king's back at a writing desk, a ringed hand|quill, rain on a window
 V|EDWARD|"It is not at all our pleasure that you hold out any word of peace to him." [S2] (letter of 3 March 1304; translated from French)|the letter by candlelight, "to him" underlined; the Westminster portrait|quill underline, a low hit
 N|Unless, he added, Wallace gave himself up completely, with no conditions. [S2]|a door left open by one inch, dark behind it|a hinge, a cold draught
 # MIDPOINT — THE LAW OF SCOTLAND
 N|Then his own country turned on him. In March 1304, a parliament met at St Andrews, packed with Scottish lords, with Edward in charge. [S1] {METER 3}|chapter title on a parliament door: "THE LAW OF SCOTLAND"; 3D: a stone hall, benches of furs and swords|doors, a staff on stone
-N|They call for William Wallace to appear. He doesn't. {NEAR-SILENCE} [BEAT]|an empty space in the middle of the hall, dust in the light|all music out, one cough
-N|So they declare him an outlaw, just as Edward wants. The law of his own land won't protect him now. [S1] {BREATH: betrayal} {DOT 2: the outlaw vote}|dozens of seals crash down on one sheet of parchment|riser, a storm of wax stamps, hit
-F|Six years earlier, they'd made him Guardian of Scotland. Same men, some of them. Same seals.|FACE + side stage: two documents side by side, the same red seal on both|two stamps, in time
-F|That's the scene the film should've had. Subscribe, because Edward isn't finished. {SUB}|FACE + side stage: subscribe element, a reel of film catching fire|soft low hit
+N|They call for William Wallace to appear. He doesn't. {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|an empty space in the middle of the hall, dust in the light|all music out, one cough
+N|So they declare him an outlaw, just as Edward wants. The law of his own land won't protect him now. [S1] {BREATH: betrayal} {DOT 2: the outlaw vote} {SAY: LOW + SLOW. Cold, no anger}|dozens of seals crash down on one sheet of parchment|riser, a storm of wax stamps, hit
+F|Six years earlier, they'd made him Guardian of Scotland. Same men, some of them. Same seals. {SAY: LOW. Slow and bitter on "same seals"}|FACE + side stage: two documents side by side, the same red seal on both|two stamps, in time
+F|That's the scene the film should've had. Subscribe, because Edward isn't finished. {SUB} {SAY: BRIGHT. Then low on "isn't finished"}|FACE + side stage: subscribe element, a reel of film catching fire|soft low hit
 N|He'd sentenced some of the lords to exile. Now he made them an offer. {DOT 3: the king's offer}|a ringed hand slides a sheet across the table|parchment slide
 N|He'd watch them until twenty days after Christmas. Whoever did most to capture Wallace would get the shortest punishment. [S2]|CALENDAR: days tick; below it, four shields on a race track, the finish line is one man's outline|calendar ticks, running feet
-F|Look at how clever that is. He didn't need to buy one traitor. He made it a competition.|FACE + side stage: a race track with coats of arms in the lanes|hooves, a bell
+F|Look at how clever that is. He didn't need to buy one traitor. He made it a competition. {SAY: LOW + SLOW. Cold on "a competition"}|FACE + side stage: a race track with coats of arms in the lanes|hooves, a bell
 # ACT 3 — THE KEEPER OF THE CASTLE
 N|For more than a year, nobody won it. Wallace moved, slept rough, and fought when he had to. [S1] {METER 2}|chapter title on a castle rock at dusk: "THE KEEPER"; HUNT MAP: the ring shrinks to the west|wind, a fox, wet boots
 N|One man was in the perfect place. Sir John de Menteith was a Scottish knight, from one of the great families. [S1][S4]|ID: SIR JOHN DE MENTEITH; his coat of arms, his seal|card drop, seal
 N|He'd fought Edward once, in 1296. He was captured, spent a year as a prisoner, and got out by agreeing to serve him. [S1]|EXPLAINER: his shield, blue, passes through a cell door and comes out red|cell door, armour
 N|Now he was the king's keeper of Dumbarton Castle, and all the country round it. {DOT 4: the keeper} [S1]|MAP: Dumbarton rock on the Clyde, a red circle spreading from it|gulls, keys
 N|And that's where Wallace was hiding. [S1]|the red circle touches a small blue light|one heartbeat
-F|You might've heard that they were best friends. That's a later legend. The truth is colder. It was his job.|FACE + side stage: FILM vs FACT card, BEST FRIENDS stamped LEGEND|stamp
+F|You might've heard that they were best friends. That's a later legend. The truth is colder. It was his job. {SAY: NORMAL, then LOW + SLOW on "it was his job"}|FACE + side stage: FILM vs FACT card, BEST FRIENDS stamped LEGEND|stamp
 N|Somebody close to Wallace told Menteith's men where he slept. One chronicle names a servant, Jack Short. [S4]|CLIP: a hand counts coins behind a stable door; CAP "ONE CHRONICLE SAYS"|coins, a horse snort
 N|It says that Wallace had killed Jack's brother. Nobody can prove that. But we do have the bill. [S2][S4]|a torn chronicle page; behind it, a clean account sheet slides in|page tear, paper slide
 N|In early August, they came for him at night. It was a place called Robroyston, a few miles from Glasgow. {UNBROKEN SHOT, 11 s}|UNBROKEN SHOT: behind a man with a lantern, through wet trees, past waiting riders, up to a low door|leaves, chainmail, a held note
 N|There's a stone monument there now, on the edge of the city. Back then it was open country, without a light for miles. [S1]|ARCHIVAL: the real Robroyston monument (source line) dissolves back into dark trees and one thin line of smoke|modern traffic fading into wind
 N|He was asleep. His weapons had been moved, the story goes. [S1][S4]|CLIP: an empty hook on a wall where a sword should be|one drip, breathing
-N|The door opened. [BEAT] {BREATH: dread}|the iron latch from the first shot lifts again|latch, riser, a single hit
+N|The door opened. [BEAT] {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|the iron latch from the first shot lifts again|latch, riser, a single hit
 N|Menteith handed him to the English, and they took him to London. It was more than two weeks on the road. Somebody could have tried to save him. [S1] [S4]|MAP: a thin line runs south by Carlisle, day after day ticking past|tired hooves, a chain
 N|Nobody did. [S1]|CLIP: an empty road through hills, one rider's dust settling|wind
 # ACT 4 — A CROWN OF LEAVES
 N|On August 23rd, 1305, they led him through London to Westminster Hall. The crowd was so thick that they could hardly move. [S4] {METER 1}|chapter title carved over the great hall door: "A CROWN OF LEAVES"; CLIP: a river of heads, one man above them|crowd roar
 N|They sat him on a bench, and put a crown of leaves on his head. He'd once said he would wear a crown there, they claimed. [S4]|CLIP macro: laurel leaves set down on dark hair, seen from behind|leaves, laughter in a stone room
 N|He admitted the fighting and the killing. But one charge he wouldn't accept. Treason. [S1][S4]|DOC: a list of charges; all ticked but one|quill ticks, a stop
-F|You can only betray a king if he was yours. Nearly every leader in Scotland had sworn to Edward, and Wallace never had. {PAYOFF 1}|FACE + side stage: the long parchment of seals from Act 1, one empty string|the string swinging again
+F|You can only betray a king if he was yours. Nearly every leader in Scotland had sworn to Edward, and Wallace never had. {PAYOFF 1} {SAY: HARD. Proud on "Wallace never had"}|FACE + side stage: the long parchment of seals from Act 1, one empty string|the string swinging again
 N|They dragged him through the streets for miles behind horses. Then they hanged him, and cut him down alive. [S1][S4]|CLIP: cobbles from ground level, hooves ahead; shutters closing (nothing else shown)|dragging, crowd, one bell
-N|His head went up on London Bridge. The rest of him was sent to four towns in the north, as a message. [S1][S3] {BREATH: grief}|MAP: five lines leave London: BRIDGE, NEWCASTLE, BERWICK, STIRLING, PERTH|five slow drums
+N|His head went up on London Bridge. The rest of him was sent to four towns in the north, as a message. [S1][S3] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|MAP: five lines leave London: BRIDGE, NEWCASTLE, BERWICK, STIRLING, PERTH|five slow drums
 N|There's an account for that as well. The man who took the pieces north was given fifteen shillings for the carriage. [S3]|DOC: the pipe roll line, "15 SHILLINGS" highlighted|quill, small coins
 # CONNECT THE DOTS
 N|So who gave him away? The bill still survives. Here it is.|PRICE NOTE: the real memorandum, unrolled|parchment, a slow pulse
 N|Forty marks, to the servant who spied on William Wallace. Sixty marks, to the others who were there. [S2] {PAYOFF 3}|PRICE NOTE: lines one and two highlight; small coins, then more|coins, coins
 N|And land worth a hundred pounds a year, to John de Menteith. [S2]|line three highlights; a green estate unrolls beside it|a heavy seal
-F|But Menteith only opened the door. The lords had already locked every other one. {ANSWER}|FACE + side stage: a ring of doors around one man, each with a seal|doors shutting in a circle
+F|But Menteith only opened the door. The lords had already locked every other one. {ANSWER} {SAY: LOW + SLOW. Heavy on "every other one"}|FACE + side stage: a ring of doors around one man, each with a seal|doors shutting in a circle
 N|They took the king's peace. They outlawed him in their own parliament. And some were promised lighter punishment for bringing him in. {PAYOFF 2}|three documents land in a stack: SURRENDER, OUTLAW, OFFER|three stamps
 N|And Edward? He thought he'd ended it. Within a year, Robert the Bruce had taken the crown of Scotland, and the war started again. [S1]|MAP: Scotland's shields flip back to blue, one by one|shields flipping, drum rising
 N|Bruce was one of the lords who'd sworn to Edward. In 1306 he finally stood up to him, the way Wallace always had. [S1]|a seal is broken in half; the empty string is tied into a knot|wax crack
 N|It took years, but Scotland won. And in 1320, its lords wrote to the Pope, to explain what they'd been fighting for. [S5]|ARCHIVAL: the real Declaration of Arbroath (source line), its hanging seals|parchment, a held low choir
 V|THE DECLARATION|"For, as long as but a hundred of us remain alive, never will we on any conditions be brought under English rule." [S5] (translated from Latin)|the words rise over Scottish hills at dawn|one old voice, wind
 N|It's one of the most famous sentences in Scottish history. It sounds like Wallace. But look at who put his name to it.|the camera glides down the list of names; the light narrows|a slow heartbeat
-N|There's Bruce's steward. There's the Earl of Fife. And a bit further down, there's this. [S5] [BEAT]|names pass; one starts to glow before we can read it|quill, breath held
-N|John de Menteith. {PAYOFF 4} [S5] {BREATH: shock}|his name in the text of the letter fills the frame; the latch from the first shot swings open behind it|riser, one seal pressed, huge hit
-F|The man who sold William Wallace is one of the names on Scotland's most famous letter about freedom.|FACE + side stage: the PRICE NOTE and the Declaration side by side, the same name lit in both|two stamps, in time
+N|There's Bruce's steward. There's the Earl of Fife. And a bit further down, there's this. [S5] [BEAT] {SAY: LOW. Let the last words fall}|names pass; one starts to glow before we can read it|quill, breath held
+N|John de Menteith. {PAYOFF 4} [S5] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|his name in the text of the letter fills the frame; the latch from the first shot swings open behind it|riser, one seal pressed, huge hit
+F|The man who sold William Wallace is one of the names on Scotland's most famous letter about freedom. {SAY: LOW + SLOW. Dry on "about freedom"}|FACE + side stage: the PRICE NOTE and the Declaration side by side, the same name lit in both|two stamps, in time
 N|He'd changed sides again, when it paid to. And they let him. Wallace isn't mentioned in it at all. [S1][S5]|the list scrolls to its end; an empty string hangs at the bottom|string swinging, wind
 # PAYOFF
-F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
+F|So, the verdict. [CLAP] {SAY: HARD. Three firm words, then the clap}|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, John de Menteith scores twenty-two out of thirty. He owed Wallace no friendship, but he took a nice piece of land for him. [S1] [S2]|INDEX: TRUST 5 · DAMAGE 8 · COLDNESS 9 = 22/30; beside MIR JAFAR 27 (video 56), THE PIRATES 23 (video 52)|index stamp, ladder ticks
-F|Who's worse: the knight who opened the door, or the lords who voted?|FACE + side stage: one latch, forty seals; COMMENT|latch, stamps, pop
-F|Next: an emperor fills a room with gold to buy his life. They take the gold. Atahualpa.|end screen; TEASE: a stone room, a red line on the wall, gold rising to it|gold pouring, a hand on stone
+F|Who's worse: the knight who opened the door, or the lords who voted? {SAY: NORMAL. Give both sides the same weight}|FACE + side stage: one latch, forty seals; COMMENT|latch, stamps, pop
+F|Next: an emperor fills a room with gold to buy his life. They take the gold. Atahualpa. {SAY: LOW. Drop on "they take the gold"}|end screen; TEASE: a stone room, a red line on the wall, gold rising to it|gold pouring, a hand on stone

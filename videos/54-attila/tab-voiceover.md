@@ -4,14 +4,15 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Attila (uh-TILL-uh); Ildico (ILL-dih-koh); Priscus (PRISS-kus); Chrysaphius (krih-SAFF-ee-us); Edeco (EH-deh-koh); Vigilas (VIH-jih-lus); Orestes (oh-RESS-teez); Theodosius (thee-oh-DOH-shus); Marcian (MAR-shun); Jordanes (jor-DAH-neez); Odoacer (oh-doh-AY-ser); Honoria (hoh-NOR-ee-uh)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
 
 **L002** — Somewhere in what's now Hungary, early in the year 453. It's late morning, and Attila the Hun hasn't come out of his bedroom.  
 **L003** — Last night he got married again. His men shout his name, and nobody answers.  
-**L004** — Inside, he's lying on his back, covered in blood. There isn't a wound on him. [BEAT]  
+**L004** — *(LOW. Let the last words fall)* Inside, he's lying on his back, covered in blood. There isn't a wound on him. [BEAT]  
 **L005** — Beside him sits his bride, under her veil, with her head down, weeping.  
 
 
@@ -35,8 +36,8 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L020** — He stared at the gold ceilings. And the most powerful man at court noticed him staring.  
 **L021** — That man was Chrysaphius, a eunuch who had the emperor's ear. He invited Edeco to dinner, alone, except for an interpreter.  
 **L022** — You could live like this too, he told him. Do you ever stand guard at Attila's door?  
-**L023** — I do, said Edeco. We take turns, on certain nights. [BEAT]  
-**L024** — So kill him, said the eunuch. Come back here, and you'll be rich for life.  
+**L023** — *(LOW. Let the last words fall)* I do, said Edeco. We take turns, on certain nights. [BEAT]  
+**L024** — *(NORMAL, then LOW + SLOW at the end)* So kill him, said the eunuch. Come back here, and you'll be rich for life.  
 **L026** — Edeco agreed. He'd need fifty pounds of gold, he said, to share out among the men under him.  
 **L027** — But he couldn't carry it home now, because Attila always asked his envoys who'd given them presents, and how much.  
 **L028** — The interpreter would bring the gold later, and the emperor himself approved the plan.  
@@ -44,9 +45,9 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 
 ### MIDPOINT — THE BODYGUARD
 
-**L030** — They reached Attila's camp. And something was wrong. [BEAT]  
+**L030** — *(QUIET + SLOW. The quietest line in the video)* They reached Attila's camp. And something was wrong. [BEAT]  
 **L031** — Attila shouted at the interpreter in front of everyone. I'd put you on a stake and feed you to the birds, he said, if envoys weren't protected.  
-**L032** — He knew. He'd known from the start. Edeco had gone straight home and told him everything.  
+**L032** — *(LOW + SLOW. Cold, no anger)* He knew. He'd known from the start. Edeco had gone straight home and told him everything.  
 **L034** — We don't know why. Maybe loyalty. Maybe he'd never meant it, or he got scared on the ride home.  
 **L035** — Attila didn't kill anyone. He announced that the Romans could buy nothing in his lands except food. Then he let the interpreter go back for the gold.  
 **L037** — Months later, the interpreter came riding back. He had his young son with him, and a hundred pounds of gold.  
@@ -84,7 +85,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 
 ### CONNECT THE DOTS
 
-**L068** — At his funeral, his best riders circled the body and sang for him.  
+**L068** — *(QUIET + SLOW. Almost no voice)* At his funeral, his best riders circled the body and sang for him.  
 *(L069: THE DIRGE's voice, not you)*  
 **L070** — Look at that last part. Not by the treachery of friends. They wanted everybody to know it.  
 **L071** — They buried him at night, in coffins of gold, silver and iron. The men who dug the grave were killed, so nobody could ever tell.  
@@ -92,7 +93,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L074** — And that bodyguard, the one who turned down the gold? He seems to have had a son.  
 **L075** — Attila's secretary had a son too. His name was Orestes, and he's the man who wore that empty bag into the palace.  
 **L076** — In 475, Orestes put his boy on the throne in Italy, and that boy became the last Roman emperor in the West.  
-**L077** — The next year, a soldier took his crown. His name was Odoacer. Many historians think his father was this same Edeco. Others doubt it.  
+**L077** — *(NORMAL, then LOW + SLOW at the end)* The next year, a soldier took his crown. His name was Odoacer. Many historians think his father was this same Edeco. Others doubt it.  
 
 ### PAYOFF
 

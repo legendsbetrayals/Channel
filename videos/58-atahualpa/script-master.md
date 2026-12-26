@@ -26,7 +26,7 @@ Sources: [S1] Francisco de Xerez, *True Account of the Conquest of Peru* (1534),
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | He filled a room with gold to buy his life. They took the gold. [CLAP] LENS
+L001 FACE | He filled a room with gold to buy his life. They took the gold. [CLAP] [SAY: NORMAL first, then LOW + SLOW on "they took the gold"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a golden cup dropped on a heap of gold
  | SFX: the real clap layered with metal crashing; 0.2 s of silence
 
@@ -46,7 +46,7 @@ L005 | It took months. And the gold kept coming, higher and higher up the wall. 
  | SCENE: THE ROOM fills in fast motion, light turning from grey to gold
  | SFX: gold rushing like water, then stillness
 
-L006 FACE | He paid what may be the biggest ransom in history, and they agreed that it was settled. So why did they kill him? [QUESTION] LENS
+L006 FACE | He paid what may be the biggest ransom in history, and they agreed that it was settled. So why did they kill him? [QUESTION] [SAY: LOW. Slow down on "why did they kill him"] LENS
  | SCENE: FACE + side stage: the white line, gold just under it
  | SFX: gold settling
 
@@ -93,7 +93,7 @@ L015 | Atahualpa could have stopped them at any mountain pass. He let them come,
  | SCENE: CLIP: a thin line of riders on a cliff path, watched from above by silent figures
  | SFX: hooves on stone, a breath
 
-L016 FACE | He wanted the horses, and he planned to keep a few of the men as servants. The Spanish had plans for him as well. LENS
+L016 FACE | He wanted the horses, and he planned to keep a few of the men as servants. The Spanish had plans for him as well. [SAY: BRIGHT, then LOW on "plans for him as well"] LENS
  | SCENE: FACE + side stage: two chess players, one doesn't know he's playing
  | SFX: chess piece
 
@@ -119,7 +119,7 @@ L021 | They waited all day. One of them wrote that many of the men wet themselve
  | SCENE: CLIP: eyes in a dark doorway, a gloved hand shaking on a bridle
  | SFX: fast breathing, a horse's jingle
 
-L022 FACE | These aren't heroes. They're 168 terrified men with a trap. LENS
+L022 FACE | These aren't heroes. They're 168 terrified men with a trap. [SAY: HARD. Slow down on "terrified"] LENS
  | SCENE: FACE + side stage: a crack of light between two doors
  | SFX: breath in the dark
 
@@ -143,7 +143,7 @@ L027 | The Inca version is different. They'd offered the stranger a golden cup f
  | SCENE: SPLIT: a book falling; a golden cup tipping
  | SFX: two falls, one after the other
 
-L028 | The priest ran back, and Pizarro gave the signal. [NEAR-SILENCE] [BEAT]
+L028 | The priest ran back, and Pizarro gave the signal. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: the empty space between the litter and the dark doors
  | SFX: nothing at all, for one breath
 
@@ -151,7 +151,7 @@ L029 | VOICE: PIZARRO | "Santiago!" | [S1] (the Spanish war cry; reported by Xer
  | SCENE: every door in the square bursts open at once
  | SFX: a roar, cannon, hooves
 
-L030 | Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run. [S1][S2] [BREATH: shock]
+L030 | Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run. [S1][S2] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: EXPLAINER: red bursts out from three sides; the gold crowd jams at the gates
  | SFX: riser, cannon hit, a wall breaking
 
@@ -163,7 +163,7 @@ L032 | In about two hours, thousands of Incas were dead. Not one Spaniard was. [
  | SCENE: NUMBER: "THOUSANDS" beside "0"; the 168 COUNTER doesn't move
  | SFX: counter roll, one hollow knock
 
-L033 FACE | And Pizarro made sure that one man in that square stayed alive. He even took a cut on the hand to protect him. LENS
+L033 FACE | And Pizarro made sure that one man in that square stayed alive. He even took a cut on the hand to protect him. [SAY: LOW. Curious, slower on "stayed alive"] LENS
  | SCENE: FACE + side stage: a gloved hand between a sword and a gold collar
  | SFX: blade stopped by leather
 
@@ -197,7 +197,7 @@ L040 | In Cuzco, the Temple of the Sun was covered in it. They pulled seven hund
  | SCENE: 3D: a golden wall comes away sheet by sheet, leaving bare stone
  | SFX: crowbars, sheets ringing
 
-L041 | There was a garden there with corn made of gold, on silver stalks. [BREATH: grief] [S3]
+L041 | There was a garden there with corn made of gold, on silver stalks. [BREATH: grief] [S3] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: golden corn moving in wind, then going limp and running like water
  | SFX: chimes, a hiss, furnace
 
@@ -205,7 +205,7 @@ L042 | All of it went into furnaces. Nine of them, burning day and night. [S3]
  | SCENE: CLIP: a small golden figure softens, folds, and is gone
  | SFX: furnace roar
 
-L043 FACE | They didn't look at it. They weighed it. Almost nothing from that room exists today. LENS
+L043 FACE | They didn't look at it. They weighed it. Almost nothing from that room exists today. [SAY: QUIET. Sad and slow, soft on "almost nothing"] LENS
  | SCENE: FACE + side stage: a gold llama melts into a plain bar
  | SFX: hiss, a bar dropped
 
@@ -231,15 +231,15 @@ L048 | If the Spanish got hold of Huascar, they'd have a second emperor to play 
  | SCENE: THE ROOM: a second white line appears above the first
  | SFX: brush, coin
 
-L049 | So from his prison, Atahualpa sent an order. And his own brother was murdered on the road. [S3] [BREATH: betrayal] [DOT 4: the brother]
+L049 | So from his prison, Atahualpa sent an order. And his own brother was murdered on the road. [S3] [BREATH: betrayal] [DOT 4: the brother] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: one of the two lights on the map goes out in a river
  | SFX: a runner's feet, water, riser, hit
 
-L050 FACE | He thought that he'd removed a rival. He'd also handed the Spanish a crime that they could charge him with. [REMINDER] LENS
+L050 FACE | He thought that he'd removed a rival. He'd also handed the Spanish a crime that they could charge him with. [REMINDER] [SAY: LOW + SLOW. Drop on "charge him with"] LENS
  | SCENE: FACE + side stage: two crowns; one is taken away, the other starts to shake
  | SFX: crown rattle
 
-L051 FACE | Subscribe if you want both sides of the story, even the ugly ones. Because the room is almost full. [SUB] LENS
+L051 FACE | Subscribe if you want both sides of the story, even the ugly ones. Because the room is almost full. [SUB] [SAY: BRIGHT. Then low on "almost full"] LENS
  | SCENE: FACE + side stage: subscribe element; the gold is a hand's width from the line
  | SFX: soft low hit, gold ticking
 
@@ -261,7 +261,7 @@ L055 | A horseman's share was about ninety pounds of gold. That's a lifetime of 
  | SCENE: EXPLAINER: a soldier's yearly pay beside a wall of bars
  | SFX: coins, bars stacking
 
-L056 FACE | So Pizarro has it put in writing that the ransom is settled. And the emperor asks when he can go. [S7] LENS
+L056 FACE | So Pizarro has it put in writing that the ransom is settled. And the emperor asks when he can go. [S7] [SAY: NORMAL. Hopeful, no hint of what comes next] LENS
  | SCENE: FACE + side stage: the contract, and an open door with nobody moving
  | SFX: a door creaking
 
@@ -281,7 +281,7 @@ L060 | Pizarro sent Hernando de Soto to look for this army. It was his job to fi
  | SCENE: MAP: a small line of riders leaves Cajamarca to the north
  | SFX: hooves going away
 
-L061 | And while the emperor's friend was out of town, they killed him. [S3][S4] [BEAT] [BREATH: shock]
+L061 | And while the emperor's friend was out of town, they killed him. [S3][S4] [BEAT] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the riders' line is still moving away as a second light goes out behind it
  | SFX: riser, hit, hooves still fading
 
@@ -289,7 +289,7 @@ L062 | If there was a trial, it took less than a day. Treason, they said, and ki
  | SCENE: DOC: a list of charges; the word TREASON over a crown
  | SFX: quill racing, stamp
 
-L063 FACE | They sentenced him for killing his brother. That order was the best excuse he could have given them. [PAYOFF 4] LENS
+L063 FACE | They sentenced him for killing his brother. That order was the best excuse he could have given them. [PAYOFF 4] [SAY: LOW + SLOW. Cold on "best excuse"] LENS
  | SCENE: FACE + side stage: the smaller crown, a noose of red wool round it
  | SFX: wool pulled tight
 
@@ -301,7 +301,7 @@ L065 | So the priest offered him a deal. Be baptised, and we'll strangle you ins
  | SCENE: 3D: a dusk square, a stake, a small bowl of water
  | SFX: water, wood stacked
 
-L066 | He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533. [S1][S3] [BREATH: grief]
+L066 | He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533. [S1][S3] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: a rope lies on the ground by an overturned bowl; feathers blow across stone
  | SFX: one bell, wind, nothing
 
@@ -335,11 +335,11 @@ L073 | The invitation to dinner was a trap. The written promise was a way to kee
  | SCENE: the invitation and the contract burn at the edges, together
  | SFX: two flames
 
-L074 FACE | They killed him because he'd paid. While the gold was coming in, he was worth more than any man alive. Once it stopped, he was a problem. [ANSWER] LENS
+L074 FACE | They killed him because he'd paid. While the gold was coming in, he was worth more than any man alive. Once it stopped, he was a problem. [ANSWER] [SAY: LOW + SLOW. Heaviest line in the video, soft on "a problem"] LENS
  | SCENE: FACE + side stage: a gold bar with a line drawn on it, sliding off the scale
  | SFX: scale dropping
 
-L075 | And what happened to the winners? [BREATH: dread]
+L075 | And what happened to the winners? [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: the CHAIN OF KNIVES: three portraits in a row
  | SFX: three blades laid down
 
@@ -355,7 +355,7 @@ L078 | Three years later, Almagro's friends came for Pizarro. He was having lunc
  | SCENE: the second knife moves: PIZARRO goes dark; a chair falls; DATE "26 JUNE 1541"
  | SFX: plates, a rush of boots, a chair
 
-L079 FACE | A dinner invitation started it. And a lunch finished it. LENS
+L079 FACE | A dinner invitation started it. And a lunch finished it. [SAY: LOW. Dry, two even halves] LENS
  | SCENE: FACE + side stage: two empty plates
  | SFX: two plates set down
 
@@ -367,17 +367,17 @@ L081 | She was sent to Spain as a teenager. And with her brothers and uncles dea
  | SCENE: MAP: a ship crosses the Atlantic; a chest opens on the other side
  | SFX: sea, a lid
 
-L082 | There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone. [S6] [BREATH: justice]
+L082 | There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone. [S6] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: ARCHIVAL: the real Palace of the Conquest in Trujillo, Spain (source line), slow push to her carved face
  | SFX: riser, a full warm hit
 
-L083 FACE | The gold went across an ocean. And it ended up with the emperor's niece. LENS
+L083 FACE | The gold went across an ocean. And it ended up with the emperor's niece. [SAY: NORMAL. A small smile on "niece"] LENS
  | SCENE: FACE + side stage: a drop of gold falls into a small open hand
  | SFX: one drop, a clear ring
 
 ## PAYOFF
 
-L084 FACE | So, the verdict. [CLAP] LENS
+L084 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -385,10 +385,10 @@ L085 | On my Betrayal Index, Francisco Pizarro scores twenty-seven out of thirty
  | SCENE: INDEX: TRUST 7 · DAMAGE 10 · COLDNESS 10 = 27/30; beside MIR JAFAR 27 (video 56), ROME AND BOUDICA 26 (video 55)
  | SFX: index stamp, ladder ticks
 
-L086 FACE | If de Soto had stayed in town, would Atahualpa have lived? What do you think? LENS
+L086 FACE | If de Soto had stayed in town, would Atahualpa have lived? What do you think? [SAY: BRIGHT. A real question to one friend] LENS
  | SCENE: FACE + side stage: a rider and a chessboard; COMMENT
  | SFX: hooves, pop
 
-L087 FACE | Next: a queen writes a secret letter and hides it in a beer barrel. Her enemy reads it first. Mary, Queen of Scots. LENS
+L087 FACE | Next: a queen writes a secret letter and hides it in a beer barrel. Her enemy reads it first. Mary, Queen of Scots. [SAY: LOW, then slower on "reads it first"] LENS
  | SCENE: end screen; TEASE: a barrel bung, a tiny rolled letter
  | SFX: cork pop, paper

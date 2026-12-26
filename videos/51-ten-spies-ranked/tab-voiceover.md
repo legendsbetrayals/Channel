@@ -4,7 +4,8 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Owens (OH-enz); Sorge (ZOR-geh); Gordievsky (gor-dee-EFF-skee); Penkovsky (pen-KOFF-skee); André (AHN-dray); Fuchs (FOOKS); Montes (MON-tess); Philby (FILL-bee); Hanssen (HAN-sun)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
@@ -39,7 +40,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L021** — He was born into a KGB family. But he watched the Berlin Wall go up. Then Soviet tanks crushed Prague, and it disgusted him.  
 **L022** — So when British intelligence approached him, he said yes. By 1985, he was about to run the KGB's London station, while working for MI6.  
 **L023** — Then came the telegram: come home. In Moscow they drugged him, questioned him, and let him go, just to watch him.  
-**L024** — His way out began with a plastic shopping bag, on a street corner in Moscow.  
+**L024** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* His way out began with a plastic shopping bag, on a street corner in Moscow.  
 **L025** — He crossed the Soviet border in the boot of a car, with sniffer dogs outside.  
 **L027** — Somebody told the KGB about him. Remember that.  
 
@@ -67,7 +68,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 
 **L044** — Now look along the cabinet.  
 **L045** — Five drawers open. Five still shut. And they're not ten separate stories.  
-**L046** — One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB.  
+**L046** — *(NORMAL, then LOW + SLOW at the end)* One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB.  
 
 ### NUMBER FIVE — THE QUIET MAN
 
@@ -84,7 +85,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L056** — Colleagues called her the Queen of Cuba. And for almost seventeen years, she worked for Cuba.  
 **L057** — She never carried a document out. She memorised secrets at work, and typed them out at home.  
 **L058** — Her brother worked for the FBI. Her sister did too, and she helped catch Cuban spies.  
-**L059** — In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family.  
+**L059** — *(NORMAL, then LOW + SLOW at the end)* In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family.  
 **L060** — She'd fooled her agency and her own family. Then something she'd bought helped give her away.  
 
 ### NUMBER THREE — THE PERFECT GENTLEMAN
@@ -94,7 +95,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L064** — MI6 even put him in charge of hunting Soviet spies.  
 **L065** — In 1945, a Soviet officer in Istanbul offered to name the moles in London. The offer landed on Philby's desk.  
 **L066** — He warned Moscow first. Then he took his time getting there.  
-**L067** — Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again.  
+**L067** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again.  
 **L068** — It took an old acquaintance, and one of his closest friends, to end it.  
 
 ### NUMBER TWO — THE MAN WHO HUNTED HIMSELF
@@ -103,17 +104,17 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L071** — He was an FBI agent whose job was to catch Russian spies. He sold secrets to Moscow for more than twenty years, on and off.  
 **L072** — They paid him in cash and diamonds. He never told them his name.  
 **L073** — One letter from him named three KGB officers who were working for America. Another traitor had already named two of them. Those two were executed.  
-**L074** — Later, the FBI asked him to help find the mole. He was looking for himself. [BEAT]  
+**L074** — *(LOW. Let the last words fall)* Later, the FBI asked him to help find the mole. He was looking for himself. [BEAT]  
 **L075** — Years later, after chasing the wrong man, the FBI bought the mole's secret file. It cost around seven million dollars.  
 
 ### NUMBER ONE — THE NAME
 
-**L077** — Which leaves one drawer, and one question. [BEAT]  
+**L077** — *(QUIET + SLOW. The quietest line in the video)* Which leaves one drawer, and one question. [BEAT]  
 **L078** — Number one worked in the CIA office that ran America's spies against Moscow. Aldrich Ames.  
 **L079** — In 1985 he was drowning in debt. So he sold the Soviets a few names for fifty thousand dollars.  
 **L080** — Then, two months later, he handed over nearly everyone.  
-**L081** — At least ten of them were executed.  
-**L082** — And one of the names was a KGB colonel who'd been spying for the British in London. [BEAT]  
+**L081** — *(QUIET + SLOW. Almost no voice)* At least ten of them were executed.  
+**L082** — *(LOW. Let the last words fall)* And one of the names was a KGB colonel who'd been spying for the British in London. [BEAT]  
 **L084** — But was he the first? Moscow called Gordievsky home weeks before the day Ames says he named him.  
 **L085** — Maybe Ames got his dates wrong. Or maybe another traitor got there first, and has never been found.  
 **L086** — He bought a house and a Jaguar with that money. It still took nearly nine years to catch him.  
@@ -123,7 +124,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L088** — Sorge's helper ran Fuchs. Philby's book inspired Hanssen.  
 **L089** — But one link is stranger than all of them. After his escape, Gordievsky went to Washington to tell American intelligence what he knew.  
 **L090** — Several times, a quiet, friendly man from the CIA sat across the table and listened.  
-**L091** — Gordievsky liked him. It was Aldrich Ames.  
+**L091** — *(LOW + SLOW. Cold, no anger)* Gordievsky liked him. It was Aldrich Ames.  
 
 ### PAYOFF
 

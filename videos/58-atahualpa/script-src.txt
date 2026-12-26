@@ -24,12 +24,12 @@ Sources: [S1] Francisco de Xerez, *True Account of the Conquest of Peru* (1534),
 ===
 SAY: Atahualpa (ah-tah-WAHL-pah); Inca (ING-kuh); Pizarro (pih-ZAR-oh); Cajamarca (kah-hah-MAR-kah); Cuzco (KOOS-koh); Huascar (WASS-kar); Almagro (al-MAH-groh); Hernando de Soto (air-NAN-doh day SOH-toh); Quito (KEE-toh); Francisca (fran-THEES-kah)
 # OPENING DEVICE + COLD OPEN
-F|He filled a room with gold to buy his life. They took the gold. [CLAP]|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a golden cup dropped on a heap of gold|the real clap layered with metal crashing; 0.2 s of silence
+F|He filled a room with gold to buy his life. They took the gold. [CLAP] {SAY: NORMAL first, then LOW + SLOW on "they took the gold"}|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a golden cup dropped on a heap of gold|the real clap layered with metal crashing; 0.2 s of silence
 N|Peru, 1532. The emperor of the Incas is a prisoner. He reaches up as high as he can, and touches the wall. [S1]|CLIP: a hand with a chain at the wrist flat on grey stone; DATE "1532"|chain, palm on stone
 N|Someone marks a line there, all the way around the room. [S1]|CLIP macro: chalk drags a white line across stone blocks|chalk on stone, one low note
 N|Fill it to that line with gold, he says, and I walk free. [S1]|3D: THE ROOM, empty, the white line glowing at the height of a raised arm|the first gold cup set down, echo
 N|It took months. And the gold kept coming, higher and higher up the wall. [S1] [S3]|THE ROOM fills in fast motion, light turning from grey to gold|gold rushing like water, then stillness
-F|He paid what may be the biggest ransom in history, and they agreed that it was settled. So why did they kill him? {QUESTION}|FACE + side stage: the white line, gold just under it|gold settling
+F|He paid what may be the biggest ransom in history, and they agreed that it was settled. So why did they kill him? {QUESTION} {SAY: LOW. Slow down on "why did they kill him"}|FACE + side stage: the white line, gold just under it|gold settling
 # TRAILER (10 s)
 T|A golden litter on eighty shoulders → a priest holding out a book → a cannon mouth in a dark doorway → horses in an empty square → a furnace swallowing golden flowers → a chessboard → a rope and a cross → a sword in a dinner room → TITLE|chanting, page flutter, fuse, hooves, furnace, chess piece, rope, blade, silence, sonic logo
 # ACT 1 — THE WINNER
@@ -42,25 +42,25 @@ N|So he's just won everything. He's relaxing at some hot springs, with an army a
 N|And then he hears about some strangers on the coast. A hundred and sixty-eight of them. [S1][S3]|168 COUNTER appears, tiny on the huge empire|counter ticks, a runner's feet
 N|Their leader was Francisco Pizarro. He was in his fifties, he couldn't read, and he'd been chasing this for years. [S3]|VINTAGE CARD: Pizarro's later portrait (source line)|card drop, spurs
 N|Atahualpa could have stopped them at any mountain pass. He let them come, because he was curious. [S1][S3]|CLIP: a thin line of riders on a cliff path, watched from above by silent figures|hooves on stone, a breath
-F|He wanted the horses, and he planned to keep a few of the men as servants. The Spanish had plans for him as well.|FACE + side stage: two chess players, one doesn't know he's playing|chess piece
+F|He wanted the horses, and he planned to keep a few of the men as servants. The Spanish had plans for him as well. {SAY: BRIGHT, then LOW on "plans for him as well"}|FACE + side stage: two chess players, one doesn't know he's playing|chess piece
 # ACT 2 — THE EMPTY SQUARE
 N|In November, the Spanish came down into a valley, to a town called Cajamarca. It was almost empty. Then they looked at the hills. [S1]|chapter title in hundreds of campfires: "THE EMPTY SQUARE"; CLIP: a hillside full of white tents|wind, one horse snorting
 N|Tents, as far as they could see. At night, wrote one of them, the campfires looked like a sky full of stars. [S2]|CLIP: campfires cover a dark mountain until you can't tell them from the stars|fires crackling, far-off flutes
 N|There was no going back. They'd be killed on the road. So Pizarro invited the emperor to dinner. [S1][S2]|MAP: the 168 COUNTER in the middle of a closed gold ring; an invitation slides out of it|a door bolted, a drum
 N|Then he hid his men. Horses, soldiers and guns, all inside the long buildings around the square, waiting for one signal. [S1] {DOT 1: the invitation}|EXPLAINER: the square from above; red dots vanish into the buildings on three sides|boots running, doors pulled shut
 N|They waited all day. One of them wrote that many of the men wet themselves from fear, and didn't notice. [S2]|CLIP: eyes in a dark doorway, a gloved hand shaking on a bridle|fast breathing, a horse's jingle
-F|These aren't heroes. They're 168 terrified men with a trap.|FACE + side stage: a crack of light between two doors|breath in the dark
+F|These aren't heroes. They're 168 terrified men with a trap. {SAY: HARD. Slow down on "terrified"}|FACE + side stage: a crack of light between two doors|breath in the dark
 N|Near sunset on November 16th, he came. {UNBROKEN SHOT, 14 s} [S1]|UNBROKEN SHOT: behind the litter on eighty shoulders, sweepers clearing the road, feathers, gold, through the gate, into the empty square|singing, brooms, a gate, then no sound but feet
 N|He'd brought thousands of men, and they were almost all unarmed. He was a guest. [S1][S5]|EXPLAINER: a crowd fills the square; the weapon icons fade out|a crowd settling, silence
 N|A priest walked out alone, with a cross and a prayer book. He told the emperor to accept his God and his king. [S1]|CLIP: one small brown robe in front of a wall of feathers|sandals on stone, muttered Latin
 N|Atahualpa took the book. He'd never seen one. He looked at it, and he threw it on the ground. [S1][S2]|CLIP macro: pages flutter through the air and land in the dust|page flutter, thud, a gasp
 N|The Inca version is different. They'd offered the stranger a golden cup first, and he'd poured the drink away. So who insulted who? [S5]|SPLIT: a book falling; a golden cup tipping|two falls, one after the other
-N|The priest ran back, and Pizarro gave the signal. {NEAR-SILENCE} [BEAT]|the empty space between the litter and the dark doors|nothing at all, for one breath
+N|The priest ran back, and Pizarro gave the signal. {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|the empty space between the litter and the dark doors|nothing at all, for one breath
 V|PIZARRO|"Santiago!" [S1] (the Spanish war cry; reported by Xerez)|every door in the square bursts open at once|a roar, cannon, hooves
-N|Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run. [S1][S2] {BREATH: shock}|EXPLAINER: red bursts out from three sides; the gold crowd jams at the gates|riser, cannon hit, a wall breaking
+N|Guns, trumpets, and horses, in a walled square with two gates. People had never seen any of it, and there was nowhere to run. [S1][S2] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|EXPLAINER: red bursts out from three sides; the gold crowd jams at the gates|riser, cannon hit, a wall breaking
 N|His nobles held up the litter with their hands. When one was cut down, another stepped in, and none of them left him. [S2]|CLIP: hands reaching up to a golden frame, more hands replacing them (no gore)|shouts, wood straining, a drum slowing
 N|In about two hours, thousands of Incas were dead. Not one Spaniard was. [S1][S3]|NUMBER: "THOUSANDS" beside "0"; the 168 COUNTER doesn't move|counter roll, one hollow knock
-F|And Pizarro made sure that one man in that square stayed alive. He even took a cut on the hand to protect him.|FACE + side stage: a gloved hand between a sword and a gold collar|blade stopped by leather
+F|And Pizarro made sure that one man in that square stayed alive. He even took a cut on the hand to protect him. {SAY: LOW. Curious, slower on "stayed alive"}|FACE + side stage: a gloved hand between a sword and a gold collar|blade stopped by leather
 N|That night, they had dinner. Pizarro had kept his promise. The emperor sat next to him, in borrowed clothes. [S1]|3D: a table, two chairs, candles; smoke outside the window|plates, a chair pulled out
 V|PIZARRO|"Do not take it as an insult that you have been defeated and taken prisoner." [S1] (translated from Spanish)|a wine cup pushed across the table to a still hand|cup sliding, a distant wail
 # ACT 3 — THE WHITE LINE
@@ -69,34 +69,34 @@ N|So he made the offer. This room full of gold, up to here. Then twice over with
 N|Pizarro agreed. A clerk wrote it down, as a formal promise. Pay, and you go free. [S1][S4] {DOT 2: the written promise}|DOC: a contract by candlelight, a cross for a signature (he couldn't write)|quill, a cross scratched twice
 N|And the gold came. Llamas, day after day, over the mountains from every temple in the empire. [S1][S3] {METER 3}|MAP: threads of light run down the roads into Cajamarca; THE ROOM: knee-high|llama bells, metal pouring
 N|In Cuzco, the Temple of the Sun was covered in it. They pulled seven hundred sheets of gold off the walls. [S1][S3]|3D: a golden wall comes away sheet by sheet, leaving bare stone|crowbars, sheets ringing
-N|There was a garden there with corn made of gold, on silver stalks. {BREATH: grief} [S3]|CLIP: golden corn moving in wind, then going limp and running like water|chimes, a hiss, furnace
+N|There was a garden there with corn made of gold, on silver stalks. {BREATH: grief} [S3] {SAY: QUIET + SLOW. Almost no voice}|CLIP: golden corn moving in wind, then going limp and running like water|chimes, a hiss, furnace
 N|All of it went into furnaces. Nine of them, burning day and night. [S3]|CLIP: a small golden figure softens, folds, and is gone|furnace roar
-F|They didn't look at it. They weighed it. Almost nothing from that room exists today.|FACE + side stage: a gold llama melts into a plain bar|hiss, a bar dropped
+F|They didn't look at it. They weighed it. Almost nothing from that room exists today. {SAY: QUIET. Sad and slow, soft on "almost nothing"}|FACE + side stage: a gold llama melts into a plain bar|hiss, a bar dropped
 N|And while the room filled up, something strange happened. They began to like him. [S1][S4] {METER 5}|3D: a courtyard, a chessboard on a barrel, two shadows over it|chess pieces, a low laugh
 N|The story goes that he learned to play chess. He picked up some Spanish too. Hernando de Soto, one of the captains, became his friend. [S4] {DOT 3: the friend}|ID: HERNANDO DE SOTO, CAPTAIN (period print, source line)|chess piece, card drop
 N|They'd never met anybody like him, said one man who saw him every day. Clever, and cheerful, and nobody's fool. [S1]|QUOTE card (paraphrased from Xerez) over the chessboard; CARD "NO PORTRAIT FROM LIFE EXISTS"|soft flute
 # MIDPOINT — THE BROTHER
 N|But Atahualpa was no saint, and he had a problem. His brother was still alive. {METER 6}|chapter title across a cage of shadow: "THE BROTHER"; MAP: two lights, one in Cajamarca, one on the road from Cuzco|a chain, a slow drum
 N|If the Spanish got hold of Huascar, they'd have a second emperor to play with. And Huascar had said that he'd pay even more gold. [S3][S4]|THE ROOM: a second white line appears above the first|brush, coin
-N|So from his prison, Atahualpa sent an order. And his own brother was murdered on the road. [S3] {BREATH: betrayal} {DOT 4: the brother}|one of the two lights on the map goes out in a river|a runner's feet, water, riser, hit
-F|He thought that he'd removed a rival. He'd also handed the Spanish a crime that they could charge him with. {REMINDER}|FACE + side stage: two crowns; one is taken away, the other starts to shake|crown rattle
-F|Subscribe if you want both sides of the story, even the ugly ones. Because the room is almost full. {SUB}|FACE + side stage: subscribe element; the gold is a hand's width from the line|soft low hit, gold ticking
+N|So from his prison, Atahualpa sent an order. And his own brother was murdered on the road. [S3] {BREATH: betrayal} {DOT 4: the brother} {SAY: LOW + SLOW. Cold, no anger}|one of the two lights on the map goes out in a river|a runner's feet, water, riser, hit
+F|He thought that he'd removed a rival. He'd also handed the Spanish a crime that they could charge him with. {REMINDER} {SAY: LOW + SLOW. Drop on "charge him with"}|FACE + side stage: two crowns; one is taken away, the other starts to shake|crown rattle
+F|Subscribe if you want both sides of the story, even the ugly ones. Because the room is almost full. {SUB} {SAY: BRIGHT. Then low on "almost full"}|FACE + side stage: subscribe element; the gold is a hand's width from the line|soft low hit, gold ticking
 # ACT 4 — THE LAST HAND'S WIDTH
 N|In April 1533, more Spaniards arrived, with Pizarro's partner, Diego de Almagro. They'd missed the battle, so they'd get almost nothing from the room. [S3][S4] {METER 8}|chapter title in gold dust on a scale: "THE LAST HAND'S WIDTH"; ID: DIEGO DE ALMAGRO, PARTNER (print, source line)|hooves, a purse shaken, empty
 N|They wanted to march on Cuzco and get rich too. And they couldn't, while everybody sat here guarding one man. [S3]|MAP: a straight road to Cuzco, blocked by one small gold figure|impatient spurs, a door
 N|The melting ended that summer. It came to more than thirteen thousand pounds of gold, and twice that in silver. [S3][S4] {METER 10}|THE ROOM: gold stops a little under the white line; NUMBER: "13,420 LB"|the last cup, then a deep ringing silence
 N|A horseman's share was about ninety pounds of gold. That's a lifetime of money, for one evening's work. [S3]|EXPLAINER: a soldier's yearly pay beside a wall of bars|coins, bars stacking
-F|So Pizarro has it put in writing that the ransom is settled. And the emperor asks when he can go. [S7]|FACE + side stage: the contract, and an open door with nobody moving|a door creaking
+F|So Pizarro has it put in writing that the ransom is settled. And the emperor asks when he can go. [S7] {SAY: NORMAL. Hopeful, no hint of what comes next}|FACE + side stage: the contract, and an open door with nobody moving|a door creaking
 N|Then a rumour went round that an Inca army was on its way. Pizarro asked Atahualpa if it was true. [S1]|CLIP: two shadows on a wall, one pacing|footsteps, a held string
 N|You're always joking with me, he told Pizarro. [S1]|QUOTE card (paraphrased from Xerez) over a still outline, a chain between two hands|chain, no music
 N|How would I dare? he asked. You've got me in chains. If anybody came, you'd kill me first. [S1]|QUOTE card (paraphrased) over the chain|one low note
 N|Pizarro sent Hernando de Soto to look for this army. It was his job to find out if it was real. [S3][S4]|MAP: a small line of riders leaves Cajamarca to the north|hooves going away
-N|And while the emperor's friend was out of town, they killed him. [S3][S4] [BEAT] {BREATH: shock}|the riders' line is still moving away as a second light goes out behind it|riser, hit, hooves still fading
+N|And while the emperor's friend was out of town, they killed him. [S3][S4] [BEAT] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|the riders' line is still moving away as a second light goes out behind it|riser, hit, hooves still fading
 N|If there was a trial, it took less than a day. Treason, they said, and killing his brother, and worshipping idols. They'd burn him. [S3][S4]|DOC: a list of charges; the word TREASON over a crown|quill racing, stamp
-F|They sentenced him for killing his brother. That order was the best excuse he could have given them. {PAYOFF 4}|FACE + side stage: the smaller crown, a noose of red wool round it|wool pulled tight
+F|They sentenced him for killing his brother. That order was the best excuse he could have given them. {PAYOFF 4} {SAY: LOW + SLOW. Cold on "best excuse"}|FACE + side stage: the smaller crown, a noose of red wool round it|wool pulled tight
 N|For an Inca, burning was worse than death. Without a body, there was no next life. [S3]|EXPLAINER: a mummy wrapped in fine cloth among its family; then smoke, and an empty place|flutes, cut off
 N|So the priest offered him a deal. Be baptised, and we'll strangle you instead. [S1][S3]|3D: a dusk square, a stake, a small bowl of water|water, wood stacked
-N|He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533. [S1][S3] {BREATH: grief}|CLIP: a rope lies on the ground by an overturned bowl; feathers blow across stone|one bell, wind, nothing
+N|He took it. They gave him a Christian name, and then they did it. It was a Saturday evening, July 26th, 1533. [S1][S3] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|CLIP: a rope lies on the ground by an overturned bowl; feathers blow across stone|one bell, wind, nothing
 N|People said that Pizarro cried. [S4]|CLIP: an old man's back in a doorway|breath
 # CONNECT THE DOTS
 N|A few days later, de Soto rode back. He'd looked everywhere for that army. There wasn't one.|MAP: the riders' line comes home through an empty valley|wind in grass
@@ -105,18 +105,18 @@ N|You should've sent him to Spain, he told Pizarro. I'd have taken him there mys
 N|Even the King of Spain wasn't happy. You can't have soldiers putting a king on trial. [S4]|DOC: a royal letter, one line highlighted|wax seal, cold brass
 N|So he'd paid, and there was no army. Why kill him? {REMINDER}|THE ROOM, empty again; the white line still on the wall|one drip, echo
 N|The invitation to dinner was a trap. The written promise was a way to keep the gold coming. {PAYOFF 1} {PAYOFF 2}|the invitation and the contract burn at the edges, together|two flames
-F|They killed him because he'd paid. While the gold was coming in, he was worth more than any man alive. Once it stopped, he was a problem. {ANSWER}|FACE + side stage: a gold bar with a line drawn on it, sliding off the scale|scale dropping
-N|And what happened to the winners? {BREATH: dread}|the CHAIN OF KNIVES: three portraits in a row|three blades laid down
+F|They killed him because he'd paid. While the gold was coming in, he was worth more than any man alive. Once it stopped, he was a problem. {ANSWER} {SAY: LOW + SLOW. Heaviest line in the video, soft on "a problem"}|FACE + side stage: a gold bar with a line drawn on it, sliding off the scale|scale dropping
+N|And what happened to the winners? {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|the CHAIN OF KNIVES: three portraits in a row|three blades laid down
 N|Pizarro and his partner Almagro fell out over who owned Cuzco. In 1538, Pizarro's brother had Almagro strangled in prison. [S3]|the first knife moves: ALMAGRO goes dark; DATE "1538"|rope, a cell door
 N|Same method they'd used on the emperor.|the rope from the square, and the rope from the cell, side by side|one twist of rope, twice
 N|Three years later, Almagro's friends came for Pizarro. He was having lunch at home in Lima. They broke in and killed him. [S3]|the second knife moves: PIZARRO goes dark; a chair falls; DATE "26 JUNE 1541"|plates, a rush of boots, a chair
-F|A dinner invitation started it. And a lunch finished it.|FACE + side stage: two empty plates|two plates set down
+F|A dinner invitation started it. And a lunch finished it. {SAY: LOW. Dry, two even halves}|FACE + side stage: two empty plates|two plates set down
 N|And the fortune? This is the part I love. Pizarro had a daughter, Francisca. Her mother was an Inca princess, Atahualpa's own half-sister. [S6]|FAMILY TREE: two lines, PIZARRO and INCA, meet in one small light|two flutes becoming one
 N|She was sent to Spain as a teenager. And with her brothers and uncles dead or in prison, she became the heir to the Pizarro money. [S6]|MAP: a ship crosses the Atlantic; a chest opens on the other side|sea, a lid
-N|There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone. [S6] {BREATH: justice}|ARCHIVAL: the real Palace of the Conquest in Trujillo, Spain (source line), slow push to her carved face|riser, a full warm hit
-F|The gold went across an ocean. And it ended up with the emperor's niece.|FACE + side stage: a drop of gold falls into a small open hand|one drop, a clear ring
+N|There's a palace in his home town that she and her husband built. Her face is still on the corner of it, in stone. [S6] {BREATH: justice} {SAY: NORMAL. Calm and firm}|ARCHIVAL: the real Palace of the Conquest in Trujillo, Spain (source line), slow push to her carved face|riser, a full warm hit
+F|The gold went across an ocean. And it ended up with the emperor's niece. {SAY: NORMAL. A small smile on "niece"}|FACE + side stage: a drop of gold falls into a small open hand|one drop, a clear ring
 # PAYOFF
-F|So, the verdict. [CLAP]|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
+F|So, the verdict. [CLAP] {SAY: HARD. Three firm words, then the clap}|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, Francisco Pizarro scores twenty-seven out of thirty, level with Mir Jafar. He ate with the man, took his gold, and strangled him. [S1] [S3]|INDEX: TRUST 7 · DAMAGE 10 · COLDNESS 10 = 27/30; beside MIR JAFAR 27 (video 56), ROME AND BOUDICA 26 (video 55)|index stamp, ladder ticks
-F|If de Soto had stayed in town, would Atahualpa have lived? What do you think?|FACE + side stage: a rider and a chessboard; COMMENT|hooves, pop
-F|Next: a queen writes a secret letter and hides it in a beer barrel. Her enemy reads it first. Mary, Queen of Scots.|end screen; TEASE: a barrel bung, a tiny rolled letter|cork pop, paper
+F|If de Soto had stayed in town, would Atahualpa have lived? What do you think? {SAY: BRIGHT. A real question to one friend}|FACE + side stage: a rider and a chessboard; COMMENT|hooves, pop
+F|Next: a queen writes a secret letter and hides it in a beer barrel. Her enemy reads it first. Mary, Queen of Scots. {SAY: LOW, then slower on "reads it first"}|end screen; TEASE: a barrel bung, a tiny rolled letter|cork pop, paper

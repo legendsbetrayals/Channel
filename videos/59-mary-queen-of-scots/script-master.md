@@ -26,7 +26,7 @@ Sources: [S1] John Guy, *My Heart Is My Own: The Life of Mary Queen of Scots* (2
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | She hid her secret letters in beer barrels. Her enemies owned the beer. [CLAP] LENS
+L001 FACE | She hid her secret letters in beer barrels. Her enemies owned the beer. [CLAP] [SAY: NORMAL first, then LOW on "owned the beer"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a wooden bung hammered into a barrel
  | SFX: the real clap layered with a mallet on oak; 0.2 s of silence
 
@@ -42,11 +42,11 @@ L004 | The letter is rolled up, put in a tiny waterproof case, and hidden inside
  | SCENE: CLIP macro: a small tube slides into the hollow of a barrel's stopper
  | SFX: paper roll, cork, a slosh
 
-L005 | She thinks it's safe. But a man in London is about to decode it, and draw a little gallows on it. [S2] [BEAT]
+L005 | She thinks it's safe. But a man in London is about to decode it, and draw a little gallows on it. [S2] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP macro: a pen draws three quick lines, a gallows
  | SFX: three pen strokes, silence
 
-L006 FACE | A husband, a brother, a cousin, a son. They all let her down. So who put her on the scaffold? [QUESTION] LENS
+L006 FACE | A husband, a brother, a cousin, a son. They all let her down. So who put her on the scaffold? [QUESTION] [SAY: LOW. Count them slowly, then ask it plainly] LENS
  | SCENE: FACE + side stage: a long table, five chairs, one woman at its head
  | SFX: chairs creaking
 
@@ -73,7 +73,7 @@ L010 | She also had something that made her dangerous. Royal blood on both sides
  | SCENE: FAMILY TREE: Henry VII at the top; one branch to ELIZABETH, one to MARY
  | SFX: branches growing, two notes that don't fit together
 
-L011 FACE | Elizabeth was Anne Boleyn's daughter, the baby who should've been a boy. She's grown up now, and she doesn't share. LENS
+L011 FACE | Elizabeth was Anne Boleyn's daughter, the baby who should've been a boy. She's grown up now, and she doesn't share. [SAY: BRIGHT. Dry on "doesn't share"] LENS
  | SCENE: FACE + side stage: the pearl from video 53; channel card, WATCH THIS
  | SFX: pearl click, card slide
 
@@ -93,11 +93,11 @@ L015 | Darnley came up the private stairs and put his arm round her. Behind him 
  | SCENE: CLIP: a hand on a shoulder; steel in the doorway
  | SFX: armour on stone, laughter dying
 
-L016 | They dragged Rizzio off her skirts, and stabbed him in the next room. More than fifty wounds. [S1] [BREATH: betrayal]
+L016 | They dragged Rizzio off her skirts, and stabbed him in the next room. More than fifty wounds. [S1] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: a table goes over; the last candle is caught by a hand, and shakes (nothing else shown)
  | SFX: table crash, a scream cut off, riser, hit
 
-L017 FACE | Mary said that one man held a pistol to her stomach. And her husband was the one who'd let them in. [METER 1] LENS
+L017 FACE | Mary said that one man held a pistol to her stomach. And her husband was the one who'd let them in. [METER 1] [SAY: LOW + SLOW. Cold on "let them in"] LENS
  | SCENE: FACE + side stage: the first chair is empty
  | SFX: a chair scraped back
 
@@ -119,11 +119,11 @@ L021 | Most people blamed one man. James Hepburn, Earl of Bothwell, a hard man w
  | SCENE: ID: EARL OF BOTHWELL (miniature, source line); he sits down in the second chair
  | SFX: boots, chair
 
-L022 | Three months after the explosion, she married him. [S1] [BEAT]
+L022 | Three months after the explosion, she married him. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: two rings on a stone; gunpowder still on one of them
  | SFX: two rings set down, a long wrong note
 
-L023 FACE | Even her friends couldn't explain it. Some say she loved him. Others say he'd kidnapped her and raped her first. LENS
+L023 FACE | Even her friends couldn't explain it. Some say she loved him. Others say he'd kidnapped her and raped her first. [SAY: QUIET. Serious and careful, no drama] LENS
  | SCENE: FACE + side stage: two notes in two different hands
  | SFX: two pages turned
 
@@ -139,7 +139,7 @@ L026 | They locked her in a castle in the middle of a lake. And they put a paper
  | SCENE: 3D: a small tower on an island at dusk, one lit window
  | SFX: water, rowlocks
 
-L027 | She'd just miscarried twins. She signed. [S1] [BREATH: grief]
+L027 | She'd just miscarried twins. She signed. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: a hand signs slowly, the pen slides off the page
  | SFX: quill, a held breath, one bell
 
@@ -165,11 +165,11 @@ L032 | Her friends begged her to choose France. But Elizabeth had once sent her 
  | SCENE: CLIP macro: a plain diamond ring in an open hand
  | SFX: a bright small ring
 
-L033 | On May 16th, 1568, she crossed to England in a fishing boat. She thought she'd be there for a few weeks. [S1] [BREATH: dread]
+L033 | On May 16th, 1568, she crossed to England in a fishing boat. She thought she'd be there for a few weeks. [S1] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: CLIP: a small boat on a grey firth, a hooded woman looking forward, Scotland behind her
  | SFX: oars, gulls, riser, hit
 
-L034 FACE | She'd never leave England alive. And in nineteen years, she never once met her cousin. LENS
+L034 FACE | She'd never leave England alive. And in nineteen years, she never once met her cousin. [SAY: LOW + SLOW. Drop on "never once"] LENS
  | SCENE: FACE + side stage: two portraits, facing away
  | SFX: two frames turned to the wall
 
@@ -185,7 +185,7 @@ L037 | Elizabeth's verdict was that nothing had been proved, against anyone. Mor
  | SCENE: a door opens for one, and locks behind the other; a fourth chair empties
  | SFX: coins, a key turning
 
-L038 FACE | She'd asked for an army. She got a castle, with a guard on the door. LENS
+L038 FACE | She'd asked for an army. She got a castle, with a guard on the door. [SAY: NORMAL. Dry on "a guard on the door"] LENS
  | SCENE: FACE + side stage: the diamond ring behind bars
  | SFX: a tiny ring, a bar dropped
 
@@ -215,7 +215,7 @@ L044 | The man behind him was Sir Francis Walsingham, Elizabeth's spymaster. He'
  | SCENE: ID: SIR FRANCIS WALSINGHAM (portrait, source line)
  | SFX: card drop, a slow clock
 
-L045 FACE | He was a patient man, and he's the scariest person in this story. LENS
+L045 FACE | He was a patient man, and he's the scariest person in this story. [SAY: LOW + SLOW. Very still, no smile] LENS
  | SCENE: FACE + side stage: Walsingham's portrait, only the eyes lit
  | SFX: a watch ticking
 
@@ -227,7 +227,7 @@ L047 | All he needed was her handwriting on a murder plot. But she was cut off n
  | SCENE: EXPLAINER: every road to the house is crossed out
  | SFX: crossing pen strokes
 
-L048 | So Walsingham gave her a postman. [NEAR-SILENCE] [BEAT]
+L048 | So Walsingham gave her a postman. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: black; one barrel, in one light
  | SFX: all music out, one drip
 
@@ -241,7 +241,7 @@ L050 | He told Mary's people that he'd found a way in. Beer was delivered to the
  | SCENE: BARREL ROUTE, as she saw it: brewery, cart, cellar, her hand; all in friendly gold
  | SFX: cart wheels, a cheerful fiddle
 
-L051 | But look at who was standing at every single stop. [BREATH: shock]
+L051 | But look at who was standing at every single stop. [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: BARREL ROUTE flips to red: every stop has an eye on it
  | SFX: riser, hit, the fiddle goes flat
 
@@ -257,7 +257,7 @@ L054 | The brewer was paid by Mary, and by her jailer. And then he asked for mor
  | SCENE: EXPLAINER: one hand, two purses, a third one held out
  | SFX: two purses, a cough
 
-L055 FACE | Subscribe, if you want to see how a trap like this closes. It only needs one more person. [SUB] LENS
+L055 FACE | Subscribe, if you want to see how a trap like this closes. It only needs one more person. [SUB] [SAY: BRIGHT. Then low on "one more person"] LENS
  | SCENE: FACE + side stage: subscribe element; the gallows drawing, half finished
  | SFX: soft low hit, two pen strokes
 
@@ -291,7 +291,7 @@ L062 | VOICE: MARY | "Then shall it be time to set the six gentlemen to work." |
  | SCENE: the line in symbols, then in English
  | SFX: wooden clicks, one after another, then nothing
 
-L063 FACE | That's the sentence. In those words, she's agreed to a murder. Phelippes decoded it, and drew his gallows. LENS
+L063 FACE | That's the sentence. In those words, she's agreed to a murder. Phelippes decoded it, and drew his gallows. [SAY: LOW + SLOW. Drop on "a murder"] LENS
  | SCENE: FACE + side stage: the gallows sketch from the back of the copy (redrawn)
  | SFX: three pen strokes
 
@@ -307,7 +307,7 @@ L066 | He cut his hair and hid in the woods outside London. He rubbed walnut jui
  | SCENE: CLIP: a figure in a barn doorway, dogs' breath in cold light
  | SFX: dogs, straw
 
-L067 | He confessed to all of it. He and thirteen others were hanged, and some of them were cut open while they were still alive. [S1] [BREATH: grief]
+L067 | He confessed to all of it. He and thirteen others were hanged, and some of them were cut open while they were still alive. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: MAP: fourteen lights go out in London; a square seen from very far away
  | SFX: fourteen low bells, blending into one
 
@@ -329,7 +329,7 @@ L071 | She told them that she wasn't English, so she couldn't be a traitor. And 
  | SCENE: QUOTE card (paraphrased) across the empty throne
  | SFX: a voice's echo, a cough
 
-L072 FACE | She was right about the law. She was lying about the letter. And they'd forged part of it. Nobody in that room was clean. LENS
+L072 FACE | She was right about the law. She was lying about the letter. And they'd forged part of it. Nobody in that room was clean. [SAY: NORMAL. Fair to both sides, low on "nobody"] LENS
  | SCENE: FACE + side stage: three stamps: UNFAIR, GUILTY, FORGED
  | SFX: three stamps
 
@@ -337,7 +337,7 @@ L073 | Her last hope was James. He was the King of Scots now, a grown man of twe
  | SCENE: ID: JAMES VI, KING OF SCOTS (portrait, source line); he's sitting in the last chair
  | SFX: chair creak, a thin hopeful string
 
-L074 | He'd been taken from her when he was ten months old. He'd been taught to hate her. And that July, he'd signed a treaty with Elizabeth. [S1] [BREATH: betrayal]
+L074 | He'd been taken from her when he was ten months old. He'd been taught to hate her. And that July, he'd signed a treaty with Elizabeth. [S1] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: CALENDAR: JULY 1586: two events a few days apart: JAMES SIGNS, MARY WRITES
  | SFX: two pens at once, riser, hit
 
@@ -345,7 +345,7 @@ L075 | She was writing to be rescued. The same month, her son was selling his fr
  | SCENE: coins cross the Scottish border; the last chair is empty
  | SFX: coins, the last chair scraped back
 
-L076 FACE | He did write to ask for her life. He also let London know that he wouldn't go to war for it. LENS
+L076 FACE | He did write to ask for her life. He also let London know that he wouldn't go to war for it. [SAY: LOW. Slow and cold on "wouldn't go to war"] LENS
  | SCENE: FACE + side stage: a letter in one hand, a purse in the other
  | SFX: paper, coins
 
@@ -363,7 +363,7 @@ L079 | Her secretaries wrote to Mary's jailer, Sir Amias Paulet. The Queen was d
  | SCENE: DOC: the letter, "shorten the life" highlighted; ID: SIR AMIAS PAULET
  | SFX: quill, a cold draught
 
-L080 FACE | She was asking him to murder a prisoner in her bed. So that she wouldn't have to. LENS
+L080 FACE | She was asking him to murder a prisoner in her bed. So that she wouldn't have to. [SAY: QUIET. Slow, horrified] LENS
  | SCENE: FACE + side stage: a pillow, a signed warrant
  | SFX: cloth, paper
 
@@ -391,7 +391,7 @@ L086 | VOICE: MARY | "I am to be executed like a criminal at eight in the mornin
  | SCENE: her handwriting, still steady
  | SFX: quill, breath
 
-L087 FACE | She's got six hours left. She spends some of them making sure that her servants will get paid. LENS
+L087 FACE | She's got six hours left. She spends some of them making sure that her servants will get paid. [SAY: QUIET. Gentle on "her servants"] LENS
  | SCENE: FACE + side stage: a row of small purses, each with a name
  | SFX: small purses set down, one by one
 
@@ -405,7 +405,7 @@ L089 | Her women took off the black dress. Underneath, she was wearing dark red.
  | SCENE: CLIP: black cloth falls to the floor; red fills the frame
  | SFX: heavy cloth, a gasp through the hall
 
-L090 FACE | She'd planned that. They'd taken everything else, so she picked the last picture herself. LENS
+L090 FACE | She'd planned that. They'd taken everything else, so she picked the last picture herself. [SAY: NORMAL. With respect, slow on "herself"] LENS
  | SCENE: FACE + side stage: a black dress folding down to red
  | SFX: cloth
 
@@ -413,7 +413,7 @@ L091 | She knelt, and said a prayer out loud in English, over the crucifix. Then
  | SCENE: CLIP: two hands round a small ivory cross
  | SFX: a hall holding its breath
 
-L092 | The executioner missed. It took a second stroke, and then a bit more. [S3] [BREATH: grief] [BEAT]
+L092 | The executioner missed. It took a second stroke, and then a bit more. [S3] [BREATH: grief] [BEAT] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: black screen; the fire's light moves on a wall
  | SFX: two dull sounds far away, a fire crackling
 
@@ -425,7 +425,7 @@ L094 | Then someone noticed that her skirts were moving. It was her little dog. 
  | SCENE: CLIP: a small dog's nose under the edge of red cloth
  | SFX: a whimper, one woman crying
 
-L095 FACE | Three hundred people came to watch. The one who wouldn't leave her was a dog. LENS
+L095 FACE | Three hundred people came to watch. The one who wouldn't leave her was a dog. [SAY: QUIET. Soft and slow, almost a whisper on "a dog"] LENS
  | SCENE: FACE + side stage: the long table; every chair empty; a small dog by hers
  | SFX: small paws on wood
 
@@ -455,7 +455,7 @@ L101 | And a son, who took the money. [PAYOFF 2]
  | SCENE: the last chair, a purse on it
  | SFX: coins settling
 
-L102 FACE | Everyone pushed her one step closer, but only one of them could sign it. Elizabeth did, and then she blamed her secretary. [ANSWER] LENS
+L102 FACE | Everyone pushed her one step closer, but only one of them could sign it. Elizabeth did, and then she blamed her secretary. [ANSWER] [SAY: HARD. Then low on "blamed her secretary"] LENS
  | SCENE: FACE + side stage: a queen's hand, black to the wrist
  | SFX: ink dripping
 
@@ -467,7 +467,7 @@ L104 | It was James. Mary's boy got both crowns. [S8]
  | SCENE: MAP: Scotland and England take one colour; DATE "1603"
  | SFX: two crowns, one click
 
-L105 | He had his mother's body brought to Westminster Abbey. He gave her a tomb across the aisle from Elizabeth's. And he made it bigger. [S8] [BREATH: justice]
+L105 | He had his mother's body brought to Westminster Abbey. He gave her a tomb across the aisle from Elizabeth's. And he made it bigger. [S8] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: ARCHIVAL: both real tombs (source lines), the camera gliding from one to the other
  | SFX: stone dragged, riser, choir hit
 
@@ -475,13 +475,13 @@ L106 | Elizabeth has no descendants. But every king and queen of Britain since t
  | SCENE: FAMILY TREE pours down through four centuries to today
  | SFX: a rush of small bells
 
-L107 FACE | She'd stitched it into her cloth, in prison, years before. In my end is my beginning. [PAYOFF 4] LENS
+L107 FACE | She'd stitched it into her cloth, in prison, years before. In my end is my beginning. [PAYOFF 4] [SAY: QUIET. Slow, give every word of the motto its own space] LENS
  | SCENE: FACE + side stage: the last stitch pulled tight
  | SFX: thread, a music box playing its last note
 
 ## PAYOFF
 
-L108 FACE | So, the verdict. [CLAP] LENS
+L108 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -489,10 +489,10 @@ L109 | On my Betrayal Index, Elizabeth scores twenty-four out of thirty. She nev
  | SCENE: INDEX: TRUST 7 · DAMAGE 8 · COLDNESS 9 = 24/30; beside PIZARRO 27 (video 58), MENTEITH 22 (video 57)
  | SFX: index stamp, ladder ticks
 
-L110 FACE | Who hurt her most: the cousin who signed, or the son who took the money? Give me your vote. LENS
+L110 FACE | Who hurt her most: the cousin who signed, or the son who took the money? Give me your vote. [SAY: NORMAL. Give both choices the same weight] LENS
  | SCENE: FACE + side stage: a pen and a purse; COMMENT
  | SFX: pen, coins, pop
 
-L111 FACE | Next: an old poet, the last emperor of India, gives himself up for a promise. Bahadur Shah Zafar. LENS
+L111 FACE | Next: an old poet, the last emperor of India, gives himself up for a promise. Bahadur Shah Zafar. [SAY: LOW, then slower on "for a promise"] LENS
  | SCENE: end screen; TEASE: an old hand on a palace balcony rail, smoke over Delhi
  | SFX: a prayer call far off, cannon

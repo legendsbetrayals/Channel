@@ -31,7 +31,7 @@ Sources: [S1] *Global Security and Intelligence Studies*, "Double Agent Snow" (2
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | Ten spies. And one of them sold out another one on this list. [CLAP] LENS
+L001 FACE | Ten spies. And one of them sold out another one on this list. [CLAP] [SAY: HARD. Clean and confident, stop dead before the clap] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to ten steel drawers slamming shut in a wave
  | SFX: the real clap layered with a steel slam; 0.2 s of silence
 
@@ -47,7 +47,7 @@ L004 | One of the people who sold him is on this list too. [DOT 1: who named the
  | SCENE: CABINET: ten numbered drawers in the dark; a red thread hangs from one of them
  | SFX: ten brass clicks, thread pulled tight
 
-L005 FACE | So as we count down, ask yourself: which of these spies gave up the other? [QUESTION] LENS
+L005 FACE | So as we count down, ask yourself: which of these spies gave up the other? [QUESTION] [SAY: NORMAL. Slow down on "gave up the other"] LENS
  | SCENE: FACE + side stage: ten question marks, two of them turn red
  | SFX: whoosh in, two low hits
 
@@ -82,7 +82,7 @@ L011 | Britain locked him up again, without a trial, for the rest of the war. [S
  | SCENE: CLIP: a grey moorland prison in fog, a gate closing
  | SFX: wind, iron gate
 
-L012 FACE | Had he sold out Britain as well? His full video opens the case. LENS
+L012 FACE | Had he sold out Britain as well? His full video opens the case. [SAY: LOW. A doubt, eyebrows still] LENS
  | SCENE: FACE + side stage: drawer 10 rolls half open; inside, the real thumbnail of the Agent Snow video
  | SFX: drawer roll, brass click
 
@@ -112,7 +112,7 @@ L018 | That autumn, Japan caught him. According to a Japanese general, Tokyo the
  | SCENE: three chess pawns slide across a map from Tokyo to Moscow, and stop
  | SFX: three slides, silence
 
-L019 FACE | So what did Moscow say? If the general was right, it's the coldest line in his video. LENS
+L019 FACE | So what did Moscow say? If the general was right, it's the coldest line in his video. [SAY: LOW + SLOW. Drop on "coldest line"] LENS
  | SCENE: FACE + side stage: drawer 9 half open; the real thumbnail of the Sorge video; an empty reply slip in front of it
  | SFX: drawer roll, brass click
 
@@ -134,7 +134,7 @@ L023 | Then came the telegram: come home. In Moscow they drugged him, questioned
  | SCENE: CLIP macro: a glass of brandy tilts, the light in it goes cloudy; a lens iris closes
  | SFX: glass, breath, camera shutter
 
-L024 | His way out began with a plastic shopping bag, on a street corner in Moscow. [S3] [BREATH: dread]
+L024 | His way out began with a plastic shopping bag, on a street corner in Moscow. [S3] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: CLIP: a man's hand holds a supermarket bag on a grey street, traffic blurs past
  | SFX: traffic falls away, one pulse
 
@@ -142,7 +142,7 @@ L025 | He crossed the Soviet border in the boot of a car, with sniffer dogs outs
  | SCENE: CLIP: a dark car boot from inside, a thin line of light, a dog's shadow crossing it
  | SFX: dog panting, boots on gravel
 
-L026 FACE | So what stopped the dogs? I promise you won't guess it. LENS
+L026 FACE | So what stopped the dogs? I promise you won't guess it. [SAY: BRIGHT. Almost a smile, like a dare] LENS
  | SCENE: FACE + side stage: drawer 8 half open; the real thumbnail of the Gordievsky video; a dog's nose at the gap
  | SFX: sniffing, drawer roll, brass click
 
@@ -180,7 +180,7 @@ L034 | He had an emergency code that meant a Soviet attack was coming. After his
  | SCENE: a black telephone on a night desk; its cord runs off into the dark
  | SFX: three rings, breathing on the line
 
-L035 FACE | In the wrong hands, that code could've started a war. His full video shows who answered the call. LENS
+L035 FACE | In the wrong hands, that code could've started a war. His full video shows who answered the call. [SAY: LOW. Slow down on "started a war"] LENS
  | SCENE: FACE + side stage: drawer 7 half open; the real thumbnail of the Penkovsky video; an old phone ringing inside
  | SFX: phone ring, drawer roll, brass click
 
@@ -214,7 +214,7 @@ L042 | At Saratoga there's a monument to his wounded leg. It calls him the most 
  | SCENE: ARCHIVAL: the real Boot Monument (source line); the camera searches the inscription and stops on nothing
  | SFX: wind, a chisel stops
 
-L043 FACE | Arnold got away. The man with the papers wasn't so lucky. LENS
+L043 FACE | Arnold got away. The man with the papers wasn't so lucky. [SAY: QUIET. Let "wasn't so lucky" fall away] LENS
  | SCENE: FACE + side stage: drawer 6 half open; the real thumbnail of the Benedict Arnold video
  | SFX: drawer roll, brass click
 
@@ -228,11 +228,11 @@ L045 | Five drawers open. Five still shut. And they're not ten separate stories.
  | SCENE: the same shot continues to drawers 5, 4, 3, 2, 1; the red thread runs behind all of them
  | SFX: thread sliding on steel
 
-L046 | One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB. [BREATH: shock]
+L046 | One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB. [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the thread snaps tight between three pairs of drawers
  | SFX: riser, three thread snaps, hit
 
-L047 FACE | Subscribe if you like seeing how these stories connect. The top five are worse. [SUB] LENS
+L047 FACE | Subscribe if you like seeing how these stories connect. The top five are worse. [SUB] [SAY: BRIGHT. Friendly, then drop on "worse"] LENS
  | SCENE: FACE + side stage: subscribe element; drawers 5 to 1 shake
  | SFX: soft low hit
 
@@ -262,7 +262,7 @@ L053 | So the only man who could convict Klaus Fuchs was Klaus Fuchs. [S7]
  | SCENE: two chairs in a plain room, Fuchs's photo pinned above both of them
  | SFX: clock, one low note
 
-L054 FACE | How they got him to talk is the best part of his video. LENS
+L054 FACE | How they got him to talk is the best part of his video. [SAY: NORMAL. Lean in, as if to a friend] LENS
  | SCENE: FACE + side stage: drawer 5 half open; the real thumbnail of the Fuchs video; two teacups in front of it
  | SFX: cup set down, drawer roll, brass click
 
@@ -284,7 +284,7 @@ L058 | Her brother worked for the FBI. Her sister did too, and she helped catch 
  | SCENE: FAMILY TREE: three silhouettes, two with FBI badges, one with a shortwave radio
  | SFX: badge clicks, static
 
-L059 | In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family. [S8] [BREATH: shock]
+L059 | In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family. [S8] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: 3D: a holiday dinner table, one chair lit from above (no faces)
  | SFX: cutlery stops, one deep hit
 
@@ -292,7 +292,7 @@ L060 | She'd fooled her agency and her own family. Then something she'd bought h
  | SCENE: DOC: a shopping receipt with one line blacked out
  | SFX: till roll, marker squeak
 
-L061 FACE | So what had she bought? It was sitting in her flat. LENS
+L061 FACE | So what had she bought? It was sitting in her flat. [SAY: NORMAL. Curious, slower on "sitting in her flat"] LENS
  | SCENE: FACE + side stage: drawer 4 half open; the real thumbnail of the Ana Montes video; a question mark in shortwave static
  | SFX: static, drawer roll, brass click
 
@@ -318,7 +318,7 @@ L066 | He warned Moscow first. Then he took his time getting there. [S9]
  | SCENE: CLIP: a hand turns a ringing telephone face down, a clock behind it
  | SFX: bell muffled, a slow clock
 
-L067 | Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again. [S9] [BREATH: dread]
+L067 | Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again. [S9] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: CLIP: an airfield at dusk, a stretcher carried to a plane, a face wrapped in white (wide)
  | SFX: propellers, a held string note
 
@@ -326,7 +326,7 @@ L068 | It took an old acquaintance, and one of his closest friends, to end it. [
  | SCENE: SPLIT: a woman's gloved hands on a teacup; a man's back at a Beirut window
  | SFX: cup, ceiling fan
 
-L069 FACE | That last meeting, friend against friend, is in our Cambridge Five video. LENS
+L069 FACE | That last meeting, friend against friend, is in our Cambridge Five video. [SAY: LOW. Slow down on "friend against friend"] LENS
  | SCENE: FACE + side stage: drawer 3 half open; the real thumbnail of the Cambridge Five video; two whisky glasses
  | SFX: ice in a glass, drawer roll, brass click
 
@@ -348,7 +348,7 @@ L073 | One letter from him named three KGB officers who were working for America
  | SCENE: DOC: the real letter; three red circles, and two of them go dark
  | SFX: typing, three hits, two lights out
 
-L074 | Later, the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT]
+L074 | Later, the FBI asked him to help find the mole. He was looking for himself. [S10] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: 3D: a man at a desk of files; every file opens on a mirror (from behind)
  | SFX: page turns, a glass ring
 
@@ -356,13 +356,13 @@ L075 | Years later, after chasing the wrong man, the FBI bought the mole's secre
  | SCENE: NUMBER: "$7,000,000"; a parcel crosses a hotel table
  | SFX: counter roll, parcel slide
 
-L076 FACE | So what was in that parcel? A tape, and a bin bag. That's all it took. LENS
+L076 FACE | So what was in that parcel? A tape, and a bin bag. That's all it took. [SAY: NORMAL. Short stops: tape, bin bag, that's all] LENS
  | SCENE: FACE + side stage: drawer 2 half open; the real thumbnail of the Hanssen video; a black bag in front of it
  | SFX: bag rustle, drawer roll, brass click
 
 ## NUMBER ONE — THE NAME
 
-L077 | Which leaves one drawer, and one question. [NEAR-SILENCE] [BEAT]
+L077 | Which leaves one drawer, and one question. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: all music out; drawer 1 alone in a single light, the red thread shut inside it
  | SFX: room tone only
 
@@ -378,15 +378,15 @@ L080 | Then, two months later, he handed over nearly everyone. [S11]
  | SCENE: CLIP: a plastic bag of papers passed under a restaurant table, bread and cutlery above
  | SFX: restaurant murmur, paper weight
 
-L081 | At least ten of them were executed. [S11] [BREATH: grief]
+L081 | At least ten of them were executed. [S11] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: MAP: Moscow; ten green lights blink off in rhythm
  | SFX: a radio channel closing, ten times
 
-L082 | And one of the names was a KGB colonel who'd been spying for the British in London. [S3] [S12] [BEAT]
+L082 | And one of the names was a KGB colonel who'd been spying for the British in London. [S3] [S12] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: the thread pulls out of drawer 1 and flies across the cabinet to drawer 8
  | SFX: thread whips the length of the wall, deep hit
 
-L083 FACE | Oleg Gordievsky. Number one sold number eight to the KGB. [ANSWER] [PAYOFF 1] LENS
+L083 FACE | Oleg Gordievsky. Number one sold number eight to the KGB. [ANSWER] [PAYOFF 1] [SAY: LOW + SLOW. One sentence at a time, cold on "sold"] LENS
  | SCENE: FACE + side stage: drawers 1 and 8 side by side, the thread tight between them
  | SFX: two locks, one hit
 
@@ -402,7 +402,7 @@ L086 | He bought a house and a Jaguar with that money. It still took nearly nine
  | SCENE: SCALES: "SALARY" on one side, a Jaguar and a house on the other; they crash down
  | SFX: metal creak, crash
 
-L087 FACE | How they finally got him is in his full video. LENS
+L087 FACE | How they finally got him is in his full video. [SAY: BRIGHT. Pick up speed] LENS
  | SCENE: FACE + side stage: drawer 1 half open; the real thumbnail of the Aldrich Ames video; a car key in front of it
  | SFX: key jingle, drawer roll, brass click
 
@@ -420,17 +420,17 @@ L090 | Several times, a quiet, friendly man from the CIA sat across the table an
  | SCENE: 3D: a plain meeting room, two chairs facing, a glass of water between them (from behind)
  | SFX: chair scrape, strip light hum
 
-L091 | Gordievsky liked him. It was Aldrich Ames. [S13] [BREATH: betrayal]
+L091 | Gordievsky liked him. It was Aldrich Ames. [S13] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: Ames's real photo drops onto the empty chair; every thread on the wall goes tight
  | SFX: hit, total stop, one breath
 
-L092 FACE | He sat facing the man he'd sold to the KGB, and never showed a thing. LENS
+L092 FACE | He sat facing the man he'd sold to the KGB, and never showed a thing. [SAY: LOW + SLOW. Almost a whisper on "never showed a thing"] LENS
  | SCENE: FACE + side stage: two empty chairs, the red thread tied between them
  | SFX: thread creak, one low note
 
 ## PAYOFF
 
-L093 FACE | So, the verdict. [CLAP] LENS
+L093 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -438,10 +438,10 @@ L094 | On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the 
  | SCENE: INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 9 = 29/30; ladder of ten: HANSSEN 28, PHILBY 27, MONTES 26, FUCHS 25, ARNOLD 24, PENKOVSKY 20, GORDIEVSKY 19, SORGE 17, SNOW 16
  | SFX: index stamp, ladder ticks
 
-L095 FACE | Who's your number one? Tell me why. All ten full stories are linked below. LENS
+L095 FACE | Who's your number one? Tell me why. All ten full stories are linked below. [SAY: BRIGHT. Talk to one friend] LENS
  | SCENE: FACE + side stage: the ten drawers as a small ladder, an arrow pointing down
  | SFX: ten light ticks, pop
 
-L096 FACE | Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. LENS
+L096 FACE | Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. [SAY: LOW, then faster. Say "Spartacus" slowly] LENS
  | SCENE: end screen: left box the Aldrich Ames video, right box the spy playlist; TEASE: a kitchen spit glowing red
  | SFX: metal scrape, a crowd rising

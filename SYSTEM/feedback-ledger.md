@@ -53,3 +53,7 @@
 ### Script 51 (creator, 25 Dec 2026)
 - List videos ("top 10") are compilations of stories the channel already has as full videos: told faster, each one leading to its full video. New people get their own full video first ("each spy different full story").
 - YouTube allows 5 cards per video, only to public videos. End each story on an open question, not on "go and watch" every time.
+
+### Performance notes in scripts (creator, 26 Dec 2026)
+- "introduce these instructions in the script as well of my face cam": every FACE line, and the dark lines in the voiceover, carry a short note on how to say it, `{SAY: LOW + SLOW. Drop on "sold"}`. build_script.py fails a FACE line without one. Mix dark and bright lines so there is contrast.
+- Pauses before twists are made in the edit, not by him.

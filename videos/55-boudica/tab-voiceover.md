@@ -4,7 +4,8 @@
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Boudica (BOO-dih-kuh); Prasutagus (prah-SOO-tah-gus); Iceni (eye-SEE-nee); Catus (KAT-us); Suetonius (swee-TOH-nee-us); Tacitus (TASS-ih-tus); Dio (DYE-oh); Seneca (SEN-ih-kuh); Classicianus (klah-sih-kee-AH-nus); Verulamium (veh-roo-LAY-mee-um); Anglesey (ANG-gul-see)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
-**[BEAT]** = one full breath of silence.
+**[BEAT]** = one full breath of silence.  
+**How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 
 ### OPENING DEVICE + COLD OPEN
@@ -12,7 +13,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L002** — There's a layer of red ash under the streets of London. Builders still hit it when they dig deep enough.  
 **L003** — It's what's left of the whole city, from the year 60 or 61. One woman did that.  
 **L004** — A few months earlier, she'd been one of Rome's friends.  
-**L005** — Then Rome took her kingdom, and had her whipped. [BEAT]  
+**L005** — *(LOW. Let the last words fall)* Then Rome took her kingdom, and had her whipped. [BEAT]  
 
 
 
@@ -22,10 +23,10 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L008** — One of those kings was Prasutagus. His people were the Iceni, in what's now Norfolk. He was rich, he was loyal, and he was dying.  
 **L009** — He had a wife, Boudica, and two daughters. So he wrote a careful will. His girls would inherit, together with the emperor, Nero.  
 **L010** — He thought that would keep them safe.  
-**L012** — It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs.  
+**L012** — *(NORMAL, then LOW + SLOW at the end)* It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs.  
 **L013** — Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves.  
 **L014** — Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves.  
-**L015** — Boudica was whipped. Her daughters were raped. [BEAT]  
+**L015** — *(QUIET + SLOW. The quietest line in the video)* Boudica was whipped. Her daughters were raped. [BEAT]  
 
 ### ACT 2 — THE TOWN WITH NO WALLS
 
@@ -36,7 +37,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L021** — She let a hare run from the fold of her dress, he says. It ran the lucky way, and the whole crowd shouted.  
 **L022** — Colchester had no walls, because nobody had thought it would need any. So the town asked the money man for help.  
 **L023** — He sent two hundred men, without proper weapons.  
-**L025** — The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days.  
+**L025** — *(NORMAL. Calm and firm)* The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days.  
 **L026** — Part of the Ninth Legion marched to save the town. Its foot soldiers were wiped out. Only the cavalry got away.  
 **L027** — And the money man? He got on a ship to Gaul.  
 
@@ -46,8 +47,8 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L029** — The governor, Suetonius Paulinus, had been on the island of Anglesey, killing druids. He raced back down the road to London.  
 **L030** — London wasn't a grand city yet. It was a busy new trading town, full of merchants and ships. And it was right in her path.  
 **L031** — People there must have seen his helmets, and hoped they were saved.  
-**L032** — He looked at the town, and he counted his men. Then he did the sum. [BEAT]  
-**L033** — He decided to leave London to her, to save the rest of the province.  
+**L032** — *(LOW. Let the last words fall)* He looked at the town, and he counted his men. Then he did the sum. [BEAT]  
+**L033** — *(LOW + SLOW. Cold, no anger)* He decided to leave London to her, to save the rest of the province.  
 **L035** — Whoever could keep up went with him. Many women, the old, and people who loved the place were left behind.  
 **L036** — She burned it. Then she burned a third town, Verulamium, which is now St Albans.  
 **L037** — Tacitus puts the dead at about seventy thousand. That number can't be checked. But he says that her army took no prisoners.  
@@ -63,8 +64,8 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L046** — Then they came on, tens of thousands of them, into a space that got tighter with every step.  
 **L047** — The Romans waited until they couldn't miss. Then they threw everything they had.  
 **L048** — Then the Romans came forward in a wedge, and her front line broke. People turned to run.  
-**L049** — And behind them were the wagons. [BEAT]  
-**L050** — They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that.  
+**L049** — *(LOW. Let the last words fall)* And behind them were the wagons. [BEAT]  
+**L050** — *(QUIET + SLOW. Almost no voice)* They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that.  
 
 ### ACT 4 — NO GRAVE
 
@@ -83,7 +84,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L063** — And when it blew up, the man who'd started it sailed away. The people who paid for it were the ones left behind in London.  
 **L064** — But somebody in Rome's own government saw it. When the money man fled, they sent a replacement, called Classicianus.  
 **L065** — He looked at the killing, and wrote to the emperor. Remove this governor, he said, or the war will never end.  
-**L066** — Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped.  
+**L066** — *(NORMAL. Calm and firm)* Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped.  
 **L067** — In 1852, workmen in London dug up a piece of a huge old tombstone. Later they found the rest. It's in the British Museum today.  
 **L068** — It's his. The tax man who asked Rome to stop. His wife put it up, and she was the daughter of a chief from Gaul.  
 

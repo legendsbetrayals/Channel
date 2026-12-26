@@ -26,7 +26,7 @@ Sources: [S1] Fiona Watson, "The Hunt for William Wallace", *History Today*, and
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | Braveheart left out the man who sold William Wallace. [CLAP] LENS
+L001 FACE | Braveheart left out the man who sold William Wallace. [CLAP] [SAY: HARD. Slow down on "sold William Wallace"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to an iron latch lifting in the dark
  | SFX: the real clap layered with an iron latch; 0.2 s of silence
 
@@ -38,11 +38,11 @@ L003 | For seven years, the English have hunted him with armies. He's beaten the
  | SCENE: HUNT MAP: red lines cross Scotland again and again and miss
  | SFX: hooves passing, fading
 
-L004 | Tonight, there are men outside. They've come to sell him to the English. And they're Scots. [S1][S4] [BEAT]
+L004 | Tonight, there are men outside. They've come to sell him to the English. And they're Scots. [S1][S4] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: mailed hands on wet grass, a lantern covered with a cloak
  | SFX: a breath, wet leather
 
-L005 FACE | The strongest king in Britain couldn't find him. So who gave Wallace away? [QUESTION] LENS
+L005 FACE | The strongest king in Britain couldn't find him. So who gave Wallace away? [QUESTION] [SAY: LOW. Slow down on "gave Wallace away"] LENS
  | SCENE: FACE + side stage: a wax seal with no name on it
  | SFX: a seal pressed, slow peel
 
@@ -69,7 +69,7 @@ L009 | Then he made the Scottish lords swear loyalty to him, and seal it in wax.
  | SCENE: EXPLAINER: a long parchment unrolls, wax seals stamping down it like rain
  | SFX: dozens of wax stamps
 
-L010 FACE | The big men of Scotland had already signed, and the nobody hadn't. That's going to matter. LENS
+L010 FACE | The big men of Scotland had already signed, and the nobody hadn't. That's going to matter. [SAY: NORMAL. Then low on "going to matter"] LENS
  | SCENE: FACE + side stage: a row of seals with one empty string
  | SFX: a string swinging
 
@@ -85,7 +85,7 @@ L013 | He let about half of them cross. Then he attacked. [S1]
  | SCENE: EXPLAINER: red dots stream over the line; at the halfway mark a blue wall drops
  | SFX: count of hooves, a horn
 
-L014 | The rest could only watch from the other side. It was one of the worst defeats an English army ever had in Scotland. [S1] [BREATH: victory]
+L014 | The rest could only watch from the other side. It was one of the worst defeats an English army ever had in Scotland. [S1] [BREATH: victory] [SAY: BRIGHT. Faster and rising]
  | SCENE: CLIP: riders turning on a broken bridge, water full of shields
  | SFX: timber breaking, riser, hit, water
 
@@ -93,7 +93,7 @@ L015 | The Scots knighted him, and made him Guardian of Scotland. The nobody was
  | SCENE: the tiny name in the corner grows until it fills the tree; a seal stamps GUARDIAN
  | SFX: sword on shoulder, seal
 
-L016 FACE | And the great lords had to take orders from a man they wouldn't have invited to dinner. LENS
+L016 FACE | And the great lords had to take orders from a man they wouldn't have invited to dinner. [SAY: BRIGHT. Enjoy the joke] LENS
  | SCENE: FACE + side stage: a long table, one plain stool at its head
  | SFX: chairs scraping back
 
@@ -127,7 +127,7 @@ L023 | In February 1304, nearly all of Scotland's leaders surrendered to Edward.
  | SCENE: EXPLAINER: blue shields on the map turn over, one after another, showing red backs
  | SFX: shields flipping like dominoes
 
-L024 FACE | They all got terms. They kept their land and their lives. There was one name left off the deal. LENS
+L024 FACE | They all got terms. They kept their land and their lives. There was one name left off the deal. [SAY: LOW + SLOW. Drop on "one name"] LENS
  | SCENE: FACE + side stage: a long list, the last line blank
  | SFX: quill stops
 
@@ -149,19 +149,19 @@ L028 | Then his own country turned on him. In March 1304, a parliament met at St
  | SCENE: chapter title on a parliament door: "THE LAW OF SCOTLAND"; 3D: a stone hall, benches of furs and swords
  | SFX: doors, a staff on stone
 
-L029 | They call for William Wallace to appear. He doesn't. [NEAR-SILENCE] [BEAT]
+L029 | They call for William Wallace to appear. He doesn't. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: an empty space in the middle of the hall, dust in the light
  | SFX: all music out, one cough
 
-L030 | So they declare him an outlaw, just as Edward wants. The law of his own land won't protect him now. [S1] [BREATH: betrayal] [DOT 2: the outlaw vote]
+L030 | So they declare him an outlaw, just as Edward wants. The law of his own land won't protect him now. [S1] [BREATH: betrayal] [DOT 2: the outlaw vote] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: dozens of seals crash down on one sheet of parchment
  | SFX: riser, a storm of wax stamps, hit
 
-L031 FACE | Six years earlier, they'd made him Guardian of Scotland. Same men, some of them. Same seals. LENS
+L031 FACE | Six years earlier, they'd made him Guardian of Scotland. Same men, some of them. Same seals. [SAY: LOW. Slow and bitter on "same seals"] LENS
  | SCENE: FACE + side stage: two documents side by side, the same red seal on both
  | SFX: two stamps, in time
 
-L032 FACE | That's the scene the film should've had. Subscribe, because Edward isn't finished. [SUB] LENS
+L032 FACE | That's the scene the film should've had. Subscribe, because Edward isn't finished. [SUB] [SAY: BRIGHT. Then low on "isn't finished"] LENS
  | SCENE: FACE + side stage: subscribe element, a reel of film catching fire
  | SFX: soft low hit
 
@@ -173,7 +173,7 @@ L034 | He'd watch them until twenty days after Christmas. Whoever did most to ca
  | SCENE: CALENDAR: days tick; below it, four shields on a race track, the finish line is one man's outline
  | SFX: calendar ticks, running feet
 
-L035 FACE | Look at how clever that is. He didn't need to buy one traitor. He made it a competition. LENS
+L035 FACE | Look at how clever that is. He didn't need to buy one traitor. He made it a competition. [SAY: LOW + SLOW. Cold on "a competition"] LENS
  | SCENE: FACE + side stage: a race track with coats of arms in the lanes
  | SFX: hooves, a bell
 
@@ -199,7 +199,7 @@ L040 | And that's where Wallace was hiding. [S1]
  | SCENE: the red circle touches a small blue light
  | SFX: one heartbeat
 
-L041 FACE | You might've heard that they were best friends. That's a later legend. The truth is colder. It was his job. LENS
+L041 FACE | You might've heard that they were best friends. That's a later legend. The truth is colder. It was his job. [SAY: NORMAL, then LOW + SLOW on "it was his job"] LENS
  | SCENE: FACE + side stage: FILM vs FACT card, BEST FRIENDS stamped LEGEND
  | SFX: stamp
 
@@ -223,7 +223,7 @@ L046 | He was asleep. His weapons had been moved, the story goes. [S1][S4]
  | SCENE: CLIP: an empty hook on a wall where a sword should be
  | SFX: one drip, breathing
 
-L047 | The door opened. [BEAT] [BREATH: dread]
+L047 | The door opened. [BEAT] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: the iron latch from the first shot lifts again
  | SFX: latch, riser, a single hit
 
@@ -249,7 +249,7 @@ L052 | He admitted the fighting and the killing. But one charge he wouldn't acce
  | SCENE: DOC: a list of charges; all ticked but one
  | SFX: quill ticks, a stop
 
-L053 FACE | You can only betray a king if he was yours. Nearly every leader in Scotland had sworn to Edward, and Wallace never had. [PAYOFF 1] LENS
+L053 FACE | You can only betray a king if he was yours. Nearly every leader in Scotland had sworn to Edward, and Wallace never had. [PAYOFF 1] [SAY: HARD. Proud on "Wallace never had"] LENS
  | SCENE: FACE + side stage: the long parchment of seals from Act 1, one empty string
  | SFX: the string swinging again
 
@@ -257,7 +257,7 @@ L054 | They dragged him through the streets for miles behind horses. Then they h
  | SCENE: CLIP: cobbles from ground level, hooves ahead; shutters closing (nothing else shown)
  | SFX: dragging, crowd, one bell
 
-L055 | His head went up on London Bridge. The rest of him was sent to four towns in the north, as a message. [S1][S3] [BREATH: grief]
+L055 | His head went up on London Bridge. The rest of him was sent to four towns in the north, as a message. [S1][S3] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: MAP: five lines leave London: BRIDGE, NEWCASTLE, BERWICK, STIRLING, PERTH
  | SFX: five slow drums
 
@@ -279,7 +279,7 @@ L059 | And land worth a hundred pounds a year, to John de Menteith. [S2]
  | SCENE: line three highlights; a green estate unrolls beside it
  | SFX: a heavy seal
 
-L060 FACE | But Menteith only opened the door. The lords had already locked every other one. [ANSWER] LENS
+L060 FACE | But Menteith only opened the door. The lords had already locked every other one. [ANSWER] [SAY: LOW + SLOW. Heavy on "every other one"] LENS
  | SCENE: FACE + side stage: a ring of doors around one man, each with a seal
  | SFX: doors shutting in a circle
 
@@ -307,15 +307,15 @@ L066 | It's one of the most famous sentences in Scottish history. It sounds like
  | SCENE: the camera glides down the list of names; the light narrows
  | SFX: a slow heartbeat
 
-L067 | There's Bruce's steward. There's the Earl of Fife. And a bit further down, there's this. [S5] [BEAT]
+L067 | There's Bruce's steward. There's the Earl of Fife. And a bit further down, there's this. [S5] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: names pass; one starts to glow before we can read it
  | SFX: quill, breath held
 
-L068 | John de Menteith. [PAYOFF 4] [S5] [BREATH: shock]
+L068 | John de Menteith. [PAYOFF 4] [S5] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: his name in the text of the letter fills the frame; the latch from the first shot swings open behind it
  | SFX: riser, one seal pressed, huge hit
 
-L069 FACE | The man who sold William Wallace is one of the names on Scotland's most famous letter about freedom. LENS
+L069 FACE | The man who sold William Wallace is one of the names on Scotland's most famous letter about freedom. [SAY: LOW + SLOW. Dry on "about freedom"] LENS
  | SCENE: FACE + side stage: the PRICE NOTE and the Declaration side by side, the same name lit in both
  | SFX: two stamps, in time
 
@@ -325,7 +325,7 @@ L070 | He'd changed sides again, when it paid to. And they let him. Wallace isn'
 
 ## PAYOFF
 
-L071 FACE | So, the verdict. [CLAP] LENS
+L071 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -333,10 +333,10 @@ L072 | On my Betrayal Index, John de Menteith scores twenty-two out of thirty. H
  | SCENE: INDEX: TRUST 5 · DAMAGE 8 · COLDNESS 9 = 22/30; beside MIR JAFAR 27 (video 56), THE PIRATES 23 (video 52)
  | SFX: index stamp, ladder ticks
 
-L073 FACE | Who's worse: the knight who opened the door, or the lords who voted? LENS
+L073 FACE | Who's worse: the knight who opened the door, or the lords who voted? [SAY: NORMAL. Give both sides the same weight] LENS
  | SCENE: FACE + side stage: one latch, forty seals; COMMENT
  | SFX: latch, stamps, pop
 
-L074 FACE | Next: an emperor fills a room with gold to buy his life. They take the gold. Atahualpa. LENS
+L074 FACE | Next: an emperor fills a room with gold to buy his life. They take the gold. Atahualpa. [SAY: LOW. Drop on "they take the gold"] LENS
  | SCENE: end screen; TEASE: a stone room, a red line on the wall, gold rising to it
  | SFX: gold pouring, a hand on stone

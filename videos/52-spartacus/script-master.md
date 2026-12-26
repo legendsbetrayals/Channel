@@ -26,7 +26,7 @@ Sources: [S1] Plutarch, *Life of Crassus* 8–11 (Loeb translation by B. Perrin,
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | He beat Rome with kitchen knives. Then the people he counted on began to leave. [CLAP] LENS
+L001 FACE | He beat Rome with kitchen knives. Then the people he counted on began to leave. [CLAP] [SAY: HARD first, then LOW on "began to leave"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to waves breaking on black rocks
  | SFX: the real clap layered with a wave crash; 0.2 s of silence
 
@@ -42,11 +42,11 @@ L004 | Their leader has already paid the captains. [S1]
  | SCENE: CLIP macro: a leather bag of gold rings and cups changes hands
  | SFX: metal pouring, bag drawn shut
 
-L005 | Then the sails turn. And the ships leave without them. [S1] [BEAT]
+L005 | Then the sails turn. And the ships leave without them. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: sails swing round and shrink into fog
  | SFX: canvas snap, oars fading, wind only
 
-L006 FACE | He beat army after army, and he had an open road home. So who destroyed Spartacus? [QUESTION] LENS
+L006 FACE | He beat army after army, and he had an open road home. So who destroyed Spartacus? [QUESTION] [SAY: NORMAL. Slow down on "who destroyed Spartacus"] LENS
  | SCENE: FACE + side stage: a chain with four open links, a question mark on each
  | SFX: whoosh, four iron clinks
 
@@ -73,7 +73,7 @@ L010 | In 73 BC, about two hundred of the gladiators planned to break out. And s
  | SCENE: 3D: a dark sleeping hall, whispers passing from bunk to bunk, one man sits up and walks out
  | SFX: whispers, a bolt sliding
 
-L011 FACE | Before it even started, Spartacus had been betrayed. Keep count, because that was only the first time. LENS
+L011 FACE | Before it even started, Spartacus had been betrayed. Keep count, because that was only the first time. [SAY: LOW. Count on it: "only the first time"] LENS
  | SCENE: FACE + side stage: the BROKEN CHAIN board; link one snaps shut
  | SFX: iron snap
 
@@ -115,11 +115,11 @@ L020 | The last man lowered the weapons, then he climbed down too. [S1]
  | SCENE: the same shot ends: a bundle of swords lands softly in waiting arms
  | SFX: muffled steel
 
-L021 | The Romans had no idea, and nobody was guarding that side. Why guard a cliff? Soon, the slaves owned the Roman camp. [S1] [BREATH: victory]
+L021 | The Romans had no idea, and nobody was guarding that side. Why guard a cliff? Soon, the slaves owned the Roman camp. [S1] [BREATH: victory] [SAY: BRIGHT. Faster and rising]
  | SCENE: CLIP: tents burning in the dawn, a Roman standard falls into the ash
  | SFX: a shout, fire roar, riser and hit
 
-L022 FACE | Rome sent soldiers to arrest some runaways. The runaways came home with the army's tents. LENS
+L022 FACE | Rome sent soldiers to arrest some runaways. The runaways came home with the army's tents. [SAY: BRIGHT. Enjoy the joke] LENS
  | SCENE: FACE + side stage: a Roman helmet with a kitchen spit stuck through it
  | SFX: clang, wobble
 
@@ -143,7 +143,7 @@ L027 | He banned gold and silver in the camp. What he bought was iron and brass,
  | SCENE: CLIP: gold rings thrown on the ground, bars of iron and brass unloaded beside them
  | SFX: rings scatter, heavy iron
 
-L028 FACE | Equal pay, no gold, one rule for everyone. For people who'd been property a year before, imagine that. LENS
+L028 FACE | Equal pay, no gold, one rule for everyone. For people who'd been property a year before, imagine that. [SAY: NORMAL. Warm, let "imagine that" hang] LENS
  | SCENE: FACE + side stage: a price tag torn off a slave collar
  | SFX: tag rip
 
@@ -169,11 +169,11 @@ L033 | One of them caught Crixus near a mountain by the Adriatic, and killed him
  | SCENE: the dark piece on the map is surrounded, and goes out
  | SFX: swords far off, a drum stops
 
-L034 | Spartacus held a funeral for him. According to Appian, he sacrificed three hundred Roman prisoners to his friend's memory. [S2] [BREATH: grief]
+L034 | Spartacus held a funeral for him. According to Appian, he sacrificed three hundred Roman prisoners to his friend's memory. [S2] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: a great pyre at night, rows of bound shapes in the smoke (wide, no violence shown)
  | SFX: fire, a low chant, wind
 
-L035 FACE | The film leaves that part out. He was fighting for freedom, and he could be terrible. LENS
+L035 FACE | The film leaves that part out. He was fighting for freedom, and he could be terrible. [SAY: LOW + SLOW. Drop on "terrible"] LENS
  | SCENE: FACE + side stage: a half-lit marble mask, one side cracked
  | SFX: stone crack
 
@@ -203,11 +203,11 @@ L041 | A year or so ago, he was a slave on the sand. All they have to do now is 
  | SCENE: CLIP: one man on a snowy ridge from behind, looking at the pass
  | SFX: snow under boots, breath
 
-L042 | And his army says no. [S1] [BEAT] [DOT 3: the army that said no]
+L042 | And his army says no. [S1] [BEAT] [DOT 3: the army that said no] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: behind him, thousands of faces in shadow, nobody moves
  | SFX: a single low hit, silence
 
-L043 | Plutarch says they'd grown strong and confident, and they wouldn't listen. Italy was rich, and they wanted more of it. [S1] [BREATH: shock]
+L043 | Plutarch says they'd grown strong and confident, and they wouldn't listen. Italy was rich, and they wanted more of it. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the ARMY BLOCK turns round on the map, slowly, like a huge door closing
  | SFX: a heavy door, riser, hit
 
@@ -215,11 +215,11 @@ L044 | He puts that quarrel a little earlier in the march. Some historians add b
  | SCENE: MAP: the footprints curl back on themselves; three small question marks along the road
  | SFX: footsteps, uneasy strings
 
-L045 FACE | The door was wide open, and his own people turned him round. That's the moment I can't get past. LENS
+L045 FACE | The door was wide open, and his own people turned him round. That's the moment I can't get past. [SAY: QUIET. Honest, as if you still can't believe it] LENS
  | SCENE: FACE + side stage: link three of the chain snaps shut
  | SFX: iron snap
 
-L046 FACE | If you're here for the parts the films skip, subscribe. It gets darker. [SUB] LENS
+L046 FACE | If you're here for the parts the films skip, subscribe. It gets darker. [SUB] [SAY: BRIGHT. Then drop on "darker"] LENS
  | SCENE: FACE + side stage: subscribe element beside a film reel burning at the edge
  | SFX: soft low hit, film crackle
 
@@ -245,7 +245,7 @@ L051 | Each group drew lots. One man in every ten was then beaten to death, in f
  | SCENE: one figure in each ten turns red, then is gone; the rest look down
  | SFX: lots rattle, silence, one drum
 
-L052 FACE | From that day, his soldiers were more afraid of Crassus than they were of Spartacus. LENS
+L052 FACE | From that day, his soldiers were more afraid of Crassus than they were of Spartacus. [SAY: LOW. Slow down on "afraid of Crassus"] LENS
  | SCENE: FACE + side stage: a wooden cup of lots, one marked black
  | SFX: lots shaken
 
@@ -271,11 +271,11 @@ L057 | They hated Rome as much as he did. So he made a deal with them, and he pa
  | SCENE: 3D: a firelit beach, two shapes shaking hands over an open chest (from behind)
  | SFX: fire, waves, metal
 
-L058 FACE | The captains are paid, and the boats are here. That night, Spartacus must have thought he'd made it. LENS
+L058 FACE | The captains are paid, and the boats are here. That night, Spartacus must have thought he'd made it. [SAY: NORMAL. Hopeful, no hint of what comes next] LENS
  | SCENE: FACE + side stage: a small boat model rocking on dark water
  | SFX: gentle water
 
-L059 | What happened next, Plutarch gives in one sentence. [NEAR-SILENCE] [BEAT]
+L059 | What happened next, Plutarch gives in one sentence. [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: black sea at night, one lantern on a stern
  | SFX: music out, water only
 
@@ -283,7 +283,7 @@ L060 | VOICE: PLUTARCH | "But the Cilicians, after coming to terms with him and 
  | SCENE: the lantern shrinks and is gone; link four of the chain snaps shut
  | SFX: iron snap, deep hit, wind
 
-L061 | Nobody knows why. Maybe someone paid them more. Maybe they were afraid of Rome. [S4] [BREATH: betrayal]
+L061 | Nobody knows why. Maybe someone paid them more. Maybe they were afraid of Rome. [S4] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: CLIP: the whole army on the sand, small under a grey sky, camera rising
  | SFX: wind, a slow drum
 
@@ -299,7 +299,7 @@ L064 | Plutarch makes it over thirty miles long. The trap was shut. [S1]
  | SCENE: NUMBER: "30+ MILES"; the wall slams across the map like a gate
  | SFX: counter roll, gate slam
 
-L065 FACE | Sea in front, a wall behind, and winter all around. Rome thought it was over. LENS
+L065 FACE | Sea in front, a wall behind, and winter all around. Rome thought it was over. [SAY: LOW + SLOW. Three separate pictures: sea, wall, winter] LENS
  | SCENE: FACE + side stage: a rat trap of iron bars closes on a small orange light
  | SFX: bars clang
 
@@ -329,7 +329,7 @@ L071 | Spartacus wanted to keep moving. But his men had tasted victory again, an
  | SCENE: CLIP: men on the road stand in front of his horse, weapons raised
  | SFX: armour, a rising shout
 
-L072 FACE | That's the second time his own army chose the road for him. The first cost them home. This one costs everything. LENS
+L072 FACE | That's the second time his own army chose the road for him. The first cost them home. This one costs everything. [SAY: LOW + SLOW. Coldest on "costs everything"] LENS
  | SCENE: FACE + side stage: two crossroads signs, both snapped
  | SFX: wood snap, twice
 
@@ -337,7 +337,7 @@ L073 | Early in 71 BC, in southern Italy, the two armies lined up. Someone broug
  | SCENE: MAP: a pin in the south by a river; CLIP: a dark horse led through mist
  | SFX: harness, breath
 
-L074 | He drew his sword and killed it. [S1] [BEAT]
+L074 | He drew his sword and killed it. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: CLIP: a bridle falls into wet grass (nothing else shown)
  | SFX: a blade drawn, a bridle drop, silence
 
@@ -363,7 +363,7 @@ L079 | VOICE: PLUTARCH | "Finally, after his companions had taken to flight, he 
 
 ## CONNECT THE DOTS
 
-L080 | They never found his body. [S2] [BREATH: grief]
+L080 | They never found his body. [S2] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP: a quiet field at evening, broken shields, birds landing
  | SFX: wind, wings
 
@@ -375,7 +375,7 @@ L082 | Capua. Where seventy-eight men had once run out of a kitchen.
  | SCENE: CLIP: the same iron spit, rusted, in the ashes of the old kitchen
  | SFX: iron settling, wind
 
-L083 FACE | So who destroyed him? Rome killed him. But look at the chain, link by link. [REMINDER] LENS
+L083 FACE | So who destroyed him? Rome killed him. But look at the chain, link by link. [REMINDER] [SAY: HARD. Then slower on "link by link"] LENS
  | SCENE: FACE + side stage: the BROKEN CHAIN board, all links dark
  | SFX: chain lifted off the ground
 
@@ -395,7 +395,7 @@ L087 | And the pirates who took the gold. [S1] [PAYOFF 4]
  | SCENE: link four lights: the lantern on the water
  | SFX: fourth ring, chain pulled tight
 
-L088 FACE | Rome won the last battle. But every time, that army was broken from the inside first, and Rome cleaned up. [ANSWER] LENS
+L088 FACE | Rome won the last battle. But every time, that army was broken from the inside first, and Rome cleaned up. [ANSWER] [SAY: LOW. Heavy on "from the inside"] LENS
  | SCENE: FACE + side stage: the full chain falls and shatters
  | SFX: chain crash
 
@@ -415,17 +415,17 @@ L092 | The two men shook hands in public, but the rivalry went on. Ten years lat
  | SCENE: two busts turn away from each other; a third slides between them
  | SFX: stone grinding
 
-L093 | His name was Julius Caesar. And that deal helped to end the Roman Republic. [S1] [BREATH: justice]
+L093 | His name was Julius Caesar. And that deal helped to end the Roman Republic. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: the third bust turns to the light; channel card for video 1
  | SFX: riser, deep hit, card slide
 
-L094 FACE | The slaves never brought down the Republic. But the men who crushed them helped to do it. LENS
+L094 FACE | The slaves never brought down the Republic. But the men who crushed them helped to do it. [SAY: NORMAL. Calm, firm on "helped to do it"] LENS
  | SCENE: FACE + side stage: the broken chain with one Roman ring caught in it
  | SFX: one last iron clink
 
 ## PAYOFF
 
-L095 FACE | So, the verdict. [CLAP] LENS
+L095 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -433,10 +433,10 @@ L096 | On my Betrayal Index, the pirates score twenty-three out of thirty. Littl
  | SCENE: INDEX: TRUST 5 · DAMAGE 9 · COLDNESS 9 = 23/30; beside CATHERINE 22 (video 49), KLAUS FUCHS 25 (video 50)
  | SFX: index stamp, ladder ticks
 
-L097 FACE | Would you have crossed the mountains, or stayed for more? Be honest, in the comments. LENS
+L097 FACE | Would you have crossed the mountains, or stayed for more? Be honest, in the comments. [SAY: BRIGHT. A real question to one friend] LENS
  | SCENE: FACE + side stage: a mountain pass and a pile of gold; COMMENT
  | SFX: wind against coins, pop
 
-L098 FACE | Next: a queen of England, arrested in May and dead before June. Anne Boleyn. LENS
+L098 FACE | Next: a queen of England, arrested in May and dead before June. Anne Boleyn. [SAY: LOW, then faster. Say "Anne Boleyn" slowly] LENS
  | SCENE: end screen; TEASE: a French sword under straw, a pearl necklace
  | SFX: a blade slid under straw, pearls clicking

@@ -26,7 +26,7 @@ Sources: [S1] Robert Orme, *A History of the Military Transactions of the Britis
 
 ## OPENING DEVICE + COLD OPEN
 
-L001 FACE | Fifty thousand soldiers stood in the rain and watched their own king lose. [CLAP] LENS
+L001 FACE | Fifty thousand soldiers stood in the rain and watched their own king lose. [CLAP] [SAY: LOW + SLOW. Drop on "their own king lose"] LENS
  | SCENE: CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to rain hitting a bronze cannon
  | SFX: the real clap layered with thunder; 0.2 s of silence
 
@@ -42,11 +42,11 @@ L004 | The big army's general is on his horse, in the perfect place to attack. [
  | SCENE: CLIP: a rider in silk seen from behind, a sea of horsemen waiting
  | SFX: horses shifting, chainmail
 
-L005 | He doesn't. He just sits there and watches. [S1] [BEAT]
+L005 | He doesn't. He just sits there and watches. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: the same rider; rain runs off his unmoving hand
  | SFX: rain only
 
-L006 FACE | He isn't afraid. He's been bought. So who sold Bengal, and what did they get for it? [QUESTION] LENS
+L006 FACE | He isn't afraid. He's been bought. So who sold Bengal, and what did they get for it? [QUESTION] [SAY: LOW. Cold on "bought", then ask it plainly] LENS
  | SCENE: FACE + side stage: a silver rupee spinning on its edge
  | SFX: coin spin, landing
 
@@ -69,7 +69,7 @@ L009 | He was proud, he had a temper, and he made enemies fast. British writers 
  | SCENE: SPLIT: a cruel British engraving; a calm Indian miniature of the same man
  | SFX: pen scratch, a page torn
 
-L010 FACE | His aunt wanted his throne. So did his cousin. So did the general who ran his army. LENS
+L010 FACE | His aunt wanted his throne. So did his cousin. So did the general who ran his army. [SAY: NORMAL. Count them: aunt, cousin, general] LENS
  | SCENE: FACE + side stage: three hands reaching for one cushion
  | SFX: three silk rustles
 
@@ -97,7 +97,7 @@ L016 | A survivor said that a hundred and forty-six went in, and twenty-three ca
  | SCENE: NUMBER: "146 → 23" with the words ONE SURVIVOR'S CLAIM
  | SFX: counter falling, a door opening
 
-L017 FACE | Whatever the number was, Britain now had its reason. They called it the Black Hole of Calcutta. LENS
+L017 FACE | Whatever the number was, Britain now had its reason. They called it the Black Hole of Calcutta. [SAY: LOW. Slow down on "the Black Hole of Calcutta"] LENS
  | SCENE: FACE + side stage: a newspaper headline inking itself
  | SFX: printing press
 
@@ -135,7 +135,7 @@ L025 | And then the man they needed most. Mir Jafar. He had the soldiers. [S1]
  | SCENE: the PRICE LIST gets its third name; the silver rupee lands on it
  | SFX: coin spin, landing
 
-L026 FACE | A banker, a middleman and a general. All they needed now was somebody with guns. LENS
+L026 FACE | A banker, a middleman and a general. All they needed now was somebody with guns. [SAY: BRIGHT. Then low on "guns"] LENS
  | SCENE: FACE + side stage: three rupees in a row, a gap for the fourth
  | SFX: three coins
 
@@ -147,11 +147,11 @@ L028 | The Company's man in the capital was smuggled into Mir Jafar's house to g
  | SCENE: CLIP: a curtained litter carried through a dark lane, a boot tip showing
  | SFX: bearers' feet, curtain rustle
 
-L029 | And there, Mir Jafar put one hand on the Quran, and one on the head of his own son. He swore that he'd keep the deal. [S1] [BREATH: dread]
+L029 | And there, Mir Jafar put one hand on the Quran, and one on the head of his own son. He swore that he'd keep the deal. [S1] [BREATH: dread] [SAY: LOW + SLOW. You know what's coming, the viewer doesn't]
  | SCENE: CLIP: two old hands in lamplight, a closed book, a boy's bowed head
  | SFX: a murmured oath, riser, hit
 
-L030 FACE | He'd already sworn loyalty to Siraj. Only one of those two promises could be true. LENS
+L030 FACE | He'd already sworn loyalty to Siraj. Only one of those two promises could be true. [SAY: LOW + SLOW. Drop on "only one"] LENS
  | SCENE: FACE + side stage: two hands raised, back to back
  | SFX: two soft hits
 
@@ -173,7 +173,7 @@ L034 | And he had two treaties written. One on white paper, and one on red. [S1]
  | SCENE: EXPLAINER: two sheets slide side by side; the texts scroll together
  | SFX: two paper slaps
 
-L035 | The red one promised Omichund his money. The white one was real, and his name wasn't in it. [S1] [BREATH: shock]
+L035 | The red one promised Omichund his money. The white one was real, and his name wasn't in it. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the red sheet shows his clause; the white sheet shows a gap in the same place
  | SFX: riser, hit, paper tearing slowly
 
@@ -181,11 +181,11 @@ L036 | The British admiral wouldn't sign a lie. So somebody signed for him. [S1]
  | SCENE: CLIP macro: a pen copies a signature, stroke by stroke
  | SFX: pen scratch, a clock
 
-L037 FACE | Years later, Parliament asked Clive about it. He said he'd do it again a hundred times. LENS
+L037 FACE | Years later, Parliament asked Clive about it. He said he'd do it again a hundred times. [SAY: NORMAL. Shocked, slower on "a hundred times"] LENS
  | SCENE: FACE + side stage: the forged signature, magnified
  | SFX: pen, a cough in a large room
 
-L038 FACE | Everyone here is cheating somebody. Subscribe, and let's see who pays for it. [SUB] LENS
+L038 FACE | Everyone here is cheating somebody. Subscribe, and let's see who pays for it. [SUB] [SAY: BRIGHT. A small smile, you're letting them in on it] LENS
  | SCENE: FACE + side stage: subscribe element; four rupees spinning at once
  | SFX: soft low hit, coins
 
@@ -199,11 +199,11 @@ L040 | But he was scared, and he needed that army. So instead of arresting Mir J
  | SCENE: CLIP: a young man steps out of a palanquin alone, guards falling back
  | SFX: one pair of footsteps
 
-L041 | They made up. Once again, a Quran was brought. And once again, Mir Jafar swore. [S1] [BEAT]
+L041 | They made up. Once again, a Quran was brought. And once again, Mir Jafar swore. [S1] [BEAT] [SAY: LOW. Let the last words fall]
  | SCENE: the same old hand on the same book, from the other side
  | SFX: the same murmured oath, lower
 
-L042 FACE | That's twice on the same book, to two enemies. Within about ten days. LENS
+L042 FACE | That's twice on the same book, to two enemies. Within about ten days. [SAY: LOW + SLOW. Cold on "to two enemies"] LENS
  | SCENE: FACE + side stage: the book closed, two rupees on it
  | SFX: two coins
 
@@ -223,7 +223,7 @@ L046 | Then he went and stood under some trees on his own for about an hour. Whe
  | SCENE: CLIP: one man in a red coat under dripping mango trees, his back to us
  | SFX: dripping leaves, a long breath, one drum
 
-L047 FACE | India's next two centuries, and it came down to one man changing his mind under a tree. LENS
+L047 FACE | India's next two centuries, and it came down to one man changing his mind under a tree. [SAY: LOW. Amazed, softer on "under a tree"] LENS
  | SCENE: FACE + side stage: a compass needle swinging
  | SFX: needle tick
 
@@ -261,15 +261,15 @@ L055 | But Mir Madan, his most loyal commander, charged anyway. He was sure that
  | SCENE: CLIP: horsemen in rain ride at a dark line of trees; the trees flash
  | SFX: hooves, one volley, silence
 
-L056 FACE | He's the one that people in Bengal still sing about. LENS
+L056 FACE | He's the one that people in Bengal still sing about. [SAY: QUIET. With respect] LENS
  | SCENE: FACE + side stage: a small lamp by a painted name, MIR MADAN
  | SFX: a single line of song, far off
 
-L057 | Siraj sent for Mir Jafar. The general came with an armed guard, in case. [NEAR-SILENCE]
+L057 | Siraj sent for Mir Jafar. The general came with an armed guard, in case. [NEAR-SILENCE] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: 3D: a tent, rain outside, a young man standing alone in lamplight
  | SFX: all music out, rain on canvas
 
-L058 | The young Nawab took off his turban, and put it on the ground in front of him. [S1] [BREATH: grief]
+L058 | The young Nawab took off his turban, and put it on the ground in front of him. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: CLIP macro: a jewelled turban set down on a wet carpet
  | SFX: cloth, a soft thud, one breath
 
@@ -277,11 +277,11 @@ L059 | That turban was his honour. Defend it, he said. [S1]
  | SCENE: QUOTE card (reported by Orme) over the turban
  | SFX: lamp hiss
 
-L060 | Mir Jafar put his hand on his heart, bowed, and promised to. Then he went back to his men, and wrote to Clive. Attack. [S1] [BREATH: betrayal]
+L060 | Mir Jafar put his hand on his heart, bowed, and promised to. Then he went back to his men, and wrote to Clive. Attack. [S1] [BREATH: betrayal] [SAY: LOW + SLOW. Cold, no anger]
  | SCENE: SPLIT: a bowing shadow; a pen in the same hand
  | SFX: silk, quill, riser, huge hit
 
-L061 FACE | He'd promised with his hand on his heart. The letter was on its way before the turban was dry. LENS
+L061 FACE | He'd promised with his hand on his heart. The letter was on its way before the turban was dry. [SAY: LOW + SLOW. Coldest line in the video] LENS
  | SCENE: FACE + side stage: three rupees stacked, the third still wobbling
  | SFX: coin wobble
 
@@ -301,7 +301,7 @@ L065 | The British lost twenty-two men. In that army of fifty thousand, only abo
  | SCENE: NUMBER: "22" and "500", tiny under "50,000"
  | SFX: three hits, each smaller
 
-L066 FACE | It wasn't a battle. It was a delivery. LENS
+L066 FACE | It wasn't a battle. It was a delivery. [SAY: HARD. Two flat sentences] LENS
  | SCENE: FACE + side stage: a receipt stamped PAID
  | SFX: stamp
 
@@ -319,7 +319,7 @@ L069 | A man saw him, and knew him. The story goes that Siraj had once had the m
  | SCENE: CLIP: a lantern lifts toward a hooded face; the hand holding it stops
  | SFX: lantern creak, a held breath
 
-L070 | They brought him back to his own capital in chains. On July 2nd, Mir Jafar's son had him killed. [S1][S5] [BREATH: grief]
+L070 | They brought him back to his own capital in chains. On July 2nd, Mir Jafar's son had him killed. [S1][S5] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: a door closes on a cell; the silver rupee on the floor goes dark
  | SFX: chain, door, one low bell
 
@@ -327,7 +327,7 @@ L071 | His body was carried through the streets on an elephant, past the house w
  | SCENE: CLIP: an elephant's feet in a narrow lane, shutters closing one by one (nothing else shown)
  | SFX: heavy steps, shutters, a cry cut short
 
-L072 FACE | He'd been Nawab for about fifteen months. He was in his twenties. LENS
+L072 FACE | He'd been Nawab for about fifteen months. He was in his twenties. [SAY: QUIET. Slow on "in his twenties"] LENS
  | SCENE: FACE + side stage: the empty cushion from the opening
  | SFX: silk settling
 
@@ -335,7 +335,7 @@ L073 | Then came the money. The Company's share went down the river on more than
  | SCENE: CLIP: a long line of boats, chests stacked, banners up
  | SFX: drums, oars, silver shifting
 
-L074 FACE | Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain. [S5][S6] LENS
+L074 FACE | Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain. [S5][S6] [SAY: NORMAL. Firm on the money] LENS
  | SCENE: FACE + side stage: NUMBER: "£234,000"; it stacks beside a country house
  | SFX: counter roll, silver
 
@@ -377,7 +377,7 @@ L083 | Three years later they needed him again, so they put him back. He died as
  | SCENE: the same turban is set back on the throne, on a string
  | SFX: string pulled, a dull bell
 
-L084 FACE | He'd sold a country to become its king. He ended up as staff. LENS
+L084 FACE | He'd sold a country to become its king. He ended up as staff. [SAY: LOW. A dry smile on "staff"] LENS
  | SCENE: FACE + side stage: a crown with a price tag
  | SFX: tag flick
 
@@ -389,7 +389,7 @@ L086 | And Clive? He went home rich and hated. In 1774, he was found dead at his
  | SCENE: CLIP: a grand empty hall, one candle, a door ajar (nothing else shown)
  | SFX: a clock, a candle dying
 
-L087 FACE | Bengal was sold by a handful of men who each thought he was the clever one. And the Company kept it all. [ANSWER] LENS
+L087 FACE | Bengal was sold by a handful of men who each thought he was the clever one. And the Company kept it all. [ANSWER] [SAY: LOW + SLOW. Heavy on "kept it all"] LENS
  | SCENE: FACE + side stage: the PRICE LIST, every box empty but one
  | SFX: ledger slammed
 
@@ -401,7 +401,7 @@ L089 | But his family lived on. Almost two hundred years later, a new country ca
  | SCENE: MAP: 1947 borders draw in; channel card for video 8; ID: ISKANDER MIRZA, real photo
  | SFX: map crack, card slide
 
-L090 | He came from the house of Mir Jafar. [S7] [BREATH: justice]
+L090 | He came from the house of Mir Jafar. [S7] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: FAMILY TREE: a line runs down two centuries from the general to the president
  | SFX: line racing down, riser, hit
 
@@ -409,13 +409,13 @@ L091 | In October 1958, he declared military rule, and put the army's chief in c
  | SCENE: DATE "27 OCTOBER 1958"; the silver rupee spins one last time, and lands
  | SFX: boots on stairs, a phone line going dead, coin
 
-L092 FACE | Two hundred and one years after Plassey. Same family, other side of the sword. LENS
+L092 FACE | Two hundred and one years after Plassey. Same family, other side of the sword. [SAY: QUIET. Slow, let "the sword" hang] LENS
  | SCENE: FACE + side stage: a general on a still horse, mirrored
  | SFX: one sword being drawn
 
 ## PAYOFF
 
-L093 FACE | So, the verdict. [CLAP] LENS
+L093 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
@@ -423,10 +423,10 @@ L094 | On my Betrayal Index, Mir Jafar scores twenty-seven out of thirty, level 
  | SCENE: INDEX: TRUST 10 · DAMAGE 10 · COLDNESS 7 = 27/30; beside PHILBY 27 (video 51), STALIN 27 (video 46)
  | SFX: index stamp, ladder ticks
 
-L095 FACE | Would Bengal have fallen anyway, without him? Give me your answer below. LENS
+L095 FACE | Would Bengal have fallen anyway, without him? Give me your answer below. [SAY: NORMAL. A real question to one friend] LENS
  | SCENE: FACE + side stage: the frozen block on the BATTLE BOARD; COMMENT
  | SFX: wooden tap, pop
 
-L096 FACE | Next: they hunted William Wallace for seven years. Then a Scotsman opened the door. LENS
+L096 FACE | Next: they hunted William Wallace for seven years. Then a Scotsman opened the door. [SAY: LOW, then slower on "opened the door"] LENS
  | SCENE: end screen; TEASE: a wooden door in the dark, a huge sword against the wall
  | SFX: door latch, wind over a moor
