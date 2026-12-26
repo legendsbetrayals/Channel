@@ -123,8 +123,9 @@ def score(mus, R0, n):
         q = (t >= h) & (t < b); top = 20 * np.log10(R0 * 10 ** (PEAK / 20) / np.sqrt(e[q].mean() + 1e-12)); pre = (t >= h - .8) & (t < h); top0 = min(20 * np.log10(R0 * 10 ** ((PEAK - 3) / 20) / np.sqrt(e[pre].mean() + 1e-9)), top + 6)
         w = np.where(t < h, S_((t - a) / (h - a)) if nm != 'L008_ch' else (t > a) * 1., np.where(t < b, 1, 1 - S_((t - b) / max(f - b, .01)) if f > b else (t < f) * 1.)); g = np.where(t < h, top0, top); z = (t >= a) & (t < f); G[z] = G[z] * (1 - w[z]) + g[z] * w[z]; W_[z] = w[z]
     k = 7; G = np.convolve(np.pad(G, 3, 'edge'), np.ones(k) / k, 'valid'); g = np.interp(np.arange(n) / SR, t, G); return mus * (10 ** (g / 20)).astype(np.float32)[:, None], g.astype(np.float32)
+CINE = os.environ.get('CINE', 'film')      # his own voice, a little deeper: '' | film | trailer (cinevoice.py)
 def audio(out):
-    n = int((total + .2) * SR); voice, fxb, amb, mus = [np.zeros((n, 2), np.float32) for _ in range(4)]; rms = lambda a: float(np.sqrt((a ** 2).mean()) + 1e-9)
+    n = int((total + .2) * SR); voice, fxb, amb, mus, chars = [np.zeros((n, 2), np.float32) for _ in range(5)]; rms = lambda a: float(np.sqrt((a ** 2).mean()) + 1e-9)
     clapsrc = load(V + 'au/face_raw.wav'); raw = load(V + 'au/face_full.wav'); vo = load(V + 'src/vo.wav'); src = {'vo': vo}; cat = lambda a, k: np.concatenate([a[int(x['s'] * SR):int(x['e'] * SR)] for x in speech if x['src'] == k and not x.get('clap')])
     fk = next(x['src'] for x in speech if x['id'] == 'L007'); vk = next(x['src'] for x in speech if x['id'] == 'L002'); face = comp(shelf(raw, cat(vo, vk))); src = {vk: vo, fk: face}; R0 = rms(cat(vo, vk))
     for x in speech:
@@ -135,7 +136,9 @@ def audio(out):
         if cl: a *= .75 / np.abs(a).max()
         else: q = np.abs(a).max(1); act = a[q > q.max() * .06]; a *= float(np.clip(R0 / rms(act) * .97, .2, 8))
         if x['src'] == 'voice': a = a * .98; w = np.zeros((len(a) + int(.6 * SR), 2), np.float32); w[:len(a)] = a; [w.__setitem__(slice(int(o * SR), int(o * SR) + len(a)), w[int(o * SR):int(o * SR) + len(a)] + a * g) for o, g in ((.031, .13), (.057, .10), (.093, .07), (.14, .045))]; a = w
-        fi, fo = int(.012 * SR), int(.05 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(voice, a, x['t'], 1.)
+        fi, fo = int(.012 * SR), int(.05 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(chars if x['src'] == 'voice' else voice, a, x['t'], 1.)
+    if CINE: import cinevoice; voice = cinevoice.cine(voice, CINE, [(clap_t(l) - .10, clap_t(l) + .70) for l in ('L001', 'L062')]).astype(np.float32)
+    voice += chars
     ev = all_events(segs, ov); miss = sorted({e['sfx'] for e in ev if e['sfx'] not in RN.SFXMAP and e['sfx'] != 'cine'}); assert not miss, miss
     cine = np.zeros((n, 2), np.float32); LV = {'c_hheavy': .25, 'c_hdeep': .22, 'c_hrev': .21, 'braam': .17, 'boom1': .16}
     for e in ev:

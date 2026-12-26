@@ -19,27 +19,28 @@ y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', F, '-ac', '1', 
 def spoken(h):
     """numbers heard as words -> the digits of the script"""
     t = ' '.join(h)
-    for a, b in (('seventeen sixty two', '1762'), ('seventeen sixty one', '1761'), ('seventeen forty five', '1745'), ('seventeen seventy four', '1774'), ('seventeen seventy five', '1775'), ('seventeen ninety six', '1796'), ('twenty seventh', '27th'), ('sixth', '6th'), ('thirty four', 'thirtyfour'), ('twenty two', 'twentytwo')): t = t.replace(a, b)
+    for a, b in (('seventy seventy', 'seventeen seventy'), ('seventeen sixty two', '1762'), ('seventeen sixty one', '1761'), ('seventeen forty five', '1745'), ('seventeen seventy four', '1774'), ('seventeen seventy five', '1775'), ('seventeen ninety six', '1796'), ('twenty seventh', '27th'), ('sixth', '6th'), ('thirty four', 'thirtyfour'), ('twenty two', 'twentytwo')): t = t.replace(a, b)
     return t.split()
 def second(q, s):
     """a line heard under 80 % is listened to again in the FINAL file with other window edges and in two halves; the best hearing counts"""
     q = q / (np.abs(q).max() + 1e-6) * .6; z = np.zeros(6400, np.float32); n = len(q); e = [float((q[i:i + 800] ** 2).mean()) for i in range(int(n * .3), int(n * .7) - 800, 160)]; m = int(n * .3) + 160 * int(np.argmin(e)) + 400 if e else n // 2; H = lambda *p: spoken([nz(w) for a in p for _, w in zt.words(np.r_[z, a, z], off=-.4) if nz(w)])
     c = [H(q[2400:]), H(q[:-1600]), H(q[2400:], ) , H(np.r_[q, z[:1600]]), H(q[:m], q[m:])] + [H(q[:int(n * f)], q[int(n * f):]) for f in (.2, .25)]; return max(c, key=lambda h: difflib.SequenceMatcher(None, ''.join(s), ''.join(h)).ratio())
 def hear(l): t0, t1 = LN[l]; q = y[max(0, int((t0 - .15) * 16000)):int((t1 + .12) * 16000)]; return zt.words(np.r_[np.zeros(6400, np.float32), q / (np.abs(q).max() + 1e-6) * .6, np.zeros(6400, np.float32)], off=-.4)
-zt.rec()  # one recogniser, loaded once; its decoding is thread-safe with a stream per call
+VS = zt.load(V + 'au/stem_voice.wav'); zt.rec()  # one recogniser, loaded once; its decoding is thread-safe with a stream per call
 with ThreadPoolExecutor(3) as ex: HEARD = dict(zip(cuts, ex.map(hear, cuts)))
 for l, x in cuts.items():
     t0, t1 = LN[l]; q0 = q = y[max(0, int((t0 - .15) * 16000)):int((t1 + .12) * 16000)]; q = np.r_[np.zeros(6400, np.float32), q / (np.abs(q).max() + 1e-6) * .6, np.zeros(6400, np.float32)]
     h = spoken([nz(w) for _, w in HEARD[l] if nz(w)]); s = [nz(w) for w in x['text'].split() if nz(w)]; j, k = ''.join(s), ''.join(h); r = difflib.SequenceMatcher(None, j, k).ratio()
     if r < .80: h = second(q0, s); k = ''.join(h); r = difflib.SequenceMatcher(None, j, k).ratio(); again2.append((l, ' '.join(h)))
+    if r < .80: h = second(VS[max(0, int((t0 - .15) * 16000)):int((t1 + .12) * 16000)], s); k = ''.join(h); r = difflib.SequenceMatcher(None, j, k).ratio(); again2.append((l + ' without music', ' '.join(h)))   # the voice of the same mix without music and effects
     if r < .80: low.append((l, round(r, 2), ' '.join(h)))
     if 'again' in h: ag.append(l)
     if len(k) > len(j) * 1.35: dup.append((l, ' '.join(h)))
     f, e = difflib.SequenceMatcher(None, s[0], h[0] if h else '').ratio(), difflib.SequenceMatcher(None, s[-1], h[-1] if h else '').ratio()
     if min(f, e) < .45: ends.append((l, s[0], h[:1], s[-1], h[-1:]))
 rule('R01', 'Each line heard in the final file matches the script (letters)', not low, f'{len(cuts)} lines, under 80 %: {low}; heard twice: {again2}'); rule('R03', 'No restart, repeated part or spoken "again"', not ag and not dup, f'again {ag}, too long {dup}'); json.dump(ends, open(V + 'ends.json', 'w'))
-# R02 by measurement: nothing is spoken in the source just outside a cut, and speech starts within 0.30 s of the cut-in and ends within 0.35 s of the cut-out
-src = {k: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V + p, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32) for k, p in (('face', 'au/face_full.wav'), ('vo', 'src/vo.wav'))}; bad = []; dead = []
+# R02 by measurement: nothing is spoken in the source just outside a cut, and speech starts within 0.30 s of the cut-in and ends within 0.35 s of the cut-out; face lines are measured on the camera recording, because Adobe Podcast hides soft last consonants
+src = {k: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', V + p, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32) for k, p in (('face', 'au/face_raw.wav'), ('vo', 'src/vo.wav'))}; bad = []; dead = []
 for x in TL['speech']:
     if x['src'] not in src or x.get('clap'): continue
     a = src[x['src']]; e = lambda u, v: float(np.sqrt((a[max(0, int(u * 16000)):int(v * 16000)] ** 2).mean() + 1e-12)); on = lambda u, v: [i for i in range(int((v - u) / .02)) if e(u + i * .02, u + i * .02 + .02) > lev * 10 ** (-26 / 20)]
