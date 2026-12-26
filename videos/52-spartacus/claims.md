@@ -49,3 +49,10 @@ Most ancient texts were read through a page-reading tool that returns short extr
 | L094 | Caesar's deal helped end the Republic | Standard, not checked online | | |
 | L095 | "the men who crushed them did [bring down Rome]" | OVERSTATED: the Republic, and only in part | | The slaves never brought down the Republic. But the men who crushed them helped to do it. |
 | L099 | Anne Boleyn, May 1536 | Standard, not checked online | | |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Spartacus and the horse | CONFIRMED as reported speech; "he" changed to "I", labelled on screen | https://lexundria.com/plut_crass/11.6/prr |

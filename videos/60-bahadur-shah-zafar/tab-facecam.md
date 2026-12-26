@@ -7,18 +7,19 @@
 **L001** *(LOW + SLOW. Drop on "one promise")* — The last emperor of India gave himself up for one promise. [CLAP]  
 **L006** *(NORMAL. Puzzled, slower on "betrayed")* — A court had found him guilty of treason. But he was the emperor. So who exactly had he betrayed?  
 **L013** *(NORMAL. Dry on "British allowance")* — He knew exactly what he was. On paper, he was an emperor. In practice, he lived on a British allowance.  
-**L020** *(LOW. Soft on "eighty-one")* — They needed a leader that Hindus and Muslims would both follow. There was only one name left. He was eighty-one.  
-**L025** *(LOW + SLOW. Drop on "whose house it was")* — From that moment, somebody was going to have to pay for it. And everybody knew whose house it was.  
-**L032** *(LOW + SLOW. Bitter on "the other side")* — His whole city was dying for him, and three of the people closest to him were writing to the other side.  
-**L033** *(QUIET. Personal, this one is yours)* — Subscribe, if nobody taught you this one at school. Nobody taught me all of it either.  
-**L041** *(LOW + SLOW. Drop on "where to come")* — Then he sent word to the British, to tell them exactly where to come.  
-**L046** *(LOW + SLOW. Coldest on "his sons")* — He kept his life. But nobody had promised anything about his sons.  
-**L056** *(HARD. Slow, no anger needed)* — That's a British reporter, in the middle of a war, admitting what his own side had done.  
-**L060** *(LOW. Hurt, slower on "private papers")* — He'd looked after that man's health for years. Now he was helping the court go through his private papers.  
-**L067** *(QUIET. Slowest line in the video, soft on "nothing")* — He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing.  
-**L075** *(HARD. Lean in, firm on "properly")* — So let's hold that trial again. Properly this time. Who did he betray?  
-**L082** *(NORMAL. Build it, firm on "sitting in judgment")* — His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment.  
-**L087** *(QUIET first, then HARD on "we still know where he is")* — They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is.  
-**L088** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
-**L090** *(NORMAL. Kind, no judgment)* — Were they traitors, or just people trying to live through it? I'll be reading your answers.  
-**L091** *(BRIGHT, then LOW on "wouldn't save him")* — Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal.  
+**L021** *(LOW. Soft on "eighty-one")* — They needed a leader that Hindus and Muslims would both follow. There was only one name left. He was eighty-one.  
+**L027** *(LOW + SLOW. Drop on "whose house it was")* — From that moment, somebody was going to have to pay for it. And everybody knew whose house it was.  
+**L035** *(LOW + SLOW. Bitter on "the other side")* — His whole city was dying for him, and three of the people closest to him were writing to the other side.  
+**L036** *(QUIET. Personal, this one is yours)* — Subscribe, if nobody taught you this one at school. Nobody taught me all of it either.  
+**L046** *(LOW + SLOW. Drop on "where to come")* — Then he sent word to the British, to tell them exactly where to come.  
+**L053** *(LOW + SLOW. Coldest on "his sons")* — He kept his life. But nobody had promised anything about his sons.  
+**L059** *(LOW. Really ask it, then stop)* — So what do you do with an emperor you've promised not to kill?  
+**L064** *(HARD. Slow, no anger needed)* — That's a British reporter, in the middle of a war, admitting what his own side had done.  
+**L070** *(LOW. Hurt, slower on "private papers")* — He'd looked after that man's health for years. Now he was helping the court go through his private papers.  
+**L078** *(QUIET. Slowest line in the video, soft on "nothing")* — He was a poet. Of everything they took, that might be the cruellest, and it cost them nothing.  
+**L087** *(HARD. Lean in, firm on "properly")* — So let's hold that trial again. Properly this time. Who did he betray?  
+**L094** *(NORMAL. Build it, firm on "sitting in judgment")* — His argument was simple. Zafar couldn't betray the Company, because he was its king. The real rebels were the ones sitting in judgment.  
+**L099** *(QUIET first, then HARD on "we still know where he is")* — They took his empire, his sons, and his pen. They worked so hard to hide him. And we still know where he is.  
+**L100** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
+**L102** *(NORMAL. Kind, no judgment)* — Were they traitors, or just people trying to live through it? I'll be reading your answers.  
+**L103** *(BRIGHT, then LOW on "wouldn't save him")* — Next: the general who brought elephants over the Alps, and the city that wouldn't save him. Hannibal.  

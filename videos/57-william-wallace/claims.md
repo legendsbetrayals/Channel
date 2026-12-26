@@ -40,3 +40,10 @@
 | L069-70 | Steward, Earl of Fife, then John Menteith | CONFIRMED: Fife 1st, Steward 9th, Menteith 16th | AR | |
 | L070-71 SCENE | His red seal on the Declaration; "one seal on both" | UNSUPPORTED: only 19 seals survive, his is not confirmed, and the price note is unsealed | https://nrscotland.gov.uk/Declaration | On screen: show his NAME in the text of both documents, no seal. |
 | L072 | Changed sides; Wallace not mentioned | CONFIRMED (joined Bruce December 1307) | Wikipedia Menteith, AR | |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Wallace at Stirling | CONFIRMED as the chronicle's report, "reputedly" | https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge |

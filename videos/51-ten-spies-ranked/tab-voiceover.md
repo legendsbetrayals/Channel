@@ -1,6 +1,6 @@
 # 51-ten-spies-ranked: voiceover tab
 
-**Read-aloud length:** about 8 min of narration (1211 words). Finished video: about 11 min.  
+**Read-aloud length:** about 8 min of narration (1248 words). Finished video: about 11 min.  
 **Before you start:** same spot, mic about 20 cm, same gain for the whole script; water between acts. After a mistake: pause, say **"again"**, and restart the sentence from its first word.  
 **Say these names like this:** Owens (OH-enz); Sorge (ZOR-geh); Gordievsky (gor-dee-EFF-skee); Penkovsky (pen-KOFF-skee); André (AHN-dray); Fuchs (FOOKS); Montes (MON-tess); Philby (FILL-bee); Hanssen (HAN-sun)  
 Character voices (VOICE lines) are NOT read by you: they are generated separately. Where the narration stops at an attribution, just stop.  
@@ -62,70 +62,76 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L039** — The price was twenty thousand pounds and a British command.  
 **L040** — Then a British officer was stopped on the road, with the plans hidden under his stockings.  
 **L041** — Arnold heard the news at breakfast, with Washington on his way to the house. He ran for his boat.  
-**L042** — At Saratoga there's a monument to his wounded leg. It calls him the most brilliant soldier in the army, and never gives his name.  
+**L042** — A little later, Washington was handed those papers.  
+*(L043: WASHINGTON says this one. Don't read it.)*  
+**L044** — At Saratoga there's a monument to his wounded leg. It calls him the most brilliant soldier in the army, and never gives his name.  
 
 ### MIDPOINT — THE THREAD
 
-**L044** — Now look along the cabinet.  
-**L045** — Five drawers open. Five still shut. And they're not ten separate stories.  
-**L046** — *(NORMAL, then LOW + SLOW at the end)* One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB.  
+**L046** — Now look along the cabinet.  
+**L047** — Five drawers open. Five still shut. And they're not ten separate stories.  
+**L048** — *(NORMAL, then LOW + SLOW at the end)* One spy here inspired another. One shared a helper with another. And one gave another man's name to the KGB.  
 
 ### NUMBER FIVE — THE QUIET MAN
 
-**L048** — Number five helped Stalin get the atomic bomb early, perhaps by a year or two. Klaus Fuchs.  
-**L049** — He was a refugee from Hitler, and one of the physicists who helped build America's bomb.  
-**L050** — In New Mexico, he handed over an envelope with the bomb's design.  
-**L051** — Earlier, in England, a woman called Sonya carried his secrets. Years before, she'd worked in China with Sorge, our number nine.  
-**L052** — Codebreakers worked out who he was. But the code was so secret that they could never show it in court.  
-**L053** — So the only man who could convict Klaus Fuchs was Klaus Fuchs.  
+**L050** — Number five helped Stalin get the atomic bomb early, perhaps by a year or two. Klaus Fuchs.  
+**L051** — He was a refugee from Hitler, and one of the physicists who helped build America's bomb.  
+**L052** — In New Mexico, he handed over an envelope with the bomb's design.  
+**L053** — Earlier, in England, a woman called Sonya carried his secrets. Years before, she'd worked in China with Sorge, our number nine.  
+**L054** — Codebreakers worked out who he was. But the code was so secret that they could never show it in court.  
+**L055** — So the only man who could convict Klaus Fuchs was Klaus Fuchs.  
 
 ### NUMBER FOUR — THE QUEEN OF CUBA
 
-**L055** — Number four sat inside the Pentagon's own spy agency. Ana Montes, its top expert on Cuba.  
-**L056** — Colleagues called her the Queen of Cuba. And for almost seventeen years, she worked for Cuba.  
-**L057** — She never carried a document out. She memorised secrets at work, and typed them out at home.  
-**L058** — Her brother worked for the FBI. Her sister did too, and she helped catch Cuban spies.  
-**L059** — *(NORMAL, then LOW + SLOW at the end)* In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family.  
-**L060** — She'd fooled her agency and her own family. Then something she'd bought helped give her away.  
+**L057** — Number four sat inside the Pentagon's own spy agency. Ana Montes, its top expert on Cuba.  
+**L058** — Colleagues called her the Queen of Cuba. And for almost seventeen years, she worked for Cuba.  
+**L059** — She never carried a document out. She memorised secrets at work, and typed them out at home.  
+**L060** — Her brother worked for the FBI. Her sister did too, and she helped catch Cuban spies.  
+**L061** — *(NORMAL, then LOW + SLOW at the end)* In 1998, the sister's work helped bring down a Cuban spy ring. One of the most damaging spies was in her own family.  
+**L062** — She'd fooled her agency and her own family. Then something she'd bought helped give her away.  
 
 ### NUMBER THREE — THE PERFECT GENTLEMAN
 
-**L062** — Number three. Kim Philby: the right school, the right clubs, the right accent.  
-**L063** — He was one of five Cambridge men who spied for Moscow from inside the British establishment.  
-**L064** — MI6 even put him in charge of hunting Soviet spies.  
-**L065** — In 1945, a Soviet officer in Istanbul offered to name the moles in London. The offer landed on Philby's desk.  
-**L066** — He warned Moscow first. Then he took his time getting there.  
-**L067** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again.  
-**L068** — It took an old acquaintance, and one of his closest friends, to end it.  
+**L064** — Number three. Kim Philby: the right school, the right clubs, the right accent.  
+**L065** — He was one of five Cambridge men who spied for Moscow from inside the British establishment.  
+**L066** — MI6 even put him in charge of hunting Soviet spies.  
+**L067** — In 1945, a Soviet officer in Istanbul offered to name the moles in London. The offer landed on Philby's desk.  
+**L068** — He warned Moscow first. Then he took his time getting there.  
+**L069** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* Witnesses described a man wrapped in bandages, put on a plane to Moscow. He was never seen again.  
+**L070** — It took an old acquaintance, and one of his closest friends, to end it.  
 
 ### NUMBER TWO — THE MAN WHO HUNTED HIMSELF
 
-**L070** — Number two said that Philby's book was what started him. Robert Hanssen.  
-**L071** — He was an FBI agent whose job was to catch Russian spies. He sold secrets to Moscow for more than twenty years, on and off.  
-**L072** — They paid him in cash and diamonds. He never told them his name.  
-**L073** — One letter from him named three KGB officers who were working for America. Another traitor had already named two of them. Those two were executed.  
-**L074** — *(LOW. Let the last words fall)* Later, the FBI asked him to help find the mole. He was looking for himself. [BEAT]  
-**L075** — Years later, after chasing the wrong man, the FBI bought the mole's secret file. It cost around seven million dollars.  
+**L072** — Number two said that Philby's book was what started him. Robert Hanssen.  
+**L073** — He was an FBI agent whose job was to catch Russian spies. He sold secrets to Moscow for more than twenty years, on and off.  
+**L074** — They paid him in cash and diamonds. He never told them his name.  
+**L075** — One letter from him named three KGB officers who were working for America. Another traitor had already named two of them. Those two were executed.  
+**L076** — *(LOW. Let the last words fall)* Later, the FBI asked him to help find the mole. He was looking for himself. [BEAT]  
+**L077** — Years later, after chasing the wrong man, the FBI bought the mole's secret file. It cost around seven million dollars.  
 
 ### NUMBER ONE — THE NAME
 
-**L077** — *(QUIET + SLOW. The quietest line in the video)* Which leaves one drawer, and one question. [BEAT]  
-**L078** — Number one worked in the CIA office that ran America's spies against Moscow. Aldrich Ames.  
-**L079** — In 1985 he was drowning in debt. So he sold the Soviets a few names for fifty thousand dollars.  
-**L080** — Then, two months later, he handed over nearly everyone.  
-**L081** — *(QUIET + SLOW. Almost no voice)* At least ten of them were executed.  
-**L082** — *(LOW. Let the last words fall)* And one of the names was a KGB colonel who'd been spying for the British in London. [BEAT]  
-**L084** — But was he the first? Moscow called Gordievsky home weeks before the day Ames says he named him.  
-**L085** — Maybe Ames got his dates wrong. Or maybe another traitor got there first, and has never been found.  
-**L086** — He bought a house and a Jaguar with that money. It still took nearly nine years to catch him.  
+**L079** — *(QUIET + SLOW. The quietest line in the video)* Which leaves one drawer, and one question. [BEAT]  
+**L080** — Number one worked in the CIA office that ran America's spies against Moscow. Aldrich Ames.  
+**L081** — In 1985 he was drowning in debt. So he sold the Soviets a few names for fifty thousand dollars.  
+**L082** — Then, two months later, he handed over nearly everyone.  
+**L083** — *(QUIET + SLOW. Almost no voice)* At least ten of them were executed.  
+**L084** — *(LOW. Let the last words fall)* And one of the names was a KGB colonel who'd been spying for the British in London. [BEAT]  
+**L086** — But was he the first? Moscow called Gordievsky home weeks before the day Ames says he named him.  
+**L087** — Maybe Ames got his dates wrong. Or maybe another traitor got there first, and has never been found.  
+**L088** — He bought a house and a Jaguar with that money. It still took nearly nine years to catch him.  
 
 ### CONNECT THE DOTS
 
-**L088** — Sorge's helper ran Fuchs. Philby's book inspired Hanssen.  
-**L089** — But one link is stranger than all of them. After his escape, Gordievsky went to Washington to tell American intelligence what he knew.  
-**L090** — Several times, a quiet, friendly man from the CIA sat across the table and listened.  
-**L091** — *(LOW + SLOW. Cold, no anger)* Gordievsky liked him. It was Aldrich Ames.  
+**L090** — Sorge's helper ran Fuchs. Philby's book inspired Hanssen.  
+**L091** — But one link is stranger than all of them. After his escape, Gordievsky went to Washington to tell American intelligence what he knew.  
+*(Big scene starts: THE MAN ACROSS THE TABLE. Read it slower and closer, as if you're in the room.)*  
+**L092** — *(QUIET. Close, as if you're in the room)* He sits down and starts to talk. A few months earlier, the KGB had wanted him dead.  
+**L093** — *(QUIET + SLOW. No hint of what's coming)* Across the table there's a man from the CIA. He doesn't say much. He listens.  
+**L094** — *(NORMAL. Warm, almost a smile)* He has a kind face. Gordievsky likes him more than most of the others.  
+**L095** — *(LOW + SLOW. Four words, no anger)* The man is Aldrich Ames.  
+*(Big scene ends. Back to your normal pace.)*  
 
 ### PAYOFF
 
-**L094** — On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet.  
+**L098** — On my Betrayal Index, Aldrich Ames scores twenty-nine out of thirty, the highest yet.  

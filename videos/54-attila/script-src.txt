@@ -9,10 +9,12 @@
 
 **Why this length:** a locked-room mystery with three suspects. It has one brilliant eyewitness, Priscus, and it shouldn't be stretched past what he and the chronicles really give us.
 
-Sources: [S1] Priscus of Panium, fragments (translation by J. B. Bury, public domain; Fordham Internet History Sourcebook), an eyewitness at Attila's court in 449; the murder plot is in the longer fragments (R. C. Blockley, *The Fragmentary Classicising Historians*, 1983; retold in Gibbon and Hodgkin) · [S2] Jordanes, *Getica* 178–263 (translation by C. C. Mierow, public domain), who used Priscus · [S3] Marcellinus Comes, *Chronicle*, year 454 · [S4] Michael Babcock, *The Night Attila Died* (2005), and Timothy May's critical review of it · [S5] Edward Gibbon, *Decline and Fall*, ch. 34 · [S6] Christopher Kelly, *The End of Empire: Attila the Hun and the Fall of Rome* (2009)
+Sources: [S1] Priscus of Panium, fragments (translation by J. B. Bury, public domain; Fordham Internet History Sourcebook), an eyewitness at Attila's court in 449; the murder plot is in the longer fragments (R. C. Blockley, *The Fragmentary Classicising Historians*, 1983; retold in Gibbon and Hodgkin) · [S2] Jordanes, *Getica* 178–263 (translation by C. C. Mierow, public domain), who used Priscus · [S3] Marcellinus Comes, *Chronicle*, year 454 · [S4] Michael Babcock, *The Night Attila Died* (2005), and Timothy May's critical review of it · [S5] Edward Gibbon, *Decline and Fall*, ch. 34 · [S6] Christopher Kelly, *The End of Empire: Attila the Hun and the Fall of Rome* (2009) · [S7] Priscus's account as translated in John Man, *Attila: The Barbarian King Who Challenged Rome* (2005)
 
-**Character voices (long dead):** PRISCUS (precise, curious, a little nervous Greek diplomat), CHRONICLER (cold, official), THE DIRGE (two low male voices together).
+**Character voices (all long dead; each speaks on camera in a cinematic AI clip, never read by Hassan):** ATTILA (quiet, low, never shouting until one line), PRISCUS (precise, curious, a little nervous Greek diplomat), CHRONICLER (cold, official), THE DIRGE (two low male voices together)
 **Honesty note:** nobody can prove how he died. The script gives each theory its best evidence and says which one most historians accept.
+
+**Rhythm (new, 26 Dec 2026):** fast cuts for the opening, action and maps. One or two BIG SCENES get about 40 s of one moment. SILENT SHOTS hold one slow picture with almost no music, then the hit lands. Every act ends on an open question. The PLANTED object comes back at the end and means more. In big scenes and grief moments: no labels, maps, counters or cards. Real quotes are spoken by the character in a TALKING CLIP, so Hassan never reads them.
 
 **Design block**
 - **Story type:** locked-room murder mystery. **Signature devices:** the SUSPECT BOARD (Bride / Empire / Body) with weights moving between three scales; the BAG OF GOLD that travels across maps; the TRIBUTE COUNTER.
@@ -39,11 +41,12 @@ N|At first it was three hundred and fifty pounds of gold a year. Attila doubled 
 N|In 447 he tore through the Balkans, and city after city went down. He now took two thousand one hundred pounds a year. [S1] [S6] {METER 2}|MAP: red arrows spread through the Balkans, cities going dark; TRIBUTE COUNTER: 2,100|hooves, bells stopping, gold crash
 F|That's about three-quarters of a ton of gold, every year, to one man, for staying home. {SAY: BRIGHT. Amazed, dry on "staying home"}|FACE + side stage: a stack of gold bars rising to his shoulder|bars stacking
 N|You'd expect a monster covered in jewels. But we have a witness, a Greek diplomat called Priscus, who sat down to dinner with him. [S1] {DOT 1: the eyewitness}|ID: PRISCUS, DIPLOMAT AND WRITER (a hand with a wax tablet); CARD: "NO PORTRAIT FROM LIFE EXISTS"|stylus, card drop
-N|He walked into Attila's palace, which was made of polished wood, and past guests eating off silver and gold. {UNBROKEN SHOT, 13 s}|UNBROKEN SHOT: through the gate, past guards and singers, along gold plates, to one plain wooden cup|gate, song, plates, all fading to one cup set down
-V|PRISCUS|"His cup was of wood, while to the guests were given goblets of gold and silver." [S1] (Bury translation)|the wooden cup alone in the frame, everything gold behind it out of focus|wood on wood
+N|He walked into Attila's palace, which was made of polished wood, and sat down among the guests. {UNBROKEN SHOT, 13 s}|UNBROKEN SHOT: through the gate, past guards and singers, along gold plates, to one plain wooden cup|gate, song, plates, all fading to one cup set down
+V|PRISCUS|"His cup was of wood, while to the guests were given goblets of gold and silver." [S1] (Bury translation) {PLANT: the wooden cup}|TALKING CLIP: Priscus at the end of the table, leaning to the man beside him, almost whispering; the camera follows his eyes to the wooden cup|wood on wood
 N|Attila's clothes were plain too, and he didn't laugh at the jokes. He softened only once, when his youngest son came in and stood by him. [S1]|CLIP: a big hand resting on a small boy's head, seen from behind|a drone softens to one flute
 N|A prophet had told him that this boy would save the family after its fall. [S1] {DOT 2: the prophecy}|CLIP: smoke over bones in a fire bowl, the boy's shadow on the wall|bones crackling
 F|He owned more gold than some countries, and he let every guest see him drink from wood. {SAY: NORMAL. Slow down on "from wood"}|FACE + side stage: the wooden cup, turning|cup scrape
+N|So how do you get close enough to kill a man like that? {SAY: NORMAL. Really ask it, then stop}|a knife's reflection slides across a gold plate|a plate rings softly
 # ACT 2 — FIFTY POUNDS OF GOLD
 N|Priscus thought that he was on a normal diplomatic trip. He was the cover for a murder. [S1] {METER 3}|chapter title inside a closing cloak: "FIFTY POUNDS OF GOLD"; the travelling party from above, one man ringed in red|cloth, a low pulse starts
 N|It had started months before, in Constantinople. One of Attila's trusted guards came to the palace as his envoy. His name was Edeco. [S1]|MAP: a rider's line from the steppe to the city; ID: EDECO, ATTILA'S BODYGUARD (helmet, face in shadow)|hooves, a city gate
@@ -57,7 +60,9 @@ N|Edeco agreed. He'd need fifty pounds of gold, he said, to share out among the 
 N|But he couldn't carry it home now, because Attila always asked his envoys who'd given them presents, and how much. [S1]|CLIP: a line of envoys turning out their saddlebags|bags emptied, coins
 N|The interpreter would bring the gold later, and the emperor himself approved the plan. [S1] {REMINDER}|MAP: the bag's dotted route, waiting in Constantinople; the emperor's coin stamps the order|stamp, coin ring
 N|And Priscus, the honest diplomat, rode along with the murderers. Nobody told him. [S1]|CLIP: a party of riders in tall grass; one looks back at the others|hooves, insects
+N|How long could a secret like that last in Attila's camp? {SAY: NORMAL. Really ask it, then stop}|a hundred small fires, and one tent lit from inside|dogs, a far drum
 # MIDPOINT — THE BODYGUARD
+S|4|the riders wait outside the biggest tent; nobody comes out; no text|canvas in the wind, horses shifting
 N|They reached Attila's camp. And something was wrong. {METER 4} {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|chapter title across a tent wall lit from inside: "THE BODYGUARD"; a huge shadow sits still|music out, tent canvas breathing
 N|Attila shouted at the interpreter in front of everyone. I'd put you on a stake and feed you to the birds, he said, if envoys weren't protected. [S1]|the shadow stands; the lamp flares|a roar, a chair thrown back
 N|He knew. He'd known from the start. Edeco had gone straight home and told him everything. [S1] {DOT 3: the loyal bodyguard} {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|the BAG OF GOLD's route rewinds, all the way back to one man kneeling in a tent|tape rewind, riser, huge hit
@@ -65,12 +70,22 @@ F|The one man who'd been offered a fortune to betray Attila had turned it down. 
 N|We don't know why. Maybe loyalty. Maybe he'd never meant it, or he got scared on the ride home. [S1][S6]|three folds of the red veil, each with one word: LOYAL, LYING, AFRAID|three cloth sounds
 N|Attila didn't kill anyone. He announced that the Romans could buy nothing in his lands except food. Then he let the interpreter go back for the gold. [S1]|EXPLAINER: a law on a tablet: NO SLAVES, NO HORSES, NO GOODS; one gap is left: SO WHY BRING GOLD?|chisel, a trap being set
 F|He's just made it impossible to explain the money. If you like a trap this good, subscribe. {SUB} {SAY: BRIGHT. Enjoy the trap}|FACE + side stage: subscribe element; a trap's jaws open|soft low hit, spring creak
-N|Months later, the interpreter came riding back. He had his young son with him, and a hundred pounds of gold. [S1]|MAP: the bag's route runs again, now heavier; NUMBER "50" flips to "100"|hooves, gold weight
-N|The guards seized him. What's this for? asked Attila. For food, he said. For the horses. [S1]|CLIP: a leather bag dumped out on a rug, gold sliding everywhere|gold spilling, laughter
-N|So Attila had a sword put to the boy. And the father told him everything. [S1]|CLIP: a small shadow and a tall one on a tent wall, a blade between them (silhouette only)|a cry cut off, blade
+N|Months later, the interpreter came riding back. He had his young son with him, and a hundred pounds of gold. [S1]|MAP: the bag's route runs again, now heavier; NUMBER "50" flips to "100"|hooves, coins heavier than before
+B|THE BAG ON THE RUG|Attila's tent; a father, a son and a bag
+N|The guards take him straight to Attila. They open his bag, and tip it out on the rug. [S1] {SAY: QUIET. Slow, as if you're standing at the back}|SHOTS: a tent flap closes; a knot is cut; gold slides out and keeps sliding|leather, coins, then silence
+N|What's this for? asks Attila. [S1] {SAY: LOW. Calm, almost friendly}|SHOTS: Attila's shadow on the canvas; one coin still spinning|the coin slows and falls
+N|For food, says the interpreter. For the horses. [S1] {SAY: NORMAL. A little too quick, like a bad lie}|SHOTS: his throat moves; his son looks up at him|a nervous breath, a horse outside
+S|6|nobody answers; the boy looks at the gold, then at his father; no text|tent ropes creaking, no music
+V|ATTILA|"Worthless beast! You will escape justice no longer with your tricks!" [S7] (from Priscus, in translation)|TALKING CLIP: Attila rises into the firelight for the first time; the whole tent leans back|a cup hits the floor, his voice, silence
+N|Attila gives one order. Talk, or the boy dies. [S1] {SAY: LOW + SLOW. Flat, no anger}|SHOTS: a tall shadow and a small one on the tent wall, a blade between them (silhouette only)|sword leaving leather, a child's breath
+N|And the father tells him everything. [S1] {SAY: QUIET + SLOW. Let it fall}|SHOTS: the father on his knees from behind; the boy's hand on his shoulder|a sob, one low string
+E
 N|Attila sent his men to the emperor with that same bag hung round one of their necks. Do you recognise this? they asked. [S1]|3D: a throne room of gold; a man in furs stands with the empty bag at his chest|boots on marble, dead silence
-N|You were born noble, and so was I, ran the message. But you pay me tribute, so you're my slave. And you've plotted against your master. [S1]|QUOTE card (paraphrased from Priscus) reflected in the marble floor|low brass, one drum
+N|And they read out what Attila had to say about it.|a messenger's hands on his belt; the emperor's rings gripping the throne|boots, a cough
+V|ATTILA|"Theodosius is the son of a nobly born father. So am I. I have preserved my noble lineage, but Theodosius has not." [S7] (from Priscus, in translation; shortened)|TALKING CLIP: Attila speaks straight to us from his wooden seat; it cuts between his face and the emperor listening|his voice carries across the marble, one drum
+N|He pays me tribute, the message went on, so he's my slave. And a slave shouldn't plot against his master. [S1]|QUOTE card (paraphrased from Priscus) reflected in the marble floor|low brass
 F|He never drew his sword. He just let Rome see its own hand in the bag. {SAY: LOW. Calm and pleased, like Attila}|FACE + side stage: the empty bag swinging|leather creak
+N|Rome had missed once. Would it try again? {SAY: NORMAL. Really ask it, then stop}|the empty bag hangs still in the dark throne room|leather creak, a door far away
 # ACT 3 — THE RING
 N|That was one attempt, and it failed. Over the next few years, the list of people who wanted him dead kept growing. {METER 5}|chapter title in a jeweller's box: "THE RING"; a small gold ring turns|box click
 N|In 450, a Roman princess called Honoria was being forced into a marriage. She sent Attila her ring and asked for help. [S2][S6]|MAP: Ravenna to the steppe; the ring rolls along the route|ring rolling
@@ -80,14 +95,16 @@ N|The next year he crossed into Italy, and burned city after city. The Pope rode
 N|Most historians think disease and hunger turned him back more than the Pope did. But he'd never looked more like the end of the world. [S5] [S6]|SPLIT: a painting of Pope Leo and Attila (Raphael, source line); empty grain sacks|flies, a cracked bell
 N|And in Constantinople, there was a new emperor, a tough old soldier called Marcian. He stopped the payments. All of them. [S5][S6]|TRIBUTE COUNTER: 2,100 falls to 0; the real coin of MARCIAN (source line)|counter falling, scale crashing
 F|So Attila threatened to come back and destroy him. That was the plan for 453. {SAY: LOW + SLOW. Drop on "destroy him"}|FACE + side stage: a calendar page, 453, circled in red|quill, a slow drum
+N|So what stopped him? {SAY: NORMAL. Really ask it, then stop}|the red circle on the calendar, with a petal falling on it|one soft pluck
 # ACT 4 — THE WEDDING
 N|First, he took one more wife. She was young, she was beautiful, and her name was Ildico. [S2] {METER 6}|chapter title on the red veil: "THE WEDDING"; petals and firelight|feast song, cloth
 N|The name sounds German, so some people wonder if the Huns had killed her family. No ancient source says so. [S6]|CLIP: a braid under a veil, eyes lowered (from the side); CAP "UNPROVEN"|a soft uneasy string
 N|He celebrated hard. He was heavy with wine when he lay down on his back. [S2]|CLIP: the wooden cup filled again, and again, and again|wine, laughter fading
+S|5|the closed bedroom door from the outside, light changing from night to morning; no text|fire dying, a bird, nobody knocks
 N|By morning, he was dead.|the cup lies on its side, dark wine spreading over the boards|a drip, a drone cut short
 F|So. Three suspects. Let's do this properly. {SAY: BRIGHT. Quick, like rolling up your sleeves}|FACE + side stage: the SUSPECT BOARD, three empty scales|three scales settling
 N|Suspect one: the bride. About eighty years later, an official in Constantinople wrote this in his chronicle.|ID: MARCELLINUS, COURT CHRONICLER; a page turned by lamplight|page, quill
-V|CHRONICLER|"Attila, King of the Huns and ravager of the provinces of Europe, was pierced by the hand and blade of his wife." [S3] (Latin original; English translation)|the red veil with a thin line of light like a blade behind it|a blade drawn slowly
+V|CHRONICLER|"Attila, King of the Huns and ravager of the provinces of Europe, was stabbed in the night, by the hand and blade of a woman." [S3] (Latin original; English translation)|TALKING CLIP: an official in Constantinople reads it aloud as he writes; a red veil moves behind him|a blade drawn slowly
 N|It's a great story. But the same chronicler adds that others said he died vomiting blood. And the men who opened that door found no wound. [S2] [S3]|the BRIDE scale drops, then rises again, empty|scale down, scale up
 N|His men cut their own faces in grief that day. If they'd suspected her, she'd never have left the room alive. We're not told they touched her. [S2]|CLIP: men with shorn hair around the hall, a veiled woman sitting in the middle, untouched|knives set down, low mourning
 N|Suspect two: Constantinople. They had the motive. They had the gold. And they'd tried it before. [S1] [S4]|the BAG OF GOLD drops on the EMPIRE scale, and it sinks|gold thud, scale creak
@@ -97,10 +114,11 @@ N|And there's a story that helps it along. That night, they say, Emperor Marcian
 N|Which leaves suspect three. {REMINDER}|the third scale, BODY, lit alone|cloth fold lifted
 N|The account that goes back to Priscus says he often had nosebleeds. That night, drunk and on his back, the blood ran down his throat, and he drowned in it. [S1][S2] {PAYOFF 1}|EXPLAINER: a simple side profile in bronze lines, a red line taking the wrong road|a heartbeat slowing, a drip
 N|Some doctors today think it was his throat, a burst vein from years of heavy drinking. Either way, no killer. [S6]|the BODY scale sinks to the floor; the wooden cup lands on it|scale drop, cup
-F|Most historians go with that. The scourge of God, killed by his own wedding party. {ANSWER} {SAY: LOW. Slow down on "his own wedding party"}|FACE + side stage: the wooden cup dripping one last drop|drip
+F|Most historians go with that. The scourge of God, killed by his own wedding party. {ANSWER} {SAY: LOW. Slow down on "his own wedding party"} {RETURN: the wooden cup}|FACE + side stage: the wooden cup dripping one last drop|drip
+N|But if nobody killed him, why did his own men make a point of saying it? {SAY: NORMAL. Really ask it, then stop}|riders gather in the dusk outside the tent|hooves, a low hum of voices
 # CONNECT THE DOTS
 N|At his funeral, his best riders circled the body and sang for him. {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|CLIP: horsemen galloping round a silk tent at dusk, from high above|hooves in a circle, chanting
-V|THE DIRGE|"He fell, not by wound of the foe, nor by treachery of friends." [S2] (Mierow translation)|firelight on circling riders, the song's words rising like sparks|two low voices, frame drum
+V|THE DIRGE|"He fell, not by wound of the foe, nor by treachery of friends." [S2] (Mierow translation)|TALKING CLIP: firelight on circling riders; two of them sing it, the words rising like sparks|two low voices, frame drum
 N|Look at that last part. Not by the treachery of friends. They wanted everybody to know it.|the words TREACHERY OF FRIENDS stay in the smoke when the rest fade|embers, a held drone
 N|They buried him at night, in coffins of gold, silver and iron. The men who dug the grave were killed, so nobody could ever tell. [S2]|EXPLAINER: three coffins close inside each other; the map pin goes dark, "NEVER FOUND"|three lids, spades dropped
 N|The prophet got the fall right, but not the rescue. His sons fought over the empire, and the subject peoples rose. Within two years it had broken apart. [S2] {PAYOFF 2}|MAP: the Hun empire splits in three, then into dust|three cracks, wind

@@ -53,3 +53,11 @@
 | L082 | Mother a daughter of Huayna Capac, so Atahualpa's half-sister | CONFIRMED | Wikipedia Quispe Sisa, TR | |
 | L083 | Sent to Spain as a teenager; heiress | CONFIRMED (arrived about 1550-51) | TR | |
 | L084 | Palace, her figure on the corner | CONFIRMED. The husband was her uncle Hernando Pizarro | TR | |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Atahualpa: jesting, poor captive, what have I done | CONFIRMED in Prescott | https://novel.qq.com/read/1000811307/127 and https://m.abook.qq.com/read/1000811307/129 |
+| De Soto: basely slandered | CONFIRMED in Prescott | https://imobile.qq.com/read/1000811307/130 |

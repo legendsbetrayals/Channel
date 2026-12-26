@@ -49,3 +49,11 @@ Notes:
 - Grave: drain diggers, February 1991, about 25 feet from the old site (TWO), so "about eight yards" is right.
 - Urdu (L070): "Kitna hai badnaseeb Zafar dafn ke liye / do gaz zameen bhi na mili ku-e-yaar mein" is the accepted text (K).
 - Tag to change: S6 on L070-L071. The Dawn article does not discuss this poem.
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Zafar to the soldiers, and his written defence | CONFIRMED as reported | https://enrouteindianhistory.com/23335-2/ |
+| Vibart: "It was literally murder" | CONFIRMED, shortened | https://www.outlookindia.com/opinion/rising-falling-news-231737 |

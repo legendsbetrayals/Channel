@@ -9,16 +9,16 @@
 **L012** *(LOW. A doubt, eyebrows still)* — Had he sold out Britain as well? His full video opens the case.  
 **L019** *(LOW + SLOW. Drop on "coldest line")* — So what did Moscow say? If the general was right, it's the coldest line in his video.  
 **L026** *(BRIGHT. Almost a smile, like a dare)* — So what stopped the dogs? I promise you won't guess it.  
-**L035** *(LOW. Slow down on "started a war")* — In the wrong hands, that code could've started a war. His full video shows who answered the call.  
-**L043** *(QUIET. Let "wasn't so lucky" fall away)* — Arnold got away. The man with the papers wasn't so lucky.  
-**L047** *(BRIGHT. Friendly, then drop on "worse")* — Subscribe if you like seeing how these stories connect. The top five are worse.  
-**L054** *(NORMAL. Lean in, as if to a friend)* — How they got him to talk is the best part of his video.  
-**L061** *(NORMAL. Curious, slower on "sitting in her flat")* — So what had she bought? It was sitting in her flat.  
-**L069** *(LOW. Slow down on "friend against friend")* — That last meeting, friend against friend, is in our Cambridge Five video.  
-**L076** *(NORMAL. Short stops: tape, bin bag, that's all)* — So what was in that parcel? A tape, and a bin bag. That's all it took.  
-**L083** *(LOW + SLOW. One sentence at a time, cold on "sold")* — Oleg Gordievsky. Number one sold number eight to the KGB.  
-**L087** *(BRIGHT. Pick up speed)* — How they finally got him is in his full video.  
-**L092** *(LOW + SLOW. Almost a whisper on "never showed a thing")* — He sat facing the man he'd sold to the KGB, and never showed a thing.  
-**L093** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
-**L095** *(BRIGHT. Talk to one friend)* — Who's your number one? Tell me why. All ten full stories are linked below.  
-**L096** *(LOW, then faster. Say "Spartacus" slowly)* — Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus.  
+**L035** *(LOW. Slow down on "started a war")* — In the wrong hands, that code could've started a war. So who answered the call? That's in his full video.  
+**L045** *(QUIET. Ask it as if you already know)* — Arnold got away. So what happened to the man with the papers?  
+**L049** *(BRIGHT. Friendly, then drop on "they're worse")* — Subscribe if you like seeing how these stories connect. So who's behind the last five doors? They're worse.  
+**L056** *(NORMAL. Lean in, as if to a friend)* — So how did they get him to talk? That's the best part of his video.  
+**L063** *(NORMAL. Curious, slower on "sitting in her flat")* — So what had she bought? It was sitting in her flat.  
+**L071** *(LOW. Slow down on "friend against friend")* — What did he say, friend against friend? It's in our Cambridge Five video.  
+**L078** *(NORMAL. Short stops: tape, bin bag, that's all)* — So what was in that parcel? A tape, and a bin bag. That's all it took.  
+**L085** *(LOW + SLOW. One sentence at a time, cold on "sold")* — Oleg Gordievsky. Number one sold number eight to the KGB.  
+**L089** *(BRIGHT. Pick up speed)* — So how did they finally get him? I've opened his whole file in another video.  
+**L096** *(LOW + SLOW. Almost a whisper on "never showed a thing")* — He sat facing the man he'd sold to the KGB, and never showed a thing.  
+**L097** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
+**L099** *(BRIGHT. Talk to one friend)* — Who's your number one? Tell me why. All ten full stories are linked below.  
+**L100** *(LOW, then faster. Say "Spartacus" slowly)* — Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus.  

@@ -46,3 +46,11 @@
 | L078 | "most historians believe" Edeco | DISPUTED: widely accepted, but Macbain and others doubt it | Wikipedia Edeko, Odoacer | The next year, a soldier took his crown. His name was Odoacer. Many historians think his father was this same Edeco. Others doubt it. |
 | L079 | "his son switched off the Western Empire" | OVERSTATED: flat statement of a disputed link | same | Rome tried to buy one Hun with a bag of gold. A generation later, it may have been his son who switched off the Western Empire. |
 | L083 | Whipped "in front of her own people" | UNSUPPORTED in Tacitus | video 55 ledger | Next: Rome whips a queen. She burns three cities. Boudica. |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Attila "Worthless beast" and the noble-father message | CONFIRMED in a modern translation of Priscus, shortened | https://erenow.org/biographies/attila-the-hun-a-barbarian-king-and-the-fall-of-rome/7.php |
+| Chronicler: "wife" changed to "a woman", "in the night" added | Follows the Latin of Marcellinus | - |

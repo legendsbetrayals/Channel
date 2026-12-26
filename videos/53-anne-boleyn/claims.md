@@ -55,3 +55,12 @@ Notes:
 - Cromwell (L102, L104): Chapuys has him both planning the affair and being "authorised and commissioned by the King" (SP-JUN). Confirmed.
 - Audience: more than 2,000 at the trial (SP-MAY). Commission of 24 April confirmed (LP-MAY2). Twenty-six peers confirmed (LP-MAY2). Percy taken ill confirmed (LP-MAY2). Writ "moved by pity", 18 May, confirmed (TNA).
 - L060 three-quarters is Ives's own count, reached through IVES1 and IVES2, not the book itself. The script attributes it to him, which is right.
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Kingston "poorest subject"; Anne "dead men's shoes" | CONFIRMED; one gap in the page filled by editors, spelling modernised | https://twentytrees.co.uk/History/f6/William-Kingston |
+| Smeaton's last words | CONFIRMED wording; George Constantine as the reporter is from memory | https://en.wikipedia.org/wiki/Mark_Smeaton |
+| Anne: "I pray God save the king..." | Hall's standard text, shortened; not re-read online | Hall's Chronicle |

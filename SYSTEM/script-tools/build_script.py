@@ -13,11 +13,16 @@ Source format (fields split by "|"):
   # HEADING                           a section
   N|text|scene|sfx                    narration (voiceover tab)
   F|text|scene|sfx                    on-camera line (face-cam tab)
-  V|NAME|"quote" note|shot|sfx        a real quote in the character's AI voice
+  V|NAME|"quote" note|shot|sfx        a real quote, spoken by the character, never by Hassan.
+                                      shot starts "TALKING CLIP:" (we see them say it)
+                                      or "VOICE OVER THE SCENE:"
+  S|seconds|picture|sound             a silent slow shot, nobody speaks
+  B|title|where                       a BIG SCENE starts (one or two per video)
+  E                                   the big scene ends
   T|montage|sfx                       trailer, no narration
 Marks inside a line: [S1] sources, [BEAT], and {DIRECTION} notes such as
 {SAY: LOW + SLOW. Drop on "sold"} (how to say it; every F line needs one)
-{DOT 1: the sheath} {PAYOFF 1} {BREATH: grief} {METER 3} {REMINDER} {SUB}.
+{PLANT: the sheath} {RETURN: the sheath} {DOT 1: the sheath} {PAYOFF 1} {BREATH: grief} {METER 3} {REMINDER} {SUB}.
 """
 import re, sys, pathlib
 
@@ -52,6 +57,9 @@ def parse(path):
         if s.startswith("SAY:"): say = s[4:].strip(); continue
         if s.startswith("# "): items.append(dict(k="H", text=s[2:])); continue
         p = [x.strip() for x in s.split("|")]
+        if p[0] == "B" and len(p) == 3: items.append(dict(k="B", text=p[1], where=p[2])); continue
+        if p == ["E"]: items.append(dict(k="E")); continue
+        if p[0] == "S" and len(p) == 4: items.append(dict(k="S", secs=int(p[1]), scene=p[2], sfx=p[3])); continue
         want = {"N": 4, "F": 4, "V": 5, "T": 3}.get(p[0])
         if want != len(p): sys.exit(f"{path}: bad line ({len(p)} fields): {s[:90]}")
         if p[0] == "T":
@@ -77,6 +85,9 @@ def build(folder):
     for i in items:
         if i["k"] == "H": out += ["", f"## {i['text']}"]; continue
         if i["k"] == "T": out += ["", f"{i['id']} | {i['text']}", f" | SFX: {i['sfx']}"]; continue
+        if i["k"] == "B": out += ["", f"### BIG SCENE: {i['text']} ({i['where']}). 8 to 10 shots of one moment, sound close, no labels, no fast cuts."]; continue
+        if i["k"] == "E": out += ["", "*(big scene ends: back to normal pace)*"]; continue
+        if i["k"] == "S": out += ["", f"SILENT SHOT, {i['secs']} s | {i['scene']}", f" | SFX: {i['sfx']}"]; continue
         txt = re.sub(r"\{([^}]*)\}", r"[\1]", i["text"])
         if i["k"] == "N": out += ["", f"{i['id']} | {txt}"]
         elif i["k"] == "F": out += ["", f"{i['id']} FACE | {txt} LENS"]
@@ -102,7 +113,9 @@ def build(folder):
     for i in items:
         if i["k"] == "H": vo += ["", f"### {i['text']}", ""]
         elif i["k"] == "N": vo.append(f"**{i['id']}** — " + (f"*({cue(i['text'])})* " if cue(i["text"]) else "") + f"{spoken(i['text'])}  "); seen_vo.append(i["id"])
-        elif i["k"] == "V": vo.append(f"*({i['id']}: {i['who']}'s voice, not you)*  ")
+        elif i["k"] == "V": vo.append(f"*({i['id']}: {i['who']} says this one. Don't read it.)*  ")
+        elif i["k"] == "B": vo += [f"*(Big scene starts: {i['text']}. Read it slower and closer, as if you're in the room.)*  "]
+        elif i["k"] == "E": vo += ["*(Big scene ends. Back to your normal pace.)*  "]
     vo = [l for j, l in enumerate(vo) if not (l.startswith("### ") and all(not x.startswith("**L") for x in vo[j+1:j+1+next((m for m, y in enumerate(vo[j+1:]) if y.startswith('### ')), len(vo))]))]
     (folder / "tab-voiceover.md").write_text("\n".join(vo) + "\n", encoding="utf-8")
     # ---------- face-cam tab ----------
@@ -162,8 +175,30 @@ def build(folder):
     if not .35 <= sp <= .66: err.append(f"subscribe at {sp:.0%}")
     if seen_vo + seen_fc and len(seen_vo) + len(seen_fc) + sum(i["k"] == "V" for i in lines) != len(lines): err.append("a line is missing from the tabs")
     if len({i["scene"] for i in lines}) < len(lines): err.append("a scene text is used twice")
+    scenes, cur = [], None
+    for i in items:
+        if i["k"] == "B": cur = 0.0; scenes.append(0.0)
+        elif i["k"] == "E": cur = None
+        elif cur is not None: scenes[-1] += i["secs"] if i["k"] == "S" else len(words(q(i))) / 125 * 60 + 1.2 if i["k"] in "NFV" else 0
+    if not 1 <= len(scenes) <= 2: err.append(f"{len(scenes)} big scenes")
+    for x in scenes:
+        if not 25 <= x <= 58: err.append(f"big scene of {x:.0f}s")
+    slow = [i["secs"] for i in items if i["k"] == "S"]
+    if not 2 <= len(slow) <= 5 or not all(4 <= x <= 6 for x in slow): err.append(f"slow shots {slow}")
+    plants, returns = (sorted(set(re.findall(r"\{%s: ([^}]*)\}" % t, whole))) for t in ("PLANT", "RETURN"))
+    if not plants or plants != returns: err.append(f"objects planted {plants}, returned {returns}")
+    parts, tail = [], []
+    for i in items + [dict(k="H", text="")]:
+        if i["k"] == "H": parts.append(tail); tail = [i["text"]]
+        elif i["k"] in "NFV": tail.append(q(i))
+    acts = [x for x in parts if x and re.match(r"ACT|MIDPOINT", x[0])]
+    asked = sum("?" in " ".join(x[-2:]) for x in acts)
+    if acts and asked < len(acts) / 2: err.append(f"only {asked} of {len(acts)} acts end on an open question")
+    for i in lines:
+        if i["k"] == "V" and not i["scene"].startswith(("TALKING CLIP:", "VOICE OVER THE SCENE:")): err.append(f"{i['id']} character line without a talking clip")
     print(f"{folder.name}: {total} words (N {cnt['N']} F {cnt['F']} V {cnt['V']}), {len(lines)} lines, ~{mins:.1f} min, "
-          f"avg sentence {sum(lens)/len(lens):.1f}, FACE {share:.1%} x{len(seen_fc)}, question {qt:.0f}s, answer {pos:.0%}, sub {sp:.0%}")
+          f"avg sentence {sum(lens)/len(lens):.1f}, FACE {share:.1%} x{len(seen_fc)}, question {qt:.0f}s, answer {pos:.0%}, sub {sp:.0%}, "
+          f"big scenes {[round(x) for x in scenes]}, slow shots {slow}, character lines {sum(i['k'] == 'V' for i in lines)}")
     for e in err: print("   !", e)
     return not err
 

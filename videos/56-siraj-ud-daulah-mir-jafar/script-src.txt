@@ -11,8 +11,10 @@
 
 Sources: [S1] Robert Orme, *A History of the Military Transactions of the British Nation in Indostan*, vol. 2 (1778) · [S2] G. B. Malleson, *Lord Clive* and *The Decisive Battles of India* (public domain) · [S3] Sushil Chaudhury, *The Prelude to Empire: Plassey Revolution of 1757* (2000) · [S4] National Army Museum (UK), "Battle of Plassey" · [S5] William Dalrymple, *The Anarchy* (2019) · [S6] House of Commons, Select Committee inquiry into the East India Company, 1772–73 · [S7] Humayun Mirza, *From Plassey to Pakistan: The Family History of Iskander Mirza* (1999)
 
-**Character voices (long dead):** CLIVE (blunt, tired Shropshire gentleman), one line only.
+**Character voices (all long dead; each speaks on camera in a cinematic AI clip, never read by Hassan):** SIRAJ (young, tired, trying not to beg), CLIVE (blunt, tired Shropshire gentleman), SCRAFTON (light, polite, cruel without noticing)
 **Honesty note:** the Black Hole numbers come mainly from one survivor and are disputed. British writers of the time had good reasons to paint Siraj as a monster; the script says so.
+
+**Rhythm (new, 26 Dec 2026):** fast cuts for the opening, action and maps. One or two BIG SCENES get about 40 s of one moment. SILENT SHOTS hold one slow picture with almost no music, then the hit lands. Every act ends on an open question. The PLANTED object comes back at the end and means more. In big scenes and grief moments: no labels, maps, counters or cards. Real quotes are spoken by the character in a TALKING CLIP, so Hassan never reads them.
 
 **Design block**
 - **Story type:** heist and double-cross. **Signature devices:** the PRICE LIST (who's been promised what, growing line by line); the TWO TREATIES, red and white; the BATTLE BOARD where whole blocks refuse to move.
@@ -34,7 +36,7 @@ F|He isn't afraid. He's been bought. So who sold Bengal, and what did they get f
 T|A dead king's empty cushion → a dark cell door in Calcutta → a banker's scales → two contracts, one red and one white → a hand on a holy book → tarpaulins pulled off cannons → a turban on the ground → a boat at night → TITLE|a wail, bolt, scales, two paper slaps, a murmured oath, canvas, a soft thud, oars, silence, sonic logo
 # ACT 1 — THE YOUNG KING
 N|Bengal was so rich that people called it the paradise of nations. Its cloth was worn from London to Japan. [S5] {METER 1}|chapter title woven into silk on a loom: "THE YOUNG KING"; MAP: ship routes fan out from Bengal|loom, sea
-N|In 1756, the old ruler, the Nawab, died. He left it all to his favourite grandson. Siraj ud-Daulah was in his early twenties. [S1][S5]|FAMILY TREE: grandfather to grandson; ID: SIRAJ UD-DAULAH, NAWAB OF BENGAL (period painting, source line)|a drum of mourning, card drop
+N|In 1756, the old ruler, the Nawab, died. He left it all to his favourite grandson. Siraj ud-Daulah was in his early twenties. [S1][S5] {PLANT: the turban}|the grandfather's hands set a jewelled turban on the boy's head; FAMILY TREE: grandfather to grandson; ID: SIRAJ UD-DAULAH, NAWAB OF BENGAL (period painting, source line)|a drum of mourning, card drop
 N|He was proud, he had a temper, and he made enemies fast. British writers call him a monster, but they were on the other side. [S3] [S5]|SPLIT: a cruel British engraving; a calm Indian miniature of the same man|pen scratch, a page torn
 F|His aunt wanted his throne. So did his cousin. So did the general who ran his army. {SAY: NORMAL. Count them: aunt, cousin, general}|FACE + side stage: three hands reaching for one cushion|three silk rustles
 N|That general had married into the family, and his name was Mir Jafar. {DOT 1: the general} [S5]|ID: MIR JAFAR, PAYMASTER OF THE ARMY (period painting, source line)|card drop, a low string
@@ -44,6 +46,7 @@ N|So in June 1756, he took Calcutta. It fell in days. [S1]|MAP: a gold arrow swi
 N|That night, his men locked their prisoners in the fort's own punishment cell. It was one small room, in the worst heat of the year. [S1][S2]|3D: a low door, two tiny barred windows, a bolt sliding (from outside)|bolt, flies, muffled voices
 N|A survivor said that a hundred and forty-six went in, and twenty-three came out. Historians think that the real numbers were lower. [S2][S5]|NUMBER: "146 → 23" with the words ONE SURVIVOR'S CLAIM|counter falling, a door opening
 F|Whatever the number was, Britain now had its reason. They called it the Black Hole of Calcutta. {SAY: LOW. Slow down on "the Black Hole of Calcutta"}|FACE + side stage: a newspaper headline inking itself|printing press
+N|So who would they send to make him pay? {SAY: NORMAL. Really ask it, then stop}|a ship's sail opens over grey water|canvas, a gun being rolled
 # ACT 2 — THE PRICE LIST
 N|The Company sent Robert Clive. He'd come to India as a bored young clerk, and turned out to be frighteningly good at war. [S2][S5] {METER 2}|chapter title on a ledger: "THE PRICE LIST"; VINTAGE CARD: Clive's real portrait (source line)|ledger thump, card drop
 N|He took Calcutta back in the first days of 1757. By February, he and the Nawab had signed a peace. [S1][S2]|MAP: ships up the river; a treaty is stamped; DATE "9 FEBRUARY 1757"|ship guns, stamp
@@ -58,6 +61,7 @@ N|The deal was simple. Mir Jafar would become Nawab. In return, he'd pay the Com
 N|The Company's man in the capital was smuggled into Mir Jafar's house to get it signed. They hid him in a covered chair, the kind meant for ladies. [S1]|CLIP: a curtained litter carried through a dark lane, a boot tip showing|bearers' feet, curtain rustle
 N|And there, Mir Jafar put one hand on the Quran, and one on the head of his own son. He swore that he'd keep the deal. [S1] {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|CLIP: two old hands in lamplight, a closed book, a boy's bowed head|a murmured oath, riser, hit
 F|He'd already sworn loyalty to Siraj. Only one of those two promises could be true. {SAY: LOW + SLOW. Drop on "only one"}|FACE + side stage: two hands raised, back to back|two soft hits
+N|So which one was the lie? {SAY: LOW. Ask it slowly}|the closed book between the two hands|a page settles
 # MIDPOINT — THE RED TREATY
 N|Then Omichund, the messenger, asked for his share. [S1] {METER 3}|chapter title in wet red ink: "THE RED TREATY"; a purse is set on the table, open|purse, slow drip
 N|He wanted a fortune, about three million rupees, written into the treaty. Or he'd tell the Nawab everything. [S1][S2]|NUMBER: "3,000,000 RUPEES"; a candle moves close to a letter|counter roll, flame
@@ -66,6 +70,7 @@ N|And he had two treaties written. One on white paper, and one on red. [S1] {DOT
 N|The red one promised Omichund his money. The white one was real, and his name wasn't in it. [S1] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|the red sheet shows his clause; the white sheet shows a gap in the same place|riser, hit, paper tearing slowly
 N|The British admiral wouldn't sign a lie. So somebody signed for him. [S1][S6]|CLIP macro: a pen copies a signature, stroke by stroke|pen scratch, a clock
 F|Years later, Parliament asked Clive about it. He said he'd do it again a hundred times. {SAY: NORMAL. Shocked, slower on "a hundred times"}|FACE + side stage: the forged signature, magnified|pen, a cough in a large room
+N|But what would happen when Omichund found out? {SAY: NORMAL. Really ask it, then stop}|the red treaty in his hands, his smile in the lamplight|paper, a small laugh
 F|Everyone here is cheating somebody. Subscribe, and let's see who pays for it. {SUB} {SAY: BRIGHT. A small smile, you're letting them in on it}|FACE + side stage: subscribe element; four rupees spinning at once|soft low hit, coins
 # ACT 3 — FOUR DAYS
 N|Siraj wasn't a fool. He heard the rumours, and he surrounded Mir Jafar's house. [S1][S5] {METER 4}|chapter title on a flooded road: "THE OATH"; CLIP: torches ringing a great house at night|torches, dogs, armour
@@ -77,40 +82,50 @@ N|The letters from Mir Jafar were vague. What if it was a trap? He asked his off
 N|Thirteen to seven, they voted to wait. And Clive voted with them. [S1][S2]|NUMBER: "13 – 7"; hands fall|two counters, a dull tap
 N|Then he went and stood under some trees on his own for about an hour. When he came back, he ordered them across the river. [S1][S2]|CLIP: one man in a red coat under dripping mango trees, his back to us|dripping leaves, a long breath, one drum
 F|India's next two centuries, and it came down to one man changing his mind under a tree. {SAY: LOW. Amazed, softer on "under a tree"}|FACE + side stage: a compass needle swinging|needle tick
+N|But was Mir Jafar waiting for him as a friend, or as a trap? {SAY: NORMAL. Really ask it, then stop}|lanterns on the far bank of the river, going out|water, one drum
 # ACT 4 — THE MANGO GROVE
 N|He reached a village called Plassey, after midnight, and hid his men in a grove of mango trees. [S1] {METER 5}|chapter title on wet leaves: "THE MANGO GROVE"; MAP: river, grove, village|frogs, boots in mud
 N|In the dark, they could hear the drums. When the sun came up, they saw how many there were. [S1]|CLIP: dawn mist lifts off an endless line of elephants and tents|mist, drums, elephants
 N|Horsemen, foot soldiers, and big guns on platforms pulled by white oxen. They made a half circle, almost to the river. [S1]|BATTLE BOARD: a gold crescent curls round a small green square|huge wooden wheels
+S|4|the whole line of horsemen in the mist, one rider in front turning his head toward us; no text|harness, breath, drums stop
 N|And on the end of that crescent, closest to the British, were the men of Mir Jafar. {UNBROKEN SHOT, 13 s}|UNBROKEN SHOT: along the front of the army, elephant by elephant, banner by banner, until the camera stops on one still horse|drums and bells passing, then a single bit clinking
 N|The guns opened at eight. The British fell back into the trees. [S1]|CLIP: smoke rolls across a flat green field, branches falling|cannon, splintering wood
 N|Then at midday, the sky broke. It rained so hard that nobody could see. [S1]|CLIP: a wall of rain crosses the field|rain roar
 N|The British threw covers over their gunpowder. The Nawab's gunners didn't. [S1][S4]|EXPLAINER: two powder barrels in section; one stays dry, one turns to mud|canvas snap, a hiss
 N|But Mir Madan, his most loyal commander, charged anyway. He was sure that the British powder was wet too. It wasn't. He was hit, and carried back to die. [S1]|CLIP: horsemen in rain ride at a dark line of trees; the trees flash|hooves, one volley, silence
 F|He's the one that people in Bengal still sing about. {SAY: QUIET. With respect}|FACE + side stage: a small lamp by a painted name, MIR MADAN|a single line of song, far off
-N|Siraj sent for Mir Jafar. The general came with an armed guard, in case. {NEAR-SILENCE} {SAY: QUIET + SLOW. The quietest line in the video}|3D: a tent, rain outside, a young man standing alone in lamplight|all music out, rain on canvas
-N|The young Nawab took off his turban, and put it on the ground in front of him. [S1] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|CLIP macro: a jewelled turban set down on a wet carpet|cloth, a soft thud, one breath
-N|That turban was his honour. Defend it, he said. [S1]|QUOTE card (reported by Orme) over the turban|lamp hiss
-N|Mir Jafar put his hand on his heart, bowed, and promised to. Then he went back to his men, and wrote to Clive. Attack. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|SPLIT: a bowing shadow; a pen in the same hand|silk, quill, riser, huge hit
+B|THE TURBAN|Siraj's tent, rain on the roof, the battle still going on outside
+N|His best commander has just died. Siraj sends for the only other man who can save him. [S3] {NEAR-SILENCE} {SAY: QUIET. Slow, no drama}|SHOTS: rain dripping through the tent; a blood-stained sash on a chair (no body); a messenger running|rain on canvas, distant guns
+N|Mir Jafar comes in with an armed guard, in case. [S3] {SAY: LOW. Watch him come in}|SHOTS: the flap lifts; wet boots; men stopping behind him with their hands on their swords|canvas, boots, metal
+N|The young Nawab takes off his turban, and puts it on the ground in front of him. [S3] {RETURN: the turban} {BREATH: grief} {SAY: QUIET + SLOW. The quietest line in the video}|CLIP macro: a jewelled turban set down on a wet carpet|cloth on carpet
+S|6|the turban on the ground between two pairs of feet; neither man bends down; no text|rain only
+V|SIRAJ|"Jafar, that turban thou must defend." [S2] (Malleson)|TALKING CLIP: Siraj, bare-headed, rain on his face, looking up at the older man; almost a whisper|one breath, rain
+N|Mir Jafar puts his hand on his heart, bows, and promises to. Then he goes back to his men, and writes to Clive. Attack. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|SPLIT: a bowing shadow; a pen in the same hand|silk, quill, riser, huge hit
+E
 F|He'd promised with his hand on his heart. The letter was on its way before the turban was dry. {SAY: LOW + SLOW. Coldest line in the video}|FACE + side stage: three rupees stacked, the third still wobbling|coin wobble
 N|Another general in the plot told Siraj to pull the army back, and rest until morning. Siraj believed him, and gave the order. [S1]|BATTLE BOARD: the gold crescent turns its back; gaps open everywhere|a horn, confusion
 N|The British came out of the trees. Mir Jafar's men drifted off to one side, and never joined the fight. [S1]|BATTLE BOARD: the red block cuts through the middle; one huge gold block slides away and watches|drums fast, one block silent
 N|Siraj got on a fast camel and rode for his life. By five o'clock it was done. [S1][S2]|CLIP: a camel at full stretch into rain, small under a huge sky|gallop, rain fading
 N|The British lost twenty-two men. In that army of fifty thousand, only about five hundred were killed or wounded. [S1] [S4]|NUMBER: "22" and "500", tiny under "50,000"|three hits, each smaller
 F|It wasn't a battle. It was a delivery. {SAY: HARD. Two flat sentences}|FACE + side stage: a receipt stamped PAID|stamp
+N|So what did it cost, and who had to pay? {SAY: NORMAL. Really ask it, then stop}|the receipt turns over; the back is blank|paper turning
 # ACT 5 — THE BILL
 N|Mir Jafar was nervous when he met Clive the next morning. He jumped when the guards presented arms. Clive hugged him, and called him Nawab. [S1] {METER 6}|chapter title on a treasury door: "THE BILL"; ARCHIVAL: Hayman's painting of the meeting (source line)|muskets snapping up, a nervous laugh
 N|Siraj got away by boat, dressed as a poor man. But one night, he stopped to eat. [S1]|CLIP: a small boat among reeds, a figure in a rough cloak|oars, crickets
 N|A man saw him, and knew him. The story goes that Siraj had once had the man's ears cut off. [S1][S2]|CLIP: a lantern lifts toward a hooded face; the hand holding it stops|lantern creak, a held breath
+S|4|the lantern held up to his face, the man with the lantern smiling; no text|reeds, water, a slow breath
 N|They brought him back to his own capital in chains. On July 2nd, Mir Jafar's son had him killed. [S1][S5] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|a door closes on a cell; the silver rupee on the floor goes dark|chain, door, one low bell
 N|His body was carried through the streets on an elephant, past the house where his mother lived. [S1]|CLIP: an elephant's feet in a narrow lane, shutters closing one by one (nothing else shown)|heavy steps, shutters, a cry cut short
 F|He'd been Nawab for about fifteen months. He was in his twenties. {SAY: QUIET. Slow on "in his twenties"}|FACE + side stage: the empty cushion from the opening|silk settling
 N|Then came the money. The Company's share went down the river on more than a hundred boats, with drums and flags. [S1] [S5]|CLIP: a long line of boats, chests stacked, banners up|drums, oars, silver shifting
 F|Clive took over two hundred thousand pounds for himself. It made him one of the richest men in Britain. [S5][S6] {SAY: NORMAL. Firm on the money}|FACE + side stage: NUMBER: "£234,000"; it stacks beside a country house|counter roll, silver
-N|When Parliament asked about it, he described walking through that treasury, between piles of gold and jewels.|3D: a man's shadow walking between two walls of gold|slow footsteps, echo
-V|CLIVE|"By God, Mr. Chairman, at this moment I stand astonished at my own moderation." [S6] (as reported from the inquiry, 1772–73)|his real portrait lit by gold light, a committee room behind|a cough, a pause, one laugh
+N|Parliament asked him to explain. So he told them how it had felt.|a committee room, a chair pushed back, one man standing up|chair, a cough
+V|CLIVE|"An opulent city lay at my mercy. I walked through vaults piled on either hand with gold and jewels. Mr. Chairman, at this moment I stand astonished at my own moderation!" [S6] (as reported from the inquiry, 1772–73; shortened)|TALKING CLIP: Clive on his feet, older and heavier, enjoying it; it cuts to his shadow between two walls of gold and back to his face|a cough, a pause, one laugh
+N|And the men who'd made him rich? Did they do as well? {SAY: NORMAL. Really ask it, then stop}|a row of closed purses on a long table|one coin rolling
 # CONNECT THE DOTS
-N|So who sold Bengal? They all did. Now look at what they got. {REMINDER}|the PRICE LIST returns; every name has an empty box beside it: RECEIVED|ledger opening
-N|Omichund went to collect his millions. One of Clive's men told him the truth. The red paper is a trick, you're to have nothing. [S1] {PAYOFF 2} {PAYOFF 3}|the red treaty is held to a candle; box one: NOTHING|flame, paper, stamp
+F|So who sold Bengal? They all did. Now look at what they got. {REMINDER} {SAY: HARD. Short, like opening a case}|FACE + side stage: the row of boxes from the plot, all still shut|ledger opening
+N|Omichund went to collect his millions. One of Clive's men was sent to tell him the truth. [S1]|Omichund smiling in his best clothes, a scribe unrolling a paper|silk, paper
+V|SCRAFTON|"Omichund, the red treaty is a trick. You are to have nothing." [S1] (translated; he spoke in Hindustani) {PAYOFF 2} {PAYOFF 3}|TALKING CLIP: Scrafton says it pleasantly, like a man giving the time; behind him the red treaty is held to a candle|flame, paper, stamp
 N|He fainted, and Orme says that he lost his mind. Others say he recovered, and still did business. Either way, he never got paid. [S1][S2]|CLIP: a man being helped into a covered chair, one purse left on the step|a purse falling, empty
 N|The bankers got their new Nawab. Six years later, another Nawab had the heads of the family killed. [S5]|box two: a rupee cracks; DATE "1763"|coin cracking
 N|Mir Jafar's son, the one who ordered the killing, was dead within three years. He was hit by lightning in his tent, they say. [S1][S5]|CLIP: a white flash behind a tent wall; box three goes black|thunder

@@ -57,3 +57,7 @@
 ### Performance notes in scripts (creator, 26 Dec 2026)
 - "introduce these instructions in the script as well of my face cam": every FACE line, and the dark lines in the voiceover, carry a short note on how to say it, `{SAY: LOW + SLOW. Drop on "sold"}`. build_script.py fails a FACE line without one. Mix dark and bright lines so there is contrast.
 - Pauses before twists are made in the edit, not by him.
+
+### Big scenes, contrast and character voices (creator, 26 Dec 2026)
+- "redo the script for 51 to 60 now, keeping in view all of these." → One or two BIG SCENES per video (about 40 s of one moment, checked facts only, a silent stretch, then one hit); 2 or more SILENT SHOTS of 4–6 s before the big twists; at least half of the acts end on an open question, the rest on a tense statement (never the same formula each time); one object PLANTED early and RETURNED at the end; no labels, maps or cards in big scenes and grief moments. All checked by build_script.py.
+- "there was no AI voice of the character speaking … There should be some cinematic AI clips of the story characters that are saying something really important or quoting something." (about video 50) → The most important real quotes are spoken by the character in a TALKING CLIP (AI voice, we see them say it), and they stay out of Hassan's voiceover file. Only checked quotes; reported or shortened words are labelled on screen. People who died after about 1990 get no AI face or voice.

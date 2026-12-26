@@ -40,3 +40,10 @@
 | L068 | 1852, later more | CONFIRMED (1852, 1885 works, 1935) | BM | |
 | L069 | Wife Julia Pacata, father Julius Indus of the Treveri | CONFIRMED; "chief" is loose, he was a noble and Roman cavalry commander | JP | |
 | L070 | "saved what was left of her people"; "buried him in her ashes" | OVERSTATED: the stone was found reused in the city wall | BM | The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Boudica "as one of the people"; Suetonius "more women than warriors" | CONFIRMED, first one shortened | https://classics.mit.edu/Tacitus/annals.10.xiv.html |

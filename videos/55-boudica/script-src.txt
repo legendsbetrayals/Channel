@@ -11,9 +11,11 @@
 
 Sources: [S1] Tacitus, *Annals* 14.29–39 (Church and Brodribb translation, public domain); his father-in-law Agricola served in Britain during the revolt · [S2] Cassius Dio, *Roman History* 62.1–12 (translation by E. Cary, public domain) · [S3] Museum of London / London Museum and Colchester Museums on the burnt layer of AD 60/61 · [S4] British Museum, tombstone of Gaius Julius Alpinus Classicianus · [S5] Richard Hingley and Christina Unwin, *Boudica: Iron Age Warrior Queen* (2005)
 
-**Character voices (long dead):** BOUDICA, only for the speech Tacitus gives her, labelled on screen "as Tacitus wrote it". TACITUS (dry, exact).
+**Character voices (all long dead; each speaks on camera in a cinematic AI clip, never read by Hassan):** BOUDICA (a harsh, carrying voice; only the speech Tacitus gives her, labelled on screen AS TACITUS WROTE IT), SUETONIUS (dry, professional, no hurry), DIO (a Roman senator who tells it too well)
 **Handling note:** the attack on her daughters is told in one plain line and never shown.
 **Honesty note:** Boudica left no words of her own. Both writers were Roman; Dio wrote about 150 years later.
+
+**Rhythm (new, 26 Dec 2026):** fast cuts for the opening, action and maps. One or two BIG SCENES get about 40 s of one moment. SILENT SHOTS hold one slow picture with almost no music, then the hit lands. Every act ends on an open question. The PLANTED object comes back at the end and means more. In big scenes and grief moments: no labels, maps, counters or cards. Real quotes are spoken by the character in a TALKING CLIP, so Hassan never reads them.
 
 **Design block**
 - **Story type:** revolt and campaign. **Signature devices:** the WILL (one document, torn a little more each act); the FIRE MAP of Britain, three cities catching one after another; the ASH LAYER (a slice through modern London's soil).
@@ -26,7 +28,7 @@ Sources: [S1] Tacitus, *Annals* 14.29–39 (Church and Brodribb translation, pub
 SAY: Boudica (BOO-dih-kuh); Prasutagus (prah-SOO-tah-gus); Iceni (eye-SEE-nee); Catus (KAT-us); Suetonius (swee-TOH-nee-us); Tacitus (TASS-ih-tus); Dio (DYE-oh); Seneca (SEN-ih-kuh); Classicianus (klah-sih-kee-AH-nus); Verulamium (veh-roo-LAY-mee-um); Anglesey (ANG-gul-see)
 # OPENING DEVICE + COLD OPEN
 F|Her husband made Rome his heir. Rome came for everything. [CLAP] {SAY: NORMAL first, then LOW + SLOW on "everything"}|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a wax seal cracking in half|the real clap layered with a seal snapping; 0.2 s of silence
-N|There's a layer of red ash under the streets of London. Builders still hit it when they dig deep enough. [S3]|EXPLAINER: a slice through a modern London street, down past pipes and cellars to a thick red band|traffic fading, a spade, a low hum
+N|There's a layer of red ash under the streets of London. Builders still hit it when they dig deep enough. [S3] {PLANT: the red ash}|EXPLAINER: a slice through a modern London street, down past pipes and cellars to a thick red band|traffic fading, a spade, a low hum
 N|It's what's left of the whole city, from the year 60 or 61. One woman did that. [S1][S3]|the red band glows and becomes a burning skyline of timber houses; DATE "AD 60/61"|embers catching, roar
 N|A few months earlier, she'd been one of Rome's friends. [S1]|the fire runs backwards into a quiet green farmland, a tall woman seen from behind|tape rewind, skylarks
 N|Then Rome took her kingdom, and had her whipped. [S1] [BEAT] {SAY: LOW. Let the last words fall}|CLIP: a gold neck ring hits a stone floor and spins|metal ringing, one crack over black
@@ -41,14 +43,15 @@ N|He thought that would keep them safe.|the seal presses down; the torc shines b
 F|He made the emperor his co-heir, so nobody would dare touch his girls. It was a good idea. {SAY: NORMAL. Kind, softer on "a good idea"}|FACE + side stage: two small torcs under a Roman shield|shield tap
 N|It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs. [S1] {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|the word DAUGHTERS is scratched off the will|scratching, riser, hit
 N|Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves. [S1]|CLIP: carts piled with cups and cloaks rolling out of a farmstead|cart wheels, crying children, cattle
-N|Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves. [S1]|ID: CATUS DECIANUS, IMPERIAL TAX CHIEF; a hand counting on an abacus|abacus beads
+N|The man behind it was Rome's money man in Britain, Catus Decianus. [S1]|ID: CATUS DECIANUS, IMPERIAL TAX CHIEF; a hand counting on an abacus|abacus beads
 N|Boudica was whipped. Her daughters were raped. [S1] {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|black screen; three torcs lie on a cold floor in one line of light|no music, wind through a doorway
 F|They did that to the family of an ally. In peacetime, over a will. {SAY: LOW + SLOW. Hold your anger in}|FACE + side stage: the largest torc, bent|metal bending slowly
+N|So what do you do, when the people who robbed you are the law? {SAY: LOW. Slow and steady}|the bent torc is picked up off the floor|metal lifted from stone
 # ACT 2 — THE TOWN WITH NO WALLS
 N|The Iceni weren't the only ones with a reason. Next door, at Colchester, retired Roman soldiers had been throwing people off their farms. [S1] {METER 2}|chapter title on a town gate that has no gate: "THE TOWN WITH NO WALLS"; MAP: Colchester lights|gate creak, a crowd muttering
 N|The soldiers called the locals prisoners and slaves. And in the middle of town stood a huge new temple to a dead emperor, which the locals had to pay for. [S1]|3D: a white temple rising over thatched roofs, a line of people carrying coins up the steps|chisel, coins in a bowl
 N|So Boudica called the tribes together. The Roman writer Dio gives us a picture of her.|CLIP: a tall figure on a mound in mist, a spear, thousands of dark shapes below; CAP "WRITTEN 150 YEARS LATER"|war horn, low crowd
-V|DIO|"In stature she was very tall, in appearance most terrifying, in the glance of her eye most fierce, and her voice was harsh." [S2] (Cary translation)|the outline comes forward, hair to the waist, the torc catching light|a held drum roll
+V|DIO|"In stature she was very tall, in appearance most terrifying, in the glance of her eye most fierce, and her voice was harsh." [S2] (Cary translation)|TALKING CLIP: Dio, an old senator, tells it across a table; behind his words the tall outline comes forward, the torc catching light|a held drum roll
 N|She let a hare run from the fold of her dress, he says. It ran the lucky way, and the whole crowd shouted. [S2]|CLIP: a brown hare bursts across wet grass, spears lifting behind it|hare's feet, a huge shout
 N|Colchester had no walls, because nobody had thought it would need any. So the town asked the money man for help. [S1]|EXPLAINER: the town from above; a wall is sketched around it, then rubbed out|chalk, rubbing
 N|He sent two hundred men, without proper weapons. [S1] {DOT 2: the money man}|NUMBER: "200" beside the ARMY BLOCK of the tribes, which fills the frame|a few footsteps against thousands
@@ -56,39 +59,52 @@ F|The man who lit the fire sent two hundred men to put it out. {SAY: LOW. Dry an
 N|The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days. [S1] {BREATH: justice} {SAY: NORMAL. Calm and firm}|FIRE MAP: Colchester ignites; 3D: the temple doors, smoke underneath|battering, fire roar, riser and hit
 N|Part of the Ninth Legion marched to save the town. Its foot soldiers were wiped out. Only the cavalry got away. [S1]|MAP: a red block hurries south and shatters; a few riders fly off|shields breaking, hooves fading
 N|And the money man? He got on a ship to Gaul. [S1]|CLIP: a small ship leaving a grey shore in a hurry, one man in the stern|oars, gulls
+N|So who was left to stop her? {SAY: NORMAL. Really ask it, then stop}|the road to London, empty, smoke behind it|wind, a cart wheel turning
 # MIDPOINT — THE GENERAL LOOKS AT LONDON
 N|Rome still had one real army in Britain. It was at the other end of the island. {METER 3}|chapter title on a milestone: "THE GENERAL LOOKS AT LONDON"; MAP: Anglesey, far north-west|wind, sea
 N|The governor, Suetonius Paulinus, had been on the island of Anglesey, killing druids. He raced back down the road to London. [S1]|MAP: a red line shoots across the country; sacred trees burning behind it|hooves, trees falling
 N|London wasn't a grand city yet. It was a busy new trading town, full of merchants and ships. And it was right in her path. [S1]|3D: timber wharves, stacked jars, children on a jetty|ropes, trade calls
+B|LONDON ASKS|a street in London; the last soldiers in Britain who could save it
 N|People there must have seen his helmets, and hoped they were saved.|CLIP: townspeople running toward a line of tired riders|running feet, a cheer
+N|They asked him to stay. They asked him with tears, says Tacitus. {SAY: QUIET. Close, let them plead}|SHOTS: a woman's hand on a bridle; a merchant holding out a purse; the general's jaw, not his eyes|many voices, then one
 N|He looked at the town, and he counted his men. Then he did the sum. [S1] [BEAT] {SAY: LOW. Let the last words fall}|EXPLAINER: two columns on a wax tablet, MEN and ENEMY; the stylus stops|stylus scratches, stops
+S|6|his face half in shadow, the crowd waiting, a child holding a soldier's cloak; no text|the crowd goes quiet, a horse shifts, no music
 N|He decided to leave London to her, to save the rest of the province. [S1] {BREATH: betrayal} {DOT 3: the city he left} {SAY: LOW + SLOW. Cold, no anger}|the riders turn round; the crowd's faces turn with them|a cheer dying, riser, hit
-F|They were crying and begging him to stay. He gave the signal to march. {SAY: QUIET. Slow, coldest on "gave the signal"}|FACE + side stage: a hand lowering, a trumpet|one flat trumpet call
+F|They were still begging when he gave the signal to march. {SAY: QUIET. Slow, coldest on "gave the signal"}|FACE + side stage: a hand lowering, a trumpet|one flat trumpet call
+E
 N|Whoever could keep up went with him. Many women, the old, and people who loved the place were left behind. [S1]|CLIP: an old man sits down on his doorstep as the last soldiers pass|marching feet fading, a door
 N|She burned it. Then she burned a third town, Verulamium, which is now St Albans. [S1]|FIRE MAP: London, then St Albans, catch; the ASH LAYER forms under modern street names|two huge ignitions
 N|Tacitus puts the dead at about seventy thousand. That number can't be checked. But he says that her army took no prisoners. [S1] {REMINDER}|NUMBER: "70,000?" with the question mark kept on screen|counter roll, slows, one bell
 F|Rome had been cruel to her, and she was cruel to everyone in those towns. The merchants of London hadn't been holding the whip. {SAY: LOW + SLOW. Take no side, soft on "holding the whip"}|FACE + side stage: the torc and the eagle, both burned black|embers
+N|He'd given up a city to save an army. Was it worth it? {SAY: NORMAL. Really ask it, then stop}|two empty streets, one with ash falling, one with boots passing|ash, marching far off
 F|If you want history without the pretty version, subscribe. Now comes the last battle. {SUB} {SAY: BRIGHT. Then drop on "the last battle"}|FACE + side stage: subscribe element, sparks passing behind it|soft low hit
 # ACT 3 — THE WAGONS
 N|Suetonius had about ten thousand men. He chose the ground himself. A narrow valley, with thick woods at his back. [S1] {METER 4}|chapter title on a wagon's side: "THE WAGONS"; EXPLAINER: a funnel of hills, a small red line at the closed end|wind in trees, shields
 N|Nobody has ever found the place. But the shape of it decided everything. [S1][S5]|MAP: five possible sites blink with question marks|five soft pings
 N|Her army was sure it would win. They'd brought their families to watch, in wagons, parked in a line at the back. [S1] {DOT 4: the wagons}|EXPLAINER: a long curve of carts closes the wide end of the funnel|cartwheels, children laughing
 N|Boudica drove along the front with her daughters beside her. {UNBROKEN SHOT, 12 s}|UNBROKEN SHOT: beside her chariot, along the line, past painted faces, the two girls' cloaks, to the end of the field|wheels, hooves, a roar passing like a wave
-N|Tacitus wrote a speech for her, and this is how he ends it.|CAP: "AS TACITUS WROTE IT"; her silhouette against the sky|crowd falling silent
-V|BOUDICA|"This is a woman's resolve; as for men, they may live and be slaves." [S1] (Church and Brodribb translation)|the reins wrapped round her fist, the torc on her neck|one drum, breath
+N|We don't have her own words. Tacitus wrote this speech for her.|CAP: "AS TACITUS WROTE IT"; her silhouette against the sky|crowd falling silent
+V|BOUDICA|"It is not as a woman descended from noble ancestry, but as one of the people that I am avenging lost freedom." [S1] (Church and Brodribb translation; shortened)|TALKING CLIP: Boudica stands in the chariot, wind in her cloak, turning to face each part of the crowd|wind, a horse, her voice carrying
+N|And this is the last line he gives her.|her two daughters' hands, tight on the rail of the chariot|the crowd holds its breath
+V|BOUDICA|"This is a woman's resolve; as for men, they may live and be slaves." [S1] (Church and Brodribb translation)|TALKING CLIP: Boudica close, hair blowing, the reins round her fist, her daughters behind her; the last word is almost quiet; caption AS TACITUS WROTE IT|one drum, breath
+F|On the other side of the field, Suetonius told his men not to worry about the noise. [S1] {SAY: NORMAL. Dry, he isn't worried at all}|FACE + side stage: a wall of noise on one side, one calm red line on the other|leather, slow footsteps
+V|SUETONIUS|"There you see more women than warriors." [S1] (Church and Brodribb translation)|TALKING CLIP: Suetonius, helmet under his arm, nodding toward the noise; two soldiers grin|far roar, a short laugh in the ranks
 N|Then they came on, tens of thousands of them, into a space that got tighter with every step. [S1]|EXPLAINER: the blue mass pours into the funnel and squeezes together|feet like thunder
 N|The Romans waited until they couldn't miss. Then they threw everything they had. [S1]|CLIP: a line of javelins lifts at once, the sky goes dark with them|one shout, a rush of air
 N|Then the Romans came forward in a wedge, and her front line broke. People turned to run. [S1]|EXPLAINER: a red wedge splits the blue mass; it flows back|wood splitting
+S|4|people running toward us, then slowing down as they see what's ahead; no text|breath and feet, then the music drops out
 N|And behind them were the wagons. {PAYOFF 4} [BEAT] {SAY: LOW. Let the last words fall}|the curve of carts, seen from the crowd's side, no gap anywhere|all the noise stops against wood
 N|They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that. [S1] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|NUMBER: "80,000?" and "400?"; a small shoe by a wheel|a slow horn, wind
 F|She'd picked the day, and he'd picked the field. The field won. {SAY: HARD. Short, flat on "the field won"}|FACE + side stage: the funnel shape, closing|wooden gate shut
+N|So what happened to her, and to the two girls in the chariot? {SAY: QUIET. Ask it gently}|an overturned chariot, two small cloaks on the rail|a wheel turning slowly
 # ACT 4 — NO GRAVE
-N|What happened to Boudica? Tacitus says that she took poison. Dio says that she fell ill, and got an expensive funeral. [S1][S2]|SPLIT: a cup; a fur-covered bed with many torches|cup set down, torches
+N|Nobody's sure. Tacitus says that she took poison. Dio says that she fell ill, and got an expensive funeral. [S1][S2]|SPLIT: a cup; a fur-covered bed with many torches|cup set down, torches
 N|Her grave has never been found. She probably isn't under platform ten at King's Cross station, whatever people say. [S5]|CLIP: a London station platform, a small torc icon and a question mark|train brakes, a dry pluck
 N|The daughters disappear from the story. Nobody even wrote down their names. [S1][S5]|two small torcs fade from the family tree, no names beneath them|two notes, silence
 F|Rome's best historian recorded what was done to them, and never asked what they were called. {SAY: QUIET. Slow, sad on "what they were called"}|FACE + side stage: two blank name plates|two soft taps
 N|Then came revenge. More troops arrived, and the governor hunted down every tribe that had joined her, or even hesitated. [S1]|MAP: red lines spreading through green, fields going grey|dogs, fire, crows
 N|People were starving. They'd marched to war instead of sowing their crops. [S1]|CLIP: a bare field in winter, a hand sifting empty soil|wind, soil
+N|Rome wasn't going to stop on its own. {SAY: NORMAL. Say it plainly, then stop}|an empty desk in the governor's house, a clean sheet on it|a pen laid down
 # CONNECT THE DOTS
 N|So why did Rome do it? The will was fair, and the king was loyal. {PAYOFF 1} {REMINDER}|the torn WILL is pieced back together on a table|paper edges
 N|One answer is a greedy official, who ran when it went wrong. {PAYOFF 2}|the ship and the abacus come together|beads, oars
@@ -101,7 +117,7 @@ N|He looked at the killing, and wrote to the emperor. Remove this governor, he s
 N|Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped. [S1] {BREATH: justice} {SAY: NORMAL. Calm and firm}|FIRE MAP: the last flame goes out; green comes back|rain on embers, riser, a gentle hit
 N|In 1852, workmen in London dug up a piece of a huge old tombstone. Later they found the rest. It's in the British Museum today. [S4]|ARCHIVAL: the real tombstone (source line), camera moving along the letters|spade, stone, museum echo
 N|It's his. The tax man who asked Rome to stop. His wife put it up, and she was the daughter of a chief from Gaul. [S4]|the names on the stone light up: CLASSICIANUS, then his wife JULIA PACATA|chisel, one warm note
-F|The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. {SAY: QUIET. Soft on "the city she'd burned"}|FACE + side stage: the ash layer with the tombstone standing in it|stone settling in ash
+F|The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. {SAY: QUIET. Soft on "the city she'd burned"} {RETURN: the red ash}|FACE + side stage: the ash layer with the tombstone standing in it|stone settling in ash
 # PAYOFF
 F|So, the verdict. [CLAP] {SAY: HARD. Three firm words, then the clap}|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
 N|On my Betrayal Index, Rome's treatment of Boudica's family scores twenty-six out of thirty. Her husband had trusted them with his daughters. [S1]|INDEX: TRUST 9 · DAMAGE 9 · COLDNESS 8 = 26/30; beside HENRY VIII 28 (video 53), THE PIRATES 23 (video 52)|index stamp, ladder ticks

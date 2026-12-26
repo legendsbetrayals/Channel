@@ -52,3 +52,12 @@ Orme, Malcolm and the 1772-73 committee reports were not readable online today. 
 | L090-91 | First president, descended from Mir Jafar | CONFIRMED | Wikipedia Iskander Mirza | |
 | L092 | 7 and 27 October 1958 | CONFIRMED | Wikipedia 1958 coup | |
 | L095 | "swore three times, and broke all of it by lunch" | WRONG: the oath to the British was kept; the battle ran to about 5 pm | W, MB | On my Betrayal Index, Mir Jafar scores twenty-seven out of thirty, level with Philby and Stalin. He swore on the Quran to save his king, and sold him within days. |
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Siraj: "Jafar, that turban thou must defend." | CONFIRMED | https://www.ibiblio.org/britishraj/MallesonBattles/chapter03.html |
+| Scrafton: red treaty is a trick | CONFIRMED (spoken in Hindustani) | https://bigenealogy.com/essays/watts-fled.htm |
+| Clive: opulent city, vaults, moderation | CONFIRMED, shortened | https://en.wikiquote.org/wiki/Robert_Clive |

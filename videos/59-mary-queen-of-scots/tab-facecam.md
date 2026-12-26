@@ -8,20 +8,22 @@
 **L006** *(LOW. Count them slowly, then ask it plainly)* — A husband, a brother, a cousin, a son. They all let her down. So who put her on the scaffold?  
 **L011** *(BRIGHT. Dry on "doesn't share")* — Elizabeth was Anne Boleyn's daughter, the baby who should've been a boy. She's grown up now, and she doesn't share.  
 **L017** *(LOW + SLOW. Cold on "let them in")* — Mary said that one man held a pistol to her stomach. And her husband was the one who'd let them in.  
-**L023** *(QUIET. Serious and careful, no drama)* — Even her friends couldn't explain it. Some say she loved him. Others say he'd kidnapped her and raped her first.  
-**L034** *(LOW + SLOW. Drop on "never once")* — She'd never leave England alive. And in nineteen years, she never once met her cousin.  
-**L038** *(NORMAL. Dry on "a guard on the door")* — She'd asked for an army. She got a castle, with a guard on the door.  
-**L045** *(LOW + SLOW. Very still, no smile)* — He was a patient man, and he's the scariest person in this story.  
-**L055** *(BRIGHT. Then low on "one more person")* — Subscribe, if you want to see how a trap like this closes. It only needs one more person.  
-**L063** *(LOW + SLOW. Drop on "a murder")* — That's the sentence. In those words, she's agreed to a murder. Phelippes decoded it, and drew his gallows.  
-**L072** *(NORMAL. Fair to both sides, low on "nobody")* — She was right about the law. She was lying about the letter. And they'd forged part of it. Nobody in that room was clean.  
-**L076** *(LOW. Slow and cold on "wouldn't go to war")* — He did write to ask for her life. He also let London know that he wouldn't go to war for it.  
-**L080** *(QUIET. Slow, horrified)* — She was asking him to murder a prisoner in her bed. So that she wouldn't have to.  
-**L087** *(QUIET. Gentle on "her servants")* — She's got six hours left. She spends some of them making sure that her servants will get paid.  
-**L090** *(NORMAL. With respect, slow on "herself")* — She'd planned that. They'd taken everything else, so she picked the last picture herself.  
-**L095** *(QUIET. Soft and slow, almost a whisper on "a dog")* — Three hundred people came to watch. The one who wouldn't leave her was a dog.  
-**L102** *(HARD. Then low on "blamed her secretary")* — Everyone pushed her one step closer, but only one of them could sign it. Elizabeth did, and then she blamed her secretary.  
-**L107** *(QUIET. Slow, give every word of the motto its own space)* — She'd stitched it into her cloth, in prison, years before. In my end is my beginning.  
-**L108** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
-**L110** *(NORMAL. Give both choices the same weight)* — Who hurt her most: the cousin who signed, or the son who took the money? Give me your vote.  
-**L111** *(LOW, then slower on "for a promise")* — Next: an old poet, the last emperor of India, gives himself up for a promise. Bahadur Shah Zafar.  
+**L024** *(QUIET. Serious and careful, no drama)* — Even her friends couldn't explain it. Some say she loved him. Others say he'd kidnapped her and raped her first.  
+**L031** *(QUIET. Slow on "her cousin")* — There was one person left to run to. Her cousin.  
+**L036** *(LOW + SLOW. Drop on "never once")* — She'd never leave England alive. And in nineteen years, she never once met her cousin.  
+**L040** *(NORMAL. Dry on "a guard on the door")* — She'd asked for an army. She got a castle, with a guard on the door.  
+**L048** *(LOW + SLOW. Very still, no smile)* — He was a patient man, and he's the scariest person in this story.  
+**L059** *(BRIGHT. Then low on "one more person")* — Subscribe, if you want to see how a trap like this closes. It only needs one more person.  
+**L069** *(LOW + SLOW. Drop on "a murder")* — That's the sentence. In those words, she's agreed to a murder. Phelippes decoded it, and drew his gallows.  
+**L074** *(QUIET. Ask it softly)* — So how long did Mary have?  
+**L080** *(NORMAL. Fair to both sides, low on "nobody")* — She was right about the law. She was lying about the letter. And they'd forged part of it. Nobody in that room was clean.  
+**L084** *(LOW. Slow and cold on "wouldn't go to war")* — He did write to ask for her life. He also let London know that he wouldn't go to war for it.  
+**L089** *(QUIET. Slow, horrified)* — She was asking him to murder a prisoner in her bed. So that she wouldn't have to.  
+**L096** *(QUIET. Gentle on "her servants")* — She's got six hours left. She spends some of them making sure that her servants will get paid.  
+**L102** *(NORMAL. With respect, slow on "herself")* — She'd planned that. They'd taken everything else, so she picked the last picture herself.  
+**L107** *(QUIET. Soft and slow, almost a whisper on "a dog")* — Three hundred people came to watch. The one who wouldn't leave her was a dog.  
+**L115** *(HARD. Then low on "blamed her secretary")* — Everyone pushed her one step closer, but only one of them could sign it. Elizabeth did, and then she blamed her secretary.  
+**L120** *(QUIET. Slow, give every word of the motto its own space)* — She'd stitched it into her cloth, in prison, years before. In my end is my beginning.  
+**L121** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
+**L123** *(NORMAL. Give both choices the same weight)* — Who hurt her most: the cousin who signed, or the son who took the money? Give me your vote.  
+**L124** *(LOW, then slower on "for a promise")* — Next: an old poet, the last emperor of India, gives himself up for a promise. Bahadur Shah Zafar.  

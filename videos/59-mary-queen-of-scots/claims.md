@@ -51,3 +51,10 @@ Notes:
 - Decipherment: 57 letters in the cipher, about 50 unknown, listed as Italian matters (EUREK, NPR).
 - Tomb (L109): Mary's is "much taller" (TOMB); re-buried 1612 (ABBEY). "Bigger" holds.
 - Descent (L110): holds for every monarch since 1603, William III included (grandson of Charles I) (K).
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Mary: theatre of the whole world; I forgive you | CONFIRMED | https://www.wikiwand.com/en/articles/Execution_of_Mary,_Queen_of_Scots |

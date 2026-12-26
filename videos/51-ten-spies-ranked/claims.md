@@ -17,3 +17,11 @@ New in v2:
 | Hanssen said Philby's book started him at 14 | HIS CLAIM; the book came out in 1968, when he was 24, so the script never repeats the age | FBI affidavit |
 
 Before the edit: check that each closing question is truly answered in its full video. The Aldrich Ames script is not in this repo, so check that video itself.
+
+## Character voice lines and big scenes added 26 Dec 2026
+Line numbers above this section are from the earlier version. A second reviewer checked every new line, and its corrections are in the script.
+
+| Quote or claim | Result | Source |
+|---|---|---|
+| Washington: "Arnold has betrayed us! Whom can we trust now?" | CONFIRMED wording | https://americanheritage.com/node/52197 |
+| Gordievsky facing Ames: quiet, listened, kind face | CONFIRMED | Gordievsky in The Spectator, 5 March 1994 |
