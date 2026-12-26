@@ -132,7 +132,7 @@ Written 22 Dec 2026 for the new project. Items marked (CHECK) were true on 21–
   - circles, arrows, dotted paths, stamps, focus, paper tear, counters.
   - Each mark lands on its spoken word, has its own sound, and is checked on a test frame.
 - **First 30–60 s:** the most creative part. Very fast cuts (1–2 s), AI clips, flashes, hits, big type and a fast trailer montage.
-- **Music:** Epidemic Sound MCP. Energetic, driving and cinematic; a new track at every chapter and twist; never sleepy. Ducked under the voice, rising under the character voice lines.
+- **Music:** Epidemic Sound MCP. Energetic, driving and cinematic; a new track at every chapter and twist; never sleepy. One steady level about 20 dB under the voice; it rises only in the planned breathing pauses (title, chapters, 4 to 6 story moments; production skill, "Breathing pauses and level music"), never in the gaps between sentences.
 - **SFX:** Epidemic Sound, plus the engine's SFX folder (from `legends-engine-v43-sound.zip`). Every element has a sound.
 
 ### 5.5 Render and delivery
@@ -193,7 +193,13 @@ Written 22 Dec 2026 for the new project. Items marked (CHECK) were true on 21–
   - Stills C01–C47, 22 plates and 5 Flow clips are in the Flow project (browser 1). 6 Artlist clips and 3 voice lines (Stalin: Boss; Sorge: Frederick Surrey; Moscow: Gravity) are in the Artlist library.
   - The Wikipedia archival photos need fetching again.
   - Credits: about 3,400 of 4,000 used.
-- **47 Joan of Arc, 48 Oleg Penkovsky, 49 Catherine the Great, 50 Klaus Fuchs:**
+- **47 Joan of Arc:** finished 23 Dec 2026, gate 21 of 21, waiting for Hassan's approval. Not uploaded (batch 44 to 50).
+  - Mac: `Finalized Videos/joan-of-arc-why-the-king-never-saved-her.mp4`, the `-short.mp4` and `joan-of-arc-captions.srt`; thumbnails A/B/C in `Final Thumbnails`; working files in `Claude Work/47 Joan of Arc`.
+  - Engine `SYSTEM/engine/v47/` (built on v46); package, credits, sources and gate report in `videos/47-joan-of-arc/`.
+- **48 Oleg Penkovsky:** finished 24 Dec 2026, waiting for Hassan's approval. Not uploaded (batch 44 to 50).
+  - Mac: `Finalized Videos/oleg-penkovsky-soviet-spy-who-helped-stop-a-nuclear-war.mp4`, `oleg-penkovsky-short.mp4` and `oleg-penkovsky-captions.srt`; thumbnails A/B/C in `Final Thumbnails`; working files in `Claude Work/48 Oleg Penkovsky`.
+  - Engine `SYSTEM/engine/v48/` (built on v47); package, credits, sources and gate report in `videos/48-oleg-penkovsky/`.
+- **49 Catherine the Great, 50 Klaus Fuchs:**
   - scripts written, VO recorded (in Downloads);
   - face cam inside `44 to 50 Face-cam.mov`;
   - folders exist in Claude Work;
