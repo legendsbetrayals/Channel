@@ -11,13 +11,14 @@ V = '/home/claude/v50/'; UP = V + 'st/up/'; CL = V + 'clips/'
 CUTS = json.load(open(V + 'cuts.json')); WT = json.load(open(V + 'words.json'))
 GAP = .11                                                                       # + .15 s air inside the cuts = ~.26 s between sentences
 PGAP = {}; PRE = {'L057': .42}                                                    # the hit lands this long before her name; before it: near silence (POSTGAP of L056)
-BEAT = {'L008': .15, 'L053': .15, 'L062': .3}                                     # planned silence BEFORE a line
-VOICE = {}; TVOICE = V + 'voices/none.mp3'
+BEAT = {'L008': .15, 'L053': .15, 'L062': .3, 'L007.5': 1.3, 'L026.5': 1.3, 'L034': 1.0, 'L041.3': 4.4, 'L041.6': 6.2, 'L043.5': .7, 'L044.5': 1.3, 'L052.5': 1.3, 'L058.3': .35, 'L058.6': .55}                                     # planned silence BEFORE a line
+TWIST = ('L007.5', 'L026.5', 'L034', 'L041.3', 'L041.6', 'L044.5', 'L052.5')          # the pause before a twist (creator, 26 Dec 2026): the music goes, one low heartbeat or a clock, then the words
+VOICE = {'L043.5': 'fuchs', 'L058.3': 'genia'}; NM = lambda l: float(l[1:]); FID = lambda l: l.split('.')[0]; TVOICE = V + 'voices/none.mp3'
 CLAP = {'L001': (8.07, 8.52, 8.13), 'L061': (92.475, 92.93, 92.535)}                 # clap piece (start, end, moment) in the face recording
-# moving chapter titles (Hassan, 24 Dec 2026): title inside a moving story shot; (number, words, keyword, index, picture, pressure meter before -> after)
+# moving chapter titles (creator, 24 Dec 2026): title inside a moving story shot; (number, words, keyword, index, picture, pressure meter before -> after)
 CH = {'L009': (1, 'The ', 'Refugee', 0, 'ch1', (0, 1)), 'L015': (2, 'The Courier in ', 'Banbury', 1, 'ch2', (1, 3)), 'L021': (3, 'The Secret ', 'City', 2, 'ch3', (3, 5)), 'L031': (4, 'Proof Nobody Could ', 'Use', 3, 'harwell', (5, 7)), 'L038': (5, 'The Friendly ', 'Chats', 4, 'ch4', (7, 9)), 'L045': (6, 'The ', 'Chain', 5, 'ch5', (9, 9))}
 CHD = 2.9; CHSHORT = {'L009': 2.4}; TRAIL = 6.2; TITLE = 4.1; ENDD = 15.0; HLEAD = .5
-HERO = {'L010': (96, 'snowcamp', 'grief'), 'L022': (96, 'towerlow', 'pride'), 'L029': (96, 'tridet', 'justice'), 'L034': (96, 'vault', 'dread'), 'L041': (96, 'confess', 'calm')}   # line -> extra frames after it, picture, mood
+HERO = {'L010': (96, 'snowcamp', 'grief'), 'L022': (96, 'towerlow', 'pride'), 'L029': (96, 'tridet', 'justice'), 'L034': (96, 'vault', 'dread'), 'L041.6': (126, 'confsign', 'verdict')}   # line -> extra frames after it, picture, mood
 SWELL = []                                                                       # (name, start of rise, hit, start of fall, end of fall), filled by build()
 def chd(l): return CHSHORT.get(l, CHD)
 def lead(l): return .35 if l in CHSHORT else .62
@@ -25,7 +26,7 @@ def pieces(l): return [list(p) for p in CUTS[l]['pieces']] + ([list(CLAP[l][:2])
 def dur(l): return sum(b - a for a, b in pieces(l)) + PGAP.get(l, 0) if l in CUTS else VD[l]
 def trim(p):
     a, sr = sf.read(p, always_2d=True); m = np.abs(a).max(1); on = np.where(m > m.max() * .02)[0]; return max(0, on[0] / sr - .04), min(len(a) / sr, on[-1] / sr + .12)
-VT = {l: trim(V + f'voices/{f}.mp3') for l, f in VOICE.items()}; VD = {l: b - a for l, (a, b) in VT.items()}
+VT = {l: trim(V + f'voices/{f}.wav') for l, f in VOICE.items()}; VD = {l: b - a for l, (a, b) in VT.items()}
 # ---------------------------------------------------------------- picture shots
 class Still:
     """parallax still + annotations glued to it. an: [fn(fr, t, M)] built by the helpers below"""
@@ -63,6 +64,21 @@ class Arch:
         if s.tag: AN.tag(fr, s.tag.lstrip('_'), 44, H - 60 if s.tag[0] == '_' else 70, 'yellow', eout(ramp(t, .1, .3)))  # '_' = bottom left, off the faces
         for a in s.an: a(fr, t, M, None)
         tw = CT.word('SOURCE: ' + s.src, 'mono', 24, WH, 1)[3]; x0 = int(W - 40 - tw - 14); fr[H - 62:H - 18, x0:W - 26] *= .35; mono(fr, 'SOURCE: ' + s.src, W - 40, H - 32, 24, (235, 238, 242), 1, 'r', 1); return fr
+import port50
+_hp = {}
+class Portrait:
+    """the main character: Klaus Fuchs's own photograph, cut out and relit over a dark room, one slow push. z = (start, end) of the width scale, c = the point of the photo (0..1) that stays at p = place on the screen"""
+    SRC = {'police': 'THE NATIONAL ARCHIVES UK', 'ex12': 'US NATIONAL ARCHIVES'}
+    def __init__(s, n, d, z=(.62, .70), c=(.36, .24), p=(.62, .40), light=1, bg='two1', an=(), dark=.0): s.n, s.dur, s.z, s.c, s.p, s.lt, s.bg, s.dk, s.an = 'fuchs_' + n, d, z, c, p, light, bg, dark, [a[0] for a in an]; s.k = n; s.ev = [(0., 'cut:fuchs', 'whoosh_soft')] + [e for a in an for e in a[1]]
+    def frame(s, t):
+        if s.k not in _hp: port50.build(s.k); _hp[s.k] = cv2.imread(V + f'arch/hero_{s.k}.png', -1)
+        if ('bg', s.bg) not in _hp: _hp['bg', s.bg] = cv2.GaussianBlur(cv2.resize(cv2.imread(UP + s.bg + '.jpg'), (W + 160, H + 90), interpolation=3), (0, 0), 14).astype(np.float32) * .55
+        im = _hp[s.k]; u = t / max(s.dur, .1); v = u * .8 + ease(clamp(u)) * .2; z = lerp(s.z[0], s.z[1], v); h, w = im.shape[:2]; A = np.float32([[z, 0, s.p[0] * W - s.c[0] * w * z], [0, z, s.p[1] * H - s.c[1] * h * z]]); f = cv2.warpAffine(im, A, (W, H), flags=cv2.INTER_AREA if z < .6 else cv2.INTER_LINEAR); al = f[..., 3:].astype(np.float32) / 255
+        o = int(80 - 60 * v); bg = _hp['bg', s.bg][45 + 0:45 + H, o:o + W]; x = (XX_ / W - s.p[0]) * s.lt; side = np.clip(.62 + 1.15 * x + .10 * math.sin(t * .9), .16, 1.05)[..., None]                       # light from one side, like the window in the room
+        fr = bg * (1 - al) + f[..., :3].astype(np.float32) * side * al; fr *= VIG_; fr *= 1 - s.dk * ease(clamp(u))
+        for a in s.an: a(fr, t, None, None)
+        q = 'REAL PHOTO. SOURCE: ' + s.SRC[s.k]; mono(fr, q, W - 44, H - 34, 24, (200, 206, 214), eout(ramp(t, .2, .4)), 'r', 1); return fr
+YY_, XX_ = np.mgrid[:H, :W].astype(np.float32); VIG_ = (1 - .55 * np.clip(np.hypot((XX_ - W / 2) / W, (YY_ - H / 2) / H) * 1.5 - .3, 0, 1))[..., None]
 # annotations: each returns (draw, events)
 def G(t0, path, box, col, label=None, side='top'):
     def f(fr, t, M, px): AN.glow(fr, t, t0, M, UP + path + '.jpg', box, col, label, side)
@@ -85,10 +101,14 @@ def Smoke(): return (lambda fr, t, M, px: None), []
 FST = {q.split()[0]: float(q.split()[1]) for q in open(V + 'face/list.txt') if q.strip()}
 _fb = {}
 def face_bg(t, tint):
+    """moody set behind him: a dark 1950 intelligence office, softly out of focus, moving slowly; the light changes with the mood of the line (creator, 26 Dec 2026)"""
     if tint not in _fb:
-        z = .62; b = cv2.warpAffine(room(), np.float32([[z, 0, W / 2 - 2300 * z], [0, z, H / 2 - 1150 * z]]), (W + 120, H + 60), borderMode=cv2.BORDER_REFLECT)
-        b = cv2.GaussianBlur(b, (0, 0), 6) * .95; yy, xx = np.mgrid[:b.shape[0], :b.shape[1]].astype(np.float32); d = np.sqrt(((xx - 1010) / 900) ** 2 + ((yy - 420) / 640) ** 2); b += np.clip(1 - d, 0, 1)[..., None] ** 1.5 * np.array({'warm': (34, 62, 104), 'red': (26, 24, 104), 'cold': (104, 66, 28)}[tint], np.float32); _fb[tint] = b
-    b = _fb[tint]; ox, oy = int(60 + 50 * math.sin(t * .35)), int(30 + 20 * math.cos(t * .3)); return b[oy:oy + H, ox:ox + W].copy()
+        b = cv2.imread(UP + 'set50.jpg').astype(np.float32); hs = cv2.cvtColor(b.astype(np.uint8), cv2.COLOR_BGR2HSV); g = cv2.GaussianBlur(((hs[..., 0] > 35) & (hs[..., 0] < 80) & (hs[..., 1] > 90)).astype(np.float32), (0, 0), 6)[..., None]
+        b = b * (1 - g) + g * b.max(2, keepdims=True) * np.float32([.22, .62, 1.0])                                   # the green lamp glass becomes amber: no green near a green-screen cut-out
+        z = 1.04 * (W + 120) / b.shape[1]; b = cv2.resize(b, None, fx=z, fy=z, interpolation=cv2.INTER_AREA)[-(H + 60):, :W + 120]; k = cv2.GaussianBlur(b, (0, 0), 5); hl = np.clip(b - 150, 0, 105); b = k + cv2.GaussianBlur(hl, (0, 0), 16) * 1.3
+        yy, xx = np.mgrid[:b.shape[0], :b.shape[1]].astype(np.float32); d = np.sqrt(((xx - 1010) / 900) ** 2 + ((yy - 420) / 640) ** 2)
+        b = b * np.float32({'warm': (1.02, 1.03, 1.10), 'red': (.62, .60, 1.12), 'cold': (1.30, 1.06, .74)}[tint]) + np.clip(1 - d, 0, 1)[..., None] ** 1.6 * np.array({'warm': (16, 26, 44), 'red': (12, 10, 58), 'cold': (50, 32, 12)}[tint], np.float32); _fb[tint] = b * .92
+    b = _fb[tint]; ox, oy = 60 + 50 * math.sin(t * .35), 30 + 20 * math.cos(t * .3); fr = cv2.warpAffine(b, np.float32([[1, 0, -ox], [0, 1, -oy]]), (W, H)); r = .5 + .5 * math.sin(t * .8); fr[:, :W // 2] *= 1 + .05 * r; return fr
 class Face:
     """4K-keyed presenter. Everything in `el` is drawn BEHIND him; he sits on one side so the other side is free for the card."""
     n = 0
@@ -101,8 +121,8 @@ class Face:
             t -= b - a
         return pieces(s.l)[-1][1] + t
     def frame(s, t):
-        q = s.src(t); f = {'L001': 'CLAP1', 'L061': 'CLAP2'}[s.l] if s.l in CLAP and q >= CLAP[s.l][0] - .02 else s.l; k = int(round((q - FST[f]) * FPS))
-        if s.r is None or f != s.f or k < s.i: s.close(); s.f = f; ss = max(0, k - 45) / FPS if k > 90 else 0; s.i0 = int(round(ss * FPS)); s.i = s.i0 - 1; s.r = [Reader(V + f'face/{f}_{x}.mp4', ss) for x in ('fg', 'al')]
+        q = s.src(t); f = {'L001': 'CLAP1', 'L061': 'CLAP2'}[s.l] if s.l in CLAP and q >= CLAP[s.l][0] - .02 else FID(s.l); k = int(round((q - FST[f]) * FPS))
+        if s.r is None or f != s.f or k < s.i: s.close(); s.f = f; ss = max(0, k - 45) / FPS if k > 90 else 0; s.i0 = int(round(ss * FPS)); s.i = s.i0 - 1; s.r = [Reader(V + f'face2/{f}_{x}.mp4', ss) for x in ('fg', 'al')]
         while s.i < k: s.r[0].next(); s.r[1].next(); s.i += 1
         if s.r[1].last.max() > 40: s.ok = (s.r[0].last, s.r[1].last)   # the last frame of a take can be empty: hold the one before
         fg, al = s.ok[0], s.ok[1][..., :1] / 255.; u = t / max(s.dur, .1); z = (1.03 + .06 * u) if s.k == 0 else (1.10 - .06 * u)
@@ -150,16 +170,16 @@ def at0(sh, off):
     if isinstance(sh, Face): sh.t0 = max(0., off)
     return sh
 def build(only=None):
-    SWELL.clear(); order = sorted(list(CUTS) + list(VOICE), key=lambda k: int(k[1:])); t = 0.; speech, lines, plan = [], {}, []
+    SWELL.clear(); order = sorted(list(CUTS) + list(VOICE), key=NM); nx = dict(zip(order, order[1:])); t = 0.; speech, lines, plan = [], {}, []
     for l in order:
         if l in CH: plan.append((t, l + '_ch')); lines[l + '_ch'] = (t, t + chd(l)); SWELL.append((l + '_ch', max(t - .1, SWELL[-1][2] + 3 if l == 'L009' else 0), t + lead(l), t + chd(l) - .85, t + chd(l) + BEAT.get(l, 0.) + .02)); t += chd(l)
         t += BEAT.get(l, 0.); d = dur(l); lines[l] = (t, t + d); plan.append((t - PRE.get(l, 0), l)); q = t
-        if l in VOICE: a, b = VT[l]; speech.append(dict(id=l, src='voice', path=V + f'voices/{VOICE[l]}.mp3', s=a, e=b, t=t))
+        if l in VOICE: a, b = VT[l]; speech.append(dict(id=l, src='voice', path=V + f'voices/{VOICE[l]}.wav', s=a, e=b, t=t))
         else:
             for a, b in pieces(l): speech.append(dict(id=l, src=CUTS[l]['src'], s=a, e=b, t=q, clap=(l in CLAP and a == CLAP[l][0]))); q += b - a + PGAP.get(l, 0)
         t += d + POSTGAP.get(l, GAP)
         if l in HERO:
-            e = lines[l][1]; h = round((e + HLEAD) * FPS) / FPS; plan.append((h, l + '_ps')); t += HERO[l][0] / FPS; lines[l + '_ps'] = (h, t); SWELL.append((l + '_ps', e, h, t - 1.1, t - .03 + BEAT.get('L%03d' % (int(l[1:]) + 1), 0.)))
+            e = lines[l][1]; h = round((e + HLEAD) * FPS) / FPS; plan.append((h, l + '_ps')); t += HERO[l][0] / FPS; lines[l + '_ps'] = (h, t); SWELL.append((l + '_ps', e, h, t - 1.1, t - .03 + BEAT.get(nx.get(l), 0.)))
         if l == 'L008':
             plan.append((t, 'TRAILER')); tr = TRAIL + TITLE; lines['TRAILER'] = (t, t + tr); SWELL.append(('TRAILER', t + 3.6, t + tr - TITLE, t + tr, t + tr))
             if os.path.exists(TVOICE): a, b = trim(TVOICE); speech.append(dict(id='TRAILER', src='voice', path=TVOICE, s=a, e=b, t=t + .55))
@@ -181,6 +201,6 @@ def build(only=None):
         for c, mk in specs: cuts.append((t0 if not cuts else beg + (c if isinstance(c, (int, float)) else T_(l, 0)(*(c if isinstance(c, tuple) else (c,))) - .07), mk))
         for j, (c, mk) in enumerate(cuts):
             e = cuts[j + 1][0] if j + 1 < len(cuts) else end; e = round(e * FPS) / FPS; c = round(c * FPS) / FPS; F = T_(l, c - beg) if l in WT else (lambda w, n=1, off=0., c=c, beg=beg: max(0., w - (c - beg)))
-            segs.append(dict(t0=c, dur=e - c, lid=l, face=l in FST, shot=at0(mk(e - c, F), c - beg)))
+            segs.append(dict(t0=c, dur=e - c, lid=l, face=FID(l) in FST and l not in VOICE, shot=at0(mk(e - c, F), c - beg)))
     segs.append(dict(t0=round((total - ENDD) * FPS) / FPS, dur=ENDD, lid='END', shot=End(ENDD)))
     return segs, speech, lines, total

@@ -13,9 +13,10 @@ G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # st
 WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()) if y.lower().startswith(w))     # when a word of a line is spoken
 SEG = [(0., L('L002') - .10, [(0., 'face', 'L001', 0), M(G('L001', 1), 'steppeblast', .5), (G('L001', 2), 'face', 'L001', 0)]),
        (L('L024') - .06, L('L026', 1) + .12, [(L('L024') - .06, 'st', UP + 'buick.jpg', .30), (G('L024', 1), 'st', UP + 'key.jpg', .5), (G('L024', 2), 'fit', 'c4', 1880), (G('L025', 0), 'st', UP + 'hospital.jpg', .5), (G('L025', 1), 'fit', 'c4', 1880), (G('L025', 2), 'st', UP + 'road.jpg', .52), (G('L025', 3), 'st', UP + 'hosproom.jpg', .30), (G('L026', 0), 'face', 'L026', 0)]),
+       (L('L026.5') - .06, L('L026.5', 1) + .12, [(L('L026.5') - .06, 'face', 'L026.5', 0)]),
        (L('L028') - .06, L('L028', 1) + .12, [(L('L028') - .06, 'st', UP + 'hand.jpg', .5), (G('L028', 1), 'fit', 'c5', 1300)]),
        (L('L008') - .06, L('L008', 1) + .05, [(L('L008') - .06, 'face', 'L008', 0)])]
-C0 = {f'c{i}': 41. * i for i in range(12)}; END = 2.2; OFF = []; T = 0.
+C0 = {f'c{i}': 41. * i for i in range(13)}; END = 2.2; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
 DUR = T + END
 def captions():
@@ -44,7 +45,7 @@ class Src:
         q = s.r[key]; k = int(round(t * FPS))
         while q[1] < k: q[0].next(); q[1] += 1
         return q[0].last
-S = Src(); FX = {'L001': 960, 'L026': 1120, 'L008': 1100}; FC = {l: P.Face(l, LN[l][1] - LN[l][0] + .3, 0, lambda fr, t: None, []) for l in FX}
+S = Src(); FX = {'L001': 960, 'L026': 1120, 'L026.5': 1050, 'L008': 1100}; FC = {l: P.Face(l, LN[l][1] - LN[l][0] + .3, 0, lambda fr, t: None, []) for l in FX}
 for q in FC.values(): q.k = 0
 yy, xx = np.mgrid[:H // 8, :W // 8].astype(np.float32); VG = cv2.resize(1 - .45 * np.clip(((xx / (W / 8) - .5) ** 2 * 1.3 + (yy / (H / 8) - .45) ** 2 * 1.5) * 1.6, 0, 1), (W, H))[..., None]
 def crop(im, fx, z, dy=0.):

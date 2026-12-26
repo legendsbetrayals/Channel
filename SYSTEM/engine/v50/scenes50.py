@@ -1,6 +1,6 @@
 # scene list for plan50 (exec'd inside it). SC[line] = [(cut word or 0, maker(duration, F))]; F('word') = time of that word inside the shot
 # SC[line] = None: the long shot of the line before carries on; first maker 'CONT': the moving chapter title carries on under the first words
-POSTGAP = {'L001': .30, 'L006': .3, 'L007': .2, 'L044': .35, 'L052': .35, 'L056': 1.92, 'L060': .35, 'L061': .35}
+POSTGAP = {'L001': .30, 'L006': .3, 'L007.5': .2, 'L044.5': .35, 'L052.5': .35, 'L043': .2, 'L056': 1.92, 'L060': .35, 'L061': .35}
 L, RT = -330, 300                                                                 # presenter shift: L = he sits left, text on the right
 GOLD = (240, 190, 60); OG = (255, 150, 50); INK = (44, 30, 20); DRED = (176, 26, 30); CODE = (140, 214, 170)
 YY, XX = np.mgrid[:H, :W].astype(np.float32)
@@ -187,11 +187,21 @@ def trailer(d):
     for i, (c, s) in enumerate(it): r.append((B_[i], B_[i + 1], (Still('road', B_[i + 1] - B_[i], 'push_diag', [], sfx='whoosh_cut') if c == 'road_' else Mv(c, B_[i + 1] - B_[i], s, 1., [], z=1.1, mv='punch' if i % 2 else 'push_diag', sfx='hit' if i % 2 else 'whoosh_cut'))))
     return r + [(B_[-1], d, Title(d - B_[-1]))]
 def bigk(t0, a, kw, y=.86, size=120, x=.5, w=760): return (lambda fr, t, M, px: (CT.panel(fr, (int(x * 2560) - w, int(y * 1440) - 170, int(x * 2560) + w, int(y * 1440) + 40), r=170, feather=80, a=.7), text(fr, [(a, 'serif', WH), (kw, 'key', Y, (Y, 24, 4))], size, W * x, y * H, t, t0)) if t >= t0 else None), [(t0, 'text', 'whoosh_soft'), (t0 + .15, 'keyword', 'tick_big')]
+def Say(lines, who, src, F, d, x=W / 2, sz=84):
+    """a character speaks: their own words come up as film subtitles, with who said it and where the words are from"""
+    q = [(max(0., F(*(w if isinstance(w, tuple) else (w,))) - .05) if w else .05, a, k) for w, a, k in lines]
+    def f(fr, t, M, px):
+        g = np.clip((np.arange(H, dtype=np.float32) / H - .62) / .25, 0, 1)[:, None, None]; fr *= 1 - .72 * g; bars(fr, 64); n = len(q); u_ = min(1., max(0., (d - t) / .12))
+        for i, (t0, a, k) in enumerate(q):
+            if t >= t0: text(fr, ([(a, 'serif', WH)] if a else []) + ([(k, 'key', Y, (Y, 20, 3))] if k else []), sz, x, 880 - (n - 1 - i) * 104, t, t0)
+        if who: a, b = who.split('|'); u = eout(ramp(t, .1, .4)); mono(fr, a, 60, 128, 40, Y, u, 'l', 5); mono(fr, b, 60, 172, 26, (225, 230, 236), u, 'l', 3)
+        if src: mono(fr, src, W - 44, H - 24, 24, (220, 225, 232), eout(ramp(t, .2, .4)), 'r', 1)
+    return f, [(t0, 'said', 'hush') for t0, *_ in q]
 def Snd(t0, n, sfx): return (lambda fr, t, M, px: None), [(t0, n, sfx)]   # a sound tied to an action inside a clip
 HSRC = {'tridet': 'REAL PHOTO. SOURCE: US DEPT OF ENERGY'}
 class Hero:
     """a breathing pause in the story: one strong picture, no words, light and particles that fit its mood"""
-    MOOD = {'pride': ((255, 200, 110), (255, 225, 170), 'c_hdeep c_hheavy', 'bells', .5), 'dread': ((90, 130, 220), (190, 210, 255), 'c_hdeep', 'f_wind', .5), 'storm': ((120, 150, 255), (150, 180, 255), 'c_hheavy c_hrev', 'f_wind', .8), 'grief': ((190, 200, 220), (200, 205, 215), 'c_hrev', 'f_wind', .5), 'calm': ((255, 225, 170), (255, 235, 200), 'c_hrev c_hdeep', 'bells', .5), 'justice': ((255, 150, 70), (230, 220, 205), 'braam c_hdeep', 'f_wind', .5), 'terror': ((255, 60, 50), (255, 90, 70), 'braam c_hdeep', 'f_wind', .5)}
+    MOOD = {'pride': ((255, 200, 110), (255, 225, 170), 'c_hdeep c_hheavy', 'bells', .5), 'dread': ((90, 130, 220), (190, 210, 255), 'c_hdeep', 'f_wind', .5), 'storm': ((120, 150, 255), (150, 180, 255), 'c_hheavy c_hrev', 'f_wind', .8), 'grief': ((190, 200, 220), (200, 205, 215), 'c_hrev', 'f_wind', .5), 'calm': ((255, 225, 170), (255, 235, 200), 'c_hrev c_hdeep', 'bells', .5), 'verdict': ((255, 200, 120), (255, 230, 190), 'braam c_hheavy c_hdeep', 'quill', .6), 'justice': ((255, 150, 70), (230, 220, 205), 'braam c_hdeep', 'f_wind', .5), 'terror': ((255, 60, 50), (255, 90, 70), 'braam c_hdeep', 'f_wind', .5)}
     def __init__(s, n, d, mood): s.n, s.dur, s.mood = n, d, mood; s.sh = Mv(n, d, .15, 1., z=1.02, mv='crane_up' if mood == 'grief' else 'dolly_in', sfx='whoosh_cut'); s.c = s.MOOD[mood]; s.ev = [(0., 'cine_hit:' + s.c[2], 'cine')]
     def frame(s, t):
         lk, pc, *_ = s.c; soft = s.mood in ('dread', 'grief', 'calm'); fr = np.array(thump(s.sh.frame(t), t, .025 if soft else .055, 4 if soft else 11), np.float32)
@@ -433,9 +443,9 @@ def Xrefuse(d, F):
     return Ex(d, fn, [(0, 'photo', 'paper_pin'), (.15, 'photo2', 'paper_pin'), (b, 'stamp', 'stamp')], 'room')
 def Xgenia(d, F):
     """the biggest betrayal: hit on the first frame, the woman at the window from behind, her name out of the code"""
-    a = F('Genia'); sh = Still('genia', d, 'dolly_in', [])
+    a = F('Genia'); sh = Still('genia2', d, 'dolly_in', [])
     class G_:
-        n = 'genia'; dur = d; ev = [(0., 'cine_hit:c_hheavy c_hdeep', 'cine'), (0., 'betrayal_hit', 'boom'), (.01, 'betrayal_braam', 'braam'), (max(0, a - .15), 'motif:code', 'flip'), (a + .1, 'name', 'slam')]
+        n = 'genia2'; dur = d; ev = [(0., 'cine_hit:c_hheavy c_hdeep', 'cine'), (0., 'betrayal_hit', 'boom'), (.01, 'betrayal_braam', 'braam'), (max(0, a - .15), 'motif:code', 'flip'), (a + .1, 'name', 'slam')]
         def frame(s, t):
             fr = np.array(thump(sh.frame(t), t, .06, 12), np.float32); g = np.clip((np.arange(H, dtype=np.float32) / H - .55) / .25, 0, 1)[:, None, None]; fr *= 1 - .85 * g * eout(ramp(t, a - .1, .3))
             if t < .25: fr += 170 * (1 - t / .25) ** 2
@@ -452,7 +462,8 @@ SC = {
  'L004': [(0, lambda d, F: Still('usmap', d, 'dolly_in', [Tg(F('experts'), 'THE AMERICAN EXPERTS', .05, .12)])), ('Stalin', Xwrong)],
  'L005': [(0, lambda d, F: Mv('b29', d, .1, 1., [Tg(F('American'), 'AN AMERICAN PATROL PLANE', .05, .12)], sfx='jet')), (('the', 1, -.25), Mdust), ('picked', lambda d, F: Still('filter', d, 'dolly_in', [bigk(F('radioactive'), 'Radioactive ', 'dust', .88)]))],
  'L006': [(0, lambda d, F: Still('kremlin', d, 'truck_right', [bigk(F('years'), 'Years ', 'early', .88, 150)])), ('and', Xtwin), ('dropped', lambda d, F: Arch('fat2', d, 'US NAVY, PUBLIC DOMAIN', (1.03, 1.14), (.5, .5), [Tg(.4, 'THE NAGASAKI BOMB', .023, .86, 'red')]))],
- 'L007': [(0, lambda d, F: Still('sketch', d, 'dolly_in', [Tg(F('design'), 'THE DESIGN', .05, .12)])), ('one', lambda d, F: Still('quiet', d, 'dolly_in', [Tg(F('quiet'), 'A QUIET PHYSICIST', .05, .12)])), ('named', lambda d, F: Dc(Arch('badge', d, LA, (1.02, 1.12), (.5, .40), [], 'HIS REAL SECURITY BADGE'), 'KLAUS FUCHS', tc=.62))],
+ 'L007': [(0, lambda d, F: Still('sketch', d, 'dolly_in', [Tg(F('design'), 'THE DESIGN', .05, .12)])), ('one', lambda d, F: Still('quiet', d, 'dolly_in', [Tg(F('quiet'), 'A QUIET PHYSICIST', .05, .12)]))],
+ 'L007.5': [(0, lambda d, F: Dc(Arch('badge', d, LA, (1.02, 1.12), (.5, .40), [], 'HIS REAL SECURITY BADGE'), 'KLAUS FUCHS', tc=.05))],
  'L008': [(0, FA('L008', L, [('knew', 1, 'THEY KNEW', 'who he was.', Y)], size=130)), ('But', FA('L008', RT, [('proof', 1, 'THEIR ONLY PROOF', 'was a secret', Y), ('never', 1, 'THEY COULD NEVER', 'show a court.', RED)], prop=folder('secret', 'TOP SECRET'), pev=(('secret', 'file', 'paper_pin'), (('secret', 1, .25), 'stamp', 'stamp')), size=112)), ('So', FA('L008', L, [('how', 1, 'THE BIG QUESTION', 'How do you', Y), ('convict', 1, 'HOW DO YOU', 'convict him?', RED)], 'red', pev=(('how', 'question', 'type_short'),), punch=('convict',), size=120))],
  'L009': [(0, 'CONT'), ('and', lambda d, F: Mv('torches', d, .1, 1., [Tg(F('1933'), 'GERMANY, 1933', .05, .12, 'red')])), ('he', Mflee)],
  'L010': [(0, lambda d, F: Mv('camp', d, .2, 1., [Tg(F('enemy'), 'ENEMY ALIEN', .05, .12, 'red')])), ('and', lambda d, F: Mv('ship', d, .1, 1., [])), (('to', 1), Mcan)],
@@ -471,7 +482,8 @@ SC = {
  'L023': [(0, lambda d, F: Arch('colloq', d, LA, (1.03, 1.15), (.5, .55), [Tg(F('quiet'), 'QUIET', .023, .86), Tg(F('kind'), 'KIND', .135, .86)], 'LOS ALAMOS COLLEAGUES')), (('a', 1), lambda d, F: Mv('dance', d, .1, 1., [Tg(F('dancer') - .1, 'A GOOD DANCER', .05, .12)])), (('and', 2), lambda d, F: Still('babysit', d, 'dolly_in', [Tg(F('babysitter'), 'A BABYSITTER', .05, .12)]))],
  'L024': [(0, lambda d, F: Dc(Still('buick', d, 'dolly_in', [Tg(.85, 'HIS CAR', .05, .12)]))), ('and', lambda d, F: Still('key', d, 'dolly_in', [bigk(F('lent'), 'He ', 'lent it', .88)])), (('the', 1), lambda d, F: person_card(d, 'feyn', F('Richard'), 'HIS FRIEND', 'Richard ', 'Feynman', [(F('physicist'), 'YOUNG PHYSICIST')], LA, side=1, cy=.25))],
  'L025': [(0, lambda d, F: Still('hospital', d, 'dolly_in', [Tg(F('tuberculosis'), 'TUBERCULOSIS', .05, .12, 'red')])), (('in', 1), Malb), ("Fuchs's", lambda d, F: Still('road', d, 'push_diag', [Tg(.15, "FUCHS'S CAR", .05, .12)], sfx='jet')), ('him', lambda d, F: Still('hosproom', d, 'truck_right', []))],
- 'L026': [(0, FA('L026', RT, [('kindest', 1, 'THE KINDEST', 'favor', Y)], size=150)), ('And', FA('L026', L, [('car', 1, 'THE SAME CAR', 'carried', Y), ("bomb's", 1, 'IT CARRIED', 'the secrets.', RED)], 'red', punch=('secrets',), size=150))],
+ 'L026': [(0, FA('L026', RT, [('kindest', 1, 'THE KINDEST', 'favor', Y)], size=150)), (2.80, lambda d, F: Portrait('police', d, (.60, .67), (.49, .3125), (.62, .45), -1, 'road'))],
+ 'L026.5': [(0, FA('L026.5', L, [('car', 1, 'THE SAME CAR', 'carried', Y), ("bomb's", 1, 'IT CARRIED', 'the secrets.', RED)], 'red', punch=('secrets',), size=150))],
  'L027': [(0, lambda d, F: Still('santafe', d, 'truck_right', [Tg(F('June'), 'JUNE 1945', .05, .12)])), ('drove', Msfe), ('met', lambda d, F: Mv('santafe', d, 0., 1., [Tg(F('courier'), 'A COURIER WAITS', .05, .12, 'red')])), ('called', lambda d, F: person_card(d, 'goldex', F('Harry'), 'THE COURIER', 'Harry ', 'Gold', [], NA, cy=.06)), (('a', 2), lambda d, F: Still('waiting', d, 'dolly_in', [Tg(.3, 'A SMALL BRIDGE', .05, .12)]))],
  'L028': [(0, lambda d, F: Mv('hand', d, .1, 1., [Tg(F('envelope'), 'THE ENVELOPE', .05, .12, 'red')])), ('with', Xplan)],
  'L029': [(0, lambda d, F: Still('watchers', d, 'dolly_in', [Tg(.3, '16 JULY 1945', .05, .12)])), ("world's", lambda d, F: Fl('trinity', d, 4.0, 'REAL FILM: TRINITY', 'US DEPT OF ENERGY')), (('in', 1), lambda d, F: Arch('tri16', d, 'BERLYN BRIXNER, ' + LA, (1.03, 1.16), (.5, .5), [], 'REAL PHOTO, 0.016 SECONDS'))],
@@ -483,13 +495,18 @@ SC = {
  'L035': [(0, lambda d, F: Still('court0', d, 'dolly_in', [Tg(F('court') - .1, 'IN COURT', .05, .12)])), ('Moscow', lambda d, F: Still('moscow', d, 'dolly_in', [Tg(.15, 'MOSCOW WOULD KNOW', .05, .12, 'red')])), ('its', Xproof)],
  'L036': [(0, lambda d, F: Mv('tap', d, .1, 1., [Tg(F('phone') - .2, 'HIS PHONE', .05, .12)])), ('and', lambda d, F: Mv('steam', d, .1, 1., [Tg(F('mail') - .1, 'HIS MAIL', .05, .12)])), ('for', lambda d, F: Still('watch', d, 'truck_right', [])), ('He', Xslip)],
  'L037': [(0, FA('L037', L, [('MI5', 1, 'MI5 NEEDED', 'something', Y), ('stranger', 1, 'SOMETHING STRANGER', 'than proof.', Y)], 'cold', prop=folder('proof', 'LOCKED'), pev=(('proof', 'file', 'paper_pin'), (('proof', 1, .25), 'stamp', 'stamp')), size=112)), (('They', 1), FA('L037', RT, [('needed', 2, 'THEY NEEDED HIM', 'to talk.', RED)], 'red', punch=('talk',), size=150))],
- 'L038': [(0, 'CONT'), ('gave', lambda d, F: Still('letter', d, 'dolly_in', [Tg(F('opening') - .1, 'AN OPENING', .05, .12)])), ('His', lambda d, F: Still('father', d, 'truck_left', [Tg(F('father'), 'HIS FATHER', .05, .12)])), (('to', 1), Mleip), (('and', 1), lambda d, F: Still('report2', d, 'dolly_in', [Tg(F('reported'), 'HE REPORTED IT HIMSELF', .05, .12)]))],
- 'L039': [(0, lambda d, F: Still('skardon', d, 'dolly_in', [Tg(F('best'), "MI5'S BEST INTERROGATOR", .05, .12)])), (('a', 1), Xskar)],
- 'L040': [(0, lambda d, F: Still('pipe', d, 'dolly_in', [Tg(F('threaten'), 'NO THREATS', .05, .12)])), ('He', lambda d, F: Still('chairs', d, 'truck_right', [])), ('for', lambda d, F: Mv('walk', d, .3, 1., [Tg(F('weeks') - .1, 'FOR WEEKS', .05, .12)])), ('let', lambda d, F: Still('window', d, 'dolly_in', [Tg(F('worry') - .2, 'LET HIM WORRY', .05, .12, 'red')]))],
- 'L041': [(0, lambda d, F: statement(d, 'He denied ', 'everything.', '', .1, 'grid', 170, 'hit')), ('Then', lambda d, F: Mv('pub', d, .1, 1., [Tg(F('January'), 'JANUARY 1950', .05, .12)])), (('to', 1), lambda d, F: Still('mirror', d, 'dolly_in', [Tg(F('again') - .3, 'HE ASKED FOR IT', .05, .12)])), ('and', lambda d, F: Dc(Still('confsign', d, 'dolly_in', []), 'CONFESSED', tc=.55, size=150))],
+ 'L038': [(0, 'CONT'), ('gave', lambda d, F: Still('letter', d, 'dolly_in', [Tg(F('opening') - .1, 'AN OPENING', .05, .12)])), ('His', lambda d, F: Still('father', d, 'truck_left', [Tg(F('father'), 'HIS FATHER', .05, .12)])), (('to', 1), Mleip), (('and', 1), lambda d, F: Still('report2', d, 'dolly_in', [Tg(F('reported'), 'HE REPORTED IT HIMSELF', .05, .90)]))],
+ 'L039': [(0, lambda d, F: Still('skardon', d, 'dolly_in', [])), (('a', 1), Xskar)],
+ 'L040': [(0, lambda d, F: Still('pipe', d, 'dolly_in', [])), ('He', lambda d, F: Still('two2', d, 'dolly_in', []))],
+ # ---- the confession: one moment, about 40 s from L039 to the signature. Slow shots, no labels; the music leaves, a clock ticks, one word, one hit
+ 'L041': [(0, lambda d, F: Portrait('ex12', d, (.60, .68), (.49, .355), (.64, .44), 1, 'two2')), (3.2, lambda d, F: Still('clock', d, 'dolly_in', []))],
+ 'L041.3': [(0, lambda d, F: Still('two1', d, 'dolly_in', [])), ('asked', lambda d, F: Mv('shoulder', d, .2, .95, [])), (5.5, lambda d, F: Mv('clasp', d, .3, 1., [])), (8.5, lambda d, F: Portrait('ex12', d, (1.12, 1.32), (.49, .355), (.50, .45), 1, 'two2', [Snd(.25, 'heart', 'heartbeat'), Snd(1.25, 'heart', 'heartbeat')], .30))],
+ 'L041.6': None,
  'L042': [(0, FA('L042', RT, [('evidence', 1, 'NO EVIDENCE', 'they could use.', Y)], size=112)), ('So', FA('L042', L, [('became', 1, 'SO HE BECAME', 'the evidence', Y), ('against', 1, 'EVIDENCE AGAINST', 'himself.', RED)], 'red', punch=('himself',), size=130))],
- 'L043': [(0, lambda d, F: Still('sign', d, 'dolly_in', [Tg(F('statement'), 'HIS WRITTEN STATEMENT', .05, .12)])), ('the', lambda d, F: Still('waroffice', d, 'truck_left', [Tg(F('War') + .1, 'THE WAR OFFICE, LONDON', .05, .12)])), ('January', Xdate), ('He', lambda d, F: Mv('arrest', d, 0., 1., [Tg(F('arrested'), 'ARRESTED', .05, .12, 'red')], sfx='door'))],
- 'L044': [(0, FA('L044', L, [('subscribe', 1, 'NEW TO YOU?', 'subscribe', Y)], prop=subbtn, pev=(('subscribe', 'sub', 'pop'),), size=120)), ("There's", FA('L044', RT, [('one', 1, 'THERE IS ONE MORE', 'twist.', RED)], 'red', punch=('twist',), size=160))],
+ 'L043': [(0, lambda d, F: Still('waroffice', d, 'truck_left', [Tg(F('War') + .1, 'THE WAR OFFICE, LONDON', .05, .12)])), ('January', Xdate), ('He', lambda d, F: Mv('arrest', d, 0., 1., [Tg(F('arrested'), 'ARRESTED', .05, .12, 'red')], sfx='door'))],
+ 'L043.5': [(0, lambda d, F: Mv('cellman', d, .1, 1., [Say([(0, 'What I consider to be the worst', ''), ('worst', 'I have done, ', '')], 'KLAUS FUCHS|HIS SIGNED STATEMENT, 1950', 'AI VOICE. SOURCE: THE NATIONAL ARCHIVES UK', F, d)])), ('namely', lambda d, F: Clip('cellman', d, 3.9, 1., [Say([('namely', 'namely to give ', 'information')], '', '', F, d)], z=1.42, cx=.62, cy=.25)), ('about', lambda d, F: Mv('confess', d, .1, 1., [Say([('about', 'about the principle of the design', ''), ('plutonium', 'of the ', 'plutonium bomb.')], '', 'AI VOICE. SOURCE: THE NATIONAL ARCHIVES UK', F, d, 450, 66)]))],
+ 'L044': [(0, FA('L044', L, [('subscribe', 1, 'NEW TO YOU?', 'subscribe', Y)], prop=subbtn, pev=(('subscribe', 'sub', 'pop'),), size=120)), (2.60, lambda d, F: Still('mirror', d, 'dolly_in', []))],
+ 'L044.5': [(0, FA('L044.5', RT, [('one', 1, 'THERE IS ONE MORE', 'twist.', RED)], 'red', punch=('twist',), size=160))],
  'L045': [(0, 'CONT'), ('at', lambda d, F: Arch('ob4', d, 'THE WUB' + CC + 'CC BY-SA 4.0', (1.02, 1.12), (.5, .28), [Tg(F('Old'), 'THE OLD BAILEY', .023, .86)], 'REAL PHOTO')), ('his', lambda d, F: Still('trial', d, 'crane_down', [Tg(F('trial'), 'HIS TRIAL', .05, .12)])), ('less', Xclock)],
  'L046': [(0, X14), ('It', lambda d, F: Mv('cell', d, .2, 1., [bigk(F("wasn't"), 'Not ', 'treason', .88, 150)])), ('because', Xenemy)],
  'L047': [(0, lambda d, F: Still('fbi', d, 'truck_right', [Tg(F('FBI'), 'THE FBI', .05, .12)])), ('Harry', lambda d, F: Arch('gold66', d, 'ASSOCIATED PRESS, PUBLIC DOMAIN', (1.02, 1.12), (.5, .3), [], 'HARRY GOLD, 1966')), (('Gold', 2), Xchain), ('Julius', lambda d, F: Arch('rosen', d, 'ROGER HIGGINS, PUBLIC DOMAIN', (1.02, 1.13), (.5, .35), [Tg(F('Ethel'), 'ETHEL AND JULIUS ROSENBERG', .023, .86, 'red')]))],
@@ -497,13 +514,16 @@ SC = {
  'L049': [(0, Xros), ('Fuchs', lambda d, F: Still('corridor', d, 'dolly_in', [Cn(F('served'), 9, 'YEARS IN PRISON', .5, .62, 'yellow', .6)])), ('and', lambda d, F: Still('release', d, 'dolly_in', [Tg(F('released') - .1, 'RELEASED', .05, .12)]))],
  'L050': [(0, lambda d, F: Mv('airport', d, .1, 1., [], sfx='jet')), ('to', Mberl), ('became', lambda d, F: Arch('ross', d, 'BUNDESARCHIV 183-51829-0004, CC BY-SA 3.0 DE', (1.02, 1.12), (.5, .3), [Tg(F('deputy'), 'DEPUTY DIRECTOR', .023, .86)], 'THE REAL INSTITUTE')), ('its', lambda d, F: Still('institute', d, 'dolly_in', [Tg(F('nuclear'), 'NUCLEAR RESEARCH', .05, .12, 'red')]))],
  'L051': [(0, FA('L051', L, [('couple', 1, 'THE COUPLE', 'the Rosenbergs', Y), ('electric', 1, 'WENT TO', 'the chair.', RED)], 'red', size=130)), (('He', 2), FA('L051', RT, [('home', 1, 'HE WENT HOME', 'a scientist.', Y)], punch=('scientist',), size=130))],
- 'L052': [(0, Xq1), ('when', Xlocked), (('You', 3), lambda d, F: statement(d, 'You ', "don't.", '', .05, 'grid', 260, 'boom')), (('You', 4), lambda d, F: Still('confess2', d, 'dolly_in', [bigk(F('himself') - .5, 'He convicts ', 'himself', .88, 140)]))],
+ 'L052': [(0, Xq1), ('when', Xlocked)],
+ 'L052.5': [(0, lambda d, F: statement(d, 'You ', "don't.", '', .05, 'grid', 260, 'boom')), (('You', 2), lambda d, F: Still('confess2', d, 'dolly_in', [bigk(F('himself') - .5, 'He convicts ', 'himself', .88, 140)]))],
  'L053': [(0, lambda d, F: Still('dot1', d, 'dolly_in', [Tg(.1, 'CLUE 1: THE ENVELOPE', .05, .12)], sfx='hit'))],
  'L054': [(0, lambda d, F: Dc(Still('dot2', d, 'dolly_in', [Tg(.65, 'CLUE 2: THE CABLE', .05, .12)])))],
  'L055': [(0, lambda d, F: Still('dot3', d, 'dolly_in', [Tg(.1, 'CLUE 3: THE CONVERSATION', .05, .12)], sfx='hit'))],
  'L056': [(0, lambda d, F: Clip('empty', d, .05, .93, [HU(F('country') + .2)], sfx='whoosh_soft'))],
  'L057': [(0, Xgenia), ('taken', lambda d, F: Still('frame', d, 'dolly_in', [Susp(.45, 9, 10)])), ('never', lambda d, F: statement(d, 'She never ', 'forgave him.', '', .05, 'grid', 170, 'boom'))],
- 'L058': [(0, Xquote), (('Her', 2), lambda d, F: Still('visit2', d, 'dolly_in', [Tg(F('visited'), 'HER HUSBAND VISITED HIM', .62, .12)])), ('She', Xrefuse)],
+ 'L058': [(0, lambda d, F: Still('comment', d, 'dolly_in', [Tg(F('friend'), 'A FRIEND: FREEMAN DYSON', .05, .12)]))],
+ 'L058.3': [(0, lambda d, F: Mv('woman', d, .05, 1., [Say([(0, 'In Russia we know how to suffer.', ''), (('We', 2), "We don't betray ", 'our friends.')], 'GENIA PEIERLS|AS A FRIEND REMEMBERED HER', 'AI VOICE. SOURCE: FREEMAN DYSON, WEB OF STORIES', F, d)]))],
+ 'L058.6': [(0, lambda d, F: Still('visit2', d, 'dolly_in', [Tg(F('visited'), 'HER HUSBAND VISITED HIM', .62, .12)])), ('She', Xrefuse)],
  'L059': [(0, FA('L059', RT, [('forgave', 1, 'HER HUSBAND', 'forgave him.', Y), ('never', 1, 'SHE', 'never did.', RED)], 'red', punch=('never',), size=130))],
  'L060': [(0, FA('L060', L, [('never', 1, 'GENIA NEVER', 'forgave him.', RED)], size=120)), ('Would', FA('L060', RT, [('Would', 1, 'YOUR VERDICT?', 'Would you?', Y)], 'cold', prop=poll, pev=(('Would', 'btn', 'pop'), ('have', 'btn', 'pop')), size=120))],
  'L061': [(0, FA('L061', L, [('verdict', 1, 'SO, THE', 'verdict.', Y)], 'red', size=150))],
