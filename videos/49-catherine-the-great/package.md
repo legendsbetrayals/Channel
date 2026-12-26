@@ -108,7 +108,8 @@ On my Betrayal Index, Catherine scores 22 out of 30: less than George Blake (26)
 Category: Education | Type: Documentary | Made for kids: No | Language and captions: English (captions.srt)
 Altered or synthetic content: Yes | Thumbnail A now, B and C into Test & Compare after it is public
 End screen: left box Romanov Execution, right box best for viewer, subscribe
-Upload: after the creator's yes, together with the 44 to 50 batch
+Scheduled (version 2): Sun 17 Jan 2027, 11 pm Pakistan time, https://youtu.be/Q2fQVY09b6w | Short 11:30 pm, https://youtube.com/shorts/1H-bJz3Gbuo
+After it is public: pin the comment, start Test & Compare with B and C, set this video as the Short's related video (YouTube only offers public videos there)
 ```
 ## 11. CHAPTERS
 ```text
