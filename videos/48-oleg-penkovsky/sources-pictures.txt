@@ -1,0 +1,25 @@
+Real pictures on screen in Video 48 (each carries its SOURCE line in the film)
+u2a         | Public domain | Unknown Lockheed U-2 pilot | One of the first images of missile bases under construction shown to President Kennedy on the morning of October 16.
+u2c         | Public domain | USAF | Cuba - An aerial view showing the medium range ballistic missile field launch site number two at Sagua la Grande. October 17, 1962
+excomm      | Public domain | Cecil Stoughton, White House | ST-A26-25-62 29 October 1962 President John F. Kennedy meets with members of the Executive Committee of the National Security Council (EXCOM
+jfkmac      | Public domain | Cecil Stoughton | McNamara and Kennedy in a meeting of the Executive Committee of the National Security Council. President John F. Kennedy meets with members 
+penk63      | Public domain | Unknown (Associated Press) | 1963 Press Photo Colonel Oleg Penkovsky and guard in Russian military court
+penkcia     | Public domain | Central Intelligence Agency | Photograph of Soviet Officer Oleg Penkovsky
+ciapass     | Public domain | The Central Intelligence Agency | Circa 1961. Colonel Oleg Penkovskiy's military pass to the buildings of the General Staff and Ministry of Defense in Moscow, USSR (top). His
+ciafront    | Public domain | The Central Intelligence Agency | Circa 1940. First Ukrainian Front_ from right to left, Oleg Penkovskiy_ Lieutenant General Sergei Varentsov_ Andrey R. Pozovnyy, then-adjuta
+ciapassport | Public domain | The Central Intelligence Agency | 1960. Colonel Oleg Penkovskiy's passport, issued in 1960 for a trip to London, identifying him as a reserve officer. Penkovskiy provided the
+ciaminox    | Public domain | The Central Intelligence Agency | Circa 1962. Minox camera film cassettes seized in Colonel Oleg Penkovskiy's desk in Moscow, USSR. (Russian matchbox illustrates scale). Penk
+ciapole     | Public domain | The Central Intelligence Agency | 1962. Telephone pole no. 35 on Kutuzovsky Prospekt , marked by Colonel Oleg Penkovsky as a signal to clear the dead drop on Pushkinskaya Str
+blake53     | Public domain | Unknown (Associated Press) | Wire Photo George Blake Diplomat Sentence Spy Prison Russia
+blakespy    | Public domain | Unknown author Unknown author | George Blake
+r12         | Public domain | Central Intelligence Agency | CIA reference photograph of Soviet medium-range ballistic missile (SS-4 in U.S. documents, R-12 in Soviet documents) in Red Square, Moscow.
+krasno      | Public domain | Contemporary History Branch, Naval Historical Center Department of the | A Navy patrol plane photgraphed the Soviet freighter Krasnograd as she steamed for Cuba in September 1962, probably carrying SS-4 missiles. 
+minoxiii    | CC BY-SA 3.0 | Hustvedt | Minox IIIs with "ASA 125 Kodak plux-x pan black and white film, 36 exposure cartridge".
+molody      | Public domain | Unknown (Associated Press) | 1961 Press Photo Head of Spy ring Gordon Arnold Lonsdale (Konon Molody) sentenced to 25 years
+
+Real film on screen (each carries a REAL FILM tag and its SOURCE line)
+film_khr    | Public domain | U.S. Information Agency | "President Kennedy in Vienna", June 1961 (Wikimedia Commons), 210-214 s: Khrushchev speaking to reporters
+film_london | Public domain | U.S. Information Agency | same film, 250-254 s: Tower Bridge and the Thames
+film_shake  | Public domain | U.S. Information Agency | same film, 112-115 s: Kennedy and Khrushchev shake hands
+film_ships  | Public domain | Universal Newsreel | "The Cuban Crisis", 25 October 1962 (Wikimedia Commons), 50-53 s: U.S. Navy ships from the air
+film_fleet  | Public domain | Universal Newsreel | same newsreel, 57-60 s: U.S. Navy ships at sea
