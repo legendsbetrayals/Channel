@@ -54,3 +54,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 |---|---|---|
 | Attila "Worthless beast" and the noble-father message | CONFIRMED in a modern translation of Priscus, shortened | https://erenow.org/biographies/attila-the-hun-a-barbarian-king-and-the-fall-of-rome/7.php |
 | Chronicler: "wife" changed to "a woman", "in the night" added | Follows the Latin of Marcellinus | - |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: the hundred pounds of gold removed (accounts differ), the chronicler dated about seventy years later, Aquileia and the Pope, the burst-vein theory given as modern, Odoacer's father given as disputed. Pages: en.wikipedia.org/wiki/Odoacer, /Edeko.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

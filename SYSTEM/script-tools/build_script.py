@@ -193,8 +193,17 @@ def build(folder):
         elif i["k"] in "NFV": tail.append(q(i))
     acts = [x for x in parts if x and re.match(r"ACT|MIDPOINT", x[0])]
     asked = sum("?" in " ".join(x[-2:]) for x in acts)
-    if acts and asked < len(acts) / 2: err.append(f"only {asked} of {len(acts)} acts end on an open question")
+    # Questions and statements both pull. All of one kind sounds like a formula (cold read, 26 Dec 2026).
+    if len(acts) > 2 and not 1 <= asked <= len(acts) * 0.7: err.append(f"{asked} of {len(acts)} acts end on a question: mix questions and statements")
+    # Q2 of SCRIPT-QA.md: every character line needs a CONFIRMED row in quotes.tsv (speaker, quote, status, page, note)
+    norm = lambda s: re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    qf = folder / "quotes.tsv"
+    rows = [r.split("\t") for r in qf.read_text(encoding="utf-8").splitlines()[1:]] if qf.exists() else []
+    proved = {norm(r[1]) for r in rows if len(r) >= 4 and r[2] == "CONFIRMED" and r[3].startswith("http")}
     for i in lines:
+        if i["k"] == "V" and norm(q(i)) not in proved: err.append(f"{i['id']} quote not confirmed in quotes.tsv: {q(i)[:50]}")
+        for bit in re.findall(r'"([^"]+)"', cue(i["text"]) or ""):
+            if norm(bit) not in norm(q(i)): err.append(f"{i['id']} performance note points at words that aren't in the line: {bit}")
         if i["k"] == "V" and not i["scene"].startswith(("TALKING CLIP:", "VOICE OVER THE SCENE:")): err.append(f"{i['id']} character line without a talking clip")
     print(f"{folder.name}: {total} words (N {cnt['N']} F {cnt['F']} V {cnt['V']}), {len(lines)} lines, ~{mins:.1f} min, "
           f"avg sentence {sum(lens)/len(lens):.1f}, FACE {share:.1%} x{len(seen_fc)}, question {qt:.0f}s, answer {pos:.0%}, sub {sp:.0%}, "

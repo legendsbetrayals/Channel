@@ -61,3 +61,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 |---|---|---|
 | Atahualpa: jesting, poor captive, what have I done | CONFIRMED in Prescott | https://novel.qq.com/read/1000811307/127 and https://m.abook.qq.com/read/1000811307/129 |
 | De Soto: basely slandered | CONFIRMED in Prescott | https://imobile.qq.com/read/1000811307/130 |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: the sickness and the emperor's death given as uncertain, length of the empire, weights of gold, de Soto's return, Francisca's marriage. Page: history.com/articles/inca.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

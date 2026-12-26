@@ -55,6 +55,7 @@ Write `design-plan.md` from the template: story type and its visual language; 3â
 ## 5. Picture sheet (production 5.3d)
 - Character sheet first: one reference image per main character (free route: Artlist in the creator's Chrome, Nano Banana 2, 16:9, 2K, Unlimited ON).
 - One page: working title, palette swatches, key object, face-cam look frame, characters with name/age/costume/voice, the scene list by act with every device, side-stage device, character voice, finishing-layer item, board visits, dots, finale, Index, vintage cards, and the music plan. Published as a private artifact page; the link goes to the creator with the script.
+- **Script approval (new, 26 Dec 2026):** Hassan no longer approves scripts. A script is final only when it passes all six gates of `SYSTEM/SCRIPT-QA.md` and its `qa.md` says FINAL. Then it is LOCKED. The older line below is replaced for scripts.
 - **Approval 1:** the creator says "ok" (or names changes). After this the script is LOCKED (3.6a).
 
 ## 6. Recording (the creator; production 3.4, 3.6a, 5.8)

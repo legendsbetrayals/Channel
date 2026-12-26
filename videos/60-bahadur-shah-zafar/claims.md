@@ -57,3 +57,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 |---|---|---|
 | Zafar to the soldiers, and his written defence | CONFIRMED as reported | https://enrouteindianhistory.com/23335-2/ |
 | Vibart: "It was literally murder" | CONFIRMED, shortened | https://www.outlookindia.com/opinion/rising-falling-news-231737 |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: the doctor was distrusted and attacked by the rebels (not proved a spy during the siege), Ilahi Bakhsh's role, the prisoners, the cell, the visit by Russell, the trial. Pages: ranasafvi.com, enrouteindianhistory.com, ibiblio.org/britishraj.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

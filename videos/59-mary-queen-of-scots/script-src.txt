@@ -1,11 +1,11 @@
-# #59 Mary, Queen of Scots — MASTER SCRIPT (v1, for the creator's approval)
+# #59 Mary, Queen of Scots — MASTER SCRIPT (FINAL, 26 Dec 2026, passed SCRIPT-QA)
 
 **5-line brief**
 1. **Logline:** A queen runs to her cousin for help and gets nineteen years in prison. Then the cousin's spies build a trap out of a beer barrel.
 2. **Central question:** Mary was betrayed by almost everyone she trusted. So who really put her on the scaffold?
 3. **Twist (midpoint):** Her secret post was never secret. England's spymaster built it for her, and he reads every letter first.
 4. **Working title / thumbnail:** "Mary, Queen of Scots: Betrayed by Her Own Cousin" / Mary in black writing by one candle, a second hand holding the same letter in the dark; text "THEY READ IT FIRST".
-5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
+5. **Fact-check:** done and retested 26 Dec 2026: see `claims.md`, `quotes.tsv` and `qa.md`.
 
 **Why this length:** two stories that need each other: how Mary lost everyone, and how the trap was built. It's the longest story after the spy countdown, and the code-breaking section carries the middle.
 
@@ -29,9 +29,9 @@ SAY: Darnley (DARN-lee); Rizzio (RIT-see-oh); Bothwell (BOTH-wul); Moray (MUR-ee
 F|She hid her secret letters in beer barrels. Her enemies owned the beer. [CLAP] {SAY: NORMAL first, then LOW on "owned the beer"}|CLAP OPEN (signature): FACE full frame, close; on the clap a hard cut to a wooden bung hammered into a barrel|the real clap layered with a mallet on oak; 0.2 s of silence
 N|England, July 1586. A prisoner is writing a letter in code. [S1][S2]|CLIP: strange symbols flowing from a pen by one candle; DATE "17 JULY 1586"|quill, candle, a guard's cough
 N|This is Mary, Queen of Scots. She's been a queen since she was six days old, and a prisoner for eighteen years. [S1]|EXPLAINER: a crown over a cradle; eighteen marks scratched on a wall|a baby's breath, eighteen scratches
-N|The letter is rolled up, put in a tiny waterproof case, and hidden inside a barrel of beer. [S1][S2]|CLIP macro: a small tube slides into the hollow of a barrel's stopper|paper roll, cork, a slosh
-N|She thinks it's safe. But a man in London is about to decode it, and draw a little gallows on it. [S2] [BEAT] {SAY: LOW. Let the last words fall}|CLIP macro: a pen draws three quick lines, a gallows|three pen strokes, silence
-F|A husband, a brother, a cousin, a son. They all let her down. So who put her on the scaffold? {QUESTION} {SAY: LOW. Count them slowly, then ask it plainly}|FACE + side stage: a long table, five chairs, one woman at its head|chairs creaking
+N|The letter goes into a barrel of beer. [S1] [S2]|CLIP macro: a small tube slides into the hollow of a barrel's stopper|paper roll, cork, a slosh
+N|She thinks it's safe. But her enemy's codebreaker is about to read it, and draw a little gallows on it. [S2] [BEAT] {SAY: LOW. Let the last words fall}|CLIP macro: a pen draws three quick lines, a gallows|three pen strokes, silence
+F|Two of her husbands, a brother, a cousin, a son. They all let her down. So who put her on the scaffold? {QUESTION} {SAY: HARD. Count them on the beat, slow on "scaffold"}|FACE + side stage: a long table, five chairs, one woman at its head|chairs creaking
 # TRAILER (12 s)
 T|A ship leaving France in fog → a knife at a supper table → a house exploding in the night → a small boat crossing to England → symbols turning into words → a signature on a warrant → a red dress under black → a small dog → TITLE|ship bell, a plate dropped, an explosion, oars, wooden clicks, a pen, cloth, a whimper, silence, sonic logo
 # ACT 1 — THE FIRST CHAIR
@@ -39,27 +39,27 @@ N|Mary was sent to France at five, to be raised as its future queen. She was tal
 N|Then her young husband, the King of France, died of an ear infection. At eighteen, she was a widow, on a boat home. [S1]|MAP: a ship from Calais to Leith in thick fog; DATE "AUGUST 1561"|fog bell, water
 N|Scotland had turned Protestant while she was gone, and she was Catholic. Her nobles smiled at her, and watched. [S1]|3D: a dark hall, rows of faces in black, one white veil|a silence with coughs in it
 N|She also had something that made her dangerous. Royal blood on both sides. If Elizabeth of England died childless, Mary was next by blood. [S1] {DOT 1: the bloodline}|FAMILY TREE: Henry VII at the top; one branch to ELIZABETH, one to MARY|branches growing, two notes that don't fit together
-F|Elizabeth was Anne Boleyn's daughter, the baby who should've been a boy. She's grown up now, and she doesn't share. {SAY: BRIGHT. Dry on "doesn't share"}|FACE + side stage: the pearl from video 53; channel card, WATCH THIS|pearl click, card slide
+F|Elizabeth was Henry the Eighth's daughter. She had the throne, she had no children, and she didn't share. {SAY: NORMAL. Dry on "she didn't share"}|FACE + side stage: the pearl from video 53; channel card, WATCH THIS|pearl click, card slide
 N|In 1565, Mary married for love. Lord Darnley was handsome, he was royal, and he was a disaster. [S1]|ID: LORD DARNLEY, HUSBAND (portrait, source line); he sits down in the first chair|chair pulled in, a goblet
-N|He drank, he sulked, and he wanted to be king in his own right. She said no. So he blamed her friend, an Italian secretary called David Rizzio. [S1]|CLIP: a lute player's back, a man watching him through a door|lute, a door creak
+N|He drank, he sulked, and he wanted to be king in his own right. She said no. So he blamed her friend, an Italian secretary. [S1]|CLIP: a lute player's back, a man watching him through a door|lute, a door creak
 N|One night in March 1566, she was at supper with a few friends. She was six months pregnant. [S1]|3D: a tiny candlelit room, a small table, a tapestry moving|cutlery, laughter
-N|Darnley came up the private stairs and put his arm round her. Behind him came men in armour. [S1]|CLIP: a hand on a shoulder; steel in the doorway|armour on stone, laughter dying
-N|They dragged Rizzio off her skirts, and stabbed him in the next room. More than fifty wounds. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|a table goes over; the last candle is caught by a hand, and shakes (nothing else shown)|table crash, a scream cut off, riser, hit
+N|Darnley came in and put his arm round her. Behind him came men in armour. [S1]|CLIP: a hand on a shoulder; steel in the doorway|armour on stone, laughter dying
+N|They dragged the secretary off her skirts, and stabbed him in the next room. More than fifty wounds. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|a table goes over; the last candle is caught by a hand, and shakes (nothing else shown)|table crash, a scream cut off, riser, hit
 F|Mary said that one man held a pistol to her stomach. And her husband was the one who'd let them in. {METER 1} {SAY: LOW + SLOW. Cold on "let them in"}|FACE + side stage: the first chair is empty|a chair scraped back
 N|So what does a queen do with a husband like that? {SAY: NORMAL. Really ask it, then stop}|Mary's hand moves his off her shoulder|cloth, one low note
 # ACT 2 — THE HOUSE THAT BLEW UP
-N|She had the baby, a boy called James. There's a chair at this table for him too. [S1] {DOT 2: the son}|chapter title in gunpowder on floorboards: "THE HOUSE THAT BLEW UP"; a cradle, a small crown on a string above it|a cradle rocking
+N|She had the baby, a boy called James. He'll matter more than any of them. [S1] {DOT 2: the son}|chapter title in gunpowder on floorboards: "THE HOUSE THAT BLEW UP"; a cradle, a small crown on a string above it|a cradle rocking
 N|Eight months later, at two in the morning, the house where Darnley was staying in Edinburgh exploded. [S1]|CLIP: a dark street, a white flash behind rooftops; DATE "10 FEBRUARY 1567"|a boom that rolls away, dogs
 N|They found him in the garden in his nightshirt, without a mark from the blast. He'd been strangled, or smothered, trying to get away. [S1]|ARCHIVAL: the real spy sketch of the scene made for London (National Archives, source line)|pen scratch, wind in trees
-N|Most people blamed one man. James Hepburn, Earl of Bothwell, a hard man with a lot of friends. [S1]|ID: EARL OF BOTHWELL (miniature, source line); he sits down in the second chair|boots, chair
+N|Most people blamed one man. The Earl of Bothwell, a hard man with a lot of friends. [S1]|ID: EARL OF BOTHWELL (miniature, source line); he sits down in the second chair|boots, chair
 N|Three months after the explosion, she married him. [S1] [BEAT] {SAY: LOW. Let the last words fall}|two rings on a stone; gunpowder still on one of them|two rings set down, a long wrong note
 F|Even her friends couldn't explain it. Some say she loved him. Others say he'd kidnapped her and raped her first. {SAY: QUIET. Serious and careful, no drama}|FACE + side stage: two notes in two different hands|two pages turned
 N|Historians still argue about it. But Scotland had decided. Her own lords raised an army against her. [S1]|MAP: banners close round Edinburgh; crowd shapes with torches|crowd, drums
 N|She gave herself up on the battlefield, and Bothwell was allowed to ride away. He died years later in a Danish prison. {METER 2} [S1]|the second chair is empty; a line runs to Denmark and stops at a cell|one horse galloping away, a bolt
 N|They locked her in a castle in the middle of a lake. And they put a paper in front of her. Give up the crown, or die. [S1]|3D: a small tower on an island at dusk, one lit window|water, rowlocks
 N|She'd just miscarried twins. She signed. [S1] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|CLIP: a hand signs slowly, the pen slides off the page|quill, a held breath, one bell
-N|And the man who took over Scotland in the name of her baby was the Earl of Moray. Her own half-brother. {METER 3} [S1]|ID: EARL OF MORAY, HALF-BROTHER (portrait, source line); the third chair empties and its owner takes the head of the table|chair, a heavy ring on wood
-N|That's a husband, a second husband and a brother. She's twenty-four years old.|three empty chairs in one slow push|three soft knocks
+N|And the man who took over Scotland in her baby's name was her own half-brother. {METER 3} [S1]|ID: EARL OF MORAY, HALF-BROTHER (portrait, source line); the third chair empties and its owner takes the head of the table|chair, a heavy ring on wood
+N|Darnley, Bothwell, and now her own brother. She's twenty-four years old.|three empty chairs in one slow push|three soft knocks
 F|There was one person left to run to. Her cousin. {SAY: QUIET. Slow on "her cousin"}|FACE + side stage: a small boat tied up below a tower, a crown on the far shore|water on wood
 # ACT 3 — THE COUSIN
 N|She got out. A boy stole the keys, she put on a servant's dress, and they rowed her across. Within days, she had an army. [S1] {REMINDER}|chapter title on dark water: "THE COUSIN"; CLIP: keys sinking through green water|keys, oars, a horn
@@ -68,29 +68,27 @@ N|Her friends begged her to choose France. But Elizabeth had once sent her a dia
 N|On May 16th, 1568, she crossed to England in a fishing boat. She thought she'd be there for a few weeks. [S1] {BREATH: dread} {SAY: LOW + SLOW. You know what's coming, the viewer doesn't}|CLIP: a small boat on a grey firth, a hooded woman looking forward, Scotland behind her|oars, gulls, riser, hit
 F|She'd never leave England alive. And in nineteen years, she never once met her cousin. {SAY: LOW + SLOW. Drop on "never once"}|FACE + side stage: two portraits, facing away|two frames turned to the wall
 N|Elizabeth had a problem. If she helped Mary, she'd be arming her own rival. If she let her go, France or Spain would. So she did neither. [S1]|EXPLAINER: three doors, HELP, RELEASE, KEEP; two slam|two slams, one slow creak
-N|There was a hearing about the murder, and Moray brought a box of love letters. He said they were Mary's, and she wasn't allowed to see them. [S1]|CLIP: a small silver casket opened under candlelight|lock, paper
-N|Elizabeth's verdict was that nothing had been proved, against anyone. Moray went home with a loan. Mary stayed a prisoner. [S1] {METER 4}|a door opens for one, and locks behind the other; a fourth chair empties|coins, a key turning
+N|There was a hearing about Darnley's murder. It proved nothing, and Elizabeth still wouldn't let her go. [S1]|CLIP: a small silver casket opened under candlelight|lock, paper
+N|Her half-brother, the one who'd taken Scotland, went home with five thousand pounds. Mary stayed a prisoner. [S1] {METER 4}|a door opens for one, and locks behind the other; a fourth chair empties|coins, a key turning
 F|She'd asked for an army. She got a castle, with a guard on the door. {SAY: NORMAL. Dry on "a guard on the door"}|FACE + side stage: the diamond ring behind bars|a tiny ring, a bar dropped
-N|How long can you keep a queen locked up? {SAY: NORMAL. Really ask it, then stop}|marks on a stone wall, a hand adding one more|a nail on stone
+N|And nobody would tell her for how long. {SAY: NORMAL. Say it plainly, then stop}|marks on a stone wall, a hand adding one more|a nail on stone
 # ACT 4 — THE BREWER
-N|Years went by. She sewed, her hair went grey, and her joints swelled up in the damp. She stitched one sentence onto cloth, in French. [S1]|chapter title in stitches: "THE BREWER"; CLIP: needle, black silk, swollen fingers|needle, rain, a clock
+N|Eighteen years went by. Her hair went grey, and her joints swelled up in the damp. She stitched one sentence onto cloth, in French. [S1]|chapter title in stitches: "THE BREWER"; CLIP: needle, black silk, swollen fingers|needle, rain, a clock
 V|MARY|"In my end is my beginning." [S1] (her motto, "En ma fin est mon commencement") {DOT 4: the motto} {PLANT: the stitched cloth}|TALKING CLIP: Mary at her needlework, saying it to herself as the last stitch goes through|thread pulled through cloth, a music box
 N|And she wrote. Hundreds of letters, in ciphers she and her secretaries had made up. She wanted to be free, and she didn't much mind who did it. [S1][S6]|CIPHER WALL: rows of invented symbols cover the screen|a hundred small wooden clicks
-N|In 2023, three amateur codebreakers were working through some old papers in a French library. The papers were marked as Italian. They weren't. [S6]|ARCHIVAL: the real cipher sheet (Bibliothèque nationale de France, source line); three laptops in the dark|keys, page scans
-N|They were more than fifty lost letters by Mary. And we know that, years before the barrels, there was already a mole inside the French embassy. [S6]|symbols click over into words; one line glows red|wooden clicks, a low hit
-N|The man behind him was Sir Francis Walsingham, Elizabeth's spymaster. He'd been waiting years for Mary to write one letter that could kill her. [S1][S2]|ID: SIR FRANCIS WALSINGHAM (portrait, source line)|card drop, a slow clock
+N|One man wanted those letters more than anyone. Sir Francis Walsingham, Elizabeth's spymaster. He was waiting for her to write one that could kill her. [S1] [S2]|ID: SIR FRANCIS WALSINGHAM (portrait, source line)|card drop, a slow clock
 F|He was a patient man, and he's the scariest person in this story. {SAY: LOW + SLOW. Very still, no smile}|FACE + side stage: Walsingham's portrait, only the eyes lit|a watch ticking
 N|There was a new law. Anyone who plotted to kill Elizabeth could be put to death, even a queen.|a law book with a crown-shaped hole cut in it|heavy book
-N|All he needed was her handwriting on a murder plot. But she was cut off now, with no letters in or out. [S1][S2]|EXPLAINER: every road to the house is crossed out|crossing pen strokes
+N|All he needed was her handwriting on a murder plot. But she'd been cut off, with no letters in or out. [S1] [S2]|EXPLAINER: every road to the house is crossed out|crossing pen strokes
 N|So how do you get her to write? You give her a postman. {NEAR-SILENCE} [BEAT] {SAY: QUIET + SLOW. The quietest line in the video}|black; one barrel, in one light|all music out, one drip
 # MIDPOINT — THE BARREL
 N|His name was Gilbert Gifford, a young Catholic, training to be a priest. Walsingham's men had caught him in the port of Rye, and turned him. [S1][S2] {METER 5}|chapter title burned into barrel wood: "THE BARREL"; ID: GILBERT GIFFORD, DOUBLE AGENT (hood, face in shadow)|branding iron hiss, sea
-N|He told Mary's people that he'd found a way in. Beer was delivered to the house every week, and he had a friend at the brewery. [S1][S2]|BARREL ROUTE, as she saw it: brewery, cart, cellar, her hand; all in friendly gold|cart wheels, a cheerful fiddle
-N|But look at who was standing at every single stop. {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|BARREL ROUTE flips to red: every stop has an eye on it|riser, hit, the fiddle goes flat
-N|Watch one letter go. {UNBROKEN SHOT, 15 s} [S2]|UNBROKEN SHOT: from her fingers into the tube, into the barrel, up the cellar steps, onto the cart, into a jailer's hand, down the London road, onto a desk under a lamp|quill, cork, wheels, coins, hooves, paper unrolled
-N|At that desk sat Thomas Phelippes, the best codebreaker in England. He copied it, sealed it up again, and sent it on its way. [S2]|ID: THOMAS PHELIPPES; symbols lift off the page, one by one, and settle as English|wooden clicks, wax seal
+N|He told Mary's people that he'd found a way in. Beer was delivered every week to the house where she was held. And he had a friend at the brewery. [S1] [S2]|BARREL ROUTE, as she saw it: brewery, cart, cellar, her hand; all in friendly gold|cart wheels, a cheerful fiddle
+N|But follow one of those letters, and see where it stops. {BREATH: shock} {SAY: NORMAL, then LOW + SLOW at the end}|BARREL ROUTE flips to red: every stop has an eye on it|riser, hit, the fiddle goes flat
+N|She rolled it up, and it went into a tiny waterproof case. Into the barrel. Out to the brewer. And from the brewer, to Walsingham's desk. {UNBROKEN SHOT, 15 s} [S2]|UNBROKEN SHOT: from her fingers into the tube, into the barrel, up the cellar steps, onto the cart, into a jailer's hand, along a road, onto a desk under a lamp|quill, cork, wheels, coins, hooves, paper unrolled
+N|His codebreaker, the best in England, copied it, sealed it again, and sent it on. [S2]|ID: THOMAS PHELIPPES; symbols lift off the page, one by one, and settle as English|wooden clicks, wax seal
 N|The brewer was paid by Mary, and by her jailer. And then he asked for more money. [S1]|EXPLAINER: one hand, two purses, a third one held out|two purses, a cough
-N|Now somebody had to write to her first. {SAY: NORMAL. Say it plainly, then stop}|a blank sheet under the codebreaker's lamp|a lamp hiss
+N|The barrel worked. Now somebody had to send her a murder plot. {SAY: NORMAL. Say it plainly, then stop}|a blank sheet under the codebreaker's lamp|a lamp hiss
 F|Subscribe, if you want to see how a trap like this closes. It only needs one more person. {SUB} {SAY: BRIGHT. Then low on "one more person"}|FACE + side stage: subscribe element; the gallows drawing, half finished|soft low hit, two pen strokes
 # ACT 5 — THE SIX GENTLEMEN
 N|He was Anthony Babington, twenty-four, rich, Catholic, and in love with the idea of saving a queen. [S1][S2] {METER 6}|chapter title in candle smoke: "THE SIX GENTLEMEN"; ID: ANTHONY BABINGTON (period engraving)|tavern, dice
@@ -105,30 +103,29 @@ S|6|she looks at the candle, then at the pen; no text|the clock stops, no music
 N|On July 17th, she answers. [S1] {SAY: LOW. Let it fall}|the candle flame from the opening; the same pen, the same symbols|pen scratching, the tune of the opening
 V|MARY|"Then shall it be time to set the six gentlemen to work." [S2] (from the deciphered copy; modernised spelling)|TALKING CLIP: Mary dictates it by one candle, very quietly; the words turn into symbols on the page|wooden clicks, one after another, then nothing
 E
-F|That's the sentence. In those words, she's agreed to a murder. Phelippes decoded it, and drew his gallows. {SAY: LOW + SLOW. Drop on "a murder"}|FACE + side stage: the gallows sketch from the back of the copy (redrawn)|three pen strokes
+F|That's the sentence. In those words, she's agreed to a murder. The codebreaker drew his gallows. {SAY: LOW + SLOW. Drop on "agreed to a murder"}|FACE + side stage: the gallows sketch from the back of the copy (redrawn)|three pen strokes
 N|Then he did something else. He forged a few extra lines at the bottom, in her cipher. They asked Babington for the names of the six. [S2]|CLIP macro: a second pen, the same ink, the symbols continuing|quill, a floorboard creak
-N|It nearly ruined everything. Babington got suspicious, or frightened, and he ran. [S1][S2]|a hand crushes the letter; boots on stairs|paper crush, running
-N|He cut his hair and hid in the woods outside London. He rubbed walnut juice on his face, to look like a farm worker. He lasted about ten days. [S1]|CLIP: a figure in a barn doorway, dogs' breath in cold light|dogs, straw
+N|It nearly ruined everything. Babington got suspicious, and he ran. [S1] [S2]|a hand crushes the letter; boots on stairs|paper crush, running
+N|He hid in the woods outside London, with walnut juice on his face to look like a farm worker. He lasted about ten days. [S1]|CLIP: a figure in a barn doorway, dogs' breath in cold light|dogs, straw
 N|He confessed to all of it. He and thirteen others were hanged, and some of them were cut open while they were still alive. [S1] {BREATH: grief} {SAY: QUIET + SLOW. Almost no voice}|MAP: fourteen lights go out in London; a square seen from very far away|fourteen low bells, blending into one
-F|So how long did Mary have? {SAY: QUIET. Ask it softly}|FACE + side stage: an empty saddle in a courtyard, being made ready|leather straps
+F|Now they had her letter, and they had her plotters. All they needed was a trial. {SAY: QUIET. Cold on "a trial"}|FACE + side stage: an empty saddle in a courtyard, being made ready|leather straps
 # ACT 6 — THE SON
 N|They told Mary she was going out hunting, and it was a fine day, so she was pleased. Then riders came over the hill, and she thought they'd come to free her. [S1] {METER 7}|chapter title over an empty saddle: "THE SON"; CLIP: a woman in black on horseback, hope in how she sits|hooves, birds, her horse stopping
 N|They'd come to arrest her. By the time she got back, they'd emptied her desk. [S1]|CLIP: open drawers, papers gone, one cipher key on the floor|drawers, footsteps
 N|In October, she was put on trial at Fotheringhay Castle, in front of about forty lords. She had no lawyer, and she wasn't shown the evidence. [S1]|3D: a long hall, rows of men, one chair for her, and a raised empty throne for Elizabeth|benches, a cane on stone
 N|She told them that she wasn't English, so she couldn't be a traitor. And then she warned them. [S1]|the empty throne; forty faces; one woman in black, standing|a voice's echo, a cough
 V|MARY|"Look to your consciences, and remember that the theatre of the whole world is wider than the kingdom of England." [S1] (at Fotheringhay, October 1586)|TALKING CLIP: Mary in the middle of the hall, leaning on a stick, looking along the row of lords one by one|her voice in a stone hall, nobody moving
-F|She was right about the law. She was lying about the letter. And they'd forged part of it. Nobody in that room was clean. {SAY: NORMAL. Fair to both sides, low on "nobody"}|FACE + side stage: three stamps: UNFAIR, GUILTY, FORGED|three stamps
+F|She had a point. She wasn't Elizabeth's subject. But she had written that answer. And they'd forged part of it. {SAY: NORMAL. Weigh it, one side then the other}|FACE + side stage: three stamps: UNFAIR, GUILTY, FORGED|three stamps
 N|Her last hope was James. He was the King of Scots now, a grown man of twenty. He could threaten war to save his mother. [S1] {PAYOFF 2, first half}|ID: JAMES VI, KING OF SCOTS (portrait, source line); he's sitting in the last chair|chair creak, a thin hopeful string
-N|He'd been taken from her when he was ten months old. He'd been taught to hate her. And that July, he'd signed a treaty with Elizabeth. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|CALENDAR: JULY 1586: two events a few days apart: JAMES SIGNS, MARY WRITES|two pens at once, riser, hit
+N|She'd last seen him when he was ten months old. His tutor taught him that rulers could be thrown out, like his mother. And that July, he'd signed a treaty with Elizabeth. [S1] {BREATH: betrayal} {SAY: LOW + SLOW. Cold, no anger}|CALENDAR: JULY 1586: two events a few days apart: JAMES SIGNS, MARY WRITES|two pens at once, riser, hit
 N|She was writing to be rescued. The same month, her son was selling his friendship to her jailer, for a yearly pension. [S1] {METER 8}|coins cross the Scottish border; the last chair is empty|coins, the last chair scraped back
 F|He did write to ask for her life. He also let London know that he wouldn't go to war for it. {SAY: LOW. Slow and cold on "wouldn't go to war"}|FACE + side stage: a letter in one hand, a purse in the other|paper, coins
-N|That left one person who could stop it. {SAY: LOW. Slow on "one person"}|a blank warrant on a green table|a pen put down
 # ACT 7 — A CLEAN PAIR OF HANDS
 N|So it was up to Elizabeth, and she couldn't do it. She put it off for months. Kill one crowned queen, and you've shown the world that it can be done. [S1][S5] {METER 9}|chapter title in wet ink: "CLEAN HANDS"; CLIP: a warrant, an unmoving pen above it|clock, a pen put down, picked up, put down
-N|On February 1st, 1587, she signed. Then, that same day, she had another idea. [S5]|the real signature, "Elizabeth R", drawing itself (source line)|pen flourish, a pause
-N|Her secretaries wrote to Mary's jailer, Sir Amias Paulet. The Queen was disappointed in him, they said. All this time, and he hadn't found a way to shorten Mary's life. [S5]|DOC: the letter, "shorten the life" highlighted; ID: SIR AMIAS PAULET|quill, a cold draught
-F|She was asking him to murder a prisoner in her bed. So that she wouldn't have to. {SAY: QUIET. Slow, horrified}|FACE + side stage: a pillow, a signed warrant|cloth, paper
-N|Paulet was strict, and he couldn't stand Mary. This is what he wrote back.|CLIP: an old man's hand, very upright handwriting|quill, firm
+N|On February 1st, 1587, she signed the warrant for Mary's death. Then, that same day, she had another idea. [S5]|the real signature, "Elizabeth R", drawing itself (source line)|pen flourish, a pause
+N|Elizabeth had her secretaries write to Mary's jailer. The Queen was disappointed in him. All this time, and he hadn't found a way to shorten Mary's life. [S5]|DOC: the letter, "shorten the life" highlighted; ID: SIR AMIAS PAULET|quill, a cold draught
+F|Elizabeth was asking him to murder Mary quietly. So she'd never have to use that warrant. {SAY: LOW + SLOW. Drop on "quietly"}|FACE + side stage: a pillow, a signed warrant|cloth, paper
+N|The jailer, Paulet, was a strict man, and he couldn't stand Mary. This is what he wrote back.|CLIP: an old man's hand, very upright handwriting|quill, firm
 S|4|Paulet reads the order alone by a window, then looks at the locked door across the passage; no text|paper, a key ring, no music
 V|PAULET|"God forbid that I should make so foul a shipwreck of my conscience." [S5] (Paulet to Walsingham, 2 February 1587)|TALKING CLIP: Paulet at his desk, the letter shaking a little; he looks up at us on "conscience"|one clear low string
 N|Elizabeth was furious with him. But her own council didn't wait. They sent the warrant off, and agreed not to tell her. [S5]|CLIP: men round a table at night, one folds a paper into his coat|a fold, a door, hooves
@@ -145,28 +142,27 @@ N|Her women took off the black dress. Underneath, she was wearing dark red. It's
 F|She'd planned that. They'd taken everything else, so she picked the last picture herself. {SAY: NORMAL. With respect, slow on "herself"}|FACE + side stage: a black dress folding down to red|cloth
 B|THE DOG|the great hall at Fotheringhay; three hundred people, and one more under her skirts
 N|She kneels, and says a prayer out loud in English, over the crucifix. They tie a cloth over her eyes. [S3]|CLIP: two hands round a small ivory cross|a hall holding its breath
-N|The executioner misses. It takes a second stroke, and then a bit more. [S3] {BREATH: grief} [BEAT] {SAY: QUIET + SLOW. Almost no voice}|black screen; the fire's light moves on a wall|two dull sounds far away, a fire crackling
+N|The executioner misses. He swings again. And even then, he isn't finished. [S3] {BREATH: grief} [BEAT] {SAY: QUIET + SLOW. Almost no voice}|black screen; the fire's light moves on a wall|two dull sounds far away, a fire crackling
 S|5|three hundred faces, nobody looking at anybody; the fire; no text|the fire, one sob, no music
 N|He holds up her head. The headdress falls away, and some say a wig comes with it. Her own hair is cropped short, and grey. [S3]|CLIP: an auburn wig on dark boards (nothing else shown)|a gasp, silence
 N|Then someone notices that her skirts are moving. It's her little dog. It's been hiding there the whole time. [S3]|CLIP: a small dog's nose under the edge of red cloth|a whimper, one woman crying
 E
-F|Three hundred people came to watch. The one who wouldn't leave her was a dog. {SAY: QUIET. Soft and slow, almost a whisper on "a dog"}|FACE + side stage: the long table; every chair empty; a small dog by hers|small paws on wood
-N|So what did Elizabeth do, when they told her it was done? {SAY: NORMAL. Really ask it, then stop}|a rider reaches a palace gate at night|hooves, a gate
+F|Three hundred people came to watch her die. Her little dog came to stay with her. {SAY: LOW. Soft on "her little dog"}|FACE + side stage: the long table; every chair empty; a small dog by hers|small paws on wood
 # CONNECT THE DOTS
-N|When Elizabeth heard, she screamed, she cried, and she put her own secretary in the Tower. Then she wrote to Mary's son. [S5][S7]|CLIP: a mirror, a woman in black tearing at a lace collar (from behind)|a crash, a door, a pen
+N|When Elizabeth heard, she raged, she cried, and she put the man who'd passed on the warrant in the Tower. Then she wrote to Mary's son. [S5] [S7]|CLIP: a mirror, a woman in black tearing at a lace collar (from behind)|a crash, a door, a pen
 V|ELIZABETH|"My dear brother, I would you knew the extreme dolour that overwhelms my mind, for that miserable accident." [S7] (Elizabeth to James VI, February 1587; shortened)|TALKING CLIP: Elizabeth dictates by candlelight, perfect tears; on "accident" she checks that the clerk wrote it down|quill, one note held too long
 N|An accident. She'd signed it.|the signature again, larger, over the word ACCIDENT|pen flourish
-N|So who put Mary there? Go round the table. {REMINDER}|the BETRAYAL TABLE; each empty chair gets a small light|lights clicking on
-N|Two husbands and a brother cost her Scotland. A cousin locked the door, and a postman took her letters to the other side. {PAYOFF 3}|chairs one to five light in one sweep, each with its object: knife, rings, crown, diamond, barrel bung|five objects set down, faster each time
+N|So who put Mary on that scaffold? Take them one at a time. {REMINDER}|the BETRAYAL TABLE; each empty chair gets a small light|lights clicking on
+N|Two husbands and a brother cost her Scotland. A cousin locked the door. And a trusted postman carried her letters to the enemy. {PAYOFF 3}|chairs one to five light in one sweep, each with its object: knife, rings, crown, diamond, barrel bung|five objects set down, faster each time
 N|And a son, who took the money. {PAYOFF 2}|the last chair, a purse on it|coins settling
-F|Everyone pushed her one step closer, but only one of them could sign it. Elizabeth did, and then she blamed her secretary. {ANSWER} {SAY: HARD. Then low on "blamed her secretary"}|FACE + side stage: a queen's hand, black to the wrist|ink dripping
-N|Now for that bloodline. Elizabeth died in 1603, and she'd never had a child. So they had to look for the next in line. {PAYOFF 1}|FAMILY TREE from Act 1: Elizabeth's branch stops; the light runs down the other one|a slow bell, a line drawing
+F|But only one of them could sign it. Elizabeth did, and then she blamed somebody else. {ANSWER} {SAY: LOW + SLOW. Drop on "somebody else"}|FACE + side stage: a queen's hand, black to the wrist|ink dripping
+N|But Mary wasn't finished. Elizabeth died in 1603, and she'd never had a child. So they had to look for the next in line. {PAYOFF 1}|FAMILY TREE from Act 1: Elizabeth's branch stops; the light runs down the other one|a slow bell, a line drawing
 N|It was James. Mary's boy got both crowns. [S8]|MAP: Scotland and England take one colour; DATE "1603"|two crowns, one click
 N|He had his mother's body brought to Westminster Abbey. He gave her a tomb across the aisle from Elizabeth's. And he made it bigger. [S8] {BREATH: justice} {SAY: NORMAL. Calm and firm}|ARCHIVAL: both real tombs (source lines), the camera gliding from one to the other|stone dragged, riser, choir hit
 N|Elizabeth has no descendants. But every king and queen of Britain since that day has come from Mary. [S1][S8]|FAMILY TREE pours down through four centuries to today|a rush of small bells
 F|She'd stitched it into her cloth, in prison, years before. In my end is my beginning. {PAYOFF 4} {SAY: QUIET. Slow, give every word of the motto its own space} {RETURN: the stitched cloth}|FACE + side stage: the last stitch pulled tight|thread, a music box playing its last note
 # PAYOFF
 F|So, the verdict. [CLAP] {SAY: HARD. Three firm words, then the clap}|CLAP CLOSE (signature): FACE, close; cut to black 0.4 s|the real clap, layered hit
-N|On my Betrayal Index, Elizabeth scores twenty-four out of thirty. She never did trust Mary, but she'd promised her help. And she tried to have her murdered quietly. [S5]|INDEX: TRUST 7 · DAMAGE 8 · COLDNESS 9 = 24/30; beside PIZARRO 27 (video 58), MENTEITH 22 (video 57)|index stamp, ladder ticks
+N|On my Betrayal Index, for trust, damage and coldness, Elizabeth gets twenty-four out of thirty. She'd promised Mary her help. And she tried to have her murdered quietly. [S5]|INDEX: TRUST 7 · DAMAGE 8 · COLDNESS 9 = 24/30; beside PIZARRO 27 (video 58), MENTEITH 22 (video 57)|index stamp, ladder ticks
 F|Who hurt her most: the cousin who signed, or the son who took the money? Give me your vote. {SAY: NORMAL. Give both choices the same weight}|FACE + side stage: a pen and a purse; COMMENT|pen, coins, pop
 F|Next: an old poet, the last emperor of India, gives himself up for a promise. Bahadur Shah Zafar. {SAY: LOW, then slower on "for a promise"}|end screen; TEASE: an old hand on a palace balcony rail, smoke over Delhi|a prayer call far off, cannon

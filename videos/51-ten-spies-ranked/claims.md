@@ -25,3 +25,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 |---|---|---|
 | Washington: "Arnold has betrayed us! Whom can we trust now?" | CONFIRMED wording | https://americanheritage.com/node/52197 |
 | Gordievsky facing Ames: quiet, listened, kind face | CONFIRMED | Gordievsky in The Spectator, 5 March 1994 |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: Lisbon meeting (Snow), bomb design passed to a courier, Volkov last seen heavily bandaged, all three KGB officers already named by Ames, wives and dogs at the border, MI6's Gervase Cowell not trusting Penkovsky's call, Arnold a British brigadier general and André hanged, Montes's laptop, Elliott's words to Philby and his flight on 23 January 1963, Hanssen's tape and bag, Ames's lunches and deposits. Pages: pressreader.com/uk/daily-mail/20150707/287251711126861, strangehistory.net (Penkovsky), mi5.gov.uk (Fuchs), ticotimes.net (Montes), en.wikipedia.org/wiki/Kim_Philby, npr.org/2019/12/08/781640364, spartacus-educational.com/GERsorge.htm.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

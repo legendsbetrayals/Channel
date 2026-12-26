@@ -1,11 +1,11 @@
-# #55 Boudica — MASTER SCRIPT (v1, for the creator's approval)
+# #55 Boudica — MASTER SCRIPT (FINAL, 26 Dec 2026, passed SCRIPT-QA)
 
 **5-line brief**
 1. **Logline:** Rome's loyal ally dies and names the emperor as an heir beside his daughters. Rome takes all of it, whips his widow, and pays with three cities.
 2. **Central question:** Her husband did everything Rome asked. So why did Rome do this to his family?
 3. **Twist (midpoint):** The Roman general reaches London before her, looks at it, and decides to let it burn.
 4. **Working title / thumbnail:** "Boudica: The Queen Rome Betrayed and Whipped" / Boudica from the side in a chariot, a burning city reflected in her eye; text "THEY WHIPPED HER".
-5. **Fact-check:** independent check done (`claims.md`): every wrong, disputed or overstated line it flagged was rewritten; what could not be read online is marked UNVERIFIED there. Bored-viewer pass done (`bored-viewer.md`), fixes applied.
+5. **Fact-check:** done and retested 26 Dec 2026: see `claims.md`, `quotes.tsv` and `qa.md`.
 
 **Why this length:** one straight line of cause and effect, from a will to a war, with only two ancient sources. It's strongest short and fast.
 
@@ -37,7 +37,7 @@ L002 | There's a layer of red ash under the streets of London. Builders still hi
  | SCENE: EXPLAINER: a slice through a modern London street, down past pipes and cellars to a thick red band
  | SFX: traffic fading, a spade, a low hum
 
-L003 | It's what's left of the whole city, from the year 60 or 61. One woman did that. [S1][S3]
+L003 | It's what's left of Roman London, from the year 60 or 61. One woman did that. [S1] [S3]
  | SCENE: the red band glows and becomes a burning skyline of timber houses; DATE "AD 60/61"
  | SFX: embers catching, roar
 
@@ -60,7 +60,7 @@ T1 | A dying king's ring pressed in wax → soldiers' boots in a hall → a hare
 
 ## ACT 1 — THE WILL
 
-L007 | Seventeen years after the Romans landed, most of southern Britain belonged to them. The rest was run by local kings who'd made a deal. [S1][S5] [METER 1]
+L007 | Rome had held southern Britain for about seventeen years. A few local kings kept their thrones by making a deal. [S1] [S5] [METER 1]
  | SCENE: chapter title written in ink on a will: "THE WILL"; MAP: Roman Britain, one green patch in the east
  | SFX: map swish, quill
 
@@ -72,25 +72,25 @@ L009 | He had a wife, Boudica, and two daughters. So he wrote a careful will. Hi
  | SCENE: the WILL: two names side by side, HIS DAUGHTERS and NERO; the real coin of Nero (source line)
  | SFX: quill, wax seal
 
-L010 | He thought that would keep them safe.
- | SCENE: the seal presses down; the torc shines beside it
- | SFX: seal press, one warm note
-
-L011 FACE | He made the emperor his co-heir, so nobody would dare touch his girls. It was a good idea. [SAY: NORMAL. Kind, softer on "a good idea"] LENS
+L010 FACE | He made the emperor his co-heir, so nobody would dare touch his girls. It was a good idea. [SAY: NORMAL. Kind, softer on "a good idea"] LENS
  | SCENE: FACE + side stage: two small torcs under a Roman shield
  | SFX: shield tap
 
-L012 | It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
+L011 | It did the opposite. When he died, Rome's officials acted as if the whole kingdom was theirs. [S1] [BREATH: shock] [SAY: NORMAL, then LOW + SLOW at the end]
  | SCENE: the word DAUGHTERS is scratched off the will
  | SFX: scratching, riser, hit
 
-L013 | Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves. [S1]
+L012 | Soldiers plundered the country. Officials' slaves plundered his house. The king's own relatives were treated as slaves. [S1]
  | SCENE: CLIP: carts piled with cups and cloaks rolling out of a farmstead
  | SFX: cart wheels, crying children, cattle
 
-L014 | The man behind it was Rome's money man in Britain, Catus Decianus. [S1]
+L013 | The man behind it was Rome's money man in Britain, Catus Decianus. [S1]
  | SCENE: ID: CATUS DECIANUS, IMPERIAL TAX CHIEF; a hand counting on an abacus
  | SFX: abacus beads
+
+L014 | And Rome's rich men wanted their money back. The Roman writer Dio says Seneca, a famous philosopher, called in a loan of forty million coins. [S2]
+ | SCENE: SCALES: a marble bust and an open book on one side; coins pour onto the other until it slams down
+ | SFX: coins, a slam
 
 L015 | Boudica was whipped. Her daughters were raped. [S1] [NEAR-SILENCE] [BEAT] [SAY: QUIET + SLOW. The quietest line in the video]
  | SCENE: black screen; three torcs lie on a cold floor in one line of light
@@ -114,7 +114,7 @@ L019 | The soldiers called the locals prisoners and slaves. And in the middle of
  | SCENE: 3D: a white temple rising over thatched roofs, a line of people carrying coins up the steps
  | SFX: chisel, coins in a bowl
 
-L020 | So Boudica called the tribes together. The Roman writer Dio gives us a picture of her.
+L020 | So Boudica called the tribes together. Dio gives us a picture of her.
  | SCENE: CLIP: a tall figure on a mound in mist, a spear, thousands of dark shapes below; CAP "WRITTEN 150 YEARS LATER"
  | SFX: war horn, low crowd
 
@@ -122,7 +122,7 @@ L021 | VOICE: DIO | "In stature she was very tall, in appearance most terrifying
  | SCENE: TALKING CLIP: Dio, an old senator, tells it across a table; behind his words the tall outline comes forward, the torc catching light
  | SFX: a held drum roll
 
-L022 | She let a hare run from the fold of her dress, he says. It ran the lucky way, and the whole crowd shouted. [S2]
+L022 | She let a hare run from the fold of her dress, he says, as a sign. It ran the lucky way, and the crowd roared. [S2]
  | SCENE: CLIP: a brown hare bursts across wet grass, spears lifting behind it
  | SFX: hare's feet, a huge shout
 
@@ -138,7 +138,7 @@ L025 FACE | The man who lit the fire sent two hundred men to put it out. [SAY: L
  | SCENE: FACE + side stage: a small bucket beside a wall of flame
  | SFX: a drip, a hiss
 
-L026 | The town went up in flames. The last defenders locked themselves inside the temple. They lasted two days. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
+L026 | Boudica's army burned the town. The last defenders locked themselves inside the temple. They lasted two days. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: FIRE MAP: Colchester ignites; 3D: the temple doors, smoke underneath
  | SFX: battering, fire roar, riser and hit
 
@@ -150,7 +150,7 @@ L028 | And the money man? He got on a ship to Gaul. [S1]
  | SCENE: CLIP: a small ship leaving a grey shore in a hurry, one man in the stern
  | SFX: oars, gulls
 
-L029 | So who was left to stop her? [SAY: NORMAL. Really ask it, then stop]
+L029 | London was next. And there was nobody standing in front of it. [SAY: NORMAL. Say it plainly, then stop]
  | SCENE: the road to London, empty, smoke behind it
  | SFX: wind, a cart wheel turning
 
@@ -164,7 +164,7 @@ L031 | The governor, Suetonius Paulinus, had been on the island of Anglesey, kil
  | SCENE: MAP: a red line shoots across the country; sacred trees burning behind it
  | SFX: hooves, trees falling
 
-L032 | London wasn't a grand city yet. It was a busy new trading town, full of merchants and ships. And it was right in her path. [S1]
+L032 | London wasn't a grand city yet. It was a busy new trading town, full of merchants and ships. And Boudica was coming. [S1]
  | SCENE: 3D: timber wharves, stacked jars, children on a jetty
  | SFX: ropes, trade calls
 
@@ -174,7 +174,7 @@ L033 | People there must have seen his helmets, and hoped they were saved.
  | SCENE: CLIP: townspeople running toward a line of tired riders
  | SFX: running feet, a cheer
 
-L034 | They asked him to stay. They asked him with tears, says Tacitus. [SAY: QUIET. Close, let them plead]
+L034 | They asked him to stay. They asked him with tears, says the Roman historian Tacitus. [SAY: QUIET. Close, let them plead]
  | SCENE: SHOTS: a woman's hand on a bridle; a merchant holding out a purse; the general's jaw, not his eyes
  | SFX: many voices, then one
 
@@ -211,7 +211,7 @@ L041 FACE | Rome had been cruel to her, and she was cruel to everyone in those t
  | SCENE: FACE + side stage: the torc and the eagle, both burned black
  | SFX: embers
 
-L042 | He'd given up a city to save an army. Was it worth it? [SAY: NORMAL. Really ask it, then stop]
+L042 | Suetonius had given up a city to save the province. Now his army had to win. [SAY: NORMAL. Say it plainly, then stop]
  | SCENE: two empty streets, one with ash falling, one with boots passing
  | SFX: ash, marching far off
 
@@ -233,7 +233,7 @@ L046 | Her army was sure it would win. They'd brought their families to watch, i
  | SCENE: EXPLAINER: a long curve of carts closes the wide end of the funnel
  | SFX: cartwheels, children laughing
 
-L047 | Boudica drove along the front with her daughters beside her. [UNBROKEN SHOT, 12 s]
+L047 | Boudica drove her chariot along the front, with her daughters beside her. [UNBROKEN SHOT, 12 s]
  | SCENE: UNBROKEN SHOT: beside her chariot, along the line, past painted faces, the two girls' cloaks, to the end of the field
  | SFX: wheels, hooves, a roar passing like a wave
 
@@ -261,11 +261,11 @@ L053 | VOICE: SUETONIUS | "There you see more women than warriors." | [S1] (Chur
  | SCENE: TALKING CLIP: Suetonius, helmet under his arm, nodding toward the noise; two soldiers grin
  | SFX: far roar, a short laugh in the ranks
 
-L054 | Then they came on, tens of thousands of them, into a space that got tighter with every step. [S1]
+L054 | They came on, tens of thousands of them, into a space that got tighter with every step. [S1]
  | SCENE: EXPLAINER: the blue mass pours into the funnel and squeezes together
  | SFX: feet like thunder
 
-L055 | The Romans waited until they couldn't miss. Then they threw everything they had. [S1]
+L055 | The Romans waited until they couldn't miss. Then they threw their javelins, all at once. [S1]
  | SCENE: CLIP: a line of javelins lifts at once, the sky goes dark with them
  | SFX: one shout, a rush of air
 
@@ -280,11 +280,11 @@ L057 | And behind them were the wagons. [PAYOFF 4] [BEAT] [SAY: LOW. Let the las
  | SCENE: the curve of carts, seen from the crowd's side, no gap anywhere
  | SFX: all the noise stops against wood
 
-L058 | They were trapped by their own families. Tacitus says that eighty thousand died there, against four hundred Romans. Rome was always generous with numbers like that. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
+L058 | They were trapped by their own families. Tacitus passes on a figure of eighty thousand dead, against four hundred Romans. Rome was always generous with numbers like that. [S1] [BREATH: grief] [SAY: QUIET + SLOW. Almost no voice]
  | SCENE: NUMBER: "80,000?" and "400?"; a small shoe by a wheel
  | SFX: a slow horn, wind
 
-L059 FACE | She'd picked the day, and he'd picked the field. The field won. [SAY: HARD. Short, flat on "the field won"] LENS
+L059 FACE | She had the numbers, and he had the field. The field won. [SAY: LOW + SLOW. Flat on "the field won"] LENS
  | SCENE: FACE + side stage: the funnel shape, closing
  | SFX: wooden gate shut
 
@@ -298,7 +298,7 @@ L061 | Nobody's sure. Tacitus says that she took poison. Dio says that she fell 
  | SCENE: SPLIT: a cup; a fur-covered bed with many torches
  | SFX: cup set down, torches
 
-L062 | Her grave has never been found. She probably isn't under platform ten at King's Cross station, whatever people say. [S5]
+L062 | Her grave has never been found. People say she's under platform ten at King's Cross station. She probably isn't. [S5]
  | SCENE: CLIP: a London station platform, a small torc icon and a question mark
  | SFX: train brakes, a dry pluck
 
@@ -318,74 +318,66 @@ L066 | People were starving. They'd marched to war instead of sowing their crops
  | SCENE: CLIP: a bare field in winter, a hand sifting empty soil
  | SFX: wind, soil
 
-L067 | Rome wasn't going to stop on its own. [SAY: NORMAL. Say it plainly, then stop]
- | SCENE: an empty desk in the governor's house, a clean sheet on it
- | SFX: a pen laid down
-
 ## CONNECT THE DOTS
 
-L068 | So why did Rome do it? The will was fair, and the king was loyal. [PAYOFF 1] [REMINDER]
+L067 | So why did Rome do it? The will was fair, and the king was loyal. [PAYOFF 1] [REMINDER]
  | SCENE: the torn WILL is pieced back together on a table
  | SFX: paper edges
 
-L069 | One answer is a greedy official, who ran when it went wrong. [PAYOFF 2]
+L068 | You've met the greedy official, who ran when it went wrong. [PAYOFF 2]
  | SCENE: the ship and the abacus come together
  | SFX: beads, oars
 
-L070 | Dio adds another one, from Rome itself. The philosopher Seneca, who wrote beautiful books on how to be good, had lent the Britons forty million coins. [S2]
+L069 | And you've seen the loan. Seneca wrote beautiful books on how to be good. [S2]
  | SCENE: the real bust of Seneca (source line); NUMBER "40,000,000"
  | SFX: page turn, coins flooding
 
-L071 | They hadn't wanted the loan, says Dio. And then he called it all in at once. [S2]
- | SCENE: a huge hand closes over the green map and pulls
- | SFX: coins dragged back, a drain
-
-L072 FACE | She was whipped over money. Taxes, a loan, and a kingdom that looked easy to take. [ANSWER] [SAY: LOW + SLOW. One word at a time: taxes, loan, kingdom] LENS
+L070 FACE | She was whipped over money. Taxes, a loan, and a kingdom that looked easy to take. [ANSWER] [SAY: LOW + SLOW. One word at a time: taxes, loan, kingdom] LENS
  | SCENE: FACE + side stage: the will, the abacus and a coin, in a row
  | SFX: three hits
 
-L073 | And when it blew up, the man who'd started it sailed away. The people who paid for it were the ones left behind in London. [PAYOFF 3]
+L071 | And when it blew up, the man who'd started it sailed away. The people who paid for it were the ones left behind, on both sides. [PAYOFF 3]
  | SCENE: a ship's sail shrinking on one side, a burning street on the other
  | SFX: one bead, then a rush
 
-L074 | But somebody in Rome's own government saw it. When the money man fled, they sent a replacement, called Classicianus. [S1]
+L072 | But one man in Rome's own government saw where this was going. When the money man fled, they sent a replacement, called Classicianus. [S1]
  | SCENE: ID: CLASSICIANUS, THE NEW TAX CHIEF; a man stepping off a boat into ash
  | SFX: gangplank, ash underfoot
 
-L075 | He looked at the killing, and wrote to the emperor. Remove this governor, he said, or the war will never end. [S1]
+L073 | He looked at the killing, and wrote to the emperor. Remove this governor, he said, or the war will never end. [S1]
  | SCENE: DOC: a letter leaves London for Rome
  | SFX: quill, horse, sea
 
-L076 | Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
+L074 | Tacitus sneers at him for it. But Nero sent someone to look, and before long the governor was replaced. The burning stopped. [S1] [BREATH: justice] [SAY: NORMAL. Calm and firm]
  | SCENE: FIRE MAP: the last flame goes out; green comes back
  | SFX: rain on embers, riser, a gentle hit
 
-L077 | In 1852, workmen in London dug up a piece of a huge old tombstone. Later they found the rest. It's in the British Museum today. [S4]
+L075 | In 1852, a piece of a huge old tombstone came out of the ground in London. More turned up in 1935. It's in the British Museum today. [S4]
  | SCENE: ARCHIVAL: the real tombstone (source line), camera moving along the letters
  | SFX: spade, stone, museum echo
 
-L078 | It's his. The tax man who asked Rome to stop. His wife put it up, and she was the daughter of a chief from Gaul. [S4]
- | SCENE: the names on the stone light up: CLASSICIANUS, then his wife JULIA PACATA
+L076 | It's his. Classicianus, the man who asked Rome to stop. [S4]
+ | SCENE: the name on the stone lights up: CLASSICIANUS; under it, his wife JULIA PACATA, who put it up
  | SFX: chisel, one warm note
 
-L079 FACE | The man who spoke up for her people had married a nobleman's daughter from Gaul. They buried him in the city she'd burned. [SAY: QUIET. Soft on "the city she'd burned"] [RETURN: the red ash] LENS
+L077 FACE | He spoke up for her people. They buried him in the city she'd burned. [RETURN: the red ash] [SAY: QUIET. Soft on "the city she'd burned"] LENS
  | SCENE: FACE + side stage: the ash layer with the tombstone standing in it
  | SFX: stone settling in ash
 
 ## PAYOFF
 
-L080 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
+L078 FACE | So, the verdict. [CLAP] [SAY: HARD. Three firm words, then the clap] LENS
  | SCENE: CLAP CLOSE (signature): FACE, close; cut to black 0.4 s
  | SFX: the real clap, layered hit
 
-L081 | On my Betrayal Index, Rome's treatment of Boudica's family scores twenty-six out of thirty. Her husband had trusted them with his daughters. [S1]
+L079 | On my Betrayal Index, for trust, damage and coldness, Rome gets twenty-six out of thirty. Her husband had trusted them with his daughters. [S1]
  | SCENE: INDEX: TRUST 9 · DAMAGE 9 · COLDNESS 8 = 26/30; beside HENRY VIII 28 (video 53), THE PIRATES 23 (video 52)
  | SFX: index stamp, ladder ticks
 
-L082 FACE | The general left London to burn, and he won the war. Would you have made the same choice? [SAY: NORMAL. A real question, no easy answer] LENS
+L080 FACE | The general left London to burn, and he won the war. Would you have made the same choice? [SAY: NORMAL. A real question, no easy answer] LENS
  | SCENE: FACE + side stage: a torc and a burning street on a scale; COMMENT
  | SFX: scale creak, pop
 
-L083 FACE | Next: a battle that was lost before it began, because the general had already been bought. Plassey. [SAY: LOW. Slow down on "already been bought"] LENS
+L081 FACE | Next: a battle that was lost before it began, because the general had already been bought. Plassey. [SAY: LOW. Slow down on "already been bought"] LENS
  | SCENE: end screen; TEASE: a wet cannon under a tarpaulin, a silk turban on the ground
  | SFX: rain, a turban falling

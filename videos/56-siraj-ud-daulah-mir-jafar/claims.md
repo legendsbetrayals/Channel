@@ -61,3 +61,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Siraj: "Jafar, that turban thou must defend." | CONFIRMED | https://www.ibiblio.org/britishraj/MallesonBattles/chapter03.html |
 | Scrafton: red treaty is a trick | CONFIRMED (spoken in Hindustani) | https://bigenealogy.com/essays/watts-fled.htm |
 | Clive: opulent city, vaults, moderation | CONFIRMED, shortened | https://en.wikiquote.org/wiki/Robert_Clive |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: the slap softened, Mir Jafar sacked and then restored, Siraj spotted while fleeing, Clive's fortune, famine deaths given as a range. Page: thedailystar.net/in-focus/news/the-road-plassey-1918161.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

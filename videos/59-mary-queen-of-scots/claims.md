@@ -58,3 +58,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Quote or claim | Result | Source |
 |---|---|---|
 | Mary: theatre of the whole world; I forgive you | CONFIRMED | https://www.wikiwand.com/en/articles/Execution_of_Mary,_Queen_of_Scots |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: Darnley's entrance, the hearing's result and the five thousand pounds, James's treaty in July 1586, Elizabeth's anger. The 2023 cipher discovery was cut for pace.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

@@ -64,3 +64,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Kingston "poorest subject"; Anne "dead men's shoes" | CONFIRMED; one gap in the page filled by editors, spelling modernised | https://twentytrees.co.uk/History/f6/William-Kingston |
 | Smeaton's last words | CONFIRMED wording; George Constantine as the reporter is from memory | https://en.wikipedia.org/wiki/Mark_Smeaton |
 | Anne: "I pray God save the king..." | Hall's standard text, shortened; not re-read online | Hall's Chronicle |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: Percy taken ill, Smeaton's words given as reported, the swordsman 'probably' sent for early, Cranmer's letter softened to what it says, Henry's wedding on the day Cromwell died. Pages: luminarium.org/renlit/cranmerhenrymay1536.htm, theanneboleynfiles.com.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

@@ -5,19 +5,19 @@
 **How to say it (in brackets on the line):** LOW = deeper, from the chest, not louder. SLOW = clearly slower than you normally talk. QUIET = close and soft, as if to one person. HARD = short and firm, never shouted. BRIGHT = lighter and faster. NORMAL = just talk. The bright lines matter as much as the dark ones, because the contrast is what the viewer feels. Don't hold long pauses before a twist: one breath is enough, and the edit makes the rest.  
 
 **L001** *(LOW. Three short pictures, softest on "crying")* — His guards broke down the door. The groom was dead. The bride was crying. [CLAP]  
-**L006** *(NORMAL. Slow down on "who killed Attila")* — No wound. One witness. And a whole empire that wanted him dead. So who killed Attila?  
+**L006** *(NORMAL. Slow down on "who killed Attila")* — No wound. One witness. And an empire that had already tried to kill him. So who killed Attila?  
 **L011** *(BRIGHT. Amazed, dry on "staying home")* — That's about three-quarters of a ton of gold, every year, to one man, for staying home.  
-**L017** *(NORMAL. Slow down on "from wood")* — He owned more gold than some countries, and he let every guest see him drink from wood.  
+**L017** *(NORMAL. Slow down on "from wood")* — He could have drunk from gold, and he let every guest see him drink from wood.  
 **L026** *(LOW + SLOW. Flat on "discussing peace")* — The Roman Empire had just hired Attila's own bodyguard to murder him. While it was discussing peace.  
-**L035** *(NORMAL. Firm, slower on "matter again")* — The one man who'd been offered a fortune to betray Attila had turned it down. He'll matter again before the end.  
-**L038** *(BRIGHT. Enjoy the trap)* — He's just made it impossible to explain the money. If you like a trap this good, subscribe.  
-**L050** *(LOW. Calm and pleased, like Attila)* — He never drew his sword. He just let Rome see its own hand in the bag.  
+**L035** *(NORMAL. Firm, slower on "given the plot away")* — The one man who'd been offered a fortune to kill Attila had given the plot away.  
+**L038** *(NORMAL. Smile on "a trap this good")* — Now, why would anyone turn up with a bag of gold? If you like a trap this good, subscribe.  
+**L051** *(LOW. Calm and pleased, like Attila)* — He never drew his sword. He just sent the emperor his own bag back.  
 **L059** *(LOW + SLOW. Drop on "destroy him")* — So Attila threatened to come back and destroy him. That was the plan for 453.  
 **L065** *(BRIGHT. Quick, like rolling up your sleeves)* — So. Three suspects. Let's do this properly.  
-**L072** *(NORMAL. Fair, slower on "no hard proof")* — A fellow historian who reviewed that theory wasn't convinced. It's a clever idea, with no hard proof.  
-**L077** *(LOW. Slow down on "his own wedding party")* — Most historians go with that. The scourge of God, killed by his own wedding party.  
-**L084** *(QUIET. Sad, drop on "his own sons")* — He'd survived Rome, and assassins, and the biggest battle of his age. Then his own sons tore down what he'd built.  
-**L089** *(LOW + SLOW. Let "switched off" land)* — Rome tried to buy one Hun with a bag of gold. A generation later, it may have been his son who switched off the Western Empire.  
+**L072** *(NORMAL. Fair, then a small shrug)* — It's a clever idea. But nobody has found hard proof for it.  
+**L077** *(LOW. Dry on "his own wedding wine")* — Most historians go with that. The man Rome couldn't kill, finished off by his own wedding wine.  
+**L084** *(QUIET. Sad, drop on "his own sons")* — He'd survived Rome, and assassins, and that terrible day in France. Then his own sons tore down what he'd built.  
+**L089** *(LOW + SLOW. Let "that bodyguard's son" land)* — Rome tried to buy a bodyguard with a bag of gold. A generation later, that bodyguard's son may have finished the Western Empire.  
 **L090** *(HARD. Three firm words, then the clap)* — So, the verdict. [CLAP]  
-**L092** *(BRIGHT. Count them out: bride, empire, wine)* — The bride, the empire, or the wine? Give me your suspect below.  
+**L092** *(NORMAL. Smile on "why I'm wrong")* — You might say the bride, or the empire. Tell me why I'm wrong.  
 **L093** *(LOW, then HARD on "burns three cities")* — Next: Rome whips a queen. She burns three cities. Boudica.  

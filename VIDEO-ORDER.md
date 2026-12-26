@@ -65,7 +65,7 @@ Videos are made in this order. When writing a script, only reference videos with
 
 *(51 is now a fast countdown of ten spies we already have full videos on: Snow, Sorge, Gordievsky, Penkovsky, Arnold, Fuchs, Montes, Philby, Hanssen, Ames. Proposed as later full videos, waiting for Hassan's yes: Polyakov, Blake, Walker, Redl, Wennerström; research in `videos/parked-five-unknown-spies/`.)*
 
-*(51–60: scripts upgraded 26 Dec 2026 (big scenes, silent shots, character voices), waiting for Hassan's approval. Files in `videos/51-…` to `videos/60-…`.)*
+*(51–60: scripts FINAL, 26 Dec 2026: passed `SYSTEM/SCRIPT-QA.md`, ready to record. Files in `videos/51-…` to `videos/60-…`.)*
 
 61. Hannibal Barca: The General Rome Could Not Beat, Betrayed by Carthage
 62. Lucrezia Borgia: The Woman Accused of Betraying Her Own Family

@@ -47,3 +47,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Quote or claim | Result | Source |
 |---|---|---|
 | Boudica "as one of the people"; Suetonius "more women than warriors" | CONFIRMED, first one shortened | https://classics.mit.edu/Tacitus/annals.10.xiv.html |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: 80,000 dead given as a figure Tacitus passes on, tombstone found in 1852 and 1935, wife a nobleman's daughter, Seneca's loan given as Dio's claim. Page: penelope.uchicago.edu, Cassius Dio 62.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

@@ -47,3 +47,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Quote or claim | Result | Source |
 |---|---|---|
 | Wallace at Stirling | CONFIRMED as the chronicle's report, "reputedly" | https://en.wikipedia.org/wiki/Battle_of_Stirling_Bridge |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: less than a year as Guardian, terms mostly easy, 'the same men' removed because no list of names was found, capture scene told as a later poet's version. Pages: electricscotland.com/history/wallace8.htm, historytoday.com/archive/hunt-william-wallace.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.

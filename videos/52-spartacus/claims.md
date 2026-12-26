@@ -56,3 +56,8 @@ Line numbers above this section are from the earlier version. A second reviewer 
 | Quote or claim | Result | Source |
 |---|---|---|
 | Spartacus and the horse | CONFIRMED as reported speech; "he" changed to "I", labelled on screen | https://lexundria.com/plut_crass/11.6/prr |
+
+
+## Second check, 26 Dec 2026 (gate Q3)
+Lines above refer to older drafts. Checked again and corrected or softened in the final script: rafts beaten by the current, Crassus's wall given as Plutarch's claim with modern doubt, both consuls beaten before the funeral of Crixus. Page: Appian at cts.perseids.org.
+Pages were read through a summarising tool, so check exact wording before putting a text quote on screen that is not in `quotes.tsv`.
