@@ -9,7 +9,7 @@
 
 **Why this length:** about a minute per spy is enough for one crime and one open question. The full story already exists as its own video, so more would repeat it.
 
-**How it sends viewers to the full videos:** every spy's story is finished here, while that video's real thumbnail slides out of the drawer. The narration never says "go and watch it now".
+**How it sends viewers to the full videos:** every spy's story is finished here, while that video's real thumbnail slides out of the drawer. **Changed 27 Dec 2026 (Hassan):** after each story one short line (V10 to V01) sends viewers to the full video while a big thumbnail card is on screen; V11 sends them to the spy playlist.
 - **Clickable cards:** YouTube allows 5 per video, and only to public videos. Use them on numbers 5 to 1, so nobody is sent away in the first half. Numbers 10 to 6 show the thumbnail only.
 - **Description and pinned comment:** all ten links, in the order of the countdown. **End screen:** the Aldrich Ames video and the spy playlist.
 - **Before upload:** check that all ten videos are public.
@@ -28,7 +28,7 @@ Sources: [S1] *Global Security and Intelligence Studies*, "Double Agent Snow" (2
 - **Meter:** DAMAGE, a red bar that climbs one step per spy (mood, not a measurement).
 - **Unbroken shot:** the camera glides along the ten drawers at the midpoint, one move, 12 s.
 - **Palette:** cold steel blue, brass, thread red. **Music:** a new driving cue per spy, building in tempo; near-silence before the answer.
-- **New pictures for every scene.** Nothing is reused from the ten older videos except their real thumbnails.
+- **New pictures lead every scene.** Clips from the older spy videos are reused as quick supporting shots (`reuse.md`).
 
 ---
 
@@ -89,6 +89,10 @@ L012 FACE | Both sides had paid him. And nobody has ever proved which side he wa
  | SCENE: FACE + side stage: drawer 10 rolls half open; inside, the real thumbnail of the Agent Snow video
  | SFX: drawer roll, brass click
 
+V10 | For the full story of Agent Snow, watch this video. The link is below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
+
 ## NUMBER NINE — THE SPY NOBODY CLAIMED
 
 L013 | Number nine was right about Hitler, and nobody listened. Richard Sorge. [S2] [METER 2]
@@ -123,6 +127,10 @@ L020 | Japan hanged him in November 1944. [S2]
  | SCENE: a prison gate at dawn, one leaf falling past it
  | SFX: a gate, wind, brass click
 
+V09 | To see how Sorge fooled two empires, watch this full video. It's linked below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
+
 ## NUMBER EIGHT — THE MAN IN THE BOOT
 
 L021 | Number eight is the colonel from the opening. Oleg Gordievsky. [S3] [METER 3]
@@ -152,6 +160,10 @@ L026 | It worked. Soon he was crossing the Soviet border in the boot of a car, t
 L027 FACE | What threw off the dogs? A dirty nappy. One of the women in the car changed her baby on the boot, right above his head. [SAY: FAST. Enjoy "a dirty nappy"] LENS
  | SCENE: FACE + side stage: a car boot from behind, a folded white cloth on the lid, two dogs turning away
  | SFX: dog sniff, then a whine, paws leaving
+
+V08 | Want to see the whole escape? Watch this full video, linked below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 L028 | So that's the man somebody sold. Keep him in mind.
  | SCENE: the red thread comes out of drawer 8 and disappears up into the dark
@@ -195,6 +207,10 @@ L037 | In May 1963, Moscow had Penkovsky shot. [S4]
  | SCENE: a steel drawer closes on an unlit prison corridor
  | SFX: one far shot, brass click
 
+V07 | To go deeper into who sold Penkovsky out, watch this full video. The link is below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
+
 ## NUMBER SIX — THE HERO WITH NO NAME
 
 L038 | Number six takes us back to 1780, and the American Revolution. Benedict Arnold. [METER 5]
@@ -236,6 +252,10 @@ L046 | At Saratoga there's a monument to his wounded leg. It calls him the most 
 L047 FACE | Arnold escaped, and the British made him a general. The officer they'd caught with the papers was hanged. [SAY: NORMAL, then LOW on "was hanged"] LENS
  | SCENE: FACE + side stage: drawer 6 half open; the real thumbnail of the Benedict Arnold video
  | SFX: drawer roll, brass click
+
+V06 | For Arnold's full fall, from hero to traitor, watch this video, linked below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 ## MIDPOINT — THE THREAD
 
@@ -285,6 +305,10 @@ L058 FACE | So MI5 sent a quiet man to talk to him, again and again, until Fuchs
  | SCENE: FACE + side stage: drawer 5 half open; the real thumbnail of the Fuchs video; two teacups in front of it
  | SFX: cup set down, drawer roll, brass click
 
+V05 | To see how that quiet man broke Klaus Fuchs, watch this full video. You'll find it below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
+
 ## NUMBER FOUR — THE QUEEN OF CUBA
 
 L059 | For almost seventeen years, Cuba had a spy inside the Pentagon's own intelligence agency. Ana Montes is number four. [S8] [METER 7]
@@ -318,6 +342,10 @@ L065 FACE | A laptop. The FBI knew the spy had bought a certain kind. Ana Montes
 L066 | She was arrested in September 2001, ten days after the attacks on New York. [S8]
  | SCENE: the paper crown, flat on an empty office desk
  | SFX: an elevator door, silence, brass click
+
+V04 | For the full story of Ana Montes, and the sister who hunted spies, watch this video. The link is below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 ## NUMBER THREE — THE PERFECT GENTLEMAN
 
@@ -353,6 +381,10 @@ L074 FACE | The friend said it to his face: I despise you. Within two weeks, Phi
  | SCENE: FACE + side stage: drawer 3 half open; the real thumbnail of the Cambridge Five video; two whisky glasses
  | SFX: ice in a glass, drawer roll, brass click
 
+V03 | Philby was one of five. To meet all five Cambridge spies, watch this full video, linked below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
+
 ## NUMBER TWO — THE MAN WHO HUNTED HIMSELF
 
 L075 | Number two said that Philby's book was what started him. Robert Hanssen. [S10] [PAYOFF 3] [DOT 3: Philby's book] [METER 9]
@@ -382,6 +414,10 @@ L080 | They chased the wrong man for years. Finally, they bought the mole's secr
 L081 FACE | Inside were a tape of his voice, and a bin bag with his fingerprints. After all those years, they knew who to follow. [SAY: NORMAL. Slow on "who to follow"] LENS
  | SCENE: FACE + side stage: drawer 2 half open; the real thumbnail of the Hanssen video; a black bag in front of it
  | SFX: bag rustle, drawer roll, brass click
+
+V02 | To see how the FBI finally trapped Hanssen, watch this full video. It's linked below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 ## NUMBER ONE — THE NAME
 
@@ -423,6 +459,10 @@ L089 | Ames bought a house and a Jaguar with that money. It still took nearly ni
 L090 FACE | He'd have lunch with a Soviet diplomat. Then thousands of dollars went into his bank. Somebody at the CIA finally put the dates side by side. [SAY: NORMAL. Slow on "side by side"] LENS
  | SCENE: FACE + side stage: a lunch bill and a bank slip slide together until the dates line up
  | SFX: two papers, a click
+
+V01 | And for the full hunt for Aldrich Ames, watch this video. The link is below. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: FULL VIDEO CARD: the real thumbnail large in the drawer frame, arrow, "LINK BELOW" (no playlist here: Hassan wants it only at the end)
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 ## CONNECT THE DOTS
 
@@ -482,6 +522,10 @@ L101 | So why is Ames number one? He sold nearly everyone he could name, and at 
 L102 FACE | Who's your number one? Tell me why. All ten full stories are linked below. [SAY: BRIGHT. Talk to one friend] LENS
  | SCENE: FACE + side stage: the ten drawers as a small ladder, an arrow pointing down
  | SFX: ten light ticks, pop
+
+V11 | All ten are together in my spy playlist. The link is below, and it's on your screen now. [SAY: BRIGHT. Quick, about 3 s]
+ | SCENE: END SCREEN starts: the ten thumbnails fly into one playlist card in the RIGHT box, where YouTube's playlist element sits; arrow to it
+ | SFX: card whoosh, brass click, soft tick on the arrow
 
 L103 FACE | Next: a slave with kitchen knives, and the army Rome couldn't stop. Spartacus. [SAY: LOW, then faster. Say "Spartacus" slowly] LENS
  | SCENE: end screen: left box the Aldrich Ames video, right box the spy playlist; TEASE: a kitchen spit glowing red

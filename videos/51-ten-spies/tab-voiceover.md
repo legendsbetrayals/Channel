@@ -24,6 +24,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L009** — They called him Snow. He was the first of many German spies that Britain turned against Germany.  
 **L010** — In 1941, MI5 let him fly to Lisbon to meet his German boss. He came back saying the Germans knew he worked for Britain. MI5 couldn't tell if it was true.  
 **L011** — Britain locked him up again, without a trial, for the rest of the war.  
+**V10 NEW** — *(BRIGHT. Quick)* For the full story of Agent Snow, watch this video. The link is below. *(goes after the face-cam line L012)*  
 
 ### NUMBER NINE — THE SPY NOBODY CLAIMED
 
@@ -34,6 +35,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L017** — On June 22nd, more than three million German soldiers crossed the border.  
 **L018** — That autumn, Japan caught him. According to a Japanese general, Tokyo then offered three times to trade him back.  
 **L020** — Japan hanged him in November 1944.  
+**V09 NEW** — *(BRIGHT. Quick)* To see how Sorge fooled two empires, watch this full video. It's linked below.  
 
 ### NUMBER EIGHT — THE MAN IN THE BOOT
 
@@ -43,6 +45,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L024** — Then came the telegram: come home, about your promotion. In Moscow they drugged him, questioned him, and let him go, just to watch him.  
 **L025** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* To say get me out, he had to stand on a street corner in Moscow, holding a plastic shopping bag.  
 **L026** — It worked. Soon he was crossing the Soviet border in the boot of a car, the trunk, with sniffer dogs outside.  
+**V08 NEW** — *(BRIGHT. Quick)* Want to see the whole escape? Watch this full video, linked below. *(goes after the face-cam line L027)*  
 **L028** — So that's the man somebody sold. Keep him in mind.  
 
 ### NUMBER SEVEN — THE BOX OF SWEETS
@@ -55,6 +58,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L034** — By then, the KGB was already closing in on him.  
 **L035** — He had an emergency code that meant a Soviet attack was coming. After his arrest, somebody used it.  
 **L037** — In May 1963, Moscow had Penkovsky shot.  
+**V07 NEW** — *(BRIGHT. Quick)* To go deeper into who sold Penkovsky out, watch this full video. The link is below.  
 
 ### NUMBER SIX — THE HERO WITH NO NAME
 
@@ -67,6 +71,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L044** — A little later, Washington was handed those papers.  
 *(L045: WASHINGTON says this one. Don't read it.)*  
 **L046** — At Saratoga there's a monument to his wounded leg. It calls him the most brilliant soldier in the army, and never gives his name.  
+**V06 NEW** — *(BRIGHT. Quick)* For Arnold's full fall, from hero to traitor, watch this video, linked below. *(goes after the face-cam line L047)*  
 
 ### MIDPOINT — THE THREAD
 
@@ -82,6 +87,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L055** — Earlier, in England, a woman called Sonya carried his secrets. Years before, she'd worked in China with Sorge, our number nine.  
 **L056** — Codebreakers worked out who he was. But the code was so secret that they could never show it in court.  
 **L057** — So the only man who could convict Klaus Fuchs was Klaus Fuchs.  
+**V05 NEW** — *(BRIGHT. Quick)* To see how that quiet man broke Klaus Fuchs, watch this full video. You'll find it below. *(goes after the face-cam line L058)*  
 
 ### NUMBER FOUR — THE QUEEN OF CUBA
 
@@ -92,6 +98,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L063** — *(NORMAL, then LOW + SLOW at the end)* In 1998, the sister's work helped bring down a Cuban spy ring. She had no idea there was another Cuban spy in her own family.  
 **L064** — It couldn't last. Something she'd bought helped give her away.  
 **L066** — She was arrested in September 2001, ten days after the attacks on New York.  
+**V04 NEW** — *(BRIGHT. Quick)* For the full story of Ana Montes, and the sister who hunted spies, watch this video. The link is below.  
 
 ### NUMBER THREE — THE PERFECT GENTLEMAN
 
@@ -102,6 +109,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L071** — He warned Moscow first. Then he took his time getting to Istanbul.  
 **L072** — *(LOW + SLOW. You know what's coming, the viewer doesn't)* The officer was last seen as a heavily bandaged figure, hurried onto a plane to Moscow. Then he vanished.  
 **L073** — Philby got away with it for years. Then one of his own friends came to face him.  
+**V03 NEW** — *(BRIGHT. Quick)* Philby was one of five. To meet all five Cambridge spies, watch this full video, linked below. *(goes after the face-cam line L074)*  
 
 ### NUMBER TWO — THE MAN WHO HUNTED HIMSELF
 
@@ -111,6 +119,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L078** — *(LOW. Slow on "another traitor")* One letter from him named three KGB officers who were working for America. But another traitor had already named all three. Two of them were executed.  
 **L079** — *(LOW. Let the last words fall)* Then the FBI asked him to help find the mole. He was looking for himself. [BEAT]  
 **L080** — They chased the wrong man for years. Finally, they bought the mole's secret file, for around seven million dollars.  
+**V02 NEW** — *(BRIGHT. Quick)* To see how the FBI finally trapped Hanssen, watch this full video. It's linked below. *(goes after the face-cam line L081)*  
 
 ### NUMBER ONE — THE NAME
 
@@ -121,6 +130,7 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 **L086** — *(QUIET + SLOW. Almost no voice)* At least ten people on that list were executed.  
 **L087** — *(LOW. Let the last words fall)* And one of the names was a KGB colonel who'd been spying for the British in London. [BEAT]  
 **L089** — Ames bought a house and a Jaguar with that money. It still took nearly nine years to catch him.  
+**V01 NEW** — *(BRIGHT. Quick)* And for the full hunt for Aldrich Ames, watch this video. The link is below. *(goes after the face-cam line L090)*  
 
 ### CONNECT THE DOTS
 
@@ -138,3 +148,4 @@ Character voices (VOICE lines) are NOT read by you: they are generated separatel
 ### PAYOFF
 
 **L101** — So why is Ames number one? He sold nearly everyone he could name, and at least ten of them died. On my Betrayal Index, that's twenty-nine out of thirty.  
+**V11 NEW** — *(BRIGHT. Quick)* All ten are together in my spy playlist. The link is below, and it's on your screen now. *(goes after the face-cam line L102)*  
