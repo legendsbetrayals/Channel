@@ -19,3 +19,6 @@ One long face-cam recording for many videos plus the voiceovers go in; one `reco
 - The project files add a small label to media files, so whole-file checksums differ. Compare the streams (`shipcmp.sh`).
 - `facekey4k.py` here is the newest keyer: same picture as the video 50 one plus `solid()` (screen light on the shoulder and the shiny side arm of the glasses stay solid) and about twice as fast (works only around him, pixel loops in numba).
 - **Adobe Podcast:** an MP3 upload comes back as MP3 at 64 kbps, a WAV as WAV. The files pasted from Finder can be turned into WAV inside the page before the upload. The free hour per day is shared with the voiceovers. The result lined up at 0 ms.
+
+## Edge pass (run before export)
+`edgefix.py` checks every voice piece a second time in 5 ms steps. The first cutter can start a soft first sound ("s", "h", "f") up to 0.1 s late, and two lines can follow each other so closely that the next word leaks into the end. It writes `cuts2.json` with `edges` = [start, end, quiet seconds after the end]; `export.py` needs them and fades only inside that quiet. After export, transcribe the joined file again and run `jcheck.py`. `export.py` rewrites `lines.md`, so add any "Missing" note again.

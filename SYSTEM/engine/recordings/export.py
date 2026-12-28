@@ -6,16 +6,16 @@ C={}
 def A(s):
     if s not in C:C[s]=sf.read(f'a/{s}.wav',dtype='float32')[0]
     return C[s]
-def piece(s,a,b,i=.035,o=.07):
-    """the piece with short fades OUTSIDE the words"""
-    x=A(s)[max(0,int((a-i)*SR)):int((b+o)*SR)].copy();n,m=int(i*SR),int(o*SR);x[:n]*=np.sin(np.linspace(0,np.pi/2,n));x[-m:]*=np.cos(np.linspace(0,np.pi/2,m));return x
+def piece(s,a,b,i=.012,o=.05):
+    """the piece with short fades in the quiet OUTSIDE the words; o is only as long as the quiet after the last sound"""
+    p=max(0,int((a-i)*SR));x=A(s)[p:int((b+o)*SR)].copy();n,m=int(i*SR),max(48,int(o*SR));x[:n]*=np.sin(np.linspace(0,np.pi/2,n));x[-m:]*=np.cos(np.linspace(0,np.pi/2,m));return x
 sil=lambda t:np.zeros(int(t*SR),np.float32)
 def vo(v,l):
     d=c[v][l];P=[]
-    for k,(a,b) in enumerate(d['pieces']):
+    for k,(a,b,r) in enumerate(d['edges']):
         s=d['src']
         if s=='vo53':s,o=('vo53b',1000) if a>=1000 else('vo53a',0);a-=o;b-=o
-        P+=[sil(.16)]*(k>0)+[piece(s,a,b)]
+        P+=[sil(.16)]*(k>0)+[piece(s,a,b,o=max(.004,r))]
     return np.concatenate(P)
 def run(v):
     R=f'out/{v}';os.makedirs(R+'/voice',exist_ok=True);os.makedirs(R+'/face',exist_ok=True);os.makedirs(R+'/face-audio-raw',exist_ok=True)
@@ -43,13 +43,12 @@ def run(v):
     if not V:m.append('\nThe voiceover of this video is not recorded or not delivered yet.')
     open(f'{R}/lines.md','w').write('\n'.join(m)+'\n');print(v,len(V),'voice',round(t),'s;',len(f),'face',round(ft/30),'s')
 def review(v):
-    R=f'out/{v}';seg=json.load(open(f'{R}/seg.json'));L=list(dict.fromkeys(s[0] for s in seg));I=[];g=[]
-    for l in L:I+=['-i',f'k/{v}/face/{l}_fg.mp4','-i',f'k/{v}/face/{l}_al.mp4']
-    use={l:[s for s in seg if s[0]==l] for l in L};o=[]
-    for i,l in enumerate(L):
-        k=len(use[l]);g.append(f'[{2*i}]scale=1280:720,setrange=tv,format=gbrp[f{i}];[{2*i+1}]scale=1280:720,format=gray,format=gbrp,negate,lutrgb=r=val*0.13:g=val*0.15:b=val*0.20[b{i}];[f{i}][b{i}]blend=all_mode=addition,split={k}'+''.join(f'[s{i}_{j}]' for j in range(k)))
-        for j,(_,a,b) in enumerate(use[l]):g.append(f'[s{i}_{j}]trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS[t{i}_{j}]');o.append(f'[t{i}_{j}]')
-    g.append(''.join(o)+f'concat=n={len(o)}:v=1:a=0,format=yuv420p[v]')
-    subprocess.run(['ffmpeg','-v','error','-y',*I,'-i',f'{R}/face-joined-raw.wav','-filter_complex',';'.join(g),'-map','[v]','-map',f'{2*len(L)}:a','-af','loudnorm=I=-16:TP=-1.5','-ar','48000','-c:v','libx264','-preset','fast','-crf','19','-c:a','aac','-b:a','192k','-movflags','+faststart',f'{R}/face-cam-joined.mp4'],check=True)
+    """the joined face cam to watch: one line at a time, so memory stays small"""
+    R=f'out/{v}';seg=json.load(open(f'{R}/seg.json'));L=list(dict.fromkeys(s[0] for s in seg));os.makedirs(f'tmp/{v}',exist_ok=True)
+    for l in L:
+        k='+'.join(f'between(n,{a},{b-1})' for x,a,b in seg if x==l)
+        subprocess.run(['ffmpeg','-v','error','-y','-threads','1','-i',f'k/{v}/face/{l}_fg.mp4','-threads','1','-i',f'k/{v}/face/{l}_al.mp4','-filter_complex',f"[0]scale=1280:720,setrange=tv,format=gbrp[f];[1]scale=1280:720,format=gray,format=gbrp,negate,lutrgb=r=val*0.13:g=val*0.15:b=val*0.20[b];[f][b]blend=all_mode=addition,select='{k}',setpts=N/30/TB,format=yuv420p[v]",'-map','[v]','-r','30','-c:v','libx264','-threads','2','-preset','fast','-crf','19',f'tmp/{v}/{l}.ts'],check=True)
+    open(f'tmp/{v}/l.txt','w').write(''.join(f"file '{l}.ts'\n" for l in L))
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'tmp/{v}/l.txt','-i',f'{R}/face-joined-raw.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-16:TP=-1.5','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart',f'{R}/face-cam-joined.mp4'],check=True)
 if __name__=='__main__':
     for v in sys.argv[1:]:run(v);review(v)
