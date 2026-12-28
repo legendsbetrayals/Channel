@@ -248,6 +248,39 @@ def Xpages(d, F):
         for i in range(min(60, n)): x, y = 160 + (i % 12) * 146, 170 + (i // 12) * 185; r = np.random.RandomState(i); cv2.rectangle(fr, (x - 58, y - 78), (x + 58, y + 78), (196, 214, 220), -1); [cv2.line(fr, (x - 44, y - 58 + j * 17), (x + int(r.randint(0, 44)), y - 58 + j * 17), (120, 128, 132), 4) for j in range(7)]
         f = .5 - abs((t * 9) % 1 - .5); fr += 22 * f if t < a + .5 else 0; CT.panel(fr, (300, 480, 2260, 900), r=160, feather=110, a=.85 * ramp(t, a - .1, .25)); text(fr, [('Thousands ', 'key', Y, (Y, 30, 5)), ('of pages', 'serif', WH)], 170, W / 2, 560, t, a)
     return Ex(d, fn, [(i * .16, 'shutter', 'shutter') for i in range(int((a + .5) / .16))] + [(a, 'text', 'hit')])
+def Xsignal(d, F):
+    """what a plastic bag on a street corner meant: the message and the man who carries it"""
+    a = max(.25, F('get') - .1)
+    def fn(fr, t):
+        CT.kicker(fr, 'HIS ESCAPE SIGNAL', W / 2, 110, t, 0); x, y = 1370, 520; person(fr, x, y, 420, Y); u = eout(ramp(t, .1, .3))
+        if u > 0: bx, by = x + 205, y + 40; cv2.ellipse(fr, (bx, by - 10), (34, int(52 * u)), 0, 180, 360, WH[::-1], 8, 16); poly(fr, [(bx - 62, by - 10), (bx + 62, by - 10), (bx + 78, by + int(150 * u)), (bx - 78, by + int(150 * u))], WH)
+        text(fr, [('Get me ', 'serif', WH), ('out', 'key', Y, (Y, 30, 5))], 170, 600, 470, t, a); v = eout(ramp(t, a + .3, .4))
+        if v > 0: cv2.line(fr, (880, 560), (int(880 + 230 * v), 560), RED[::-1], 9, 16)
+        if v >= 1: cv2.line(fr, (1110, 560), (1075, 532), RED[::-1], 9, 16); cv2.line(fr, (1110, 560), (1075, 588), RED[::-1], 9, 16)
+    return Ex(d, fn, [(0, 'signal', 'whoosh_soft'), (.1, 'bag', 'paper'), (a, 'text', 'hit'), (a + .3, 'line', 'marker', .4)])
+def Xreceipt(d, F):
+    """a store receipt: what she bought stays blacked out until the next line"""
+    a, b = F('bought'), F('give')
+    def dr(q):
+        f = lambda n: CT.font('mono', n)
+        q.text((330, 60), 'RECEIPT', font=f(54), fill=(30, 28, 26), anchor='mm'); q.line((50, 110, 610, 110), fill=(90, 84, 74), width=3)
+        for i, (l, r) in enumerate((('ITEM', ''), ('QUANTITY', '1'), ('PAID', 'YES'))): q.text((50, 190 + i * 95), l, font=f(38), fill=(60, 56, 50), anchor='lm'); q.text((610, 190 + i * 95), r, font=f(38), fill=(30, 28, 26), anchor='rm')
+        q.line((50, 450, 610, 450), fill=(90, 84, 74), width=3)
+    def fn(fr, t):
+        put(fr, paper(660, 500, dr, key='rcpt51'), W / 2, 420, ramp(t, -.1, .3), 0); u = eout(ramp(t, .35, .35))
+        if u > 0: cv2.rectangle(fr, (W // 2 - 90, 330), (int(W // 2 - 90 + 370 * u), 390), (14, 12, 12), -1)
+        AN.stamp(fr, t, b, 'EVIDENCE', .825, .38, 'red', -9)
+        if t >= a: text(fr, [('Something she ', 'serif', WH), ('bought', 'key', Y, (Y, 30, 5))], 110, W / 2, 850, t, a)
+    return Ex(d, fn, [(0, 'receipt', 'paper_pin'), (.35, 'black', 'marker', .3), (a, 'text', 'tick_big'), (b, 'stamp', 'stamp')], 'room')
+def Xcode(d, F):
+    """one call from Moscow to MI6: the code travels down the line and turns into its meaning"""
+    a, b = max(.5, F('Soviet') - .15), F('attack')
+    def fn(fr, t):
+        CT.kicker(fr, 'WHAT THE CODE MEANT', W / 2, 110, t, 0); x0, x1, y = 400, 1520, 420; u = eout(ramp(t, .1, a))
+        for x, c, s in ((x0, Y, 'A CALL IN MOSCOW'), (x1, CY if 'CY' in globals() else (255, 215, 90), 'MI6')): person(fr, x, y + 10, 250, c); mono(fr, s, x, y + 210, 32, WH)
+        cv2.line(fr, (x0 + 150, y), (x1 - 150, y), (70, 70, 76), 4, 16); xe = int(x0 + 150 + (x1 - x0 - 300) * u); cv2.line(fr, (x0 + 150, y), (xe, y), (60, 60, 235), 7, 16); cv2.circle(fr, (xe, y), 13, (90, 90, 255), -1, 16)
+        if t >= a: text(fr, [('A Soviet ', 'serif', WH), ('attack', 'key', Y, (Y, 30, 5))], 150, W / 2, 860, t, a)
+    return Ex(d, fn, [(0, 'call', 'type_short'), (.1, 'line', 'data', a - .1), (a, 'text', 'hit')])
 def Xmatch(d, F):
     a = F('helped') if 'helped' in TXT['L033'] else .8
     def fn(fr, t):
@@ -467,7 +500,7 @@ SC = {
  'L022': [(0, Xkgb), ('But', P_('go_wall', TG('Berlin', 'BERLIN, 1961'), mv='truck_right')), ('Then', M_('go_tanks', TG('Prague', 'PRAGUE, 1968', 'red'), sfx='boom')), (('and', 1), Kstat('It ', 'disgusted him.', size=170, bg=bgp('go_tanks')))],
  'L023': [(0, P_('go_park', BK('yes', 'He said ', 'yes', sz=150))), ('By', P_('go_embassy', TG('1985', 'LONDON, 1985'), mv='dolly_out')), ('run', Xladder)],
  'L024': [(0, P_('go_telegram', BK('home', 'Come ', 'home', sz=150), sfx='paper_pin')), ('In', P_('go_brandy', lambda F: Dark(max(.2, F('drugged') - .1), .7, .45))), ('questioned', P_('go_drug', TG('questioned', 'FIVE HOURS OF QUESTIONS', 'red') if False else TG('questioned', 'QUESTIONED', 'red'), mv='truck_left')), ('just', M_('b_pe_dread', BK('watch', 'Just to ', 'watch him')))],
- 'L025': [(0, P_('go_bag', BK('out', 'Get me ', 'out', sz=150), mv='dolly_in')), ('holding', P_('go_baghand', lambda F: R(max(.1, F('bag') - .2), .50, .62, .19, .36, 'yellow'), sfx='whoosh_soft'))],
+ 'L025': [(0, Xsignal), ('had', P_('go_bag', mv='dolly_in')), ('holding', P_('go_baghand', lambda F: R(max(.1, F('bag') - .2), .50, .62, .19, .36, 'yellow'), sfx='whoosh_soft'))],
  'L026': [(0, Mfin), ('boot', M_('go_boot', TG('boot', 'INSIDE THE BOOT'))), ('with', M_('go_dogs', TG('dogs', 'SNIFFER DOGS', 'red'), lambda F: heart(max(.2, F('dogs')), 2, .7)))],
  'L027': [(0, FA('L027', L, [('dogs', 1, 'WHAT THREW OFF', 'the dogs?', Y), ('nappy', 1, 'A DIRTY', 'nappy.', Y)], punch=('nappy',), size=140)), ('One', P_('go_nappy', TG('baby', 'ON THE BOOT', off=-.2))), ('right', FA('L027', RT, [('above', 1, 'RIGHT ABOVE', 'his head.', Y)], size=140))],
  'L028': [(0, P_('drw_thread8', BK('sold', 'Somebody ', 'sold him'), mv='crane_down', sfx='string'))],
@@ -477,7 +510,7 @@ SC = {
  'L032': [(0, P_('pe_minox', TG('photographed', 'A SPY CAMERA'), sfx='shutter')), ('thousands', Xpages), ('Among', A_('r12', CIA, TG('manuals', 'THE MISSILE IN THE MANUALS', off=-.1) if False else (lambda F: Tg(max(.1, F('missiles') - .1), 'THE R-12 MISSILE', .023, .86, 'red')), f=(.5, .5))), ('Moscow', M_('pe_missile', TG('Cuba', 'BOUND FOR CUBA', 'red', -.2)))],
  'L033': [(0, M_('b_pe_missdawn2', TG('1962', 'OCTOBER 1962'))), ('with', lambda d, F: Film('b_pe_film_fleet', d, 'REAL FILM: CUBA, 1962', 'U.S. GOVERNMENT, PUBLIC DOMAIN')), ('those', Xmatch), ('experts', A_('excomm', 'CECIL STOUGHTON, WHITE HOUSE', lambda F: Tg(.2, "KENNEDY'S EXPERTS", .023, .86)))],
  'L034': [(0, P_('pe_follow', (frames, []), TG('closing', 'THE KGB IS WATCHING', 'red'), sfx='shutter'))],
- 'L035': [(0, P_('pe_phone', TG('emergency', 'AN EMERGENCY CODE'))), ('Soviet', M_('b_pe_convoy', BK('attack', 'A Soviet ', 'attack'))), ('After', M_('b_pe_booth', BK('used', 'Somebody ', 'used it')))],
+ 'L035': [(0, P_('pe_phone', TG('emergency', 'AN EMERGENCY CODE'))), ('that', Xcode), ('After', M_('b_pe_booth', BK('used', 'Somebody ', 'used it')))],
  'L036': [(0, FA('L036', RT, [('code', 1, 'ONE WRONG CALL', 'one code', Y), ('war', 1, 'IT COULD HAVE STARTED', 'a war.', RED)], 'cold', punch=('war',), size=140)), (('the', 2) if False else 'Luckily', P_('pe_agent', TG('MI6', 'THE MI6 MAN'), sfx='tick_big')), ("didn't", FA('L036', L, [('trust', 1, "HE DIDN'T", 'trust it.', Y)], size=150))],
  'L037': [(0, M_('pe_trial', TG('1963', 'MAY 1963'))), ('Penkovsky', P_('pe_end', lambda F: Dark(max(.2, F('shot')), .9, .25), sfx='hush', mv='dolly_in'))],
  'L038': [(0, 'CONT'), ('back', Cnt('BACK IN TIME', 1780, 'THE AMERICAN REVOLUTION', '1780' if '1780' in TXT['L038'] else 'seventeen', start=1963, dc=.9, size=330, bg=bgp('ar_gate'), w2='American')), ('Benedict', CARD('arn_port', 'Arnold', 'NUMBER SIX', 'Benedict ', 'Arnold', [], PD, cy=.1, side=1))],
@@ -504,7 +537,7 @@ SC = {
  'L061': [(0, P_('mo_memo', TG('never', 'NO DOCUMENTS', off=-.05))), (('She', 2), Xhead), ('typed', P_('mo_type', TG('home', 'AT HOME', off=-.2)))],
  'L062': [(0, Xfamily)],
  'L063': [(0, M_('mo_ring', TG('1998', '1998'), sfx='jet')), ('helped', Xring), ('She', P_('mo_dinner', lambda F: R(max(.3, F('own') - .2), .49, .135, .06, .10, 'red'), mv='crane_down'))],
- 'L064': [(0, P_('mo_receipt', BK('bought', 'Something she ', 'bought', sz=110)))],
+ 'L064': [(0, P_('mo_receipt')), ('Something', Xreceipt)],
  'L065': [(0, FA('L065', L, [('laptop', 1, 'IT WAS', 'a laptop.', Y)], size=150)), ('The', FA('L065', RT, [('FBI', 1, 'WHAT THE FBI KNEW', 'one laptop', Y)], 'cold', prop=laptops, pev=(('spy', 'laptop', 'pin'),), size=110)), ('Ana', FA('L065', L, [('Ana', 1, 'ANA BOUGHT ONE', 'too.', Y), ('own', 1, 'IN HER OWN', 'name.', RED)], 'red', prop=laptops2, pev=(('Montes', 'laptop2', 'pin'), ('one', 'match', 'hit')), punch=('name',), size=140))],
  'L066': [(0, M_('mo_arrest', TG('September', 'SEPTEMBER 2001', 'red'))), ('ten', P_('mo_empty', mv='dolly_out', sfx='hush'))],
  'L067': [(0, 'CONT'), ('right', lambda d, F: Mv('ph_club', d, .02, 1., [Tg0(.1, 'THE RIGHT SCHOOL')])), ('clubs', CARD('phil55', .2, 'NUMBER THREE', 'Kim ', 'Philby', [('clubs', 'THE RIGHT CLUBS'), ('accent', 'THE RIGHT ACCENT')], PD, cy=.1)), ('Nobody', Xnobody)],

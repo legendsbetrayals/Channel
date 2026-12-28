@@ -13,7 +13,7 @@ G = lambda l, k: [s['t0'] for s in TL['segs'] if s['lid'] == l][k]          # st
 WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], CUT[l]['text'].split()) if y.lower().startswith(w))     # when a word of a line is spoken
 CLAP = next(e['t'] for e in TL['events'] if e['kind'] == 'clap'); JP = P.V + 'st/up/'
 SEG = [(0., L('L002') - .10, [(0., 'face', 'L001', 0), M(G('L001', 2), 'cab_slam', .5, 1.)]),
-       (L('L002') - .10, L('L003', 1) + .05, [M(L('L002') - .10, 'op_plane', .5), M(G('L002', 1), 'op_steps', .5), (G('L002', 2), 'st', UP + 'op_file.jpg', .5), (G('L003', 0), 'st', UP + 'go_embassy.jpg', .5), M(G('L003', 0) + 1.9, 'go_free', .5), (G('L003', 1), 'st', UP + 'op_chair.jpg', .5)]),
+       (L('L002') - .10, L('L003', 1) + .05, [M(L('L002') - .10, 'op_plane', .5), M(G('L002', 1), 'op_steps', .5), (G('L002', 2), 'st', UP + 'op_file.jpg', .5), (G('L003', 0), 'st', UP + 'go_embassy.jpg', .66), M(G('L003', 0) + 1.9, 'go_free', .5), (G('L003', 1), 'st', UP + 'op_chair.jpg', .5)]),
        (L('L025') - .06, L('L025', 1) + .06, [(L('L025') - .06, 'st', UP + 'go_telegram.jpg', .5), (G('L025', 0) + 1.7, 'st', UP + 'go_bag.jpg', .5), (G('L025', 1), 'st', UP + 'go_baghand.jpg', .5)]),
        (L('L026') - .05, L('L027', 1) + .08, [M(L('L026') - .05, 'go_watch', .5), (G('L026', 0) + 2.0, 'st', UP + 'tr_boot.jpg', .5), M(G('L026', 1), 'go_boot', .5), M(G('L026', 2), 'go_dogs', .5), (G('L027', 0), 'face', 'L027', 0), (G('L027', 1), 'st', UP + 'go_nappy.jpg', .5), (G('L027', 2), 'face', 'L027', 0)]),
        (L('L004') - .05, L('L004', 1) + .05, [(L('L004') - .05, 'face', 'L004', 0)])]

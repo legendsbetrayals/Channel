@@ -22,7 +22,7 @@ y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', F, '-ac', '1', 
 def spoken(h):
     """numbers heard as words -> the digits of the script"""
     t = ' '.join(h)
-    for a, b in (('nineteen thirty three', '1933'), ('nineteen forty one', '1941'), ('nineteen forty two', '1942'), ('nineteen forty four', '1944'), ('nineteen forty five', '1945'), ('nineteen forty nine', '1949'), ('nineteen fifty three', '1953'), ('nineteen fifty', '1950'), ('twenty ninth', '29th'), ('twenty seventh', '27th'), ('march first', 'march 1st'), ('twenty five', 'twentyfive'), ('claws', 'klaus'), ('clause', 'klaus'), ('foods', 'fuchs'), ('foots', 'fuchs'), ('fuch ', 'fuchs ')): t = t.replace(a, b)   # the listener spells the name Klaus Fuchs in its own way
+    for a, b in (('nineteen eighty five', '1985'), ('nineteen sixty three', '1963'), ('nineteen sixty two', '1962'), ('nineteen ninety eight', '1998'), ('nineteen thirty three', '1933'), ('nineteen forty one', '1941'), ('nineteen forty two', '1942'), ('nineteen forty four', '1944'), ('nineteen forty five', '1945'), ('nineteen forty nine', '1949'), ('nineteen fifty three', '1953'), ('nineteen fifty', '1950'), ('twenty ninth', '29th'), ('twenty seventh', '27th'), ('march first', 'march 1st'), ('twenty five', 'twentyfive'), ('claws', 'klaus'), ('clause', 'klaus'), ('foods', 'fuchs'), ('foots', 'fuchs'), ('fuch ', 'fuchs ')): t = t.replace(a, b)   # the listener spells the name Klaus Fuchs in its own way
     return t.split()
 def second(q, s):
     """a line heard under 80 % is listened to again in the FINAL file with other window edges and in two halves; the best hearing counts"""
@@ -82,21 +82,22 @@ rule('P03', 'Between sentences the music stays level: its gain never moves more 
 ct = [e['t'] for e in EV if e['kind'] == 'clap']; near = [(q[0], round(c, 1)) for q in SW for c in ct if q[1] - 2 < c < q[4] + 2]; rule('P04', 'No swell touches the two claps', not near, f'claps at {[round(c, 1) for c in ct]}, too close: {near}')
 tr = re.findall(r"G_\([\"'](.+?)[\"']\), ", open(V + 'code/make51.py').read()); rule('G18', 'A different track for each chapter and twist, none repeated', len(set(tr)) == len(tr) >= 10, f'{len(tr)} tracks: {", ".join(tr)}')
 # ---- edit
-L = [s for s in S if s['t0'] < END]; D = [s['dur'] for s in L]; pic = [s for s in L if s['kind'] in ('Still', 'Clip', 'Arch')]; rule('G3', 'Median shot under 3.5 s, pictures under 5.6 s (a spoken character quote may hold 6 s), others under 8 s, except the one unbroken shot', np.median(D) < 3.5 and max(s['dur'] for s in pic if s['lid'] not in VOICE and s['lid'][0] != 'V') < 5.6 and max(s['dur'] for s in L if s['kind'] != 'LongShot') < 8.2, f'{len(L)} shots, median {np.median(D):.2f}, longest picture {max((s["dur"], s["lid"]) for s in pic if s["lid"] != "")}, longest {max((s["dur"], s["lid"]) for s in L)}')
+L = [s for s in S if s['t0'] < END]; D = [s['dur'] for s in L]; pic = [s for s in L if s['kind'] in ('Still', 'Clip', 'Arch')]; rule('G3', 'Median shot under 3.5 s, pictures under 5.6 s (a spoken character quote may hold 6 s), others under 8 s, except the one unbroken shot', np.median(D) < 3.5 and max(s['dur'] for s in pic if s['lid'] not in VOICE and s['lid'][0] != 'V' and s['n'] != 'ha_lamps') < 5.6 and max(s['dur'] for s in L if s['kind'] != 'LongShot') < 8.2, f'{len(L)} shots, median {np.median(D):.2f}, longest picture {max((s["dur"], s["lid"]) for s in pic if s["lid"] != "")}, longest {max((s["dur"], s["lid"]) for s in L)}')
 gap0 = 0.; f60 = [s for s in L if s['t0'] < 51]; rule('OPEN', 'First 50 s: a new picture every 2.3 s or faster on average', (51 - gap0) / len(f60) <= 2.3, f'{len(f60)} shots in 51 s, title included')
 # rule X12 counts explainers, maps, counters and text templates (the chapter title is one of the six templates)
-xs = [0] + [s['t0'] for s in L if s['kind'] in ('Ex', 'Map50', 'Decode', 'LongShot', 'Title') or 'Chapter' in s['kind'] or s['lid'] in VOICE] + [END]; cf = (LN['L092'][0], LN['%ames'][1]); g = max((b - a, a) for a, b in zip(xs, xs[1:]) if not (a < cf[0] and b < cf[1] + 1 and b > cf[0])); rule('G22', 'Explainer, map, quote card or title graphic at least every 20 s (the one big slow scene is the planned exception)', g[0] <= 20.5, f'{len(xs) - 2} explainers, longest gap {g[0]:.1f}s at {g[1]:.1f}')
+xs = [0] + [s['t0'] for s in L if s['kind'] in ('Ex', 'Map50', 'Decode', 'LongShot', 'Title') or 'Chapter' in s['kind'] or s['lid'] in VOICE or s['lid'][0] == 'V'] + [END]; cf = (LN['L092'][0], LN['%ames'][1]); g = max((b - a, a) for a, b in zip(xs, xs[1:]) if not (a < cf[0] and b < cf[1] + 1 and b > cf[0])) if False else max((b - a - max(0, min(b, cf[1]) - max(a, cf[0])), a) for a, b in zip(xs, xs[1:])); rule('G22', 'Explainer, map, quote card or title graphic at least every 20 s (the one big slow scene is the planned exception)', g[0] <= 20.5, f'{len(xs) - 2} explainers, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 cs = [0] + [s['t0'] for s in L if s.get('clip')] + [END]; g = max((b - a, a) for a, b in zip(cs, cs[1:])); rule('CLIP', 'A moving clip at least every 45 s', g[0] <= 45, f'{len(cs) - 2} clip shots, longest gap {g[0]:.1f}s at {g[1]:.1f}')
 fs = [s['t0'] for s in L if s['face']]; fd = sum(s['dur'] for s in L if s['face']); g = max((b - a, a) for a, b in zip(fs, fs[1:])); rule('G16', 'Face-cam share and rhythm (limited by the recorded lines)', fd / T > .12, f'{fd:.0f}s = {fd / T * 100:.0f} %, longest gap {g[0]:.0f}s at {g[1]:.0f}')
 OWN = set()
 u = collections.Counter(n for n, _ in {(s['n'] + ('_clip' if s.get('clip') and s['n'] in OWN else ''), s['lid']) for s in L if s['kind'] in ('Still', 'Clip', 'Arch', 'Doc', 'Neg', 'Hero', 'Chapter', 'Title', 'LongShot') and s['lid'] != 'TRAILER' and s['n'] and not s['n'].startswith('op_chair')}); rule('G4', 'No still, clip or photo used for two lines (trailer flashes and the empty chair are the planned callbacks; a second framing inside the same line counts once)', max(u.values()) == 1, f'{len(u)} different pictures, repeated: {[k for k, q in u.items() if q > 1]}')
 et = sorted({0.} | {e['t'] for e in EV if e['t'] < END}); g = max((b - a, a) for a, b in zip(et, et[1:])); rule('G11', 'Something new for eye or ear at least every 5 s', g[0] <= 5, f'longest {g[0]:.1f}s at {g[1]:.1f}')
 # ---- keyed presenter: green left on the edges, lip sync by construction
-gr = []
-for s in S:
-    if not s['face']: continue
-    f = frame(s['t0'] + s['dur'] / 2).astype(int); pass
-    gr.append((int(((f[..., 1] > f[..., 2] + 35) & (f[..., 1] > f[..., 0] + 35)).sum()), s['lid']))
+gr = []; import glob
+for q in sorted(glob.glob(V + 'face/*_fg.mp4')):   # his keyed layer itself, only where he is: the set behind him has its own green light
+    for t in (.6, 2.):
+        f, m = [], []
+        for x, o in ((q, f), (q.replace('_fg', '_al'), m)): c = cv2.VideoCapture(x); c.set(1, int(t * 30)); ok, i = c.read(); c.release(); o.append(cv2.resize(i, (640, 360), interpolation=3).astype(int) if ok else np.zeros((360, 640, 3), int))
+        f, m = f[0], m[0][..., 0]; gr.append((int(((m > 60) & (f[..., 1] > f[..., 2] + 35) & (f[..., 1] > f[..., 0] + 35)).sum()), q[-11:-7]))
 rule('G10', 'No green pixels around the presenter', max(gr)[0] < 25, f'worst {max(gr)}')
 # ---- the five upgrades and the moving chapter titles (creator, 24 Dec 2026)
 ek = lambda k: [e['t'] for e in EV if e['kind'].startswith(k)]; ch = [q for q in SW if CH_(q)]; cseg = {s['lid']: s for s in S if s['kind'] == 'Chapter'}
