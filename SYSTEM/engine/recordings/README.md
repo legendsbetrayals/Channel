@@ -22,3 +22,6 @@ One long face-cam recording for many videos plus the voiceovers go in; one `reco
 
 ## Edge pass (run before export)
 `edgefix.py` checks every voice piece a second time in 5 ms steps. The first cutter can start a soft first sound ("s", "h", "f") up to 0.1 s late, and two lines can follow each other so closely that the next word leaks into the end. It writes `cuts2.json` with `edges` = [start, end, quiet seconds after the end]; `export.py` needs them and fades only inside that quiet. After export, transcribe the joined file again and run `jcheck.py`. `export.py` rewrites `lines.md`, so add any "Missing" note again.
+
+## A missing line, made with the cloned voice
+Only when Hassan asks for that exact line (first: Video 54 L060, 28 Dec 2026); the rule "never a cloned line" stays for everything else. Use the voice "Hassan 2" in the Artlist browser tab (2 credits a take), make a few takes, pick by speaker similarity (real 1.4 s pieces score 0.56 to 0.75) and pitch, then `fit_generated.py` matches tone and level to the neighbouring lines. Mark the line `generated` in `cuts.json` and in `lines.md`.
