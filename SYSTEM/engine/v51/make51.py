@@ -142,10 +142,13 @@ def audio(out):
     FL = [l for l in P.ORDER if l in P.FC]; VL = [l for l in P.ORDER if l[0] in 'LV' and l not in P.FC and l not in P.VOICE]; src = {l: load(P.apath(l)) for l in FL + VL + list(P.VOICE)}; vo = np.concatenate([src[l] for l in VL]); fa = np.concatenate([src[l] if l not in P.CLAP else src[l] * (np.arange(len(src[l])) < (P.CLAP[l] - .05) * SR)[:, None] for l in FL]).astype(np.float32); fa = comp(shelf(fa, vo)); i = 0; clapsrc = src['L001'].copy()
     for l in FL: src[l] = fa[i:i + len(src[l])]; i += len(src[l])
     R0 = rms(vo[np.abs(vo).max(1) > .02])
+    HD = {l: load(V + f'voice_head/{l}.wav') for l in json.load(open(V + 'voice_head/heads.json'))}      # soft first sounds, played in the quiet just before the line
     for x in speech:
         l, cl = x['id'], x.get('clap'); ch = l in P.VOICE
         if cl: c = P.CLAP['L001']; a = clapsrc[int((c - .05) * SR):int((c + .42) * SR)].copy(); a *= .75 / np.abs(a).max()      # his real clap; the second one is far from the microphone, so the first one's sound stands in
         else: a = src[l][int(x['s'] * SR):int(x['e'] * SR)].copy(); q = np.abs(a).max(1); act = a[q > q.max() * .06]; a *= float(np.clip(R0 / rms(act) * .97, .2, 8))
+        g0 = 1. if cl else float(np.clip(R0 / rms(act) * .97, .2, 8)); hd = HD.get(l) if not cl and x['s'] == 0 else None
+        if hd is not None: hd = hd * g0; hn = len(hd) - 1440; hd[:576] *= np.linspace(0, 1, 576)[:, None]; place(voice, hd, x['t'] - hn / SR, 1.)
         fi, fo = int(.012 * SR), int(.05 * SR); a[:fi] *= np.linspace(0, 1, fi)[:, None]; a[-fo:] *= np.linspace(1, 0, fo)[:, None]; place(chars if ch else voice, a, x['t'], 1.)
     if CINE: import cinevoice; voice = cinevoice.cine(voice, CINE, [(clap_t(l) - .10, clap_t(l) + .70) for l in ('L001', 'L100')]).astype(np.float32)
     voice += chars
