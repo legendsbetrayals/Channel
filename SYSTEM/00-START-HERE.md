@@ -3,6 +3,7 @@
 This is the practical "how" for the rules in the two skills. **The skills are the law; this file is the field manual.** Where this file and a skill disagree, the skill wins and this file is fixed the same day.
 
 - Production rules: [`skills/legends-betrayals-production/SKILL.md`](skills/legends-betrayals-production/SKILL.md) (section numbers below point there).
+- Approved style with measured numbers: [`BLUEPRINT-VIDEO-47.md`](BLUEPRINT-VIDEO-47.md). Newest additions, from Video 48: [`RETENTION-UPGRADES.md`](RETENTION-UPGRADES.md).
 - SEO and upload rules: [`skills/legends-betrayals-video-package/SKILL.md`](skills/legends-betrayals-video-package/SKILL.md).
 
 Target: **one production day per video after recording**, right the first time, with no rebuilds (rules gate 14). Video 43 v4 is the reference for look, pace and sound.
@@ -93,7 +94,7 @@ Run the 5.8b pipeline on the whole recording in one run, alone (no render at the
 
 ## 11. Render and mix (production 5.7, 7; ENGINE.md)
 - Render the master natively at 2560×1440. The v43 engine renders in chunks of 2,400 frames with two workers (each about 5 fps on the 2-CPU workspace); never render while the face job or the mix runs.
-- Mix: voice on top; music 15–18 dB under speech; SFX in the 7.3a windows; −14 LUFS, true peak −1.5 dB (so it stays under −1 after AAC).
+- Mix: voice on top; music about 20 dB under speech at one steady level, loud only in the planned breathing pauses; SFX in the 7.3a windows; −14 LUFS, true peak −1.5 dB (so it stays under −1 after AAC).
 - Proof reel of the hardest 60–90 s first (rules gate 10), internal only.
 
 ## 12. Gate and reviewer (rules gate; 9)
