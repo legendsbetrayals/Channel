@@ -25,3 +25,11 @@ One long face-cam recording for many videos plus the voiceovers go in; one `reco
 
 ## A missing line, made with the cloned voice
 Only when Hassan asks for that exact line (first: Video 54 L060, 28 Dec 2026); the rule "never a cloned line" stays for everything else. Use the voice "Hassan 2" in the Artlist browser tab (2 credits a take), make a few takes, pick by speaker similarity (real 1.4 s pieces score 0.56 to 0.75) and pitch, then `fit_generated.py` matches tone and level to the neighbouring lines. Mark the line `generated` in `cuts.json` and in `lines.md`.
+
+## Leak test (required before any cut is handed over, since 29 Dec 2026)
+A transcript that matches the script proves nothing about a bad join. In Video 52 L058 the script line ended in the word "again"; the cutter joined half of the real word to the spoken "again" marker, and the text still matched. Run all of these:
+1. `piece_asr.py pk|zf 0|1` then `piece_compare.py`: every piece transcribed alone by two recognisers. Look at every word both hear differently, also words that sound alike ("loose" / "lost").
+2. `leak.py`: an edge that lies inside sound, and pieces under 0.75 s.
+3. `marks.py`: every spoken "again" in the raw recording that lies inside a kept piece or right after one.
+4. `joins.py`: words doubled at a join or inside a line, and words the script itself repeats across two lines (those stay; tell the editor).
+5. `alt.py`: other takes of a line with a wrong word.
