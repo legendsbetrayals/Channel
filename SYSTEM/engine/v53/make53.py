@@ -22,7 +22,7 @@ def clap(l, end):
         if 0 <= u < .30: z = 1.10 + .05 * math.exp(-u * 10); dx, dy = 16 * math.exp(-u * 12) * math.sin(u * 95), 12 * math.exp(-u * 12) * math.cos(u * 80); fr[:] = cv2.warpAffine(fr, np.float32([[z, 0, W / 2 * (1 - z) + dx], [0, z, H * .4 * (1 - z) + dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
         if u > end: fr[:] = 0
     ov.append(Overlay(c - .02, c + 1.6 if l == 'L122' else c + .5, fn, [(c, 'clap', 'boom'), (c + .01, 'clap_door', 'door')], 'clap'))
-clap('L001', 9); clap('L122', .42)
+clap('L001', 9); clap('L122', .54)
 OUT = {'L001': lines['L002'][0], 'L122': lines['L123'][0]}
 for o in ov: o.t1 = min(o.t1, OUT['L001'] if o.t0 < 20 else OUT['L122'])
 # ---- transitions: every cut lands on a beat, act changes get a flash of light and a riser
@@ -87,6 +87,7 @@ HV('L076', 'blade', sl(1), rd(.5, 1.1), sh(18))
 HV('L081', 'executed', rd(.7, 1.3), bd(5, 1.1), sh(26))
 HV('L104', 'And', sl(-1), rd(.8, 1.5), bd(8, 1.15, .9), sh(28), off=-.5)
 HV('L105', 'chest', dn('L105'))
+HV('L059', 'kill', rd(.4, .9)); HV('L117', 'executed', rd(.5, 1.), bd(17, .7))
 HV('L116', 'treason', rd(.5, 1.1), bd(9, .8), sh(16))
 HV('L118', 'dead', dn('L118'))
 HV('L123', 'swordsman', rd(.5, 1.0), sh(16))

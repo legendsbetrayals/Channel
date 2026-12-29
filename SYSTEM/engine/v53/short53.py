@@ -14,7 +14,7 @@ WL = lambda l, w: L(l) + next(x[0] for x, y in zip(WD[l], P.TXT[l].split()) if y
 CLAP = next(e['t'] for e in TL['events'] if e['kind'] == 'clap'); JP = P.V + 'st/up/'
 SO = WL('L006', 'so')
 SEG = [(0., L('L002') - .10, [(0., 'face', 'L001', 0), M(G('L001', 2), 'sword_case', .5, .05)]),
-       (L('L089') - .10, L('L090', 1) + .06, [M(L('L089') - .10, 'swordsman_wait', .62, .05), M(G('L089', 1), 'swordsman_road', .5, .05), (G('L089', 2), 'st', UP + 'ship_channel.jpg', .45), (G('L089', 3), 'fit', f"c{int(G('L089', 3) // 41)}", 1500), (G('L090', 0), 'fit', f"c{int(G('L090', 0) // 41)}", 1860), M(G('L090', 1), 'swordsman_wait', .55, 2.4)]),
+       (L('L089') - .10, L('L090', 1) + .06, [M(L('L089') - .10, 'swordsman_wait', .62, .05), M(G('L089', 1), 'swordsman_road', .5, .05), (G('L089', 2), 'st', UP + 'ship_channel.jpg', .45), (G('L089', 3), 'fit', f"c{int(G('L089', 3) // 41)}", 1500), (G('L090', 0), 'st', UP + 'calendar_wheel.jpg', .32), (G('L090', 1), 'fit', f"c{int(G('L090', 1) // 41)}", 1860), M(G('L090', 2), 'swordsman_wait', .55, 2.4)]),
        (L('L091') - .05, L('L091', 1) + .15, [(L('L091') - .05, 'face', 'L091', 0)]),
        (SO - .06, L('L006', 1) + .15, [(SO - .06, 'face', 'L006', 0)])]
 C0 = {f'c{i}': 41. * i for i in range(25)}; END = 1.7; OFF = []; T = 0.

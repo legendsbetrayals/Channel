@@ -151,7 +151,7 @@ class End:
             mono(fr, c, x + w / 2, y + h + 64, 36, WH, u, 'c', 4)
         if t > 1.1: cv2.circle(fr, s.SU[:2], int(s.SU[2] * eback(ramp(t, 1.1, .4))), (18, 16, 16), -1, cv2.LINE_AA); cv2.circle(fr, s.SU[:2], int(s.SU[2] + 8 + 5 * math.sin(t * 3)), RED[::-1], 5, cv2.LINE_AA)
         mono(fr, 'LEGENDS & BETRAYALS', W / 2, 930, 40, WH, ramp(t, 1.4, .4), 'c', 10); return fr
-HMAKE = {'%dread': lambda d: HeroDet('two_riders', d, 'dread', .5, .55, 1.0, 1.10), '%shock': lambda d: HeroDet('red_column', d, 'justice', .50, .5, 1.02, 1.16), '%truth': lambda d: HeroDet('sword_table', d, 'dread', .52, .62, 1.0, 1.14), '%grief': lambda d: Hero('last_pearl', d, 'grief')}
+HMAKE = {'%dread': lambda d: HeroDet('two_riders', d, 'dread', .5, .55, 1.0, 1.10), '%shock': lambda d: HeroDet('red_column', d, 'justice', .50, .5, 1.02, 1.16), '%truth': lambda d: HeroDet('sword_table', d, 'dread', .355, .5, 1.95, 2.1), '%grief': lambda d: Hero('last_pearl', d, 'grief')}
 # ---------------------------------------------------------------- one unbroken move up the Thames: her barge, the silent bank, the arch of the Tower
 class LongShot:
     """the camera slides along the river without a cut; the first part is the moving clip of the barge, then the faces on the bank and the water gate"""
@@ -259,7 +259,7 @@ def Thames(d, kick, pins, route=None, fn2=None, ev=()):
         if kick: CT.panel(fr, (int((W / 2 - CT.kw(kick) / 2 - 80) / .75), 0, int((W / 2 + CT.kw(kick) / 2 + 80) / .75), 190), r=80, feather=60, a=.8); CT.kicker(fr, kick, W / 2, 70, t, 0)
     return Ex(d, fn, [(0, 'map_in', 'whoosh_soft')] + [(p[3], 'place:' + p[0], 'pin') for p in pins] + ([(route[1], 'route', 'route', route[2])] if route else []) + list(ev), 'grid', .3)
 def Xride(d, F): return Thames(d, 'MAY DAY, 1536', [('GREENWICH', 'QUEEN LEFT BEHIND', GW, .05, -40, 190, Y), ('LONDON', 'THE KING', WM, max(.4, d * .5), 40, -190, RED)], ([GW, (-.03, 51.476), (-.07, 51.482), (-.10, 51.492), WM], .15, max(.8, d - .5), RED))
-FIVE = [('MARK SMEATON', 'MUSICIAN', 'ref_smeaton'), ('HENRY NORRIS', "KING'S FRIEND", 'ai_norris'), ('GEORGE BOLEYN', 'HER BROTHER', 'ai_george'), ('FRANCIS WESTON', 'COURTIER', None), ('WILLIAM BRERETON', 'COURTIER', None)]
+FIVE = [('MARK SMEATON', 'MUSICIAN', 'ref_smeaton'), ('HENRY NORRIS', "KING'S FRIEND", 'ai_norris'), ('GEORGE BOLEYN', 'HER BROTHER', 'ai_george'), ('FRANCIS WESTON', 'COURTIER', 'ai_weston'), ('WILLIAM BRERETON', 'COURTIER', 'ai_brereton')]
 def five(fr, t, t0, step, y=500, gone=None):
     for i, (n, s_, im) in enumerate(FIVE):
         u = ramp(t, t0 + i * step, .25); x = 240 + i * 360
@@ -286,7 +286,7 @@ def Xd1(d, F):
     def f2(fr, t, f):
         x, y = f(WM)[0]; cross(fr, x, y, 46, (t - c - .1) / .3); mono(fr, 'OCTOBER 1533', 330, 250, 50, Y, ramp(t, max(.2, F('fifteen')), .3), 'c', 5); mono(fr, 'THE CHARGE SAYS', 330, 196, 34, WH, ramp(t, .1, .3), 'c', 3)
         AN.stamp(fr, t, c + .55, 'IMPOSSIBLE', .30, .80, 'red', -7)
-    return Thames(d, 'DATE CHECK', [('WESTMINSTER', 'THE CHARGE', WM, max(.1, a - .1), 60, -190, RED), ('GREENWICH', 'WHERE SHE WAS', GW, max(.2, c - .1), -60, 190, GN)], None, f2, [(max(.2, F('fifteen')), 'date', 'type_short'), (c + .1, 'cross', 'marker'), (c + .55, 'stamp', 'stamp')])
+    return Thames(d, 'DATE CHECK', [('WESTMINSTER', 'THE CHARGE', WM, max(.1, a - .1), 90, 200, RED), ('GREENWICH', 'WHERE SHE WAS', GW, max(.2, c - .1), -60, 190, GN)], None, f2, [(max(.2, F('fifteen')), 'date', 'type_short'), (c + .1, 'cross', 'marker'), (c + .55, 'stamp', 'stamp')])
 def Xd2(d, F):
 
     def fn(fr, t):
@@ -322,14 +322,14 @@ def coin(fr, x, y, r=34, c=(84, 176, 222)): cv2.ellipse(fr, (int(x), int(y)), (r
 def Xfork(d, F):
     a, b, c = F('Fire'), F('blade'), F('Henry')
     def fn(fr, t):
-        for i, (im, s_, t0, fx_) in enumerate((('two_shadows', 'FIRE', a, .12), ('sword_table', 'THE BLADE', b, .5))): u = ramp(t, max(0, t0 - .05), .25); put(fr, photo(bgp(im), 560, 420, .5, '', s_), 440 + i * 1040, 480, u, -2 + 4 * i)
+        for i, (im, s_, t0, fx_) in enumerate((('two_shadows', 'FIRE', a, .12), ('sword_case', 'THE BLADE', b, .5))): u = ramp(t, max(0, t0 - .05), .25); put(fr, photo(bgp(im), 560, 420, .5, '', s_), 440 + i * 1040, 480, u, -2 + 4 * i)
         k = ramp(t, c - .3, .3); port(fr, 'henry_holbein', W / 2, 560, 330, 420, k, 0, 'HIS CHOICE')
     return Ex(d, fn, [(max(0, a - .05), 'fire', 'fire_on'), (max(0, b - .05), 'blade', 'sword'), (max(0, c - .3), 'henry', 'hit')], 'room')
 def Xwrit(d, F):
     a = F('spared')
     def fn(fr, t):
         CT.kicker(fr, "THE KING'S ORDER, 18 MAY 1536", W / 2, 90, t, 0); put(fr, sheet(1000, 700, 'MOVED BY PITY', ['BURNING', 'BEHEADING', '~4'], 'writ'), W / 2, 570, ramp(t, 0, .25), -1); x0 = W / 2 - 430; u = eout(ramp(t, a, .4)); cv2.line(fr, (int(x0), 392), (int(x0 + 300 * u), 388), RED[::-1], 12, cv2.LINE_AA) if u > 0 else None
-        mono(fr, 'RECREATED FROM THE RECORD', W - 44, H - 34, 24, (225, 230, 236), 1, 'r', 1)
+        mono(fr, 'RECREATED FROM THE RECORD', W - 120, H - 70, 24, (225, 230, 236), 1, 'r', 1)
     return Ex(d, fn, [(0, 'paper', 'paper_pin'), (a, 'strike', 'marker')], bgp('henry_sign'), .22)
 CA, LO = (1.853, 50.955), (-.09, 51.508)
 def Mcalais(d, F): (p, l), (q, m) = pin('Calais', CA, .05, (110, 90), 'yellow'), pin('London', LO, .3, (-120, -80), 'red'); return Map50(d, 'channel', [(0, .7, 51.2, 6.4, 4), (d, .85, 51.2, 4.4, 9)], {}, pins=[p, q], labels=[l, m, LS('ENGLAND', (-1.6, 52.1), .1, kind='country'), LS('FRANCE', (2.6, 50.1), .2, kind='country')], arrows=[dict(pts=[CA, (1.35, 51.12), (.6, 51.3), LO], t=min(.6, d * .3), d=max(.7, d * .5), col='red')])
@@ -341,7 +341,7 @@ def Xback(d, F):
         for dy in range(9, 20): x = X0(dy); cv2.line(fr, (int(x), 584), (int(x), 616), (150, 156, 166), 4, cv2.LINE_AA); mono(fr, str(dy), x, 668, 40, WH, ramp(t, .02 * (dy - 9), .2), 'c', 1)
         for dy, s_, t0, c, y in ((15, 'GUILTY', .3, RED, 420), (18, 'THE SWORD IS READY', .6, Y, 300)): u = ramp(t, t0, .25); x = X0(dy); cv2.line(fr, (int(x), 600), (int(x), y + 30), c[::-1], 5, cv2.LINE_AA) if u > 0 else None; cv2.circle(fr, (int(x), 600), int(20 * eback(u)), c[::-1], -1, cv2.LINE_AA) if u > 0 else None; mono(fr, s_, min(x, W - 330), y, 46, c, u, 'c', 4)
         u = ease(ramp(t, max(.9, a), max(1., (b if b < d else d) - max(.9, a) - .2))); x1, x2 = X0(18), lerp(X0(18), X0(12.5), u); cv2.arrowedLine(fr, (int(x1), 770), (int(x2), 770), CY[::-1], 14, cv2.LINE_AA, tipLength=.05) if u > .03 else None; mono(fr, 'DAYS BY HORSE AND BOAT', (x1 + X0(12.5)) / 2, 850, 42, CY, ramp(t, max(.9, a) + .2, .3), 'c', 4); text(fr, [('Sent for ', 'serif', WH), ('before the verdict?', 'key', Y, (RED, 24, 5))], 104, W / 2, 985, t, min(b, d - .7))
-    return Ex(d, fn, [(0, 'line', 'type_short'), (.3, 'guilty', 'hit'), (.6, 'sword', 'sword'), (max(.9, a), 'back', 'route', 1.4), (min(b, d - .7), 'text', 'hit')], 'grid')
+    return Ex(d, fn, [(0, 'line', 'type_short'), (.3, 'guilty', 'hit'), (.6, 'sword', 'sword'), (max(.9, a), 'back', 'route', 1.4), (max(.9, a) + max(.5, (min(b, d) - max(.9, a)) * .55), 'mark:15 MAY', 'tick_big'), (min(b, d - .7), 'text', 'hit')], 'grid')
 def Xwed(d, F):
     a = F('married') if 'married' in TXT['L108'] else .5
     def fn(fr, t):
@@ -376,7 +376,7 @@ def Xindex(d, F):
             bign(fr, int(round(v * eout(u))), 1720, y + 36, 100, Y, 1) if u > 0 else None
         for j, (s, v, t0) in enumerate((('CHARLES VII', 28, a + .9), ('HENRY VIII', 28, a), ('ALDRICH AMES', 29, a + 1.2))):
             x = 420 + j * 540; u = ramp(t, t0, .3); hot = j == 1
-            if u > 0: h = 40 + (v - 24) * 34 * eout(u); cv2.rectangle(fr, (x - 170, int(930 - h)), (x + 170, 930), (RED if hot else (96, 104, 118))[::-1], -1); bign(fr, v, x, int(930 - h - 22), 150 if hot else 96, Y if hot else WH, u); mono(fr, s, x, 984, 40, Y if hot else WH, u, 'c', 3); mono(fr, 'THIS EPISODE: OUT OF 30' if hot else 'EARLIER EPISODE', x, 1034, 28, (190, 196, 204), u, 'c', 3)
+            if u > 0: h = 40 + (v - 24) * 34 * eout(u); cv2.rectangle(fr, (x - 170, int(880 - h)), (x + 170, 880), (RED if hot else (96, 104, 118))[::-1], -1); bign(fr, v, x, int(880 - h - 22), 150 if hot else 96, Y if hot else WH, u); mono(fr, s, x, 932, 40, Y if hot else WH, u, 'c', 3); mono(fr, 'THIS EPISODE: OUT OF 30' if hot else 'EARLIER EPISODE', x, 980, 28, (190, 196, 204), u, 'c', 3)
     return Ex(d, fn, [(.3, 'names', 'type_short')] + [(t0, 'bar', 'counter', .5) for _, _, t0 in R_] + [(a, 'score', 'boom'), (a + .9, 'charles', 'pop'), (a + 1.2, 'ames', 'pop')])
 def subside(fr, t, F, x): subbtn(fr, t, F, x)
 def Mfr(d, F): (p, l), (q, m) = pin('Paris', (2.35, 48.86), .05, (110, 70), 'yellow'), pin('London', LO, .35, (-120, -80), 'red'); return Map50(d, 'channel', [(0, .9, 50.3, 9.6, 4), (d, .6, 50.6, 7.4, 9)], {}, pins=[p, q], labels=[l, m, LS('ENGLAND', (-1.6, 52.0), .1, kind='country'), LS('FRANCE', (.6, 48.6), .1, kind='country')], arrows=[dict(pts=[(2.35, 48.86), (1.7, 50.7), (1.2, 51.15), LO], t=.35, d=max(.6, d - .8), col='yellow')])
@@ -396,11 +396,11 @@ SC = {
  'L005': [(0, CARD('henry_holbein', .35, 'KING OF ENGLAND', '', 'Henry VIII', [('Pope', 'BROKE WITH THE POPE IN ROME')], 'HANS HOLBEIN, ' + WC, cy=.1)), ('split', P_('christendom', BK('split', 'He split ', 'his own country'), sfx='paper')), ('marry', M_('henry_stare', BK('marry', 'To marry ', 'her'), sfx='hush'))],
  'L006': [(0, FA('L006', L, [('thousand', 1, 'HE TORE UP', '1,000 years', Y)])), ('So', FA('L006', RT, [('who', 1, 'SO WHO DECIDED', 'she had to die?', RED)], 'red', PRL(0, 'who'), [('who', 'motif:pearl', 'pearl')], ('who',))), ('had', Xq)],
  'L007': [('French', 'CONT'), ('French', Mfr), ('clever', CARD('anne_hever', .1, 'BACK FROM FRANCE', '', 'Anne Boleyn', [(.5, "A DIPLOMAT'S DAUGHTER"), ('hard', 'CLEVER. STYLISH. PROUD.')], 'HEVER CASTLE, ' + WC, cy=.1))],
- 'L008': [(0, P_('catherine', sfx='steps_soft')), ('Catherine', CARD('catherine_horenbout', .1, "HENRY'S WIFE", 'Catherine ', 'of Aragon', [(.7, 'QUEEN FROM SPAIN')], 'LUCAS HORENBOUT, ' + WC, side=1, cy=.1)), ('What', P_('cradles', BK('living', 'No living ', 'son'), sfx='f_wind', mv='crane_up'))],
+ 'L008': [(0, P_('catherine', sfx='steps_soft')), ('Catherine', CARD('catherine_horenbout', .1, "HENRY'S WIFE", 'Catherine ', 'of Aragon', [(.7, 'QUEEN FROM SPAIN')], 'LUCAS HORENBOUT, ' + WC, side=1, cy=.1)), ('What', P_('cradles', sfx='f_wind', mv='crane_up')), ('twenty', D_('cradles', .28, .72, 1.75, BK('living', 'No living ', 'son'), sfx='hush'))],
  'L009': [(0, P_('letter_back', BK('mistress', 'He wanted ', 'a mistress'), sfx='paper')), ('She', M_('a_no', BK('said', 'She said ', 'no', off=.15), sfx='hush'))],
- 'L010': [(0, D_('t_crown', .5, .42, 1.35, BK('crown', 'He promised ', 'the crown'), sfx='glow')), ('asked', Mrome), ('marriage', P_('riders_rome', PLC('Rome', 'Italy, the home of the Pope'), sfx='horse', mv='truck_right')), ("wouldn't", P_('pope_desk', BK("wouldn't", 'The Pope: ', 'no', off=.2), sfx='paper'))],
+ 'L010': [(0, M_('t_crown', BK('crown', 'He promised ', 'the crown'), st=1.6, z=1.2, cx=.5, cy=.45, sfx='glow')), ('asked', Mrome), ('marriage', P_('riders_rome', PLC('Rome', 'Italy, the home of the Pope'), sfx='horse', mv='truck_right')), ("wouldn't", P_('pope_desk', BK("wouldn't", 'The Pope: ', 'no', off=.2), sfx='paper'))],
  'L011': [(0, FA('L011', L, [('stopped', 1, 'MOST KINGS', 'would stop', Y)])), ('Henry', FA('L011', RT, [('Pope', 1, 'HENRY DECIDED', 'the Pope must go', RED)], 'red', punch=('Pope',))), ('thing', M_('key_bend', st=.4, sfx='knife'))],
- 'L012': [(0, P_('henry_head', PLC('England', 'The new Church of England'), BK('head', 'Head of ', 'the Church'), sfx='walla')), ('monasteries', P_('abbey_ruin', BK('land', 'Then he took ', 'their land'), sfx='fire_on', mv='truck_right'))],
+ 'L012': [(0, P_('henry_head', PLC('England', 'The new Church of England'), BK('head', 'Head of ', 'the Church'), sfx='walla')), ('took', Kstat('He took ', 'their power', bg=bgp('abbey_ruin'), dim=.22)), ('and', P_('abbey_ruin', BK('land', 'Then he took ', 'their land'), sfx='fire_on', mv='truck_right'))],
  'L013': [(0, P_('more_candle', sfx='blow')), ('One', CARD('more_holbein', .35, "HENRY'S OLD FRIEND", 'Thomas ', 'More', [('own', 'HE HAD BEEN LORD CHANCELLOR'), ('friend', 'BEHEADED IN JULY 1535')], 'HANS HOLBEIN, ' + WC, col=RED, cy=.1))],
  'L014': [(0, M_('crowning', PLC('Westminster Abbey', 'London, England'), TG_(.84, '1 JUNE 1533', 'Anne'), sfx='bell')), ('She', M_('a_belly', sfx='hush')), ('everyone', Kstat('Everyone promised ', 'a boy', bg=bgp('crowning'), dim=.24))],
  'L015': [(0, P_('banner_down', BK('girl', "It's ", 'a girl'), sfx='flag'))],
@@ -417,12 +417,12 @@ SC = {
  'L026': [(0, FA('L026', L, [('threaten', 1, "YOU DON'T THREATEN", 'Thomas Cromwell', RED)], 'red')), ('then', FA('L026', RT, [('leave', 1, 'AND THEN', 'leave him in his job', Y)], 'red', PIC('candle_lit', 'leave'), [('leave', 'photo', 'paper_pin')], ('job',)))],
  'L027': [(0, P_('charge_empty', sfx='paper')), ("he'd", Xneed)],
  'L028': [('government', 'CONT'), ('government', P_('commission', BK('special', 'A special ', 'court'), sfx='stamp')), ('treason', Xcourt)],
- 'L029': [(0, M_('smeaton_door', PLC("Cromwell's house", 'London, England'), sfx='steps')), ('Mark', CARD('ref_smeaton', .1, 'COURT MUSICIAN', 'Mark ', 'Smeaton', [(.6, 'YOUNG. POOR. NO TITLE.')], AIC, cy=.05)), ('thought', P_('sm_hope', BK('play', 'He came ', 'to play'), sfx='lute'))],
+ 'L029': [(0, M_('smeaton_door', PLC("Cromwell's house", 'London, England'), sfx='steps')), ('young', M_('smeaton_door', st=1.3, z=1.7, cx=.24, cy=.55, sfx='door')), ('Mark', CARD('ref_smeaton', .1, 'COURT MUSICIAN', 'Mark ', 'Smeaton', [(.6, 'YOUNG. POOR. NO TITLE.')], AIC, cy=.05)), ('thought', P_('sm_hope', BK('play', 'He came ', 'to play'), sfx='lute'))],
  'L030': [(0, P_('lute_floor', BK('day', 'About ', 'a day'), sfx='lute_snap')), ('One', P_('rope', TG('later', 'UNPROVEN STORY', 'red', .1), sfx='rope', mv='truck_left')), ('may', Kstat('It may ', 'not be true', bg=bgp('rope'), dim=.24))],
  'L031': [(0, M_('sm_break', st=.05, sfx='hush')), ("he'd", Kstat("He said he'd slept ", 'with the queen', bg=bgp('sm_break'), dim=.22, size=130))],
  'L032': [(0, FA('L032', L, [('frightened', 1, 'ONE', 'frightened musician', Y)])), ('That', FA('L032', RT, [('only', 1, 'THE ONLY', 'confession', RED)], 'red', PIC('plates_five', 'confession'), [('confession', 'photo', 'paper_pin')]))],
  'L033': [(0, M_('joust_wide', TG('May', 'MAY DAY, 1 MAY 1536'), st=.05, sfx='gallop')), ('Henry', P_('royal_box', PLC('Greenwich', 'The palace on the Thames, England'), sfx='cheer', mv='dolly_in')), ('jousting', M_('t_handkerchief', st=1.0, sfx='flag'))],
- 'L034': [(0, P_('throne_empty', BK('without', 'Without ', 'a word'), sfx='steps_run')), ('rode', Xride), ('knew', D_('royal_box', .28, .55, 1.8, sfx='walla'))],
+ 'L034': [(0, P_('throne_empty', sfx='steps_run')), ('left', Kstat('He left ', 'without a word', bg=bgp('throne_empty'), dim=.24)), ('rode', Xride), ('knew', D_('royal_box', .28, .55, 1.8, sfx='walla'))],
  'L035': [(0, P_('one_dot', sfx='f_wind', mv='dolly_out'))],
  'L036': [(0, CARD('ai_norris', .45, 'ONE OF HIS OLDEST FRIENDS', 'Henry ', 'Norris', [('Norris', 'HE RUNS THE PRIVATE ROOMS')], AIC, cy=.1)), ('The', D_('norris_stop', .42, .32, 1.75, sfx='horse')), ('sleeping', Kstat('Are you sleeping ', 'with the queen?', bg=bgp('two_riders'), dim=.26, size=130, kick='WHAT HENRY ASKED HIM'))],
  'L037': [(0, P_('norris_stop', TG('account', 'BY ONE ACCOUNT'), BK('pardon', 'A pardon, ', 'if he confessed'), sfx='horse')), (('Norris', 2), Kstat('He swore ', 'she was innocent', bg=bgp('norris_stop'), dim=.22, size=130))],
@@ -430,88 +430,88 @@ SC = {
  'L039': [('they', 'CONT'), ('they', M_('a_arrest', st=1.4, sfx='door')), ('Her', CARD('norfolk_holbein', .1, "ANNE'S OWN UNCLE", 'The Duke ', 'of Norfolk', [], 'HANS HOLBEIN, ' + WC, col=RED, cy=.08))],
  'L040': [(0, FA('L040', L, [('helped', 1, 'HE HELPED PUT HER', 'on the throne', Y)])), ('Now', P_('norfolk_door', sfx='steps')), ('take', FA('L040', RT, [('off', 1, 'NOW HE COMES TO', 'take her off it', RED)], 'red', PRL(3, 'off'), [('off', 'motif:pearl', 'pearl')]))],
  'L041': [(0, lambda d, F: LongShot(d, F))],
- 'L042': [('charge', 'CONT'), ('charge', CARD('ref_kingston', 'Sir', 'CONSTABLE OF THE TOWER', 'Sir William ', 'Kingston', [('He', 'HE HOLDS THE KEYS')], AIC, cy=.05)), ('wrote', M_('kingston_write', BK('everything', 'He wrote down ', 'every word'), st=2.0, sfx='quill'))],
- 'L043': [(0, P_('ink_glow', sfx='quill')), ('She', D_('candle_mid', .33, .36, 1.9, sfx='hush'))],
- 'L044': [(0, P_('a_dungeon', SAY((0, 'Mr. Kingston, ', ''), ('shall', 'shall I go into ', 'a dungeon?')), AV('ANNE', "KINGSTON'S LETTERS, 1536"), focus=(.5, .4), sfx='hush'))],
- 'L045': [(0, P_('royal_room', sfx='fire_on')), ('before', D_('royal_room', .30, .5, 1.7, sfx='hush'))],
- 'L046': [(0, P_('a_kneel', SAY((0, 'It is ', 'too good for me.'), ('Jesu', '', 'Jesu have mercy on me.')), AV('ANNE', "KINGSTON'S LETTERS, 1536"), mv='truck_left', focus=(.6, .45), sfx='hush'))],
+ 'L042': [('charge', 'CONT'), ('charge', CARD('ref_kingston', 'Sir', 'CONSTABLE OF THE TOWER', 'Sir William ', 'Kingston', [('He', 'HE HOLDS THE KEYS')], AIC, cy=.05)), ('wrote', M_('kingston_write', BK('everything', 'He wrote down almost ', 'everything'), st=2.0, sfx='quill'))],
+ 'L043': [(0, P_('ink_glow', sfx='quill')), ('She', D_('candle_mid', .76, .38, 2.0, sfx='hush'))],
+ 'L044': [(0, P_('a_dungeon', SAY((0, 'Mr. Kingston, ', ''), ('shall', 'shall I go into ', 'a dungeon?')), AV('ANNE', 'TO KINGSTON, 1536'), focus=(.5, .4), sfx='hush'))],
+ 'L045': [(0, P_('royal_room', sfx='fire_on')), ('before', M_('crowning', st=1.6, z=1.35, cx=.5, cy=.55, sfx='bell'))],
+ 'L046': [(0, P_('a_kneel', SAY((0, 'It is ', 'too good for me.'), ('Jesu', '', 'Jesu have mercy on me.')), AV('ANNE', 'TO KINGSTON, 1536'), mv='truck_left', focus=(.6, .45), sfx='hush'))],
  'L047': [(0, P_('shake_back', sfx='rustle')), ('And', D_('shake_back', .5, .42, 1.75, sfx='hush'))],
- 'L048': [(0, P_('candle_mid', sfx='hush', focus=(.7, .5)))],
- 'L049': [(0, P_('a_justice', SAY((0, 'Mr. Kingston, ', ''), ('shall', 'shall I die ', 'without justice?')), AV('ANNE', "KINGSTON'S LETTERS, 1536"), sfx='hush'))],
+ 'L048': [(0, D_('candle_mid', .78, .36, 1.7, Snd(2.6, 'heart', 'heartbeat'), sfx='hush'))],
+ 'L049': [(0, D_('a_justice2', .5, .5, 1.0, SAY((0, 'Mr. Kingston, ', ''), ('shall', 'shall I die ', 'without justice?')), AV('ANNE', 'TO KINGSTON, 1536'), sfx='hush'))],
  'L050': [(0, P_('k_answer', SAY((0, 'The poorest subject the King hath, ', ''), (('hath', 2), '', 'hath justice.')), AV('KINGSTON', 'HIS OWN LETTERS, 1536', 'ref_kingston'), mv='truck_right', focus=(.55, .4), sfx='hush'))],
  'L051': [(0, P_('k_floor', sfx='hush'))],
  'L052': [(0, P_('women_sew', BK('talked', 'And she ', 'talked'), sfx='rustle')), ('Alone', M_('a_pace', st=.8, sfx='steps_soft')), ('jokes', Kstat('Old jokes. ', 'Flirtations.', bg=bgp('women_sew'), dim=.24)), ('guess', D_('women_sew', .3, .36, 2.0, BK('they', 'What did they ', 'have on her?', off=-.6), sfx='hush'))],
  'L053': [(0, D_('windowseat', .27, .42, 1.95, BK('joke', 'Only ', 'a joke'), sfx='hush')), ('Henry', D_('windowseat', .87, .45, 2.0, BK('few', 'Somebody ', 'was listening'), sfx='hush'))],
- 'L054': [(0, P_('a_tease', SAY((0, 'You look for ', "dead men's shoes.")), AV('ANNE', 'TO HENRY NORRIS'), focus=(.6, .4), sfx='hush')), (('For', 2), D_('a_tease', .62, .62, 1.75, SAY((0, 'For if aught came to the King ', 'but good,'), ('you', 'you would look ', 'to have me.')), AV('ANNE', 'TO HENRY NORRIS'), sfx='hush'))],
+ 'L054': [(0, P_('a_tease', SAY((0, 'You look for ', "dead men's shoes.")), AV('ANNE', 'TO HENRY NORRIS'), focus=(.6, .4), sfx='hush')), (('For', 2), D_('a_tease', .60, .335, 1.75, SAY((0, 'For if aught came to the King ', 'but good,'), ('you', 'you would look ', 'to have me.')), AV('ANNE', 'TO HENRY NORRIS'), sfx='hush'))],
  'L055': [(0, P_('letters_desk', sfx='paper')), ('imagining', Kstat("Imagining the king's death: ", 'treason', bg=bgp('letters_desk'), dim=.22, size=118, hit='boom')), ('And', Xmail)],
- 'L056': [(0, FA('L056', L, [('explaining', 1, 'SHE THOUGHT SHE WAS', 'explaining', Y)])), (('She', 2), P_('thread_noose', BK('against', 'The case ', 'against herself'), sfx='string', focus=(.65, .5)))],
+ 'L056': [(0, FA('L056', L, [('explaining', 1, 'SHE THOUGHT SHE WAS', 'explaining', Y)])), (('She', 2), M_('a_pace', st=2.1, z=1.55, cx=.55, cy=.42, sfx='steps_soft')), ('writing', P_('thread_noose', BK('against', 'The case ', 'against herself'), sfx='string', focus=(.65, .5)))],
  'L057': [(0, P_('finger_date', sfx='paper', focus=(.45, .5))), ('calendar', Kstat('The ', 'calendar', bg=bgp('calendar_wheel'), dim=.3, size=190))],
  'L058': [('five', 'CONT'), ('five', P_('five_cells', BK('locked', 'Five men ', 'locked up'), sfx='gate')), ('One', M_('george', sfx='steps_run')), ('brother', CARD('ai_george', 'George', "ANNE'S BROTHER", 'George ', 'Boleyn', [], AIC, cy=.1))],
  'L059': [(0, P_('indict', sfx='paper')), ("she'd", Xfive)],
  'L060': [(0, Cnt('THE CHARGE SHEET', 20, 'DATES AND PLACES', 'twenty', pre='~', bg=bgp('finger_date'), dim=.24, dc=.8))],
  'L061': [(0, P_('magnifier', BK('check', "Let's ", 'check'), sfx='slide', focus=(.5, .5)))],
- 'L062': [(0, Xd1), ('still', P_('a_bed', BK('recovering', 'Still ', 'recovering'), sfx='hush', focus=(.6, .45))), ("Elizabeth's", P_('greenwich', PLC('Greenwich', 'The palace on the Thames, England'), sfx='waves'))],
- 'L063': [(0, P_('empty_palace', BK('court', 'Nobody ', 'was there', off=-.2), sfx='f_wind')), ('And', Xd2)],
+ 'L062': [(0, D_('finger_date', .42, .5, 1.7, sfx='rustle')), ('fifteen', Xd1), ('still', P_('a_bed', BK('recovering', 'Still ', 'recovering'), sfx='hush', focus=(.6, .45))), ("Elizabeth's", P_('greenwich', PLC('Greenwich', 'The palace on the Thames, England'), sfx='waves'))],
+ 'L063': [(0, P_('empty_palace', sfx='f_wind')), ('whole', M_('ballroom', BK('somewhere', 'The court was ', 'elsewhere', off=-.2), st=1.6, z=1.3, cx=.45, cy=.55, sfx='walla')), ('And', Xd2)],
  'L064': [(0, Xthree)],
- 'L065': [(0, FA('L065', L, [('kill', 1, 'ABOUT TO', 'kill a queen', Y)])), ('and', FA('L065', RT, [('lies', 1, "THEY DIDN'T EVEN GET", 'the lies right', RED)], 'red', PRL(4, 'lies'), [('lies', 'motif:pearl', 'pearl')], ('lies',)))],
- 'L066': [(0, FA('L066', L, [('planned', 1, 'SOMEBODY', 'planned this', Y), ('order', 1, 'SOMEBODY', 'gave the order', RED)])), ('Subscribe', FA('L066', RT, [], 'warm', subside, [('subscribe', 'subscribe', 'pop')])), ('find', FA('L066', L, [('same', 1, 'WAS IT', 'the same man?', RED)], 'red', PIC('ink_close', 'find'), [('find', 'photo', 'paper_pin')]))],
+ 'L065': [(0, FA('L065', L, [('kill', 1, 'ABOUT TO', 'kill a queen', Y)])), ('they', Kstat("They didn't ", 'even bother', bg=bgp('red_column'), dim=.24)), ('get', FA('L065', RT, [('lies', 1, "THEY DIDN'T EVEN GET", 'the lies right', RED)], 'red', PRL(4, 'lies'), [('lies', 'motif:pearl', 'pearl')], ('lies',)))],
+ 'L066': [(0, FA('L066', L, [('planned', 1, 'SOMEBODY', 'planned this', Y), ])), ('gave', M_('crom_smile', BK('order', 'Who gave ', 'the order?', off=-.2), st=.05, z=1.35, cx=.5, cy=.35, sfx='hush')), ('Subscribe', FA('L066', RT, [], 'warm', subside, [('subscribe', 'subscribe', 'pop')])), ('find', FA('L066', L, [('same', 1, 'WAS IT', 'the same man?', RED)], 'red', PIC('ink_close', 'find'), [('find', 'photo', 'paper_pin')]))],
  'L067': [('Archbishop', 'CONT'), ('Archbishop', CARD('ai_cranmer', .1, 'ARCHBISHOP OF CANTERBURY', 'Thomas ', 'Cranmer', [('owed', "HE OWES THE BOLEYNS EVERYTHING")], AIP, cy=.05)), ('He', P_('cranmer', TG('amazed', 'HIS LETTER TO HENRY, 3 MAY'), BK('amazed', 'He was ', 'amazed', off=-.5), sfx='quill')), ('must', Kstat('But the king must have ', 'a good reason', bg=bgp('cranmer'), dim=.22, size=118))],
- 'L068': [(0, P_('four_backs', PLC('Westminster Hall', 'London, England'), TG_(.84, '12 MAY 1536', 'twelfth'), sfx='walla')), ('Smeaton', D_('four_backs', .19, .42, 2.0, BK('pleaded', 'Smeaton: ', 'guilty', off=.25), sfx='hush')), ('others', D_('four_backs', .62, .42, 1.6, BK("they'd", 'The others: ', 'not guilty'), sfx='walla')), ('All', D_('axe_turn', .36, .30, 1.7, BK('condemned', 'All four ', 'condemned'), sfx='swordring'))],
- 'L069': [(0, FA('L069', L, [('formality', 1, 'HER TRIAL WAS NOW', 'a formality', Y)])), ('How', P_('pawns_fall', BK('innocent', 'How could she be ', 'innocent?', off=-1.1), sfx='chess'))],
+ 'L068': [(0, P_('four_backs', PLC('Westminster Hall', 'London, England'), TG_(.84, '12 MAY 1536', 'twelfth'), sfx='walla')), ('Smeaton', M_('sm_break', BK('pleaded', 'Smeaton: ', 'guilty', off=.25), st=1.7, z=1.3, cx=.48, cy=.42, sfx='hush')), ('others', D_('four_backs', .62, .42, 1.6, BK("they'd", 'The others: ', 'not guilty'), sfx='walla')), ('All', D_('axe_turn', .36, .30, 1.7, BK('condemned', 'All four ', 'condemned'), sfx='swordring'))],
+ 'L069': [(0, FA('L069', L, [('formality', 1, 'HER TRIAL WAS NOW', 'a formality', Y)])), ('How', P_('pawns_fall', sfx='chess')), ('and', Kstat('How could she be ', 'innocent?', bg=bgp('pawns_fall'), dim=.24))],
  'L070': [(0, M_('hall_above', PLC('The great hall', 'Tower of London, England'), TG_(.84, '15 MAY 1536', 'fifteenth'), sfx='walla')), ('Around', Cnt('PEOPLE WATCHING', 2000, 'IN ONE HALL', 'two', pre='~', bg=bgp('hall_above'), dim=.2, dc=.8))],
  'L071': [(0, X26), ('same', P_('lords_curve', BK('arrested', 'The man who ', 'arrested her'), sfx='walla'))],
- 'L072': [(0, M_('a_deny', BK('denied', 'She ', 'denied it all'), sfx='hush')), ('and', P_('crowd_lean', BK('answer', 'An answer for ', 'every charge'), sfx='walla'))],
+ 'L072': [(0, M_('a_deny', BK('denied', 'She ', 'denied it all'), sfx='hush')), ('and', P_('crowd_lean', sfx='walla')), ('answer', Kstat('An answer for ', 'every charge', bg=bgp('crowd_lean'), dim=.24))],
  'L073': [(0, P_('lord_stands', sfx='hush')), ('Guilty', D_('seats_red', .16, .55, 1.7, BK('Guilty', '', 'Guilty.', off=.0, sz=190), sfx='drum')), (('Guilty', 2), D_('seats_red', .42, .5, 1.5, BKn(('Guilty', 2), '', 'Guilty.', 190), sfx='drum')), (('Guilty', 3), D_('seats_red', .5, .5, 1.02, BKn(('Guilty', 3), '', 'Guilty.', 230), sfx='drum'))],
  'L074': [(0, FA('L074', L, [('Twenty-six', 1, 'GUILTY', '26 times', RED)], 'red')), ('one', FA('L074', RT, [('one', 1, 'ONE OF THEM', 'nearly married her', Y)])), ('married', P_('young_hands', sfx='hush', focus=(.5, .5)))],
- 'L075': [(0, P_('glove_seat', TG(0.3, 'HENRY PERCY, EARL OF NORTHUMBERLAND'), BK('ill', 'Suddenly ', 'taken ill'), sfx='rustle'))],
+ 'L075': [(0, CARD('ai_percy', .3, 'SHE NEARLY MARRIED HIM', 'Henry ', 'Percy', [(.6, 'EARL OF NORTHUMBERLAND')], 'AI PICTURE: HIS SEAT', cy=.5)), ('Then', D_('glove_seat', .55, .60, 1.35, BK('ill', 'Suddenly ', 'taken ill'), sfx='rustle'))],
  'L076': [(0, M_('uncle_sentence', sfx='paper')), ('fire', D_('two_shadows', .28, .55, 1.7, BK('fire', 'By ', 'fire', off=.0), sfx='fire_on')), ('blade', D_('two_shadows', .76, .5, 1.7, BK('blade', 'Or by ', 'the blade', off=.0), sfx='sword'))],
  'L077': [(0, P_('george_trial', CHP('ai_george', 'GEORGE BOLEYN', 'HER BROTHER'), sfx='walla')), ('People', P_('coins', sfx='coins')), ('ten', Xodds)],
  'L078': [(0, Xfork)],
- 'L079': [('enjoying', 'CONT'), ('enjoying', M_('night_barge', PLC('The Thames', 'London, England'), z=1.4, cx=.45, cy=.4, st=1.4, sfx='waves')), ('ambassador', P_('chapuys_write', CHP('chapuys', 'CHAPUYS', 'THE AMBASSADOR'), sfx='quill')), ('river', P_('henry_laugh', BK('music', 'Music and ', 'ladies'), sfx='cheer'))],
- 'L080': [(0, P_('antlers', BK('cheerful', 'So ', 'cheerful'), sfx='fire_on'))],
+ 'L079': [('enjoying', 'CONT'), ('enjoying', M_('night_barge', PLC('The Thames', 'London, England'), z=1.4, cx=.45, cy=.4, st=1.4, sfx='waves')), ('ambassador', D_('chapuys_write', .47, .78, 2.2, CHP('chapuys', 'CHAPUYS', 'THE AMBASSADOR'), sfx='quill')), ('river', P_('henry_laugh', BK('music', 'Music and ', 'ladies'), sfx='cheer'))],
+ 'L080': [(0, P_('antlers', sfx='fire_on')), ('look', Kstat('He looked so ', 'cheerful', bg=bgp('antlers'), dim=.24))],
  'L081': [(0, P_('hats', TG(.2, '17 MAY 1536'), sfx='f_wind')), ('executed', M_('tower_hill', PLC('Tower Hill', 'Outside the Tower, London'), sfx='drum')), ('Her', D_('hats', .3, .62, 1.9, BK('first', 'Her brother ', 'first'), sfx='bell'))],
  'L082': [(0, P_('lute_rain', BK('last', 'One last ', 'chance'), sfx='rain_on')), ('This', D_('lute_rain', .42, .5, 1.8, TG('reported', 'AS REPORTED AT THE TIME'), sfx='hush'))],
  'L083': [(0, P_('sm_scaffold', SAY((0, 'Masters, ', 'I pray you all pray for me,'), (3.95, 'for I have ', 'deserved the death.')), AV('MARK SMEATON', 'HIS REPORTED LAST WORDS', 'ref_smeaton'), mv='dolly_out', focus=(.5, .4), sfx='hush'))],
  'L084': [(0, M_('a_glass', sfx='glass_soft')), ("Hasn't", Kstat("Hasn't he ", 'cleared my name?', bg=bgp('a_glass'), dim=.24, size=130, kick='WHAT SHE ASKED'))],
  'L085': [(0, P_('ring_off', sfx='pearl', focus=(.55, .6))), ('marriage', Kstat('The marriage: ', 'never valid', bg=bgp('ring_off'), dim=.24))],
  'L086': [(0, FA('L086', L, [('never', 1, 'IF SHE WAS', 'never his wife', Y)])), ('how', FA('L086', RT, [('cheated', 1, 'HOW COULD SHE', 'cheat on him?', RED)], 'warm', PRL(6, 'cheated'), [('cheated', 'motif:pearl', 'pearl')], ('cheated',)))],
- 'L087': [(0, P_('courtiers_floor', sfx='walla')), ("there's", D_('courtiers_floor', .7, .5, 1.7, BK('record', 'Nobody ', 'said a word'), sfx='hush'))],
+ 'L087': [(0, P_('courtiers_floor', sfx='walla')), ("there's", Kstat('No record of ', 'a protest', bg=bgp('courtiers_floor'), dim=.3, hit='hush'))],
  'L088': [(0, M_('henry_sign', BK('gift', "The king's ", 'gift', off=-.1), sfx='quill')), ('moved', Xwrit)],
  'L089': [(0, M_('swordsman_wait', BK('sword', 'By ', 'the sword'), sfx='sword')), ('A', M_('swordsman_road', TG('swordsman', 'THE SWORDSMAN: NAME NOT CERTAIN'), sfx='horse')), ('across', P_('ship_channel', PLC('The English Channel', 'Between France and England'), sfx='waves', mv='truck_right')), ('Most', Mcalais)],
- 'L090': [(0, Xback), ('before', M_('swordsman_wait', st=2.4, z=1.5, cx=.6, cy=.6, sfx='sword'))],
+ 'L090': [(0, D_('calendar_wheel', .5, .5, 1.5, sfx='tick_big')), ('Calais', Xback), ('before', M_('swordsman_wait', st=2.4, z=1.5, cx=.6, cy=.6, sfx='sword'))],
  'L091': [(0, FA('L091', L, [('first', 1, 'FIRST', 'the death', RED)], 'red')), ('The', FA('L091', RT, [('verdict', 1, 'THEN', 'the verdict', Y)], 'red', punch=('catch',)))],
- 'L092': [(0, P_('door_dawn', BK('two', 'Two ', 'days'), sfx='door')), ('say', D_('door_dawn', .62, .45, 1.7, sfx='hush'))],
+ 'L092': [(0, Kstat('She had ', 'two days', bg=bgp('door_dawn'), dim=.24)), ('to', P_('door_dawn', sfx='door')), ('say', D_('door_dawn', .62, .45, 1.7, sfx='hush'))],
  'L093': [('They', 'CONT'), ('They', M_('a_wait', BK('wait', 'Wait ', 'another day'), sfx='hush'))],
  'L094': [(0, P_('sacrament', BK('sworn', 'She had ', 'sworn it'), sfx='bell')), ('twice', D_('sacrament', .6, .45, 1.8, BK('twice', '', 'Twice.', off=.0), sfx='hush')), ("she'd", Kstat('Never once ', 'unfaithful', bg=bgp('sacrament'), dim=.24, kick='WHAT SHE SWORE'))],
  'L095': [(0, FA('L095', L, [('hell', 1, 'A LIE THERE MEANT', 'hell', RED)], 'cold', PIC('silver_plate', 'meant'), [('meant', 'photo', 'paper_pin')])), ('I', FA('L095', RT, [], 'cold'))],
- 'L096': [(0, M_('walk_out', PLC('Inside the Tower', 'London, 19 May 1536'), sfx='steps_soft')), ('About', P_('crowd_green', BK('thousand', 'About ', '1,000 people'), sfx='walla', mv='truck_right'))],
+ 'L096': [(0, M_('walk_out', PLC('Inside the Tower', 'London, 19 May 1536'), sfx='steps_soft')), ('in', M_('walk_out', st=1.2, z=1.9, cx=.50, cy=.62, sfx='hush')), ('About', P_('crowd_green', BK('thousand', 'About ', '1,000 people'), sfx='walla', mv='truck_right'))],
  'L097': [(0, P_('a_speech_wide', SAY((0, 'Good Christian people, ... ', ''), ('I', 'I am come hither ', 'to accuse no man.')), AV('ANNE', "HALL'S CHRONICLE, SHORTENED"), mv='crane_up', focus=(.62, .4), sfx='hush'))],
  'L098': [(0, Kstat('She could have ', 'cursed him', bg=bgp('crowd_green'), dim=.26)), ('But', P_('child_pearl', BK('two', 'Elizabeth: ', 'two years old'), sfx='pearl')), ('So', D_('a_speech_wide', .64, .34, 1.9, BK('praised', 'So she ', 'praised him'), sfx='hush'))],
- 'L099': [(0, P_('a_mercy', SAY((0, 'I pray God save the king, ', ''), ('for', 'for a gentler nor a more merciful prince ', ''), ('was', '', 'was there never.')), AV('ANNE', "HALL'S CHRONICLE, SHORTENED"), sfx='hush'))],
+ 'L099': [(0, P_('a_mercy', SAY((0, 'I pray God save the king,', '')), AV('ANNE', "HALL'S CHRONICLE, SHORTENED"), sfx='hush')), ('for', P_('king_alone', SAY((0, 'for a gentler nor a more merciful prince ', ''), ('was', '', 'was there never.')), AV('ANNE', "HALL'S CHRONICLE, SHORTENED"), sfx='hush'))],
  'L100': [(0, P_('straw_boards', sfx='f_wind')), ('She', P_('hem', sfx='rustle')), ('and', M_('blindfold', sfx='hush'))],
  'L101': [(0, P_('prayer_hands', sfx='hush')), ('over', M_('crowd_kneel', sfx='rustle'))],
- 'L102': [(0, M_('steel_straw', st=.05, sfx='rustle')), ('hidden', D_('steel_straw', .70, .72, 1.8, sfx='swordring'))],
- 'L103': [(0, D_('straw_boards', .5, .62, 1.7, sfx='f_wind')), ('sword', M_('turn_head', st=.05, sfx='hush'))],
+ 'L102': [(0, M_('steel_straw', TG(.5, 'ONE OLD CHRONICLE'), st=.05, sfx='rustle')), ('hidden', D_('steel_straw', .70, .72, 1.8, sfx='swordring'))],
+ 'L103': [(0, D_('straw_boards', .5, .62, 1.7, sfx='f_wind')), ('sword', M_('turn_head', st=.5, sfx='hush'))],
  'L104': [(0, M_('birds', st=.05, sfx='crow'))],
- 'L105': [(0, P_('prayer_book', sfx='f_wind')), ('Her', P_('arrow_chest', BK('chest', 'An old ', 'arrow chest'), sfx='wood_thud', focus=(.5, .55)))],
+ 'L105': [(0, P_('prayer_book', sfx='f_wind')), ('Her', P_('arrow_chest', sfx='wood_thud', focus=(.5, .55))), ('old', D_('arrow_chest', .42, .55, 1.6, BK('chest', 'An old ', 'arrow chest'), sfx='hush'))],
  'L106': [(0, FA('L106', L, [('sword', 1, 'HE REMEMBERED', 'the sword', Y)], 'cold')), ('Nobody', FA('L106', RT, [('this', 1, 'NOBODY REMEMBERED', 'a coffin', RED)], 'cold', PIC('candle_out', 'Nobody'), [('Nobody', 'photo', 'paper_pin')]))],
  'L107': [(0, P_('two_chairs', BK('wanted', 'Who ', 'wanted this?'), sfx='f_wind')), ('And', D_('two_chairs', .72, .55, 1.8, BK('pen', 'Who only held ', 'the pen?'), sfx='hush'))],
  'L108': [(0, P_('jane_ring', TG('next', 'THE NEXT DAY', 'red'), sfx='pearl')), ('They', Xwed)],
- 'L109': [(0, P_('bishop_light', BK('against', 'The case against ', 'Cromwell'), sfx='chess', focus=(.62, .5)))],
+ 'L109': [(0, M_('crom_enter', BK('against', 'The case against ', 'Cromwell'), st=2.4, z=1.6, cx=.52, cy=.30, sfx='chess'))],
  'L110': [(0, P_('crom_chapuys', CHP('chapuys', 'CHAPUYS', 'THE AMBASSADOR'), sfx='hush')), ('thought', board(1, 0, ['planned']))],
  'L111': [(0, P_('letter_stack', sfx='paper')), ('house', board(3, 0, ['house', 'desk']))],
  'L112': [(0, P_('king_shadow', BK('else', 'But he said ', 'more'), sfx='chess')), ('king', board(3, 1, ['given']))],
- 'L113': [(0, P_('three_objects', BK('abroad', 'On ', 'his own?'), sfx='sword')), (('Would', 2), D_('three_objects', .35, .62, 1.8, sfx='hush')), ('uncle', board(3, 3, [.05, 'judge']))],
- 'L114': [(0, P_('red_paper', BK('wrong', 'Wrong dates. ', 'Nobody cared.'), sfx='paper')), ('The', Kstat('The only reader was ', 'the king', bg=bgp('red_paper'), dim=.22))],
+ 'L113': [(0, M_('swordsman_road', st=.9, z=1.45, cx=.55, cy=.5, sfx='horse')), ('on', P_('three_objects', BK('own', 'On ', 'his own?'), sfx='sword')), (('Would', 2), D_('three_objects', .35, .62, 1.8, sfx='hush')), ('uncle', board(3, 3, [.05, 'judge']))],
+ 'L114': [(0, P_('red_paper', BK('wrong', 'Nobody seemed ', 'worried'), sfx='paper')), ('The', Kstat('The reader who mattered: ', 'the king', bg=bgp('red_paper'), dim=.22, size=116))],
  'L115': [(0, FA('L115', L, [('argue', 1, 'HISTORIANS', 'still argue', Y)])), ('My', FA('L115', RT, [('trap', 1, 'CROMWELL', 'built the trap', Y)], 'warm', PIC('king_alone', 'trap'), [('trap', 'photo', 'paper_pin')])), ('but', FA('L115', L, [('ordered', 1, 'HENRY', 'ordered her death', RED)], 'red', punch=('ordered',)))],
  'L116': [(0, M_('crom_fall', BK('lost', 'Cromwell ', 'falls too'), sfx='gate')), ('Same', Xtwo)],
  'L117': [(0, P_('wedding_bells', TG(.2, '28 JULY 1540'), BK('another', 'Yet another ', 'wife', off=-.2), sfx='bell'))],
  'L118': [(0, D_('jane_ring', .42, .45, 1.7, BK('son', 'The son he ', 'wanted'), sfx='hush')), ('Jane', CARD('ai_edward', .25, "JANE'S SON", 'Edward ', 'the Sixth', [('nine', 'KING AT 9'), ('fifteen', 'DEAD AT 15')], AIP, cy=.05)), ('dead', P_('edward', sfx='blow'))],
  'L119': [(0, P_('pearl_open', BK('girl', 'The crown came to ', 'the girl'), sfx='pearl')), ('been', D_('pearl_open', .5, .58, 1.8, BK('disappointment', 'The ', 'disappointment'), sfx='glow'))],
  'L120': [(0, Cnt('ELIZABETH RULED ENGLAND', 44, 'YEARS', 'forty-four', bg=bgp('elizabeth_back'), dim=.26, dc=.8)), ('Elizabeth', A_('armada', 'THE ARMADA PORTRAIT, ' + WC, BK('First', '', 'Elizabeth the First', off=-.3), f=(.5, .28), sfx='glow'))],
- 'L121': [(0, FA('L121', L, [('wanted', 1, 'HE WANTED', 'a son', Y)])), ("She'd", FA('L121', RT, [('greatest', 1, 'SHE GAVE HIM', 'his greatest heir', RED)], 'red', PIC('necklace', 'already'), [('already', 'motif:pearl', 'pearl')], ('greatest',)))],
+ 'L121': [(0, FA('L121', L, [])), ('because', Kstat('Because he wanted ', 'a son', bg=bgp('cradles'), dim=.24)), ("She'd", FA('L121', RT, [('greatest', 1, 'SHE GAVE HIM', 'his greatest heir', RED)], 'red', PIC('necklace', 'already'), [('already', 'motif:pearl', 'pearl')], ('greatest',)))],
  'L122': [(0, FA('L122', L, [('verdict', 1, 'SO,', 'the verdict', Y)], punch=('verdict',)))],
- 'L123': [(0, Xindex), ('She', D_('henry_stare', .46, .40, 1.5, BK('wife', 'She was ', 'his wife'), sfx='hush')), ('sent', D_('sword_table', .55, .62, 1.7, BK('swordsman', 'He had sent for ', 'the swordsman', off=-.4), sfx='sword'))],
- 'L124': [(0, FA('L124', L, [('twenty-six', 1, 'YOU ARE ONE OF', 'the 26 lords', Y)], 'warm', PIC('scale', 'Henry'), [('Henry', 'photo', 'paper_pin')])), ('would', FA('L124', RT, [('guilty', 1, 'WOULD YOU HAVE SAID', 'guilty?', RED), ('Tell', 1, 'TELL ME', 'in the comments', Y)], 'red', punch=('guilty',)))],
+ 'L123': [(0, Xindex), ('She', M_('henry_stare', BK('wife', 'She was ', 'his wife'), st=2.0, z=1.4, cx=.46, cy=.40, sfx='hush')), ('sent', D_('sword_case', .40, .40, 1.45, BK('swordsman', 'He had sent for ', 'the swordsman', off=-.4), sfx='sword'))],
+ 'L124': [(0, FA('L124', L, [('twenty-six', 1, 'YOU ARE ONE OF', 'the 26 lords', Y)], 'warm', PIC('scale', 'Henry'), [('Henry', 'photo', 'paper_pin')])), ('waiting', Kstat('The king ', 'is waiting', bg=bgp('scale'), dim=.24)), ('would', FA('L124', RT, [('guilty', 1, 'WOULD YOU HAVE SAID', 'guilty?', RED), ('Tell', 1, 'TELL ME', 'in the comments', Y)], 'red', punch=('guilty',)))],
  'L125': [(0, FA('L125', L, [('feared', 1, 'NEXT: THE MOST', 'feared man', Y)])), ('dies', M_('tease_attila', BK('wedding', 'His ', 'wedding night'), sfx='fire_on')), ('Attila', FA('L125', RT, [('Attila', 1, 'NEXT', 'Attila the Hun', RED)], 'red', punch=('Attila',)))],
 }

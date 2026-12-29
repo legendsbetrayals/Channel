@@ -16,7 +16,7 @@ for i in sorted(want):
 print(sorted(want), J, sum(b - a for a, b in J), flush=True)
 def go(j):
     a, b = j; o = f'/home/claude/v53/rd/q_{a}_{b}.mp4'; t = o.replace('q_', 'tmp_q_')
-    r = sp.run(['python3', 'make53.py', str(a / 30), str(b / 30), t], capture_output=True, text=True); assert r.returncode == 0, r.stderr[-600:]
+    r = sp.run(['python3', 'make53.py', str((a + .2) / 30), str((b + .2) / 30), t], capture_output=True, text=True); assert r.returncode == 0, r.stderr[-600:]
     import cv2, os; n = int(cv2.VideoCapture(t).get(7)); assert n == b - a, (j, n); os.replace(t, o); print('ok', j, flush=True)
 if '--list' not in sys.argv:
     with ThreadPoolExecutor(3) as ex: list(ex.map(go, J))

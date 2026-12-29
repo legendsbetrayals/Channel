@@ -19,5 +19,7 @@ for l, (a, b) in sorted(((k, v) for k, v in T.items() if k in C or k in Q), key=
         if len(s) > 42: k = min((abs(len(' '.join(w[i:m])) - len(s) / 2), m) for m in range(i + 1, j))[1]; s = ' '.join(w[i:k]) + '\n' + ' '.join(w[k:j])
         out.append([max(a, t[i]), min(b, t[j]) if j < len(w) else b, s]); i = j
 for x, y in zip(out, out[1:]): x[1] = min(max(x[1], x[0] + .8), y[0])
+for x in out:                                   # Smeaton's second half is shown in writing only: the captions carry it too
+    if 'pray for me,' in x[2]: x[2] = '[Mark Smeaton] Masters, I pray you all\npray for me, [on screen] for I have\ndeserved the death.'; x[1] += 1.2
 US = lambda s: s.replace('avour', 'avor').replace('entre', 'enter').replace('umour', 'umor').replace('onour', 'onor')   # US spelling in the captions
 open(sys.argv[1], 'w').write(US('\n'.join(f'{n}\n{f(a)} --> {f(b)}\n{s}\n' for n, (a, b, s) in enumerate(out, 1)))); print(len(out), 'captions, shortest %.2f s, last end %.1f' % (min(b - a for a, b, _ in out), out[-1][1]))
