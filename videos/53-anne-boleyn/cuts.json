@@ -1,0 +1,3038 @@
+{
+ "L002": {
+  "src": "vo53",
+  "text": "The Tower of London, May, fifteen thirty-six. The Queen of England puts her hands round her own throat, and laughs.",
+  "pieces": [
+   [
+    0.15,
+    3.99
+   ],
+   [
+    4.66,
+    8.115
+   ],
+   [
+    8.47,
+    9.465
+   ]
+  ],
+  "edges": [
+   [
+    0.15,
+    3.9,
+    0.09
+   ],
+   [
+    4.66,
+    8.025,
+    0.09
+   ],
+   [
+    8.47,
+    9.375,
+    0.09
+   ]
+  ]
+ },
+ "L004": {
+  "src": "vo53",
+  "text": "At the start of this month, she was sitting beside the king at a tournament.",
+  "pieces": [
+   [
+    9.755,
+    14.76
+   ]
+  ],
+  "edges": [
+   [
+    9.755,
+    14.67,
+    0.09
+   ]
+  ]
+ },
+ "L005": {
+  "src": "vo53",
+  "text": "This is the man who broke with the Pope, and split his own country in two, to marry her.",
+  "pieces": [
+   [
+    15.13,
+    21.93
+   ]
+  ],
+  "edges": [
+   [
+    15.13,
+    21.84,
+    0.09
+   ]
+  ]
+ },
+ "L007": {
+  "src": "vo53",
+  "text": "Anne Boleyn came home from the French court clever, stylish, and hard to impress.",
+  "pieces": [
+   [
+    22.265,
+    25.925
+   ],
+   [
+    26.235,
+    29.88
+   ]
+  ],
+  "edges": [
+   [
+    22.265,
+    25.835,
+    0.09
+   ],
+   [
+    26.235,
+    29.79,
+    0.09
+   ]
+  ]
+ },
+ "L008": {
+  "src": "vo53",
+  "text": "King Henry already had a wife, Catherine of Aragon. What he didn't have, after almost twenty years, was a living son.",
+  "pieces": [
+   [
+    30.255,
+    33.325
+   ],
+   [
+    33.765,
+    35.2
+   ],
+   [
+    35.58,
+    39.595
+   ]
+  ],
+  "edges": [
+   [
+    30.255,
+    33.235,
+    0.09
+   ],
+   [
+    33.765,
+    35.11,
+    0.09
+   ],
+   [
+    35.58,
+    39.505,
+    0.09
+   ]
+  ]
+ },
+ "L009": {
+  "src": "vo53",
+  "text": "He wanted Anne as his mistress. She said no.",
+  "pieces": [
+   [
+    39.845,
+    42.18
+   ],
+   [
+    42.62,
+    44.08
+   ]
+  ],
+  "edges": [
+   [
+    39.845,
+    42.09,
+    0.09
+   ],
+   [
+    42.62,
+    43.99,
+    0.09
+   ]
+  ]
+ },
+ "L010": {
+  "src": "vo53",
+  "text": "So he promised her the crown instead, and asked the Pope to cancel his marriage. The Pope wouldn't do it.",
+  "pieces": [
+   [
+    44.44,
+    47.22
+   ],
+   [
+    47.59,
+    51.26
+   ],
+   [
+    51.755,
+    53.56
+   ]
+  ],
+  "edges": [
+   [
+    44.44,
+    47.13,
+    0.09
+   ],
+   [
+    47.59,
+    51.17,
+    0.09
+   ],
+   [
+    51.755,
+    53.47,
+    0.09
+   ]
+  ]
+ },
+ "L012": {
+  "src": "vo53",
+  "text": "He made himself head of the Church in England. He took the monasteries' power, and later their land.",
+  "pieces": [
+   [
+    53.945,
+    57.93
+   ],
+   [
+    58.23,
+    62.44
+   ]
+  ],
+  "edges": [
+   [
+    53.945,
+    57.84,
+    0.09
+   ],
+   [
+    58.23,
+    62.35,
+    0.09
+   ]
+  ]
+ },
+ "L013": {
+  "src": "vo53",
+  "text": "Men who refused to accept it were executed. One of them was his own old friend.",
+  "pieces": [
+   [
+    62.835,
+    66.96
+   ],
+   [
+    67.78,
+    71.16
+   ]
+  ],
+  "edges": [
+   [
+    62.835,
+    66.87,
+    0.09
+   ],
+   [
+    67.78,
+    71.07,
+    0.09
+   ]
+  ]
+ },
+ "L014": {
+  "src": "vo53",
+  "text": "In fifteen thirty-three, Anne was crowned queen. She was expecting a child, and everyone had promised the king a boy.",
+  "pieces": [
+   [
+    71.525,
+    75.205
+   ],
+   [
+    75.855,
+    81.18
+   ]
+  ],
+  "edges": [
+   [
+    71.525,
+    75.115,
+    0.09
+   ],
+   [
+    75.855,
+    81.09,
+    0.09
+   ]
+  ]
+ },
+ "L015": {
+  "src": "vo53",
+  "text": "It was a girl.",
+  "pieces": [
+   [
+    81.455,
+    82.895
+   ]
+  ],
+  "edges": [
+   [
+    81.455,
+    82.805,
+    0.09
+   ]
+  ]
+ },
+ "L016": {
+  "src": "vo53",
+  "text": "They called her Elizabeth, and she isn't finished with this story.",
+  "pieces": [
+   [
+    83.125,
+    86.84
+   ]
+  ],
+  "edges": [
+   [
+    83.125,
+    86.75,
+    0.09
+   ]
+  ]
+ },
+ "L017": {
+  "src": "vo53",
+  "text": "Henry had broken with Rome for a son. She'd given him a girl.",
+  "pieces": [
+   [
+    87.245,
+    89.965
+   ],
+   [
+    90.485,
+    91.97
+   ]
+  ],
+  "edges": [
+   [
+    87.245,
+    89.875,
+    0.09
+   ],
+   [
+    90.485,
+    91.88,
+    0.09
+   ]
+  ]
+ },
+ "L018": {
+  "src": "vo53",
+  "text": "In January of fifteen thirty-six, everything turned at once. Old Queen Catherine died, and Henry had a bad fall from his horse.",
+  "pieces": [
+   [
+    92.265,
+    97.15
+   ],
+   [
+    97.665,
+    100.0
+   ],
+   [
+    100.24,
+    103.36
+   ]
+  ],
+  "edges": [
+   [
+    92.265,
+    97.06,
+    0.09
+   ],
+   [
+    97.665,
+    99.91,
+    0.09
+   ],
+   [
+    100.24,
+    103.27,
+    0.09
+   ]
+  ]
+ },
+ "L019": {
+  "src": "vo53",
+  "text": "Days later, on the day Catherine was buried, Anne lost a baby. It seemed to be a boy.",
+  "pieces": [
+   [
+    103.735,
+    108.88
+   ],
+   [
+    109.345,
+    111.025
+   ]
+  ],
+  "edges": [
+   [
+    103.735,
+    108.79,
+    0.09
+   ],
+   [
+    109.345,
+    110.935,
+    0.09
+   ]
+  ]
+ },
+ "L020": {
+  "src": "vo53",
+  "text": "An ambassador picked up a secret. Henry had told someone, in confidence, that he'd been tricked into this marriage by witchcraft.",
+  "pieces": [
+   [
+    111.315,
+    114.43
+   ],
+   [
+    115.065,
+    122.615
+   ]
+  ],
+  "edges": [
+   [
+    111.315,
+    114.34,
+    0.09
+   ],
+   [
+    115.065,
+    122.525,
+    0.09
+   ]
+  ]
+ },
+ "L022": {
+  "src": "vo53",
+  "text": "His eye had moved on as well, to one of Anne's own ladies. Her name was Jane Seymour.",
+  "pieces": [
+   [
+    123.015,
+    125.885
+   ],
+   [
+    126.235,
+    128.635
+   ],
+   [
+    129.135,
+    131.795
+   ]
+  ],
+  "edges": [
+   [
+    123.015,
+    125.795,
+    0.09
+   ],
+   [
+    126.235,
+    128.545,
+    0.09
+   ],
+   [
+    129.135,
+    131.705,
+    0.09
+   ]
+  ]
+ },
+ "L023": {
+  "src": "vo53",
+  "text": "And Anne had made another enemy: Thomas Cromwell, the king's chief minister, the man who got things done.",
+  "pieces": [
+   [
+    132.075,
+    134.68
+   ],
+   [
+    134.97,
+    140.1
+   ]
+  ],
+  "edges": [
+   [
+    132.075,
+    134.59,
+    0.09
+   ],
+   [
+    134.97,
+    140.01,
+    0.09
+   ]
+  ]
+ },
+ "L024": {
+  "src": "vo53",
+  "text": "They'd once been allies. Now they were fighting over money and power.",
+  "pieces": [
+   [
+    140.34,
+    142.195
+   ],
+   [
+    142.69,
+    145.595
+   ]
+  ],
+  "edges": [
+   [
+    140.34,
+    142.105,
+    0.09
+   ],
+   [
+    142.69,
+    145.505,
+    0.09
+   ]
+  ]
+ },
+ "L025": {
+  "src": "vo53",
+  "text": "She told him she'd like to see his head off his shoulders. He told that story himself.",
+  "pieces": [
+   [
+    145.84,
+    150.615
+   ],
+   [
+    151.25,
+    153.415
+   ]
+  ],
+  "edges": [
+   [
+    145.84,
+    150.525,
+    0.09
+   ],
+   [
+    151.25,
+    153.325,
+    0.09
+   ]
+  ]
+ },
+ "L027": {
+  "src": "vo53",
+  "text": "To bring down a queen, he'd need a crime. And he'd need somebody to confess to it.",
+  "pieces": [
+   [
+    153.7,
+    156.785
+   ],
+   [
+    157.26,
+    160.89
+   ]
+  ],
+  "edges": [
+   [
+    153.7,
+    156.695,
+    0.09
+   ],
+   [
+    157.26,
+    160.8,
+    0.09
+   ]
+  ]
+ },
+ "L028": {
+  "src": "vo53",
+  "text": "On April twenty-fourth, the government quietly set up a special court to look into treason. It named no suspects.",
+  "pieces": [
+   [
+    161.125,
+    162.975
+   ],
+   [
+    163.42,
+    170.07
+   ]
+  ],
+  "edges": [
+   [
+    161.125,
+    162.885,
+    0.09
+   ],
+   [
+    163.42,
+    169.98,
+    0.09
+   ]
+  ]
+ },
+ "L029": {
+  "src": "vo53",
+  "text": "Six days later, Cromwell invited a young court musician to his house. Mark Smeaton. He probably thought he was there to play.",
+  "pieces": [
+   [
+    170.385,
+    178.075
+   ],
+   [
+    178.825,
+    181.21
+   ]
+  ],
+  "edges": [
+   [
+    170.385,
+    177.985,
+    0.09
+   ],
+   [
+    178.825,
+    181.12,
+    0.09
+   ]
+  ]
+ },
+ "L030": {
+  "src": "vo53",
+  "text": "He was questioned for about a day. One later story says a knotted rope was twisted round his head. It may not be true.",
+  "pieces": [
+   [
+    181.575,
+    182.84
+   ],
+   [
+    183.15,
+    185.005
+   ],
+   [
+    185.61,
+    191.59
+   ]
+  ],
+  "edges": [
+   [
+    181.575,
+    182.75,
+    0.09
+   ],
+   [
+    183.15,
+    184.915,
+    0.09
+   ],
+   [
+    185.61,
+    191.5,
+    0.09
+   ]
+  ]
+ },
+ "L031": {
+  "src": "vo53",
+  "text": "What we know is what he said at the end of it. He said he'd slept with the queen.",
+  "pieces": [
+   [
+    191.93,
+    195.465
+   ],
+   [
+    196.02,
+    198.66
+   ]
+  ],
+  "edges": [
+   [
+    191.93,
+    195.375,
+    0.09
+   ],
+   [
+    196.02,
+    198.57,
+    0.09
+   ]
+  ]
+ },
+ "L033": {
+  "src": "vo53",
+  "text": "The next day was May Day. Henry and Anne watched the jousting at Greenwich together.",
+  "pieces": [
+   [
+    198.91,
+    201.46
+   ],
+   [
+    201.93,
+    207.84
+   ]
+  ],
+  "edges": [
+   [
+    198.91,
+    201.37,
+    0.09
+   ],
+   [
+    201.93,
+    207.75,
+    0.09
+   ]
+  ]
+ },
+ "L034": {
+  "src": "vo53",
+  "text": "Suddenly the king stood up, left without a word, and rode to London. Hardly anyone watching knew why.",
+  "pieces": [
+   [
+    208.21,
+    210.035
+   ],
+   [
+    210.565,
+    212.28
+   ],
+   [
+    212.59,
+    213.985
+   ],
+   [
+    214.42,
+    216.835
+   ]
+  ],
+  "edges": [
+   [
+    208.21,
+    209.945,
+    0.09
+   ],
+   [
+    210.565,
+    212.19,
+    0.09
+   ],
+   [
+    212.59,
+    213.895,
+    0.09
+   ],
+   [
+    214.42,
+    216.745,
+    0.09
+   ]
+  ]
+ },
+ "L035": {
+  "src": "vo53",
+  "text": "She never saw him again.",
+  "pieces": [
+   [
+    217.04,
+    218.835
+   ]
+  ],
+  "edges": [
+   [
+    217.04,
+    218.745,
+    0.09
+   ]
+  ]
+ },
+ "L036": {
+  "src": "vo53",
+  "text": "Riding with him was one of his oldest friends, Henry Norris. The king asked him if he was sleeping with the queen.",
+  "pieces": [
+   [
+    219.165,
+    222.25
+   ],
+   [
+    222.6,
+    223.68
+   ],
+   [
+    224.31,
+    229.35
+   ]
+  ],
+  "edges": [
+   [
+    219.165,
+    222.16,
+    0.09
+   ],
+   [
+    222.6,
+    223.59,
+    0.09
+   ],
+   [
+    224.31,
+    229.26,
+    0.09
+   ]
+  ]
+ },
+ "L037": {
+  "src": "vo53",
+  "text": "By one account, he offered Norris a pardon if he'd confess. Norris swore that she was innocent.",
+  "pieces": [
+   [
+    229.695,
+    234.275
+   ],
+   [
+    234.44,
+    237.495
+   ]
+  ],
+  "edges": [
+   [
+    229.695,
+    234.185,
+    0.09
+   ],
+   [
+    234.44,
+    237.405,
+    0.09
+   ]
+  ]
+ },
+ "L038": {
+  "src": "vo53",
+  "text": "He was in the Tower the next morning.",
+  "pieces": [
+   [
+    237.795,
+    239.625
+   ],
+   [
+    240.015,
+    241.45
+   ]
+  ],
+  "edges": [
+   [
+    237.795,
+    239.535,
+    0.09
+   ],
+   [
+    240.015,
+    241.36,
+    0.09
+   ]
+  ]
+ },
+ "L039": {
+  "src": "vo53",
+  "text": "On May second, they came for her. Her own uncle led them.",
+  "pieces": [
+   [
+    241.77,
+    242.935
+   ],
+   [
+    243.32,
+    244.855
+   ],
+   [
+    245.26,
+    247.085
+   ]
+  ],
+  "edges": [
+   [
+    241.77,
+    242.845,
+    0.09
+   ],
+   [
+    243.32,
+    244.765,
+    0.09
+   ],
+   [
+    245.26,
+    246.995,
+    0.09
+   ]
+  ]
+ },
+ "L041": {
+  "src": "vo53",
+  "text": "They took her up the Thames in daylight, where everyone could see.",
+  "pieces": [
+   [
+    247.29,
+    249.28
+   ],
+   [
+    249.595,
+    250.595
+   ],
+   [
+    250.99,
+    252.9
+   ]
+  ],
+  "edges": [
+   [
+    247.29,
+    249.19,
+    0.09
+   ],
+   [
+    249.595,
+    250.505,
+    0.09
+   ],
+   [
+    250.99,
+    252.81,
+    0.09
+   ]
+  ]
+ },
+ "L042": {
+  "src": "vo53",
+  "text": "At the Tower she met the man in charge of it, Sir William Kingston. He wrote down almost everything she said.",
+  "pieces": [
+   [
+    253.25,
+    258.525
+   ],
+   [
+    259.28,
+    262.66
+   ]
+  ],
+  "edges": [
+   [
+    253.25,
+    258.435,
+    0.09
+   ],
+   [
+    259.28,
+    262.57,
+    0.09
+   ]
+  ]
+ },
+ "L043": {
+  "src": "vo53",
+  "text": "That's why we can still hear her. She asked him a question.",
+  "pieces": [
+   [
+    262.98,
+    265.475
+   ],
+   [
+    265.59,
+    267.325
+   ]
+  ],
+  "edges": [
+   [
+    262.98,
+    265.385,
+    0.09
+   ],
+   [
+    265.59,
+    267.235,
+    0.09
+   ]
+  ]
+ },
+ "L045": {
+  "src": "vo53",
+  "text": "\"No,\" he told her. \"You'll stay in the rooms you had before your coronation.\"",
+  "pieces": [
+   [
+    267.67,
+    268.205
+   ],
+   [
+    268.51,
+    269.475
+   ],
+   [
+    269.61,
+    273.0
+   ]
+  ],
+  "edges": [
+   [
+    267.67,
+    268.115,
+    0.09
+   ],
+   [
+    268.51,
+    269.385,
+    0.09
+   ],
+   [
+    269.61,
+    272.91,
+    0.09
+   ]
+  ]
+ },
+ "L047": {
+  "src": "vo53",
+  "text": "She went down on her knees and wept. And then she started to laugh.",
+  "pieces": [
+   [
+    273.27,
+    276.095
+   ],
+   [
+    276.61,
+    278.755
+   ]
+  ],
+  "edges": [
+   [
+    273.27,
+    276.005,
+    0.09
+   ],
+   [
+    276.61,
+    278.665,
+    0.09
+   ]
+  ]
+ },
+ "L048": {
+  "src": "vo53",
+  "text": "Then she asked him the question that mattered.",
+  "pieces": [
+   [
+    279.045,
+    280.63
+   ],
+   [
+    280.98,
+    282.56
+   ],
+   [
+    282.95,
+    283.84
+   ]
+  ],
+  "edges": [
+   [
+    279.045,
+    280.54,
+    0.09
+   ],
+   [
+    280.98,
+    282.47,
+    0.09
+   ],
+   [
+    282.95,
+    283.75,
+    0.09
+   ]
+  ]
+ },
+ "L051": {
+  "src": "vo53",
+  "text": "She laughed at that too.",
+  "pieces": [
+   [
+    284.2,
+    285.96
+   ]
+  ],
+  "edges": [
+   [
+    284.2,
+    285.87,
+    0.09
+   ]
+  ]
+ },
+ "L052": {
+  "src": "vo53",
+  "text": "And she talked. Alone and terrified, she went over old jokes and flirtations, trying to guess what they had on her.",
+  "pieces": [
+   [
+    286.26,
+    288.055
+   ],
+   [
+    288.495,
+    290.22
+   ],
+   [
+    290.39,
+    296.48
+   ]
+  ],
+  "edges": [
+   [
+    286.26,
+    287.965,
+    0.09
+   ],
+   [
+    288.495,
+    290.13,
+    0.09
+   ],
+   [
+    290.39,
+    296.39,
+    0.09
+   ]
+  ]
+ },
+ "L053": {
+  "src": "vo53",
+  "text": "One of them was a joke she'd made to Henry Norris, a few days before.",
+  "pieces": [
+   [
+    296.88,
+    297.94
+   ],
+   [
+    298.27,
+    301.155
+   ],
+   [
+    301.55,
+    302.845
+   ]
+  ],
+  "edges": [
+   [
+    296.88,
+    297.85,
+    0.09
+   ],
+   [
+    298.27,
+    301.065,
+    0.09
+   ],
+   [
+    301.55,
+    302.755,
+    0.09
+   ]
+  ]
+ },
+ "L055": {
+  "src": "vo53",
+  "text": "It was a silly thing to say. But imagining the king's death was treason. And Kingston sent every word to Cromwell.",
+  "pieces": [
+   [
+    303.13,
+    305.15
+   ],
+   [
+    305.885,
+    309.12
+   ],
+   [
+    309.615,
+    312.675
+   ]
+  ],
+  "edges": [
+   [
+    303.13,
+    305.06,
+    0.09
+   ],
+   [
+    305.885,
+    309.03,
+    0.09
+   ],
+   [
+    309.615,
+    312.585,
+    0.09
+   ]
+  ]
+ },
+ "L057": {
+  "src": "vo53",
+  "text": "There was one thing nobody in that court seems to have checked. The calendar.",
+  "pieces": [
+   [
+    312.98,
+    316.475
+   ],
+   [
+    317.01,
+    317.92
+   ]
+  ],
+  "edges": [
+   [
+    312.98,
+    316.445,
+    0.03
+   ],
+   [
+    317.01,
+    317.83,
+    0.09
+   ]
+  ]
+ },
+ "L058": {
+  "src": "vo53",
+  "text": "Within about a week, five men were locked up and accused with her. One of them was her own brother, George.",
+  "pieces": [
+   [
+    318.125,
+    319.615
+   ],
+   [
+    319.98,
+    323.005
+   ],
+   [
+    323.5,
+    326.345
+   ]
+  ],
+  "edges": [
+   [
+    318.125,
+    319.525,
+    0.09
+   ],
+   [
+    319.98,
+    322.915,
+    0.09
+   ],
+   [
+    323.5,
+    326.255,
+    0.09
+   ]
+  ]
+ },
+ "L059": {
+  "src": "vo53",
+  "text": "The charge sheet said she'd slept with all five, and plotted to kill the king.",
+  "pieces": [
+   [
+    326.73,
+    331.105
+   ],
+   [
+    331.425,
+    334.09
+   ]
+  ],
+  "edges": [
+   [
+    326.73,
+    331.015,
+    0.09
+   ],
+   [
+    331.425,
+    334.0,
+    0.09
+   ]
+  ]
+ },
+ "L060": {
+  "src": "vo53",
+  "text": "It gave dates and places. About twenty of them.",
+  "pieces": [
+   [
+    334.385,
+    336.72
+   ],
+   [
+    337.3,
+    338.965
+   ]
+  ],
+  "edges": [
+   [
+    334.385,
+    336.63,
+    0.09
+   ],
+   [
+    337.3,
+    338.875,
+    0.09
+   ]
+  ]
+ },
+ "L061": {
+  "src": "vo53",
+  "text": "So let's check them.",
+  "pieces": [
+   [
+    339.185,
+    340.725
+   ]
+  ],
+  "edges": [
+   [
+    339.185,
+    340.635,
+    0.09
+   ]
+  ]
+ },
+ "L062": {
+  "src": "vo53",
+  "text": "One date goes back to fifteen thirty-three. It says she met a lover at Westminster. But she was in Greenwich, still recovering from Elizabeth's birth.",
+  "pieces": [
+   [
+    341.075,
+    344.17
+   ],
+   [
+    344.845,
+    345.735
+   ],
+   [
+    345.905,
+    354.185
+   ]
+  ],
+  "edges": [
+   [
+    341.075,
+    344.08,
+    0.09
+   ],
+   [
+    344.845,
+    345.645,
+    0.09
+   ],
+   [
+    345.905,
+    354.095,
+    0.09
+   ]
+  ]
+ },
+ "L063": {
+  "src": "vo53",
+  "text": "Another puts her in a palace when the whole court was somewhere else. And then another.",
+  "pieces": [
+   [
+    354.45,
+    356.24
+   ],
+   [
+    356.675,
+    361.155
+   ]
+  ],
+  "edges": [
+   [
+    354.45,
+    356.15,
+    0.09
+   ],
+   [
+    356.675,
+    361.065,
+    0.09
+   ]
+  ]
+ },
+ "L064": {
+  "src": "vo53",
+  "text": "One historian checked them all. About three-quarters of the dates can't be true.",
+  "pieces": [
+   [
+    361.515,
+    363.595
+   ],
+   [
+    363.805,
+    367.21
+   ]
+  ],
+  "edges": [
+   [
+    361.515,
+    363.505,
+    0.09
+   ],
+   [
+    363.805,
+    367.12,
+    0.09
+   ]
+  ]
+ },
+ "L067": {
+  "src": "vo53",
+  "text": "Even her friends backed away. The Archbishop of Canterbury owed her family everything. He wrote that he was amazed, but the king must surely have a good reason.",
+  "pieces": [
+   [
+    367.575,
+    369.95
+   ],
+   [
+    370.465,
+    375.03
+   ],
+   [
+    375.615,
+    381.825
+   ]
+  ],
+  "edges": [
+   [
+    367.575,
+    369.86,
+    0.09
+   ],
+   [
+    370.465,
+    374.94,
+    0.09
+   ],
+   [
+    375.615,
+    381.735,
+    0.09
+   ]
+  ]
+ },
+ "L068": {
+  "src": "vo53",
+  "text": "On May twelfth, four of the men were tried first. Smeaton pleaded guilty, and the others said they'd done nothing. All four were condemned.",
+  "pieces": [
+   [
+    1000.13,
+    1003.91
+   ],
+   [
+    1004.48,
+    1006.395
+   ],
+   [
+    1006.95,
+    1009.775
+   ],
+   [
+    1010.32,
+    1012.375
+   ]
+  ],
+  "edges": [
+   [
+    1000.13,
+    1003.82,
+    0.09
+   ],
+   [
+    1004.48,
+    1006.305,
+    0.09
+   ],
+   [
+    1006.95,
+    1009.685,
+    0.09
+   ],
+   [
+    1010.32,
+    1012.285,
+    0.09
+   ]
+  ]
+ },
+ "L070": {
+  "src": "vo53",
+  "text": "On May fifteenth, Anne walked into the great hall of the Tower. Around two thousand people had come to watch.",
+  "pieces": [
+   [
+    1012.81,
+    1017.1
+   ],
+   [
+    1017.615,
+    1020.775
+   ]
+  ],
+  "edges": [
+   [
+    1012.81,
+    1017.01,
+    0.09
+   ],
+   [
+    1017.615,
+    1020.685,
+    0.09
+   ]
+  ]
+ },
+ "L071": {
+  "src": "vo53",
+  "text": "Twenty-six lords were her jury. In the judge's chair sat her uncle, the same man who'd arrested her.",
+  "pieces": [
+   [
+    1021.035,
+    1023.4
+   ],
+   [
+    1024.14,
+    1026.715
+   ],
+   [
+    1026.97,
+    1029.51
+   ]
+  ],
+  "edges": [
+   [
+    1021.035,
+    1023.31,
+    0.09
+   ],
+   [
+    1024.14,
+    1026.625,
+    0.09
+   ],
+   [
+    1026.97,
+    1029.42,
+    0.09
+   ]
+  ]
+ },
+ "L072": {
+  "src": "vo53",
+  "text": "She denied it all, and she had an answer for every charge.",
+  "pieces": [
+   [
+    1029.79,
+    1031.19
+   ],
+   [
+    1031.52,
+    1034.95
+   ]
+  ],
+  "edges": [
+   [
+    1029.79,
+    1031.1,
+    0.09
+   ],
+   [
+    1031.52,
+    1034.86,
+    0.09
+   ]
+  ]
+ },
+ "L073": {
+  "src": "vo53",
+  "text": "Then, one by one, the lords stood up. Guilty. Guilty. Guilty.",
+  "pieces": [
+   [
+    1035.28,
+    1036.075
+   ],
+   [
+    1036.415,
+    1037.925
+   ],
+   [
+    1038.245,
+    1039.82
+   ],
+   [
+    1040.245,
+    1043.21
+   ]
+  ],
+  "edges": [
+   [
+    1035.28,
+    1035.985,
+    0.09
+   ],
+   [
+    1036.415,
+    1037.835,
+    0.09
+   ],
+   [
+    1038.245,
+    1039.755,
+    0.065
+   ],
+   [
+    1040.245,
+    1043.12,
+    0.09
+   ]
+  ]
+ },
+ "L075": {
+  "src": "vo53",
+  "text": "He said the word. Then he was suddenly taken ill.",
+  "pieces": [
+   [
+    1043.62,
+    1045.19
+   ],
+   [
+    1045.735,
+    1048.165
+   ]
+  ],
+  "edges": [
+   [
+    1043.62,
+    1045.1,
+    0.09
+   ],
+   [
+    1045.735,
+    1048.075,
+    0.09
+   ]
+  ]
+ },
+ "L076": {
+  "src": "vo53",
+  "text": "And her uncle read out the sentence. She would die by fire, or by the blade, as the king pleased.",
+  "pieces": [
+   [
+    1048.455,
+    1050.81
+   ],
+   [
+    1051.53,
+    1053.905
+   ],
+   [
+    1054.415,
+    1055.885
+   ],
+   [
+    1056.36,
+    1057.985
+   ]
+  ],
+  "edges": [
+   [
+    1048.455,
+    1050.72,
+    0.09
+   ],
+   [
+    1051.53,
+    1053.815,
+    0.09
+   ],
+   [
+    1054.415,
+    1055.795,
+    0.09
+   ],
+   [
+    1056.36,
+    1057.895,
+    0.09
+   ]
+  ]
+ },
+ "L077": {
+  "src": "vo53",
+  "text": "Her brother was tried the same day. People bet ten to one he'd go free. They lost.",
+  "pieces": [
+   [
+    1058.37,
+    1060.755
+   ],
+   [
+    1061.195,
+    1064.945
+   ]
+  ],
+  "edges": [
+   [
+    1058.37,
+    1060.665,
+    0.09
+   ],
+   [
+    1061.195,
+    1064.855,
+    0.09
+   ]
+  ]
+ },
+ "L078": {
+  "src": "vo53",
+  "text": "Fire, or the blade? That was up to Henry now.",
+  "pieces": [
+   [
+    1065.195,
+    1065.92
+   ],
+   [
+    1066.405,
+    1068.075
+   ],
+   [
+    1068.63,
+    1071.62
+   ]
+  ],
+  "edges": [
+   [
+    1065.195,
+    1065.83,
+    0.09
+   ],
+   [
+    1066.405,
+    1067.985,
+    0.09
+   ],
+   [
+    1068.63,
+    1071.53,
+    0.09
+   ]
+  ]
+ },
+ "L079": {
+  "src": "vo53",
+  "text": "Henry was already enjoying himself. The ambassador wrote that the king was out on the river at night, with music, and ladies.",
+  "pieces": [
+   [
+    1071.905,
+    1074.585
+   ],
+   [
+    1075.225,
+    1081.72
+   ]
+  ],
+  "edges": [
+   [
+    1071.905,
+    1074.495,
+    0.09
+   ],
+   [
+    1075.225,
+    1081.63,
+    0.09
+   ]
+  ]
+ },
+ "L080": {
+  "src": "vo53",
+  "text": "He wrote that he'd never seen a cheated husband look so cheerful about it.",
+  "pieces": [
+   [
+    1082.035,
+    1087.6
+   ]
+  ],
+  "edges": [
+   [
+    1082.035,
+    1087.51,
+    0.09
+   ]
+  ]
+ },
+ "L081": {
+  "src": "vo53",
+  "text": "On May seventeenth, the five men were executed on Tower Hill. Her brother went first.",
+  "pieces": [
+   [
+    1087.84,
+    1092.95
+   ]
+  ],
+  "edges": [
+   [
+    1087.84,
+    1092.86,
+    0.09
+   ]
+  ]
+ },
+ "L082": {
+  "src": "vo53",
+  "text": "Smeaton had the last chance of his life to take back his confession. This is what he's reported to have said.",
+  "pieces": [
+   [
+    1093.275,
+    1098.515
+   ],
+   [
+    1099.195,
+    1101.72
+   ]
+  ],
+  "edges": [
+   [
+    1093.275,
+    1098.425,
+    0.09
+   ],
+   [
+    1099.195,
+    1101.63,
+    0.09
+   ]
+  ]
+ },
+ "L084": {
+  "src": "vo53",
+  "text": "When Anne heard, she was horrified. \"Hasn't he cleared my name?\" she asked.",
+  "pieces": [
+   [
+    1102.14,
+    1103.29
+   ],
+   [
+    1103.905,
+    1105.395
+   ],
+   [
+    1106.06,
+    1108.23
+   ],
+   [
+    1108.61,
+    1109.56
+   ]
+  ],
+  "edges": [
+   [
+    1102.14,
+    1103.2,
+    0.09
+   ],
+   [
+    1103.905,
+    1105.305,
+    0.09
+   ],
+   [
+    1106.06,
+    1108.14,
+    0.09
+   ],
+   [
+    1108.61,
+    1109.47,
+    0.09
+   ]
+  ]
+ },
+ "L085": {
+  "src": "vo53",
+  "text": "The same day, a church court declared that her marriage to Henry had never been valid.",
+  "pieces": [
+   [
+    1109.81,
+    1115.1
+   ]
+  ],
+  "edges": [
+   [
+    1109.81,
+    1115.01,
+    0.09
+   ]
+  ]
+ },
+ "L087": {
+  "src": "vo53",
+  "text": "If anybody in that court noticed, there's no record of them saying so.",
+  "pieces": [
+   [
+    1115.475,
+    1117.94
+   ],
+   [
+    1118.4,
+    1121.005
+   ]
+  ],
+  "edges": [
+   [
+    1115.475,
+    1117.85,
+    0.09
+   ],
+   [
+    1118.4,
+    1120.915,
+    0.09
+   ]
+  ]
+ },
+ "L088": {
+  "src": "vo53",
+  "text": "Now came the king's gift. He was moved by pity, says the order. She'd be spared the fire.",
+  "pieces": [
+   [
+    1121.28,
+    1121.97
+   ],
+   [
+    1122.445,
+    1124.12
+   ],
+   [
+    1124.775,
+    1126.815
+   ],
+   [
+    1127.175,
+    1128.305
+   ],
+   [
+    1128.695,
+    1131.085
+   ]
+  ],
+  "edges": [
+   [
+    1121.28,
+    1121.88,
+    0.09
+   ],
+   [
+    1122.445,
+    1124.03,
+    0.09
+   ],
+   [
+    1124.775,
+    1126.725,
+    0.09
+   ],
+   [
+    1127.175,
+    1128.215,
+    0.09
+   ],
+   [
+    1128.695,
+    1130.995,
+    0.09
+   ]
+  ]
+ },
+ "L089": {
+  "src": "vo53",
+  "text": "She would die by the sword, at the hand of an expert. A swordsman, from across the sea. Most accounts say Calais.",
+  "pieces": [
+   [
+    1131.36,
+    1135.865
+   ],
+   [
+    1136.59,
+    1139.63
+   ],
+   [
+    1140.35,
+    1142.92
+   ]
+  ],
+  "edges": [
+   [
+    1131.36,
+    1135.775,
+    0.09
+   ],
+   [
+    1136.59,
+    1139.54,
+    0.09
+   ],
+   [
+    1140.35,
+    1142.83,
+    0.09
+   ]
+  ]
+ },
+ "L090": {
+  "src": "vo53",
+  "text": "But look at the timing. Calais was days away, by horse and by boat. So he'd probably been sent for before the trial was over.",
+  "pieces": [
+   [
+    1143.275,
+    1144.7
+   ],
+   [
+    1145.235,
+    1147.83
+   ],
+   [
+    1148.155,
+    1150.635
+   ],
+   [
+    1151.02,
+    1155.25
+   ]
+  ],
+  "edges": [
+   [
+    1143.275,
+    1144.61,
+    0.09
+   ],
+   [
+    1145.235,
+    1147.74,
+    0.09
+   ],
+   [
+    1148.155,
+    1150.545,
+    0.09
+   ],
+   [
+    1151.02,
+    1155.16,
+    0.09
+   ]
+  ]
+ },
+ "L092": {
+  "src": "vo53",
+  "text": "In two days, she'd have to stand up in front of a crowd, and say something.",
+  "pieces": [
+   [
+    1155.63,
+    1161.145
+   ]
+  ],
+  "edges": [
+   [
+    1155.63,
+    1161.055,
+    0.09
+   ]
+  ]
+ },
+ "L093": {
+  "src": "vo53",
+  "text": "She was ready on the eighteenth. They told her to wait another day.",
+  "pieces": [
+   [
+    1161.36,
+    1165.985
+   ]
+  ],
+  "edges": [
+   [
+    1161.36,
+    1165.895,
+    0.09
+   ]
+  ]
+ },
+ "L094": {
+  "src": "vo53",
+  "text": "She'd sworn on the sacrament, twice, that she'd never been unfaithful to the king.",
+  "pieces": [
+   [
+    1166.31,
+    1168.325
+   ],
+   [
+    1168.66,
+    1172.735
+   ]
+  ],
+  "edges": [
+   [
+    1166.31,
+    1168.235,
+    0.09
+   ],
+   [
+    1168.66,
+    1172.645,
+    0.09
+   ]
+  ]
+ },
+ "L096": {
+  "src": "vo53",
+  "text": "On Friday, May nineteenth, she walked out in a dark dress with a fur collar. About a thousand people were waiting.",
+  "pieces": [
+   [
+    1173.07,
+    1181.76
+   ]
+  ],
+  "edges": [
+   [
+    1173.07,
+    1181.67,
+    0.09
+   ]
+  ]
+ },
+ "L098": {
+  "src": "vo53",
+  "text": "She could've cursed the king. But her daughter was two years old, and still in his hands. So she praised him.",
+  "pieces": [
+   [
+    1182.09,
+    1184.035
+   ],
+   [
+    1184.515,
+    1189.19
+   ],
+   [
+    1189.475,
+    1190.895
+   ]
+  ],
+  "edges": [
+   [
+    1182.09,
+    1183.945,
+    0.09
+   ],
+   [
+    1184.515,
+    1189.1,
+    0.09
+   ],
+   [
+    1189.475,
+    1190.805,
+    0.09
+   ]
+  ]
+ },
+ "L100": {
+  "src": "vo53",
+  "text": "There's no block. A sword doesn't need one. She has to kneel up straight, and keep still.",
+  "pieces": [
+   [
+    1191.11,
+    1197.565
+   ]
+  ],
+  "edges": [
+   [
+    1191.11,
+    1197.475,
+    0.09
+   ]
+  ]
+ },
+ "L101": {
+  "src": "vo53",
+  "text": "She says the same prayer, over and over.",
+  "pieces": [
+   [
+    1197.955,
+    1199.99
+   ],
+   [
+    1200.56,
+    1201.475
+   ],
+   [
+    1201.84,
+    1202.945
+   ]
+  ],
+  "edges": [
+   [
+    1197.955,
+    1199.9,
+    0.09
+   ],
+   [
+    1200.56,
+    1201.385,
+    0.09
+   ],
+   [
+    1201.84,
+    1202.855,
+    0.09
+   ]
+  ]
+ },
+ "L102": {
+  "src": "vo53",
+  "text": "One old chronicle says that the swordsman had hidden his sword under the straw.",
+  "pieces": [
+   [
+    1203.225,
+    1209.26
+   ]
+  ],
+  "edges": [
+   [
+    1203.225,
+    1209.17,
+    0.09
+   ]
+  ]
+ },
+ "L103": {
+  "src": "vo53",
+  "text": "In that story, he calls out for his sword, and she turns her head to look.",
+  "pieces": [
+   [
+    1209.61,
+    1210.62
+   ],
+   [
+    1211.215,
+    1216.075
+   ]
+  ],
+  "edges": [
+   [
+    1209.61,
+    1210.53,
+    0.09
+   ],
+   [
+    1211.215,
+    1215.985,
+    0.09
+   ]
+  ]
+ },
+ "L104": {
+  "src": "vo53",
+  "text": "And it's over.",
+  "pieces": [
+   [
+    1216.39,
+    1217.65
+   ]
+  ],
+  "edges": [
+   [
+    1216.39,
+    1217.56,
+    0.09
+   ]
+  ]
+ },
+ "L105": {
+  "src": "vo53",
+  "text": "There was no coffin. Her ladies had to lay her in an old chest that had been made for arrows.",
+  "pieces": [
+   [
+    1217.945,
+    1219.285
+   ],
+   [
+    1219.905,
+    1225.1
+   ]
+  ],
+  "edges": [
+   [
+    1217.945,
+    1219.195,
+    0.09
+   ],
+   [
+    1219.905,
+    1225.01,
+    0.09
+   ]
+  ]
+ },
+ "L107": {
+  "src": "vo53",
+  "text": "So who wanted this? And who just held the pen?",
+  "pieces": [
+   [
+    1225.435,
+    1227.14
+   ],
+   [
+    1227.615,
+    1229.44
+   ]
+  ],
+  "edges": [
+   [
+    1225.435,
+    1227.05,
+    0.09
+   ],
+   [
+    1227.615,
+    1229.35,
+    0.09
+   ]
+  ]
+ },
+ "L108": {
+  "src": "vo53",
+  "text": "The next day, Henry was engaged to Jane Seymour. They were married before the month was out.",
+  "pieces": [
+   [
+    1229.725,
+    1233.96
+   ],
+   [
+    1234.29,
+    1237.505
+   ]
+  ],
+  "edges": [
+   [
+    1229.725,
+    1233.87,
+    0.09
+   ],
+   [
+    1234.29,
+    1237.415,
+    0.09
+   ]
+  ]
+ },
+ "L109": {
+  "src": "vo53",
+  "text": "Here's the case against Cromwell.",
+  "pieces": [
+   [
+    1237.82,
+    1240.1
+   ]
+  ],
+  "edges": [
+   [
+    1237.82,
+    1240.01,
+    0.09
+   ]
+  ]
+ },
+ "L110": {
+  "src": "vo53",
+  "text": "He told the ambassador, to his face, that he had thought up and planned the whole affair.",
+  "pieces": [
+   [
+    1240.39,
+    1242.725
+   ],
+   [
+    1243.08,
+    1246.275
+   ]
+  ],
+  "edges": [
+   [
+    1240.39,
+    1242.645,
+    0.08
+   ],
+   [
+    1243.08,
+    1246.185,
+    0.09
+   ]
+  ]
+ },
+ "L111": {
+  "src": "vo53",
+  "text": "The musician was questioned at his house. The gossip from the Tower went to his desk.",
+  "pieces": [
+   [
+    1246.545,
+    1249.615
+   ],
+   [
+    1250.405,
+    1253.515
+   ]
+  ],
+  "edges": [
+   [
+    1246.545,
+    1249.525,
+    0.09
+   ],
+   [
+    1250.405,
+    1253.425,
+    0.09
+   ]
+  ]
+ },
+ "L112": {
+  "src": "vo53",
+  "text": "But in the same talk he said something else. The king had given him the authority to do it.",
+  "pieces": [
+   [
+    1253.8,
+    1256.385
+   ],
+   [
+    1256.89,
+    1259.89
+   ]
+  ],
+  "edges": [
+   [
+    1253.8,
+    1256.295,
+    0.09
+   ],
+   [
+    1256.89,
+    1259.8,
+    0.09
+   ]
+  ]
+ },
+ "L113": {
+  "src": "vo53",
+  "text": "Would a minister send abroad for a queen's executioner on his own? Would he seat her own uncle as judge?",
+  "pieces": [
+   [
+    1260.32,
+    1264.29
+   ],
+   [
+    1264.83,
+    1266.38
+   ],
+   [
+    1266.735,
+    1268.105
+   ]
+  ],
+  "edges": [
+   [
+    1260.32,
+    1264.2,
+    0.09
+   ],
+   [
+    1264.83,
+    1266.345,
+    0.035
+   ],
+   [
+    1266.735,
+    1268.015,
+    0.09
+   ]
+  ]
+ },
+ "L114": {
+  "src": "vo53",
+  "text": "And those wrong dates? It seems nobody worried about them. The only reader who mattered was the king.",
+  "pieces": [
+   [
+    1268.475,
+    1270.655
+   ],
+   [
+    1271.11,
+    1273.64
+   ],
+   [
+    1274.15,
+    1278.355
+   ]
+  ],
+  "edges": [
+   [
+    1268.475,
+    1270.565,
+    0.09
+   ],
+   [
+    1271.11,
+    1273.55,
+    0.09
+   ],
+   [
+    1274.15,
+    1278.265,
+    0.09
+   ]
+  ]
+ },
+ "L116": {
+  "src": "vo53",
+  "text": "Four years later, Cromwell lost the king's favour too. Same charge, treason. No trial at all.",
+  "pieces": [
+   [
+    1278.63,
+    1282.535
+   ],
+   [
+    1282.935,
+    1287.31
+   ]
+  ],
+  "edges": [
+   [
+    1278.63,
+    1282.445,
+    0.09
+   ],
+   [
+    1282.935,
+    1287.22,
+    0.09
+   ]
+  ]
+ },
+ "L117": {
+  "src": "vo53",
+  "text": "The day Cromwell was executed, Henry married yet another wife.",
+  "pieces": [
+   [
+    1287.6,
+    1289.775
+   ],
+   [
+    1290.225,
+    1292.755
+   ]
+  ],
+  "edges": [
+   [
+    1287.6,
+    1289.685,
+    0.09
+   ],
+   [
+    1290.225,
+    1292.665,
+    0.09
+   ]
+  ]
+ },
+ "L118": {
+  "src": "vo53",
+  "text": "And the son that Henry wanted so badly? Jane gave him one. He was king at nine, and dead at fifteen.",
+  "pieces": [
+   [
+    1293.07,
+    1297.455
+   ],
+   [
+    1297.795,
+    1300.785
+   ]
+  ],
+  "edges": [
+   [
+    1293.07,
+    1297.375,
+    0.08
+   ],
+   [
+    1297.795,
+    1300.695,
+    0.09
+   ]
+  ]
+ },
+ "L119": {
+  "src": "vo53",
+  "text": "In time, the crown came to the girl. The one who'd been such a disappointment.",
+  "pieces": [
+   [
+    1301.03,
+    1301.95
+   ],
+   [
+    1302.475,
+    1304.64
+   ],
+   [
+    1305.3,
+    1308.23
+   ]
+  ],
+  "edges": [
+   [
+    1301.03,
+    1301.86,
+    0.09
+   ],
+   [
+    1302.475,
+    1304.55,
+    0.09
+   ],
+   [
+    1305.3,
+    1308.14,
+    0.09
+   ]
+  ]
+ },
+ "L120": {
+  "src": "vo53",
+  "text": "She ruled England for forty-four years. Elizabeth the First.",
+  "pieces": [
+   [
+    1308.535,
+    1310.815
+   ],
+   [
+    1311.12,
+    1312.75
+   ],
+   [
+    1313.37,
+    1315.515
+   ]
+  ],
+  "edges": [
+   [
+    1308.535,
+    1310.725,
+    0.09
+   ],
+   [
+    1311.12,
+    1312.66,
+    0.09
+   ],
+   [
+    1313.37,
+    1315.425,
+    0.09
+   ]
+  ]
+ },
+ "L123": {
+  "src": "vo53",
+  "text": "On my Betrayal Index, for trust, damage and coldness, Henry the Eighth gets twenty-eight out of thirty. She was his wife, and he'd already sent for the swordsman.",
+  "pieces": [
+   [
+    1315.935,
+    1317.865
+   ],
+   [
+    1318.185,
+    1321.805
+   ],
+   [
+    1322.235,
+    1326.38
+   ],
+   [
+    1326.935,
+    1331.755
+   ]
+  ],
+  "edges": [
+   [
+    1315.935,
+    1317.775,
+    0.09
+   ],
+   [
+    1318.185,
+    1321.715,
+    0.09
+   ],
+   [
+    1322.235,
+    1326.29,
+    0.09
+   ],
+   [
+    1326.935,
+    1331.665,
+    0.09
+   ]
+  ]
+ },
+ "face": {
+  "L001": {
+   "src": "p2",
+   "text": "In less than three weeks, a queen of England went from the royal box to the executioner.",
+   "clap": true,
+   "pieces": [
+    [
+     111.955,
+     118.35
+    ]
+   ],
+   "heard": "In less than three weeks, a Queen of England went from the royal box to the executioner.",
+   "clap_at": 118.525,
+   "clap_peak": 0.419,
+   "key_start": 111.8667,
+   "key_frames": 213
+  },
+  "L006": {
+   "src": "p2",
+   "text": "He tore up a thousand years of religion to get her. So who decided that she had to die?",
+   "clap": false,
+   "pieces": [
+    [
+     122.6,
+     129.325
+    ]
+   ],
+   "heard": "He tore up a thousand years of religion to get her. So who decided that she had to die?",
+   "key_start": 122.5,
+   "key_frames": 215
+  },
+  "L011": {
+   "src": "p2",
+   "text": "Most kings would've stopped there. Henry decided the Pope was the thing that had to go.",
+   "clap": false,
+   "pieces": [
+    [
+     140.32,
+     142.925
+    ],
+    [
+     143.07,
+     146.89
+    ]
+   ],
+   "heard": "Most kings would have stopped there. Henry decided the Pope was the thing that had to go.",
+   "key_start": 140.2333,
+   "key_frames": 210
+  },
+  "L021": {
+   "src": "p2",
+   "text": "That report is dated the same day she lost the baby. If it's true, he was already looking for a way out.",
+   "clap": false,
+   "pieces": [
+    [
+     150.435,
+     159.135
+    ]
+   ],
+   "heard": "That report is dated the same day she lost the baby. If it's true, he was already looking for a way out.",
+   "key_start": 150.3333,
+   "key_frames": 275
+  },
+  "L026": {
+   "src": "p2",
+   "text": "You don't threaten a man like Thomas Cromwell, and then leave him in his job.",
+   "clap": false,
+   "pieces": [
+    [
+     163.185,
+     169.075
+    ]
+   ],
+   "heard": "You don't threaten a man like Thomas Cromwell and then leave him in his job.",
+   "key_start": 163.1,
+   "key_frames": 190
+  },
+  "L032": {
+   "src": "p2",
+   "text": "One frightened musician. That confession is the only one they ever got.",
+   "clap": false,
+   "pieces": [
+    [
+     175.675,
+     181.165
+    ]
+   ],
+   "heard": "One frightened musician, that confession is the only one they ever got.",
+   "key_start": 175.5667,
+   "key_frames": 178
+  },
+  "L040": {
+   "src": "p2",
+   "text": "That uncle had helped put her on the throne. Now he'd come to take her off it.",
+   "clap": false,
+   "pieces": [
+    [
+     183.3,
+     189.305
+    ]
+   ],
+   "heard": "That uncle had helped put her on the throne. Now he had come to take her off it.",
+   "key_start": 183.2,
+   "key_frames": 194
+  },
+  "L056": {
+   "src": "p2",
+   "text": "She thought she was explaining herself. She was writing the case against herself.",
+   "clap": false,
+   "pieces": [
+    [
+     201.705,
+     206.9
+    ]
+   ],
+   "heard": "She thought she was explaining herself, she was writing the case against herself.",
+   "key_start": 201.6,
+   "key_frames": 170
+  },
+  "L065": {
+   "src": "p2",
+   "text": "They were about to kill a queen, and they didn't even bother to get the lies right.",
+   "clap": false,
+   "pieces": [
+    [
+     209.09,
+     215.645
+    ]
+   ],
+   "heard": "They were about to kill a queen and they didn't even bother to get the lies right.",
+   "key_start": 209.0,
+   "key_frames": 210
+  },
+  "L066": {
+   "src": "p2",
+   "text": "Somebody planned this, and somebody gave the order. Subscribe, and let's find out if it was the same man.",
+   "clap": false,
+   "pieces": [
+    [
+     218.79,
+     226.63
+    ]
+   ],
+   "heard": "Somebody planned this and somebody gave the order. Subscribe and let's find out if it was the same man.",
+   "key_start": 218.7,
+   "key_frames": 248
+  },
+  "L069": {
+   "src": "p2",
+   "text": "That made her own trial a formality. How could her lovers be guilty, and she be innocent?",
+   "clap": false,
+   "pieces": [
+    [
+     229.655,
+     232.825
+    ],
+    [
+     232.97,
+     237.115
+    ]
+   ],
+   "heard": "That made her own trial a formality. How could her lovers be guilty and she be innocent?",
+   "key_start": 229.5667,
+   "key_frames": 237
+  },
+  "L074": {
+   "src": "p2",
+   "text": "Twenty-six times. And one of them was the man she'd nearly married when she was young.",
+   "clap": false,
+   "pieces": [
+    [
+     243.395,
+     249.895
+    ]
+   ],
+   "heard": "Twenty six times, and one of them was the man she had nearly married when she was young.",
+   "key_start": 243.3,
+   "key_frames": 208
+  },
+  "L086": {
+   "src": "p2",
+   "text": "Think about it. If she was never his wife, how could she have cheated on him?",
+   "clap": false,
+   "pieces": [
+    [
+     254.455,
+     260.105
+    ]
+   ],
+   "heard": "Think about it, if she was never his wife, how could she have cheated on him?",
+   "key_start": 254.3667,
+   "key_frames": 183
+  },
+  "L091": {
+   "src": "p2",
+   "text": "The death seems to have come first. The verdict had to catch up with it.",
+   "clap": false,
+   "pieces": [
+    [
+     273.82,
+     278.895
+    ]
+   ],
+   "heard": "The death seems to have come first, the verdict had to catch up with it.",
+   "key_start": 273.7333,
+   "key_frames": 165
+  },
+  "L095": {
+   "src": "p2",
+   "text": "For Anne, a lie there meant hell, hours before she died. I find that hard to argue with.",
+   "clap": false,
+   "pieces": [
+    [
+     288.155,
+     292.57
+    ],
+    [
+     292.79,
+     295.49
+    ]
+   ],
+   "heard": "For Anne Eli dear meant hell, ours before she died. I find that hard to argue with.",
+   "key_start": 288.0667,
+   "key_frames": 233
+  },
+  "L106": {
+   "src": "p2",
+   "text": "Henry had remembered to send for the sword. Nobody had remembered this.",
+   "clap": false,
+   "pieces": [
+    [
+     299.355,
+     304.525
+    ]
+   ],
+   "heard": "Henry had remembered to send for this ward nobody had remembered this.",
+   "key_start": 299.2667,
+   "key_frames": 168
+  },
+  "L115": {
+   "src": "p2",
+   "text": "Historians still argue over who led. My verdict: Cromwell built the trap, but Henry ordered her death.",
+   "clap": false,
+   "pieces": [
+    [
+     309.955,
+     313.125
+    ],
+    [
+     313.54,
+     314.7
+    ],
+    [
+     314.865,
+     318.55
+    ]
+   ],
+   "heard": "Historians still argue over who led. My verdict? Cromwell built the trap but Henry ordered the death.",
+   "key_start": 309.8667,
+   "key_frames": 271
+  },
+  "L121": {
+   "src": "p2",
+   "text": "He threw the mother away because he wanted a son. She'd already given him his greatest heir.",
+   "clap": false,
+   "pieces": [
+    [
+     321.54,
+     328.785
+    ]
+   ],
+   "heard": "he threw the mother away because he wanted a son, she had already given him his greatest heir.",
+   "key_start": 321.4333,
+   "key_frames": 231
+  },
+  "L122": {
+   "src": "p2",
+   "text": "So, the verdict.",
+   "clap": true,
+   "pieces": [
+    [
+     333.235,
+     335.44
+    ]
+   ],
+   "heard": "So the verdict",
+   "clap_at": 335.25,
+   "clap_peak": 0.966,
+   "key_start": 333.1333,
+   "key_frames": 80
+  },
+  "L124": {
+   "src": "p2",
+   "text": "If you'd been one of those twenty-six lords, with Henry waiting for your answer, would you have said guilty? Tell me below.",
+   "clap": false,
+   "pieces": [
+    [
+     338.425,
+     343.965
+    ],
+    [
+     344.205,
+     346.23
+    ],
+    [
+     346.64,
+     348.315
+    ]
+   ],
+   "heard": "If you had been one of those twenty six lords with Henry waiting for your answer, would you have said guilty? Tell me below in the comments.",
+   "key_start": 338.3333,
+   "key_frames": 310
+  },
+  "L125": {
+   "src": "p2",
+   "text": "Next: the most feared man in the world dies on his wedding night. His bride is crying. Attila the Hun.",
+   "clap": false,
+   "pieces": [
+    [
+     357.895,
+     364.535
+    ],
+    [
+     364.765,
+     366.36
+    ]
+   ],
+   "heard": "Next, the most feared man in the world dies on his wedding night. His bride is crying, Attila the Hun.",
+   "key_start": 357.8,
+   "key_frames": 267
+  }
+ }
+}
