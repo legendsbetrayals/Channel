@@ -43,7 +43,7 @@ Video 43 broke rules that were already written here (in-scene foley, caption sou
 12. **Checklist per video.** `checklist.md` is copied into each video folder from the engine template: every step of section 2 with its exit test. An item is ticked only with evidence (a number, a file, a gate ID). `status.md` points to it; a session resumes from the first unticked item.
 13. **When this skill contradicts itself, the newest dated creator's rule wins,** and the older text is fixed in the same session ("one rule, one place", 11).
 14. **One day per video (creator's rule, 11 Dec 2026).** Video 43 took a week of rebuilds. From now on every video is right the first time and is produced in one day after recording. The thinking goes into the plan (design plan 3.0, script, picture sheet), never into rebuilds. Video 43 v4 (`Finalized Videos/napoleon-marshals-betrayal-43-pilot.mp4`) is the approved reference for look, pace and sound: it is never re-edited, only learned from. A new rule never reopens a finished video; it applies from the next one.
-15. **The 11 Dec 2026 corrections** (face-cam definition and glasses keyed out; SFX too low or too loud and missing between clips and acts; the voice changing; a more attractive script; more explainers; more face-cam; a creative plan per video; vintage cards of real portraits) are in the ledger with their gates: G10, G16, G20–G24.
+15. **The 11 Dec 2026 corrections** (face-cam definition and glasses keyed out; SFX too low or too loud and missing between clips and acts; the voice changing; a more attractive script; more explainers; more face-cam; a creative plan per video; vintage cards of real portraits) are in the ledger with their gates: G10, G16, G20–G24. The 11 Dec 2026 test-reel corrections (SFX hiding the voice in places; lips not in sync with the narration) added G25 and G26.
 
 **Gate tests (each must PASS)**
 | ID | Test |
@@ -72,8 +72,68 @@ Video 43 broke rules that were already written here (in-scene foley, caption sou
 | G22 | Explainers (5.6a): a device or explainer every 15–20 s, no gap over 25 s; every new name, title, place, institution, number, cause and relationship has one; the design plan (3.0) executed line by line |
 | G23 | Script (3.0, 3.3a, 3.5): the design plan exists with its density map; every line scores at least 3 of 5 on the attraction scorecard and the cold open, act openings, act endings and finale at least 4.5; the bored-viewer pass ends with 0 open drop points; the script is LOCKED before recording |
 | G24 | Real portraits (6.9a): every main character with a real portrait or photo gets its vintage card with a SOURCE line; 0 wrong-person portraits |
+| G25 | Voice clarity (7.3b): on words only (100 ms windows where the voice is within 12 dB of its speaking level; gaps and breaths don't count), the voice is at least 10 dB above music + SFX in at least 95% of word windows, and no word window is under 6 dB |
+| G26 | Lip sync (5.8b step 11): for every face-cam frame, the moment of the recording SEEN equals the moment HEARD, worst error at most 1 frame (33 ms), computed exactly from the face file's start time (its key pre-roll included) and the audio alignment |
+| G27 | Native master: the video stream is 2560×1440 (5.7), checked with ffprobe on the final file |
 
 ---
+
+## THE L&B STANDARD (agreed with the creator 15 Dec 2026, from video 35). Where anything below disagrees, this wins.
+1. Mix: story pictures (stills + at least 12 AI video clips from Artlist Unlimited, image-to-video), 25% explainers, 10% face-cam. No picture is used more than twice (once as a clip, once as a still); extra cuts get new stills.
+2. Cast sheet first; every character stays the same face in every still (Flow characters referenced by name).
+3. A new still on every beat, every 3–4 s. No picture used twice; no same shot at a different angle.
+4. Look: painted cinematic realism for story stills; thumbnails stay photoreal.
+5. Real 3D depth parallax on every still (depth map), with a different camera move on each beat.
+6. A different transition on each beat, each with its own sound.
+7. Per-beat effects caused by the line, from the Emotion Effects library (see "Fixed for video 45"): fire, embers, smoke, rain, mist, dust, candle, muzzle flash, a stylised red splash (no gore), and the dramatic set listed there.
+8. Comic speech boxes from the speaker's mouth with typing text; jagged box plus shake for a shout.
+9. Arrows, circles and name tags on stills where they help.
+10. An explainer every 30–40 s: cinematic maps with a character token moving on a glowing route, armies as coloured blocks, borders filling; a connect-the-dots evidence board that returns 3–4 times; creative comparisons (pages vs a man's height, with a dimension line); timelines, family trees, documents with highlights, before/after splits.
+11. One 3-colour palette per video, ultra HD.
+12. Face-cam always has a side element (portrait of who he talks about + the key phrase typed).
+13. SFX on everything, synced; a counter's sound stops exactly when the count stops.
+14. Music always on from 0:00, 15–18 dB under the voice, a change per act, short holes before reveals.
+15. No burned-in running subtitles: the full text goes to YouTube as captions.srt (CC). On screen: big text moments in the Curiosity Unleashed templates (see "Fixed for video 45"). This replaces 6.3 (caption bar) and the running-caption parts of 6.4/6.4a.
+16. Tools: Flow + Nano Banana for stills; Artlist Seedream/GPT Image 2K for hero stills and thumbnails within the credit budget; AI clips from Flow, Artlist (Unlimited) or Grok.
+17. Process: script → shot list → all visuals made before the edit → edit → self-QA before sending (contact sheet, music audible from 0 s, cards match their lines, no repeats) → fixes re-render only the changed part.
+18. When another of our videos is mentioned, show a channel card with that video's real thumbnail, an arrow and WATCH THIS, exactly on the words.
+
+### Fixed after video 44 (creator feedback 19 Dec 2026). Each is a qa.py test; any FAIL = no delivery.
+- **X01 SFX never fight the voice.** Effects bus at 0.24 and ducked 12 dB while he speaks; in under 2% of speech windows may an effect come within 10 dB of the voice.
+- **X02 Sustained sounds match their animation.** Counter, typing, data and route sounds start on the first moving frame and stop (40 ms fade) on the last; every such event carries its duration.
+- **X03 Stamps sit in empty space.** On notes the stamp goes under the last text line (the card grows to make room); on photos it goes beside the photo. Never on text or a face.
+- **X04 One type system everywhere: the Curiosity Unleashed LOCKED style, exactly** (repo legendsbetrayals/Curiosity-Unleashed, `assets/style_guide/STYLE_GUIDE.md` + `engine/text_templates/`; L&B port in `le2/cutext.py`). Replaced on 20 Dec 2026: the gradient/extrude version and Space Grotesk captions are retired.
+- **X05 End screen** = last 15 s at YouTube's places (2560×1440: video boxes 840×472 at 176,452 and 1544,452; subscribe circle 300 px centred 1280,688). Nothing else on screen there (no chips, no badges).
+- **X06 Variety:** at least 12 AI clips; any picture at most twice. Artlist upload check: confirm the @start thumbnail appears before pressing Generate (an upload can take 15 s; without it Artlist makes a useless text-only clip). Seedance may refuse some pictures (protests); replace them with a new still.
+- **X07 Natural voice edits:** 35 ms in / 70 ms out sine fades and a room-tone bed under the whole voice track; no sample jump at any edit point.
+- **X08 Captions only over stills and clips,** never over boards, maps, counters, quotes, splits or face-cam elements.
+- Gap filler: where nothing new happens for 4 s, a gold scan sweep with a soft tick (keeps P02).
+- Render in chunks of about 56 s one at a time (two renders at once run out of memory); re-render only changed segments and splice.
+- **X09 Performance sounds survive Enhance.** Adobe Podcast deletes claps, snaps and table hits. Every [CLAP] (and any such sound on camera) is cut from the raw face-cam audio and placed on the exact frame where it happens.
+
+### Retention system v2 (built in video 44 Ana Montes; use in every video)
+- **Case-file room world:** a dark investigation room as the home set; the face-cam is keyed into it with a pinned photo of the subject on the wall behind.
+- **Character chips:** a round portrait chip (real photo, or a silhouette for living people without a free photo) with name and role, top-left, on each character's first mention; a cracked red ring when that person betrays.
+- **Act strip + case badge:** a small act label when each act starts; a "CASE n/N SOLVED" badge that ticks as each question is answered.
+- **Hook question on screen** in the first 3 s of the story, and a **question board** after the hook listing the 3–4 questions the video answers; each gets a tick when answered.
+- **Neon campaign maps:** real borders, glowing routes, pins and labels, eased camera moves, a hillshade base (6.7 + X13).
+- **Evidence board / suspect line-up** returning 3–4 times and filling as the story goes (3.11).
+- **Explainer kit:** Big Number counter, numbers wall, Vs split, scale comparison, quote card, rewind (once per video), split screen, countdown to the payoff, typed documents with highlights.
+- **Alive rule:** nothing on screen is ever frozen: every graphic breathes (slow drift or zoom) while it holds.
+- **Gap filler:** a gold scan sweep with a soft tick wherever nothing new happens for 4 s.
+- **Master:** render 1920x1080, master 2560x1440 (Lanczos + light unsharp), loudness −14 LUFS; the QA gate (`qa.py`) runs on the final file and any FAIL blocks delivery.
+
+### Fixed for video 45 (creator, 20 Dec 2026). These win over any older section that differs; each has a test in qa.py.
+- **X10 Text = Curiosity Unleashed templates only** (this replaces 6.2 fonts, 6.3 caption bar and 6.4/6.4a styling; frequencies of big text moments in the quick reference still apply):
+  - Fonts: Inter Black (big numbers, Vs numbers, bold statements); Instrument Serif (sentences, quotes, labels); Instrument Serif Italic (yellow keyword in Big Number titles, soft sub-lines); Playfair Display Bold Italic yellow #FFD60A (keyword in Story Overlays and quotes, same size as the sentence, thin yellow underline); JetBrains Mono ExtraBold (kicker: date, place, topic; white, wide tracking, red #EB282D underline); JetBrains Mono Medium (small labels, units, counters).
+  - Colours: white #F6F7FA, yellow #FFD60A, red #EB282D for underline only, cyan #5AD7FF rare (numbers), grey #828A96. Flat colours with a soft drop shadow; no gradient, no outline, no extrusion.
+  - Six templates: Big Number, Story Overlay (thin letterbox, feathered dark panel only around the text), Vs (Split default; Scale Bars, Stacked, Ratio Hero max once, Glass Cards), Quote/Fact (A-E), Label/Callout (leader line, glass pills, HUD, dimension, diagram labels), Chapter Title (letterbox + chapter timeline). Grid background only on full-screen text moments.
+  - Motion: words rise from a mask one by one; the keyword lands last and its underline draws itself; every reveal has its sound.
+- **X11 Face-cam keyed from the 4K original.** HLG to Rec.709 once (hable tonemap), key at 3840x2160 (guided-filter edges, enclosed holes such as glasses kept opaque, edge despill), then ONE area/Lanczos scale to the render size. Never transcode to 1080 before keying. (`le2/facekey4k.py`.)
+- **X12 More explainers:** an explainer, map, counter or text template at least every 20-25 s (in addition to the rhythm row in the quick reference); every place = a map, every number = a Big Number or Vs, every person = a character card.
+- **X13 Maps clear and smooth:** real borders and correct places, labels never overlapping, arrows that follow the true route with arrowheads pointing the right way, eased camera moves only (no jumps), a locator inset when the area is small.
+- **X14 Emotion Effects library (applied to stills and scenes, each with its own synced sound, each caused by the line):** stylised blood splash on the lens for a killing (a few red drops, 0.5 s, no wounds or bodies); bullet-crack glass; candle snuffed / vignette closes in for a death; shaking hanging lamp (light swings across the frame); paper burn transition; red ink bleed on a page; closing red ring over a scene (encirclement) with an accelerating heartbeat; spy-camera shutter + flash when a suspect is named; typewriter text for telegrams; radio static/glitch for orders; rain, river mist, jungle fog, embers and dust as live layers; slow push-in with music drop before reveals; heartbeat bass under captures and ambushes. Limits: each dramatic effect at most twice per video; violence effects stay stylised and brief (advertiser-friendly, no gore); flash safety and the white-flash limit still apply; no film grain (the 'no grain, ever' rule stands): period scenes use flicker, gate weave and light leaks instead.
+- **Living people (and anyone who died after about 1990 with close family alive):** never an AI face or voice; real archival photos with a SOURCE line, or backs, silhouettes, hands, wide shots. Historical people may be recreated from real portraits and declared as altered content (section 0 applies).
 
 ## Quick reference: the fixed numbers
 If any section below states a different number, this table wins and that section is corrected (see "One rule, one place" in 11).
@@ -81,7 +141,8 @@ If any section below states a different number, this table wins and that section
 | What | Fixed value |
 |---|---|
 | Length | 7–8.5 min, 900–1,100 words; sentences 8–14 words on average, never over 22 |
-| Opening | Opening device 0:00–0:03; cold open to 0:22; hook reaction on camera to 0:28; trailer montage 12–15 s with the title as its last beat (2 s at most) |
+| Opening | Opening device 0:00–0:03 is the signature CLAP OPEN (below); cold open to 0:22; hook reaction on camera to 0:28; trailer montage 12–15 s with the title as its last beat (2 s at most) |
+| Signature clap (creator's choice, 12 Dec 2026) | CLAP OPEN: the first line of every script is a face-cam line, one hook sentence of 8–12 words to the lens that matches the thumbnail and never spoils the twist, ending in [CLAP]; on the clap, a hard cut to the cold open, the real clap layered with a door slam or whip-crack hit, then 0.2 s of silence. CLAP CLOSE: just before the Betrayal Index, the face-cam line "So, the verdict." [CLAP], a cut to black for 0.4 s, then the index stamps in. Both in every video, always the same; no other gimmicks added on top |
 | Story | 4 acts; the midpoint twist near 50%; one subscribe line after the twist, never in the first 2 min |
 | Ending | Connect-the-Dots finale 20–30 s; Betrayal Index 8–10 s; comment question; tease; end screen 10 s |
 | People | At most 5 named people and 5 character intros (4.5 s each, 5 s for a group member) |
@@ -106,6 +167,34 @@ If any section below states a different number, this table wins and that section
 
 ---
 
+## Approved style: video 46 (Richard Sorge) v4, creator-approved 23 Dec 2026. This is the house standard for every video from 47 on.
+His words: "not a single flaw", "visualistic and engaging and ultra retentive". Where this block and the video 45 block below differ, this block wins. Everything else in the video 45 block still stands.
+- **Start from the code, not from memory:** copy `SYSTEM/engine/v46` and `SYSTEM/engine/le2` (repo legendsbetrayals/Channel; also `Claude Work/46 Richard Sorge/work/v46-code.tgz` on the Mac). Change only the script data, the scenes and the music plan.
+- **Cuts:** word-level listening on the raw takes, only the last full take, cut on the exact first and last word. Every line is heard again in the FINAL file and compared with the script.
+- **Face-cam:** keyed from the 4K HLG original with solid glasses. Text sits on his empty side and behind him. If a hand reaches the camera edge, place him on that side of the frame.
+- **Opening:** about 28 shots in the first 51 s, clap line first, then map, number, document and character card, then a fast trailer of half-second clips and the title.
+- **Rhythm:** median shot about 2.6 s; no picture over 5.6 s except a character-voice quote card; an explainer, map, document or quote card starts at least every 20 s; a moving clip at least every 45 s; something new for eye or ear at least every 5 s.
+- **Explainers are built for the line** (race track, spy-ring web, scales, unopened envelopes, radar map, counters, Betrayal Index). Never a title alone on an empty screen; a counter finishes and holds before the cut.
+- **Music:** a different energetic licensed track for each chapter and twist (13 in this video), each starting on its strongest stretch, none repeated. Voice at least 10 dB over music and effects in 95 % of word windows.
+- **Pictures:** no picture used for two lines. Check season, uniforms, tank models and borders for the exact year. Real public-domain photos carry a REAL PHOTO tag and a SOURCE line. Tags stay off faces.
+- **Voice first (rule SV1, Hassan, 23 Dec 2026; every Short and every long video):** he must be easy to hear on a phone speaker. In a Short the voice is at least 15 dB over music and effects in 95 % of the word windows and never under 10 dB; in a long video at least 10 dB in 95 %. Measure it twice, on the full sound and on 300 to 6,000 Hz (what a phone plays). Music and effects dip under every word, all lines sit at one level, and a phone-band transcript of the final file must match the script. The final mix must PASS (`short46.py` prints SV1) before anything is sent.
+- **Before delivery, in this order:** view every rendered chunk, run `gate46.py` on the final file, get the independent review, fix everything, and run the gate again until all 21 rules pass.
+- **For the next recordings:** 16 or more FACE lines, so no stretch passes 75 s without him on camera (video 46 had 14 lines and one 76 s gap).
+
+## Approved style: video 45 (Che Guevara), creator-approved 21 Dec 2026. Use this for every video.
+This is the house style. If any older section below disagrees on these points, this block wins.
+- **Text:** Curiosity Unleashed locked style (Inter Black numbers, Instrument Serif sentence, Playfair Bold Italic yellow keyword, JetBrains Mono kicker with red underline, flat colour + soft shadow). No burned-in running captions; the full text goes to YouTube as .srt CC.
+- **Face cam:** key the iPhone 4K original (green dominance, guided filter, hole fill, edge despill), then downscale. Slow alternating zoom only. Every text element and its shadow is composited BEHIND the presenter (re-apply his matte on top), never over his face.
+- **Face-cam captions:** bigger, two lines (mono label + large yellow Playfair keyword), on the side with the most empty space beside his head (measure the matte), never near the head edge.
+- **Cuts (X15):** cut only inside a real pause; keep 0.12 s before the first sound and 0.15 s after the last at a -50 dB threshold (never a percent-of-peak threshold); ~0.4 s between sentences. Before rendering, check automatically that every cut edge, and 50 ms outside it, is silent.
+- **Claps:** keep each clap at its true place in the story (right after its line), restored from the raw face audio at full level, with a white flash, punch-in shake and bass hit on the frame.
+- **Scenes:** a new scene on every beat (median shot under 3 s, nothing over ~6 s except explainers). No image reused for a second line.
+- **Stills = real 2.5D parallax:** cut the characters/objects onto their own layer (rembg isnet), inpaint the background behind them, move the layers at different speeds with a soft contact shadow, and vary the move direction per shot.
+- **Cards:** every character card has an image. Real photo for public figures with a free photo; living or recently dead people with no AI face, shown from behind, in silhouette, or by their hands. Never leave a card empty.
+- **Emotion effects library** (each effect at most twice, with synced SFX, stylised, no gore, no grain): dark-red edge stain + gunshot for a killing, muzzle flashes + shake, candle snuff to black, radio static, camera-shutter freeze, push-in + music drop, paper burn, closing red ring + heartbeat.
+- **Explainers:** maps with country labels, neighbours, correct arrows and eased moves; a suspect line-up board; Big Number / Vs Split / Quote / Chapter CU templates; Betrayal Index; an explainer at least every 20 to 25 s.
+- **Render:** chunks of at most 45 to 60 s, one at a time; deliver 1440p (lanczos + unsharp) plus captions.srt; loudness -14 LUFS.
+
 ## 0. Standing rules (never break)
 
 **Working with the creator**
@@ -113,6 +202,8 @@ If any section below states a different number, this table wins and that section
 - Give a 3–5 line plan before a long job.
 - Report honestly: what changed, the check numbers, what is still not right. Never claim a check you didn't run.
 - Don't disturb him for uploads, logins or clicks: everything is logged in his Chrome. Ask only for a real decision, or for a click only he can make (a native Save dialog, a password).
+- **Cloud only (creator's rule, 13 Dec 2026):** all heavy work (generation, rendering, encoding, audio cleaning, analysis) runs in Claude's cloud workspace, never on his MacBook (it heats up and slows down). The Mac is used only to stage his source files in and commit finished files back.
+- **Graphics first (creator's rule, 13 Dec 2026):** fewer generated scenes, more explainers. Generated scenes are kept to about 12-16 HD, emotional hero moments per video; everything else is accurate, colourful, animated explainers (maps, family trees, battle diagrams, counters, timelines, source cards). Every explainer is fact-checked against the claim ledger before render.
 
 **Money and accounts**
 - Never spend paid credits without asking, except inside the standing Artlist budget below.
@@ -155,7 +246,7 @@ If any section below states a different number, this table wins and that section
 | **Topics** | 4 of every 5 videos are about people who died before about 1990 (famous historical betrayals and the Cold War), so faces, voices and thumbnails can be fully recreated. 1 of 5 is a modern story, told with real photos and stills under the real-people rule (section 0). Every topic has a Western hook (a film, series or game US/UK viewers know). |
 | **Audience** | US, UK and English-speaking. US spelling, plain words, no assumed knowledge. |
 | **Face-cam** | About **15–18%** of the running time (70–85 s in 8 min), written into the script: 12–16 lines of 4–8 s each, at least 25 s apart (the ending block counts as one appearance), placed on the punchiest moments (3.7), with the side stage (5.8a) working beside him. |
-| **Visual choice** | No quotas. Each sentence gets the visual that tells it best: video for motion, parallax for faces and emotion (5.3b), real archival wherever it exists (5.4, 5.4a), an explainer wherever the viewer needs help to understand (5.6). Limits that keep variety: never more than 3 parallax or 4 video lines in a row, and a pattern interrupt every 20–30 s (5.1). |
+| **Visual choice** | The scene mix of the Quick reference is the target (gate G4). If face-cam falls short of 15–18% because of the recording, the missing share goes to extra creative explainers, never to more clips (creator's choice, 13 Dec 2026). Within that mix, each sentence gets the visual that tells it best: video for motion, parallax for faces and emotion (5.3b), real archival wherever it exists (5.4, 5.4a), an explainer wherever the viewer needs help to understand (5.6). Limits that keep variety: never more than 3 parallax or 4 video lines in a row, and a pattern interrupt every 20–30 s (5.1). |
 
 ---
 
@@ -613,7 +704,7 @@ After the script is approved and before the picture sheet, go through every line
 | A contrast | Split screen | Ney in 1812 against Ney in 1815 |
 | A place or a move | A short map beat (6.7) | — |
 
-**Scene mix per video (gate G4):** 30–35% moving clips (free Artlist route, 5.3), about 25% built visual devices from this section, 12–15% stills that are always alive (layered depth plus movement inside the picture: smoke, fire, flags, snow, candle, cloth; never a zoom alone), 15–18% face-cam with its side stage (5.8a), and real archival wherever it exists. Never two plain stills in a row.
+**Scene mix per video (gate G4, same as the Quick reference; creator's choice, 13 Dec 2026):** 28–32% moving clips (5.3), about 30% built visual devices and explainers from this section and 5.6a, 10–12% stills that are always alive (layered depth plus movement inside the picture: smoke, fire, flags, snow, candle, cloth; never a zoom alone), 15–18% face-cam with its side stage (5.8a), and real archival wherever it exists. Never two plain stills in a row.
 
 **The picture sheet shows the devices:** each one is listed next to its line ("L004: 18-marshal board"), so the creator approves the creativity on paper before anything is built.
 
@@ -890,6 +981,7 @@ In video 43 the face was softer than the iPhone file and the glasses were partly
 8. **One run for the whole recording,** same settings, before the lines are cut, so the first and last lines get identical treatment. The job runs alone (no render at the same time) and resumes line by line if it stops; a half-processed recording is never used.
 9. **Grade:** the saved channel face look (5.8): warm natural skin, face at 60–70 IRE, the face the brightest, crispest thing in the frame.
 10. **Proof before use:** a 100% crop sheet of every face line (first, middle and last frame, beside the same crop of the source) plus G10's numbers; any frame softer than 95% of the source, any hole in the protected zone or any green pixel fails, and the step is redone.
+11. **Lip sync, exact (creator's rule, 11 Dec 2026: lips and narration were not in sync in the first test reel).** The face file for each line starts before the line (a pre-roll, so the key settles); its start time is saved beside it (`<line>.json`, `t_start`). The audio alignment gives the reel time where source moment `t4k` is heard; face frame 0 then plays at that time minus the pre-roll (`t4k − t_start`). Never place frame 0 at the line's own start. Gate G26 checks every frame: source moment seen = source moment heard, within 1 frame. Lip-sync is proven by this calculation, not by measuring mouth movement (mouth-tracking measures were tried and are too noisy to trust).
 - **Optional camera setting to suggest once (the setup itself never changes):** in the iPhone Camera settings, lock exposure and focus on his face before recording (tap and hold), so brightness and sharpness don't drift between lines.
 
 ### 5.8a The side stage: the empty space beside the creator always works (creator's rule, 10 Dec 2026)
@@ -940,32 +1032,39 @@ In a face-cam shot the creator stands to one side; the empty side is a stage. On
 ### 6.1 Colours
 | Name | Hex | Use |
 |---|---|---|
-| White | #FFFFFF | All base text |
-| Yellow | #FFE600 | Highlights, punch words, the active word in the caption bar, card lines, the bar's top line. Matches the thumbnails. |
-| Red | #E0242F | Accents only: the L&B badge, underlines, the comparison divider, betrayal marks. **Never for text.** |
-| Ink black | #08080A | The bar, card panels, halos |
-| Steel grey | #8A8F98 | SOURCE lines and small labels |
+| White | #F6F7FA | All base text |
+| Yellow | #FFD60A | The one keyword (Playfair Bold Italic), key values, the Big Number bar. (Thumbnails keep #FFE600.) |
+| Red | #EB282D | Underlines under mono kickers and dates, betrayal marks, danger. **Never for text.** |
+| Cyan | #5AD7FF | Rare: a number inside a sentence |
+| Background | #07090D | Full-screen text moments (faint 30 px grid, only there) |
+| Grey | #828A96 | SOURCE lines, units, small labels |
+(Curiosity Unleashed locked palette, adopted 20 Dec 2026.)
 
 White and yellow on dark have the strongest contrast; readability is what keeps viewers.
 
-### 6.2 Fonts (only these six; approved by the creator)
+### 6.2 Fonts (only these six; Curiosity Unleashed locked set, creator 20 Dec 2026)
 | Font | Use |
 |---|---|
-| **Montserrat Black** | Big captions, counter numbers. Matches the thumbnails. |
-| **Barlow Condensed SemiBold** | The running caption bar only |
-| **Montserrat SemiBold** | Role lines, card labels, map labels, small UI text |
-| **Cinzel Bold** | Names, places, the title, character intros, location cards, end screen title |
-| **Playfair Display Italic** | Quotes |
-| **Special Elite** (typewriter) | Dates, the location stamp, documents, stamps, group counters |
+| **Inter Black** | Big numbers, Vs numbers, bold statements |
+| **Instrument Serif Regular** | Story sentences, quotes, labels, character intros, card text |
+| **Instrument Serif Italic** | Yellow keyword in Big Number titles; soft sub-lines and attributions |
+| **Playfair Display Bold Italic** | The yellow keyword in story overlays and quotes, same size as the sentence, thin yellow underline |
+| **JetBrains Mono ExtraBold** | Kickers: dates, places, chapter numbers, names on cards; white, wide tracking, red underline |
+| **JetBrains Mono Medium** | Small labels, units, map labels, counters (digits don't jump), SOURCE lines |
+All text: flat colour + soft drop shadow, no gradient, outline or extrusion; big text over a scene sits on a local feathered dark panel. Words rise from a mask one by one; the keyword lands last and its underline draws itself. Reference: Curiosity-Unleashed `assets/style_guide/STYLE_GUIDE.md`; L&B code `le2/cutext.py`. Documents and stamps inside a scene may still look like real paper (typed text on the paper itself); all overlay text uses the six fonts above.
 
 **Installing and locking the fonts**
-- All six come from Google Fonts (free for commercial use). Download the exact weights into the engine's font folder: `Montserrat-Black.ttf`, `Montserrat-SemiBold.ttf`, `BarlowCondensed-SemiBold.ttf`, `Cinzel-Bold.ttf`, `PlayfairDisplay-Italic.ttf`, `SpecialElite-Regular.ttf`.
+- All six are free OFL fonts from @fontsource (`npm pack @fontsource/inter @fontsource/instrument-serif @fontsource/playfair-display @fontsource/jetbrains-mono`, the `latin-*-normal/italic.woff` files): inter 900, instrument-serif 400 normal + italic, playfair-display 700 italic, jetbrains-mono 800 + 500.
 - Save them into the engine zip on the Mac so every future video has them.
 - **Hard check before any render:** the engine confirms all six files exist and load, and stops with an error if one is missing. Never let PIL or ffmpeg fall back silently to a default font.
-- **No other font** may appear anywhere in a video (captions, cards, maps, the end screen). Remove Bebas Neue and Inter from the engine so they can't come back.
-- **Rejected by the creator:** Anton for the caption bar (too heavy for a caption that runs the whole video).
+- **No other font** may appear anywhere in a video (cards, maps, the end screen). Retired on 20 Dec 2026: Montserrat, Barlow, Cinzel, Special Elite, Space Grotesk, Bebas, Anton.
 
-### 6.3 Running caption bar
+### 6.3 Subtitles: closed captions only (creator, 20 Dec 2026; replaces the old running caption bar below)
+- No burned-in running subtitles. The full narration is uploaded as `captions.srt` (YouTube CC) so muted viewers can still read it.
+- On screen, words appear only as big text moments (6.4) in the locked templates.
+- The old bar rules below are kept for reference only and are not used.
+
+#### (retired) Running caption bar
 - **Shape:** a solid ink-black bar (88% opacity) across the **full width**, from the left edge to the right edge, at the very bottom, about 8% of the screen height. A 2 px yellow line along its top.
 - **End caps:** a clean, slanted red block (#E0242F) at **each** end of the bar: about 3% of the frame width, slanted about 20° (both caps lean the same way), running the bar's full height. No text, logo or emblem in the bar. (The creator chose this over an "L&B" block, a wax seal, a dagger and a live act label, which made the bar too busy.)
 - **Text:** **Barlow Condensed SemiBold**, white, centred, **always ONE line**, about 4.5% of the frame height, letter-spacing about +0.5 px. **Every word capitalised** ("Ney Answers: The Army Will Obey Its Generals").
@@ -988,14 +1087,11 @@ White and yellow on dark have the strongest contrast; readability is what keeps 
   - The bar is on screen about 75–80% of the video.
 - Chunks fade in and out over 0.12 s. **No sound** on caption-bar chunks: the bar is a reading aid, not an event, and a tick every 2 s would compete with the voice and weaken the real impacts (approved by the creator). This and the silent exits of graphics (6.0) are the only deliberate exceptions to "nothing on screen is silent".
 
-### 6.4 Big captions
-- **Position:** always the same fixed lower-centre slot, never in a corner, never jumping around.
-- **Text:** Montserrat Black in capitals, white, the punch word in yellow. 1–2 lines, 1–4 words a line.
-- **Four layers that make them stand out:**
-  1. A dark halo: a soft oval darkening behind the caption area, about 70% in the centre fading to 0 at the edges. No box.
-  2. A 3 px black outline on every letter.
-  3. A deep drop shadow: a sharp 3 px offset plus a wide soft shadow.
-  4. **Always on top:** never behind a person, the face-cam body or any other graphic.
+### 6.4 Big text moments (Curiosity Unleashed templates)
+- **Position:** the template's own place: Story Overlay low-centre inside a thin letterbox; Big Number, Quote and Vs centred on the faint grid; labels beside their target. Never over a face or the key subject.
+- **Text:** sentence case in Instrument Serif with one yellow Playfair Bold Italic keyword (thin yellow underline); numbers in Inter Black; dates and places as a JetBrains Mono ExtraBold kicker with a red underline. 1–2 lines.
+- **Stand-out:** a soft drop shadow on all text plus a feathered, blurred dark panel only around the text (no box, no outline, no extrusion).
+- **Always on top:** never behind a person, the face-cam body or any other graphic.
 - **Motion:** by type, as in 6.4a (punch phrases build word by word).
 - The running bar hides while it shows. Never on top of a card, map, comparison or character intro.
 - Spell every name exactly as the script has it.
@@ -1011,11 +1107,11 @@ Big captions are an **engagement tool used regularly**, styled like a Netflix do
 **The five types (each has its own style and sound)**
 | Type | Script mark | When | Style | Animation |
 |---|---|---|---|---|
-| **Punch phrase** (the main one) | `CAP: THEY DID NOT MOVE` | Impact lines, reveals, turns | Montserrat Black, white, the final key word yellow, halo + outline + shadow | **Word-by-word impact build-up** (below) |
-| **Rolling number** | `NUM: 60,000 \| MEN` | Any number (men, horses, years, money) | Huge Montserrat Black digits in yellow, the unit underneath in white, smaller | Digits roll from 0 to the number in 0.8–1.2 s, landing exactly on the spoken number; thousands separators stay in place while rolling |
-| **Date** | `DATE: 7 DECEMBER 1815` | A date that matters to the story (scene-change dates use the top-left stamp instead) | Special Elite, white, red underline | Typed letter by letter, then the underline draws in |
-| **Quote fragment** | `CAPQUOTE: "THE ARMY WILL OBEY ITS GENERALS"` | A short real quote, one line | Playfair Display Italic, white, key word yellow, red quotation marks | Rises from blur to sharp while the letter spacing tightens |
-| **Name** | `NAME: THE TREATY OF FONTAINEBLEAU` | A name that matters but gets no character intro (a treaty, a city, a code name) | Cinzel Bold, white, wide spacing | Tracking-in: letters start spread out and close up |
+| **Punch phrase** (the main one) | `CAP: THEY DID NOT MOVE` | Impact lines, reveals, turns | Story Overlay: Instrument Serif sentence, the key word in yellow Playfair Bold Italic with underline | **Word-by-word impact build-up** (below), words rising from a mask |
+| **Rolling number** | `NUM: 60,000 \| MEN` | Any number (men, horses, years, money) | Big Number template: Inter Black digits (white, or yellow for the shock number), unit in JetBrains Mono Medium with wide tracking, yellow bar | Digits roll from 0 to the number in 0.8–1.2 s, landing exactly on the spoken number; the sound stops when the count stops |
+| **Date** | `DATE: 7 DECEMBER 1815` | A date that matters to the story | JetBrains Mono ExtraBold kicker, white, wide tracking, red underline | Rises in, then the underline draws itself |
+| **Quote fragment** | `CAPQUOTE: "THE ARMY WILL OBEY ITS GENERALS"` | A short real quote | Quote template: yellow Playfair quote mark, Instrument Serif line with the key word in yellow Playfair, mono attribution with red underline | Words rise one by one; attribution last |
+| **Name** | `NAME: THE TREATY OF FONTAINEBLEAU` | A name that matters but gets no character intro | JetBrains Mono ExtraBold kicker + Instrument Serif description (Label template) | Rises in, underline draws |
 
 **Never** a big caption with the name of a character who already had a character intro (6.9), at any point in the video. The full-screen **counter card** (6.6) is kept only for 1–2 huge statistics per video; everyday numbers use the rolling number caption.
 
@@ -1175,7 +1271,7 @@ When a real portrait, painting or photo of a character exists, the viewer meets 
 - **Where:** right after a main character's AI intro (6.9), "the real Michel Ney" (once per character); in the side stage beside the creator when he names that person; in the Connect-the-Dots finale and the "what became of them" moment, where the real faces line up.
 - Colourised only if labelled "COLOURISED". Gate G24.
 
-### 6.8 End screen (every video, 10 s)
+### 6.8 End screen (every video, 15 s; layout and size as in X05)
 - **The ending, in order (creator's choice: both videos named, kept short):**
   1. the Betrayal Index verdict (6.11);
   2. the comment question, about 4 s;
@@ -1291,7 +1387,10 @@ The SFX approach of video 43's final version was approved as perfect: keep it.
 | Beds and repeated textures: crowd, coins, bells, wind, rain | −16 to −20 dB under speech, −10 to −12 in gaps; a repeated texture never more than 3 hits in a row |
 
 - The same measurement runs on a phone-band copy (200 Hz–8 kHz); a sound below its window is raised, above it lowered, then G21 runs again.
-- The voice is at least 10 dB above everything in at least 85% of speaking moments.
+- **Over speech, quieter windows (creator's rule, 11 Dec 2026: SFX hid the voice in places).** A sound counts as over speech when words are spoken within 0.7 s after it starts. Then its window is: impacts −9 to −11 dB, foley −12 to −15, device elements −13 to −16, transitions −14 to −17. The windows above are for gaps between sentences only. Hits landing on the same frame (within 0.12 s) share one level: each extra one drops 6 dB.
+- **Tails duck under the voice:** after a sound's first 0.12 s (its hit), its tail drops 12 dB while the voice speaks, so a long braam, riser or whoosh never rolls on over the next sentence.
+- **7.3b Voice guard (creator's rule, 11 Dec 2026), applied last, to the whole SFX bus and to the music separately:** while a word is spoken, the bus is held at least 12 dB under the voice (40 ms RMS, 20 ms look-ahead, instant attack, 150 ms release). Between words and sentences it is untouched, so hits keep their punch in the gaps. Music sits 2 dB lower against the voice than in video 43 v4.
+- The voice is at least 10 dB above everything in at least 95% of words, and never under 6 dB (gate G25, measured on words only).
 - Final: −14 LUFS integrated, true peak −1 dB.
 - **Phone check, automatic (most viewers listen on a phone speaker):**
   - folded to mono, the voice level changes by less than 1.5 dB and nothing important disappears;
@@ -1331,6 +1430,118 @@ Video 43's music was too sad at the start and the end; only the marching section
 Output in the scene plan: palette, motif list, the energy curve, and each track with its in/out time, hit points and pre-laps. QA: report music coverage %, number of resets, and hits on beat.
 
 ---
+
+## 7.9 THE TEMPLATE: Video 45 (Che Guevara) style, approved by the creator 21 Dec 2026
+Every new video copies video 45 v6 (engine `/home/claude/le2` + `/home/claude/v45/plan45.py`, `make45.py`, `ann45.py`). If anything earlier in this skill conflicts, this section wins. The only addition is 7.9.6.
+1. **Music and voice:** the same scored music approach as v45. Real-person character lines (e.g. Che's voice) play over a music bed that rises under them; music ducks under narration.
+2. **Parallax v2 (`le2/parallax.py`):** a rigid solid cut-out of the character over a **clean background plate**. Never warp landscapes, hands or faces.
+   - Plates are made in the creator's main Flow (Browser 1, Nano Banana 2.1, 0 credits) with this prompt: "Edit the reference image: remove every person completely and show the empty background behind them, naturally continued. Keep the exact same scene, framing, camera angle, lighting, colours and every other detail identical. Photorealistic, no text."
+   - Match the plates to their stills, ECC-align them, colour-match them, and blend them only inside the dilated subject area (`v45/installpl.py`).
+   - Reject any plate that Flow reframed; that scene keeps the solid cut-out.
+   - Use a different camera move on each scene (dolly in/out, truck left/right, crane up/down, rack focus, diagonal push), and a dolly zoom only on dramatic beats. No rotation.
+3. **On-image graphics (`le2/annot.py`, spec per video in `annNN.py`):** 1–2 marks per image, on the 30–50 lines where a mark makes the meaning clearer. Each lands on its exact spoken word, follows the parallax plate, and has its own sound (pen scratch for circles, a pop for glows, a whoosh for arrows, a stamp thud, a paper rip).
+   - **Colour-coded glow + name tag:** red for the hero's side, cyan for the opposing side/army, orange for a split-off group, yellow for informers/witnesses. Keep the colours the same all video.
+   - **Hand-drawn circle + label** on the key person or object.
+   - **Arrows** for who points, moves or reports.
+   - **Dotted paths** for marches and wanderings.
+   - **Evidence stamps** on clue beats.
+   - **Focus:** the rest of the frame goes grey.
+   - **Paper tear** when something splits or falls apart.
+   - **Counters** for numbers.
+   - Coordinates are 0–1 of the still. Check every mark on a test frame before rendering (the subject's real position, not a guess from a thumbnail). If the cut-out mask is unreliable (dark silhouettes, figures that touch), use a circle instead of a glow.
+4. **Kept from v45:**
+   - face key and cuts (pause-based, ASR-verified);
+   - text behind the presenter;
+   - 2-line face-cam captions on the emptier side;
+   - hook text with no overlaps;
+   - clap with FX;
+   - character chips;
+   - CU text styles;
+   - emotion effects (blood edge, muzzle, snuff, static, shutter, push, burn);
+   - maps, boards, end board.
+5. **Delivery:**
+   - render in 42 s chunks;
+   - 1440p encode in 3 parts;
+   - −14 LUFS;
+   - Finalized Videos.
+6. **NEW from video 46:** add AI video clips at regular intervals, about one every 30–45 s, on the moments where motion tells the story better than a still: action, crowds, travel, weather, gunfire, vehicles, a reveal. Everything else stays parallax stills with on-image graphics.
+   - Clips are 4–5 s each, from the free/Flow routes first, or credits within the approved budget.
+   - Clips get the same grade and the same marks where useful.
+   - Real living people never get an AI face.
+
+## 7.9 THE TEMPLATE: Video 45 (Che Guevara) style, approved by the creator 21 Dec 2026
+Every new video copies video 45 v6 (engine `/home/claude/le2` + `/home/claude/v45/plan45.py`, `make45.py`, `ann45.py`). If anything earlier in this skill conflicts, this section wins. The only additions are 7.9.6 and 7.9.7.
+1. **Music and voice:** the same scored music approach as v45. Real-person character lines (e.g. Che's voice) play over a music bed that rises under them; music ducks under narration.
+2. **Parallax v2 (`le2/parallax.py`):** a rigid solid cut-out of the character over a **clean background plate**. Never warp landscapes, hands or faces.
+   - Plates are made in the creator's main Flow (Browser 1, Nano Banana 2.1, 0 credits) with this prompt: "Edit the reference image: remove every person completely and show the empty background behind them, naturally continued. Keep the exact same scene, framing, camera angle, lighting, colours and every other detail identical. Photorealistic, no text."
+   - Match the plates to their stills, ECC-align them, colour-match them, and blend them only inside the dilated subject area (`v45/installpl.py`).
+   - Reject any plate that Flow reframed; that scene keeps the solid cut-out.
+   - Use a different camera move on each scene (dolly in/out, truck left/right, crane up/down, rack focus, diagonal push), and a dolly zoom only on dramatic beats. No rotation.
+3. **On-image graphics (`le2/annot.py`, spec per video in `annNN.py`):** 1–2 marks per image, on the 30–50 lines where a mark makes the meaning clearer. Each lands on its exact spoken word, follows the parallax plate, and has its own sound (pen scratch for circles, a pop for glows, a whoosh for arrows, a stamp thud, a paper rip).
+   - **Colour-coded glow + name tag:** red for the hero's side, cyan for the opposing side/army, orange for a split-off group, yellow for informers/witnesses. Keep the colours the same all video.
+   - **Hand-drawn circle + label** on the key person or object.
+   - **Arrows** for who points, moves or reports.
+   - **Dotted paths** for marches and wanderings.
+   - **Evidence stamps** on clue beats.
+   - **Focus:** the rest of the frame goes grey.
+   - **Paper tear** when something splits or falls apart.
+   - **Counters** for numbers.
+   - Coordinates are 0–1 of the still. Check every mark on a test frame before rendering (the subject's real position, not a guess from a thumbnail). If the cut-out mask is unreliable (dark silhouettes, figures that touch), use a circle instead of a glow.
+4. **Kept from v45:**
+   - face key and cuts (pause-based, ASR-verified);
+   - text behind the presenter;
+   - 2-line face-cam captions on the emptier side;
+   - hook text with no overlaps;
+   - clap with FX;
+   - character chips;
+   - CU text styles;
+   - emotion effects (blood edge, muzzle, snuff, static, shutter, push, burn);
+   - maps, boards, end board.
+5. **Delivery:**
+   - render in 42 s chunks;
+   - 1440p encode in 3 parts;
+   - −14 LUFS;
+   - Finalized Videos.
+6. **NEW from video 46, AI clips:** add AI video clips at regular intervals, about one every 30–45 s, on the moments where motion tells the story better than a still: action, crowds, travel, weather, gunfire, vehicles, a reveal. Everything else stays parallax stills with on-image graphics.
+   - Clips are 4–5 s each, from the free/Flow routes first, or credits within the approved budget.
+   - Clips get the same grade and the same marks where useful.
+   - Real living people never get an AI face.
+7. **NEW from video 46, more explainers and maps, Curiosity Unleashed quality** (CU repo `skill/SKILL.md` 11m + 11o.6–9; reuse `curiosity-unleashed/engine/cu04/ex4.py`, `tl.py`; copy the code into `le2`, never edit the CU repo):
+   - **Density:**
+     - an animated explainer, map or infographic every 20–30 s (about 35–40% of the runtime);
+     - every event gets a map (where) and a timeline/date (when);
+     - every number gets an infographic (counter, scale bar, vs-comparison);
+     - every cause-and-effect gets a step-by-step 1→2→3 diagram with arrows.
+   - **Ultra HD:** drawn at 2560×1440 master, crisp vector shapes with depth (soft shadows, light gradients, rim light), bold colours on a dark navy base, no soft or low-res assets.
+   - **Movement:** explainers may stay 6–20 s, but something new appears or moves every 1.5–2 s on the spoken word (draw-on line, scale-pop, counter, arrow, camera push), each with its SFX. Never a static graphic over 3 s.
+   - **Maps (CU ex4):**
+     - Natural Earth data, true scale;
+     - zoom world → country → region → site;
+     - country, neighbour and city labels, rivers, a locator inset and a correct scale bar;
+     - routes and areas drawing on, pin-drops, front lines and army arrows that move.
+   - **Accuracy:** every shape, place, number and date is checked against the sources before rendering.
+
+## 7.9 THE TEMPLATE: Video 45 (Che Guevara) style, approved by the creator 21 Dec 2026
+Every new video copies video 45 v6 (engine `/home/claude/le2` + `/home/claude/v45/plan45.py`, `make45.py`, `ann45.py`). If anything earlier in this skill conflicts, this section wins. The only additions are 7.9.6 and 7.9.7.
+1. **Music and voice:** the same scored music approach as v45. Real-person character lines play over a music bed that rises under them; music ducks under narration.
+2. **Parallax v2 (`le2/parallax.py`):** a rigid solid cut-out of the character over a **clean background plate**. Never warp landscapes, hands or faces.
+   - Plates come from the creator's main Flow (Browser 1, Nano Banana 2.1, 0 credits) with this prompt: "Edit the reference image: remove every person completely and show the empty background behind them, naturally continued. Keep the exact same scene, framing, camera angle, lighting, colours and every other detail identical. Photorealistic, no text."
+   - Match the plates to their stills, then ECC-align, colour-match and blend them only inside the dilated subject area (`v45/installpl.py`).
+   - Reject any plate that Flow reframed.
+   - Use a different camera move on each scene (dolly in/out, truck left/right, crane up/down, rack focus, diagonal push); a dolly zoom only on dramatic beats; no rotation.
+3. **On-image graphics (`le2/annot.py`; one `annNN.py` spec per video):** 1–2 marks per image, on the 30–50 lines where a mark makes the meaning clearer. Each mark lands on its exact spoken word, follows the parallax plate, and has its own sound.
+   - **Mark types:** colour-coded glow + name tag (red = hero's side, cyan = opposing side or army, orange = split-off group, yellow = informers or witnesses; colours stay the same through the whole video); hand-drawn circle + label; arrows; dotted paths; evidence stamps; focus (the rest goes grey); paper tear when something splits; counters.
+   - **Unreliable mask:** on dark silhouettes or figures that touch, use a circle, not a glow.
+4. **Kept from v45:** face key and pause-based cuts; text behind the presenter; 2-line face-cam captions on the emptier side; clap FX; character chips; CU text styles; emotion effects; maps; boards; end board.
+5. **Delivery:** render in 42 s chunks; encode 1440p in 3 parts; loudness −14 LUFS; deliver to Finalized Videos.
+6. **NEW from video 46: AI clips.** One every 30–45 s, 4–5 s long, on motion moments (action, crowds, travel, weather, gunfire, vehicles, reveals). Use free or Flow routes first; never an AI face for a living person.
+7. **NEW from video 46: more Curiosity Unleashed-quality explainers and maps.** Follow CU skill 11m + 11o.6–9 and copy `curiosity-unleashed/engine/cu04/ex4.py` and `tl.py` into `le2`; never edit the CU repo.
+   - **Frequency:** an explainer, map or infographic every 20–30 s (35–40% of the runtime).
+   - **What gets one:** every event gets a map and a date; every number gets an infographic; every cause gets a 1→2→3 diagram.
+   - **Look:** 2560×1440 master, crisp, with depth, bold colours on navy.
+   - **Motion:** something new every 1.5–2 s on the spoken word, each with its SFX; never a static graphic over 3 s.
+   - **Maps:** true scale; world → country → site; neighbour and city labels, rivers, locator inset, correct scale bar; moving routes and arrows.
+   - **Accuracy:** checked against the sources.
 
 ## 8. Engine and render
 
@@ -1377,6 +1588,40 @@ The v43 code still has the old too-fast values. Before the first render of the n
 ---
 
 ## 9. QA (all must pass before sending)
+
+### 9.0b Added after video 46 (creator, 22 Dec 2026). Run with the 9.0 gate if it is saved.
+- **R17 No dead pauses inside a line.** Split every line at internal silences (38 dB below the line's peak): face-cam pauses of 0.32 s or more, narration pauses of 0.45 s or more. Jump-cut them, leaving about 0.1 s each side, with alternating face zoom. A clap or gesture lands straight after the last word, never after a wait. Measure on the timeline: the only gaps longer than 0.35 s are the planned reveal beats and the chapter cards.
+- **R18 Highlights cover the whole person.** A glow uses the solid parallax cut-out (rembg mask merged with the fg alpha, closed and filled). It selects whole people by centroid inside the box and never clips them with a rectangle. Check each glow on a test frame: no half-bodies, no straight edges.
+- **R19 Mac space.** After delivery, delete this video's temporary downloads and split files from the Mac (with delete permission). Keep the original recordings, the finals and anything still needed by unfinished videos.
+
+### 9.0 REVISION-MISTAKE GATE (creator, 21 Dec 2026): run automatically, fix, re-run, only then deliver
+These are the mistakes the creator had to send back again and again on videos 43–45. Each one is checked by code or by looking at real frames, never from memory.
+
+**The loop:** render → run every check → fix every FAIL → re-render only the affected chunks → run every check again. Deliver only when all PASS, with `qa-report.md` (results + fix log). The creator should never have to report any of these again. A new mistake he reports is added here as a new check the same day.
+
+**Cuts and words**
+- **R01 No clipped or extra words.** Run ASR on every cut piece on its own (padded with silence, not the concatenated audio). The first and last word must match the script line. No word of the previous or next line may leak in. A retake after "again" must start on the final clean take. Report: N lines, 0 mismatches.
+- **R02 No missing sentences.** Every script line ID is in the timeline, and every character voice line is present. Full transcript vs script gives 0 missing lines.
+- **R03 Retakes and slates removed:** no "again", no slate words ("forty six", "video"), no false starts.
+- **R04 Clap:** the real clap is audible at full gain with its flash/punch FX on clap lines, and not muted anywhere.
+
+**Text, captions and overlap**
+- **R05 Nothing overlaps.** Check every frame where two or more text elements are live: no hook text, caption, chip, tag, stamp or label overlaps another (bounding boxes), and the same spot is used one after the other, never at the same time.
+- **R06 Face clean:** face-cam text and its shadow go behind the presenter's matte. No caption covers his face. No key flicker next to captions; move the caption or use 2 lines.
+- **R07 Captions big enough:** face-cam captions are 2 lines (mono 54 + Playfair 78), on the side with less matte; tags are ≥ 44 px mono.
+- **R08 Character cards filled:** every chip or suspect card has an image (real photo, crop or silhouette); none are empty.
+
+**Picture**
+- **R09 No warping:** parallax only with rigid cut-outs over clean plates; no landscape or hand distortion. Check with a frame difference on 2 frames per parallax shot.
+- **R10 Varied movement:** no two consecutive parallax shots use the same move.
+- **R11 A scene on every beat:** every story line has at least one shot of its own; no still or clip is used twice (one deliberate callback allowed, with its reason).
+- **R12 Marks on target:** for every annotation, a test frame shows the glow, circle or arrow on the right person or object (checked visually, because thumbnail guesses were wrong on v45). Otherwise use a circle at measured coordinates.
+- **R13 No black, frozen or blank frames;** the end screen is in YouTube's layout.
+
+**Sound and output**
+- **R14 Sound on every element:** every mark, caption, card, pin and transition has its SFX, and the SFX sits ≥ 10 dB under the voice.
+- **R15 Output:** 2560×1440, −14 LUFS ±1, true peak ≤ −1 dB, duration = timeline; delivered to Finalized Videos, keeping only the latest file.
+- **R16 Rules from 7.9 are present:** the AI-clip interval (≤ 45 s apart) and the explainer interval (≤ 30 s apart) are measured on the timeline and reported.
 
 **Independent reviewer (always):** after the render, a separate, fresh AI agent that did not build the video reviews it independently. It gets the frames (a contact sheet every 2 s plus every cut), both transcripts, the script, the cue sheet and this skill, and reports every rule it sees broken. Fix everything it finds and re-check before the creator sees anything.
 
@@ -1460,4 +1705,6 @@ The v43 code still has the old too-fast values. Before the first render of the n
 - Video 43 v4: some SFX too quiet, coin and crowd textures too loud, silent joins between clips and acts → 7.2 rows and 7.3a windows, G21.
 - Video 43: the narration's sound changed because lines were patched with the cloned voice → 3.6a, 4.6, G20.
 - Video 43: a week of rebuilds → plan first (3.0), one day per video (rules gate 14).
+- Engine v5 test reel (11 Dec 2026): SFX hid the voice in places (hits at −2 to −4 dB landing on words, a braam tail rolling into the next sentence, two booms on one word) → over-speech windows, tail ducking, stacked-hit rule, voice guard (7.3b), music −2 dB, G25.
+- Engine v5 test reel (11 Dec 2026): lips 0.6 s behind the narration because the face file's key pre-roll was dropped when placing it → 5.8b step 11, G26.
 - Video 43: music too sad at the start and the end, six tracks looped and crossfaded, levels flattened so nothing built → 7.5a and gate G18.
