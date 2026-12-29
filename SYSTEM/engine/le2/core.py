@@ -76,9 +76,9 @@ def grade(fr):
 
 # ---------------------------------------------------------------- premium text (locked type system, 19 Dec 2026)
 CF = '/mnt/skills/examples/canvas-design/canvas-fonts/'
-TFONT = {'head': ('/usr/share/fonts/opentype/inter/Inter-Black.otf', None), 'key': (FD + 'PlayfairDisplay-Italic-VF.ttf', 800),
-         'serif': (CF + 'InstrumentSerif-Regular.ttf', None), 'serif_i': (CF + 'InstrumentSerif-Italic.ttf', None),
-         'mono': ('/home/claude/fonts/cu/package/files/jetbrains-mono-latin-800-normal.woff', None),
+TFONT = {'head': ('/home/claude/fonts/cu2/inter-latin-900-normal.woff', None), 'key': (FD + 'PlayfairDisplay-Italic-VF.ttf', 800),
+         'serif': ('/home/claude/fonts/cu2/instrument-serif-latin-400-normal.woff', None), 'serif_i': ('/home/claude/fonts/cu2/instrument-serif-latin-400-italic.woff', None),
+         'mono': ('/home/claude/fonts/cu2/jetbrains-mono-latin-800-normal.woff', None),
          'cap': ('/home/claude/fonts/sg/space-grotesk-latin-700-normal.woff', None)}
 def tfont(kind, size):
     p, w = TFONT[kind]; k = ('T', kind, size)

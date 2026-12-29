@@ -93,7 +93,7 @@ Run the 5.8b pipeline on the whole recording in one run, alone (no render at the
 
 ## 11. Render and mix (production 5.7, 7; ENGINE.md)
 - Render the master natively at 2560×1440. The v43 engine renders in chunks of 2,400 frames with two workers (each about 5 fps on the 2-CPU workspace); never render while the face job or the mix runs.
-- Mix: voice on top; music 15–18 dB under speech; SFX in the 7.3a windows; −14 LUFS, true peak −1.5 dB (so it stays under −1 after AAC).
+- Mix: voice on top; music about 20 dB under speech at one steady level, loud only in the planned breathing pauses; SFX in the 7.3a windows; −14 LUFS, true peak −1.5 dB (so it stays under −1 after AAC).
 - Proof reel of the hardest 60–90 s first (rules gate 10), internal only.
 
 ## 12. Gate and reviewer (rules gate; 9)
