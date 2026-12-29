@@ -1,0 +1,884 @@
+{
+ "waves": {
+  "line": "L001",
+  "prompt": "Huge winter waves smash on bare black volcanic rocks, spray thrown high, storm light, low camera at the water line, empty wild coast, nothing but rock, sea and sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "A huge wave smashes on the black rocks and spray bursts toward the camera"
+ },
+ "beach_wide": {
+  "line": "L002",
+  "prompt": "From behind, tens of thousands of escaped slaves in ragged wool tunics and cloaks with captured mixed weapons stand on a freezing grey winter beach facing the sea, cloaks whipping in the wind, low grey sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The crowd stands still, cloaks whip hard in the wind, waves roll in, slow push forward"
+ },
+ "strait": {
+  "line": "L003",
+  "prompt": "A narrow grey sea strait seen from a bare empty beach at dusk, dark mountains of an island on the far side, strong current lines in the water, empty wild coast, no people, no buildings. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "ridge": {
+  "line": "L003",
+  "prompt": "A long line of Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red and tall standards appears along a bare ridge above the coast, seen from far below, storm sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The line of soldiers and standards advances over the ridge, dust and cloaks moving"
+ },
+ "emptysea": {
+  "line": "L004",
+  "prompt": "From behind, one man in a dark wool cloak stands alone on wet sand staring at a completely empty grey sea. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He stands still, his cloak blows, waves slide around his feet, slow push in"
+ },
+ "knife_hand": {
+  "line": "L005",
+  "prompt": "Macro, a scarred hand closes on a plain iron kitchen knife lying on a wooden chopping block, firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The scarred hand slowly closes around the knife handle and lifts it, firelight flickers"
+ },
+ "t_knife": {
+  "line": "T1",
+  "prompt": "A cook's iron knife slides off the edge of a greasy wooden table, caught in mid air, fire behind, motion blur. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The knife slides off the table edge and falls, spinning, slow motion"
+ },
+ "t_vines": {
+  "line": "T1",
+  "prompt": "Thick twisted vine ropes drop down a sheer dark cliff face at dusk, seen from the top looking down. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The vine ropes tumble down over the cliff edge and pull tight"
+ },
+ "t_eagle": {
+  "line": "T1",
+  "prompt": "A silver Roman legion eagle standard lies fallen in deep mud, rain hitting it, a bare foot steps past it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Rain falls on the fallen eagle, a foot steps past and splashes mud"
+ },
+ "t_lots": {
+  "line": "T1",
+  "prompt": "Close on ten rough hands of Roman soldiers reaching into a clay pot to draw small wooden lots, tense, cold morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The hands pull small wooden sticks out of the pot one by one, tense"
+ },
+ "t_horse": {
+  "line": "T1",
+  "prompt": "A riderless dark horse with a simple bridle and saddle cloth gallops through battlefield mist, no stirrups. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The riderless horse gallops toward the camera through mist, mane flying"
+ },
+ "t_road": {
+  "line": "T1",
+  "prompt": "A straight Roman paved road at dusk with cypress trees, a long row of tall bare wooden posts along it fading into the distance, tiny silhouettes, very wide, sombre. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "thrace": {
+  "line": "L007",
+  "prompt": "Wide valley of ancient Thrace, river and green mountains at sunrise, a small wooden village with smoke, a lone rider on a hill. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "post": {
+  "line": "L007",
+  "prompt": "Close on a thick battered wooden training post in a sand yard, deep sword cuts all over it, blank space in the middle, raking sunset light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Slow push in on the scarred post, dust drifts through the sunset light"
+ },
+ "yard": {
+  "line": "L008",
+  "prompt": "A gladiator training yard in ancient Capua, sand floor inside high plaster walls with a colonnade, men training in pairs with wooden swords, the shadow of a crowd falls across the sand. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The pairs of men strike and block with wooden swords, dust rises, slow crane up"
+ },
+ "sold": {
+  "line": "L008",
+  "prompt": "A Roman slave market platform, a chained man seen from behind facing a crowd of buyers in togas and tunics, chalk on his feet, harsh midday sun. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "frame": {
+  "line": "L009",
+  "prompt": "A plain narrow hammered bronze frame, empty, hanging on a dark rough plaster wall, one oil lamp below it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "sp_thinks": {
+  "line": "L009",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, sits alone in a stone cell at night reading the faces of the others, clever watchful eyes, one oil lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He slowly lifts his eyes and looks past the camera, lamp light flickers"
+ },
+ "whisper": {
+  "line": "L010",
+  "prompt": "Dark sleeping hall of a gladiator school at night, rows of straw bunks, men lean from bunk to bunk whispering, moonlight through a barred window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "One man leans over and whispers into another man's ear, heads turn in the dark"
+ },
+ "informer": {
+  "line": "L010",
+  "prompt": "One man, face in shadow, sits up in the dark dormitory while the others whisper, then a sliver of light from an opened door falls on him, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He gets up, opens the door and slips out, the strip of light closes"
+ },
+ "link1": {
+  "line": "L011",
+  "prompt": "Macro, one heavy rusted iron chain link snapping shut on another, sparks, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "corridor": {
+  "line": "L012",
+  "prompt": "Torchlight and long shadows of running men in a narrow stone corridor, motion blur, ancient Capua. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Men run down the corridor with torches toward the camera, shadows race over the walls"
+ },
+ "kitchen": {
+  "line": "L012",
+  "prompt": "A heavy wooden kitchen door bursts open, escaped slaves in ragged wool tunics and cloaks with captured mixed weapons pour into a Roman kitchen full of clay pots, copper pans, hanging hams and a big open hearth. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The door crashes open and men rush in, pots fall and smash"
+ },
+ "spit": {
+  "line": "L013",
+  "prompt": "A long iron roasting spit is pulled out of a blazing Roman kitchen hearth, held up like a spear by a man in silhouette, sparks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He pulls the spit from the fire and raises it, sparks fly"
+ },
+ "breakout": {
+  "line": "L013",
+  "prompt": "Desperate gladiators in tunics with cleavers, knives and roasting spits charge through the gate of the school at night toward guards with shields, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They charge out through the gate swinging, torches and dust, handheld"
+ },
+ "wagon": {
+  "line": "L014",
+  "prompt": "A canvas wagon cover is torn back on a country road at dawn, rows of polished gladiator swords and helmets glint underneath, hands reaching in. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Hands rip the canvas back and light runs over the swords"
+ },
+ "arming": {
+  "line": "L014",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, at dawn on a country road lifts a short curved Thracian sword from a wagon and tests its weight, other men arming behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He turns the blade in the light and looks up"
+ },
+ "vesuvius": {
+  "line": "L015",
+  "prompt": "Ancient Mount Vesuvius before the eruption, one single broad green cone covered in forest and vineyards above the blue Bay of Naples, small Roman town, golden light, a thin line of men climbing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Slow aerial glide toward the green mountain, clouds drift"
+ },
+ "path": {
+  "line": "L016",
+  "prompt": "Straight aerial view of one single narrow pale path winding up a steep dark green mountain slope, cliffs on all other sides. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "camp_below": {
+  "line": "L017",
+  "prompt": "A Roman army camp of leather tents blocks the foot of a mountain path at evening, camp fires, Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red lounging and laughing, relaxed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Soldiers sit laughing round the fires, smoke drifts, slow pan"
+ },
+ "cork": {
+  "line": "L017",
+  "prompt": "A cliff face of dark volcanic stone at dusk, wild vines hanging over it, large empty smooth rock area in the middle, dramatic side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Slow push in on the cliff, vines sway in the wind"
+ },
+ "cliffstone": {
+  "line": "L018",
+  "prompt": "A small stone falls from the edge of a sheer cliff, seen from above, the ground terribly far below, vertigo. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The stone falls away from the camera into the deep, dust trails"
+ },
+ "hunger": {
+  "line": "L018",
+  "prompt": "Hungry escaped slaves in ragged wool tunics and cloaks with captured mixed weapons share one last piece of bread among many hands on a bare mountain top, cold dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "vine_hand": {
+  "line": "L019",
+  "prompt": "Macro, a rough hand closes on a thick twisted wild grapevine and pulls hard, bark dust, leaves. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The hand grabs the vine and pulls hard, leaves shake"
+ },
+ "weaving": {
+  "line": "L020",
+  "prompt": "A circle of men twist and knot thick vines into long rope ladders on a mountain top at dusk, focused faces, Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, working among them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "Hands twist and knot the vines, quick skilled work"
+ },
+ "descent1": {
+  "line": "L020",
+  "prompt": "At the top of a sheer volcanic cliff at dusk, a man lowers himself backwards over the edge on a vine ladder, camera looking straight down past him into the drop. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He climbs down over the edge, the camera goes down with him"
+ },
+ "descent2": {
+  "line": "L020",
+  "prompt": "A line of ragged escaped gladiators climbing down a sheer dark cliff on long ropes woven from wild vines at night, seen from the side, moonlight and distant campfires far below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The men climb down one below the other, the camera sinks along the cliff with them"
+ },
+ "descent3": {
+  "line": "L020",
+  "prompt": "Close on a climbing man's strained face and hands on a vine ladder against dark rock at dusk, dust falling. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He climbs down hand under hand, breath and dust, the camera sinks with him"
+ },
+ "lower_swords": {
+  "line": "L021",
+  "prompt": "A bundle of swords tied with vines is lowered on a rope into waiting raised arms at the foot of a cliff, dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The bundle sinks slowly into the waiting hands"
+ },
+ "camp_burn": {
+  "line": "L022",
+  "prompt": "A Roman camp of leather tents burns at first dawn, escaped slaves in ragged wool tunics and cloaks with captured mixed weapons storm through it from behind, a red standard falls into ash, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Tents blaze, men rush through smoke, the standard topples into the ash"
+ },
+ "romans_flee": {
+  "line": "L022",
+  "prompt": "Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red stumble half dressed out of burning tents in panic, dawn smoke. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They run from the burning tents in panic, handheld"
+ },
+ "helmet_spit": {
+  "line": "L023",
+  "prompt": "A bronze Roman pot helmet stuck on an iron kitchen spit planted in the ground of a captured camp, absurd trophy, morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "whitehorse": {
+  "line": "L024",
+  "prompt": "A proud white horse with a rich purple saddle cloth is led away by a grinning man with a broken chain on his wrist, defeated camp behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The man leads the white horse toward the camera, chain swinging"
+ },
+ "fields": {
+  "line": "L025",
+  "prompt": "Farm slaves drop their sickles in a golden Italian wheat field and walk away together toward distant hills, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They drop the tools and walk away through the wheat, wind moves the field"
+ },
+ "shepherds": {
+  "line": "L025",
+  "prompt": "Tough shepherds with staffs, sheepskins and big dogs come down a rocky hillside at dusk to join a huge camp of fires below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "seventy": {
+  "line": "L026",
+  "prompt": "Aerial view of an enormous camp of tens of thousands of escaped slaves in ragged wool tunics and cloaks with captured mixed weapons filling a whole valley, hundreds of fires, blue dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Slow aerial rise over the endless camp fires"
+ },
+ "coins": {
+  "line": "L027",
+  "prompt": "Hands divide a heap of silver coins into perfectly equal small stacks on a wooden shield, faces watching, firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Hands push coins into equal stacks one after another"
+ },
+ "gold_ban": {
+  "line": "L028",
+  "prompt": "Gold rings and jewels thrown into the dirt beside heavy bars of iron and brass, a sandalled foot stepping over them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Gold rings fall and roll in the dirt, an iron bar is dropped beside them"
+ },
+ "forge": {
+  "line": "L028",
+  "prompt": "Rebel blacksmiths hammer sword blades at an open air forge in the camp at night, showers of sparks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The hammer strikes, sparks shower, sweat and smoke"
+ },
+ "collar": {
+  "line": "L029",
+  "prompt": "Macro, an iron slave collar with a blank metal tag lies broken open on dry earth, warm sun. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "torch_leaves": {
+  "line": "L030",
+  "prompt": "One torch at the edge of a huge dark camp moves away alone into the black hills, seen from high above. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The single torch moves slowly away from the camp into the dark"
+ },
+ "fork": {
+  "line": "L031",
+  "prompt": "A dirt road splits in two at dusk between dark hills, one way to snowy mountains, the other into dark farmland, big stone in the middle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Slow push toward the fork, dust and grass blow"
+ },
+ "crixus": {
+  "line": "L031",
+  "prompt": "Crixus, the same man as in the reference picture, long red blond hair, drooping moustache, brown cloak, stands beside a burning torch at night, arms folded, hot tempered, disagreeing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "CR",
+  "motion": "He shakes his head slowly and looks away, torch flame flares"
+ },
+ "quarrel": {
+  "line": "L032",
+  "prompt": "Two leaders argue across a camp table by torchlight, on the left Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, on the right a big man with long red blond hair and drooping moustache, tense faces close. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "They argue, the red haired man slams his fist on the table"
+ },
+ "crixus_leaves": {
+  "line": "L033",
+  "prompt": "From behind, a big man with long red blond hair leads thousands of men with torches away down a dark road, a lone figure watches from the foreground. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The column walks away with torches, the lone figure stays still"
+ },
+ "consuls": {
+  "line": "L034",
+  "prompt": "Two Roman consuls in purple-edged togas over bronze armour ride at the head of legions along a paved Roman road in open green Italian country, plain hills, no buildings. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The two riders advance toward the camera with the columns marching behind"
+ },
+ "garganus": {
+  "line": "L035",
+  "prompt": "A forested mountain by the grey Adriatic sea, an army of Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red closes a ring round a small dark mass of men on the slope, very wide aerial, sombre. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "fallen_torch": {
+  "line": "L035",
+  "prompt": "One torch lies on wet grass and dies out at dusk, abandoned shields around, no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The flame shrinks and dies, smoke curls up"
+ },
+ "charge": {
+  "line": "L036",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, on foot leads a massive charge of escaped slaves in ragged wool tunics and cloaks with captured mixed weapons downhill into a Roman line, dust, power, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "They charge downhill roaring, the camera runs backwards in front of them"
+ },
+ "clash": {
+  "line": "L036",
+  "prompt": "Two huge armies crash together, shields and dust, high side view, storm light, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The two lines smash together, dust explodes"
+ },
+ "pyre": {
+  "line": "L037",
+  "prompt": "A giant funeral pyre at night, sparks rising to the stars, a silent army stands around it, wide, dark shapes in the smoke. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The huge fire roars, sparks rise, the army stands still"
+ },
+ "sp_pyre": {
+  "line": "L037",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, lit by the glow of a funeral pyre, grief and cold anger in his eyes, tears held back, night. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He stares into the fire, jaw tight, light flickers on his face"
+ },
+ "marblemask": {
+  "line": "L038",
+  "prompt": "A broken white marble face of a Roman man lying on black sand, one long crack through the cheek, dramatic side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "march_north": {
+  "line": "L039",
+  "prompt": "An endless column of escaped slaves in ragged wool tunics and cloaks with captured mixed weapons, women, carts and children walks north along an Italian road, white Alps on the far horizon. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The long column walks away toward the white mountains, dust drifts"
+ },
+ "river_battle": {
+  "line": "L040",
+  "prompt": "A Roman shield wall of Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red breaks apart on a green river plain under attack, water splashing, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The shield wall breaks, men fall back through the shallow water"
+ },
+ "pass_wide": {
+  "line": "L041",
+  "prompt": "Enormous snowy Alps fill the frame, one bright gap of light in the middle, falling snow, dark foreground slope with large empty snow area. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Snow falls, light grows slowly in the gap, slow push in"
+ },
+ "roads": {
+  "line": "L042",
+  "prompt": "From a high snowy pass, two pale roads run down into bright green sunlit valleys on the far side, freedom, golden light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "ridge_back": {
+  "line": "L043",
+  "prompt": "One man in a dark cloak from behind on a snowy ridge, looking at a bright mountain pass ahead. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He walks two steps in the snow and stops, breath steams, cloak blows"
+ },
+ "silent_pass": {
+  "line": "SILENT1",
+  "prompt": "Very wide, a tiny man from behind stands still before a gigantic white mountain pass, perfect stillness, soft snow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Almost still, light snow falls, his cloak moves a little, very slow push in"
+ },
+ "army_no": {
+  "line": "L044",
+  "prompt": "A huge crowd of ragged escaped slaves in torn wool tunics, bare arms, with farm tools and mismatched captured swords, shaking their heads and shouting at one man on a rock seen from behind, mountain valley. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Nobody moves, breath steams, snow falls, slow push in on the faces"
+ },
+ "sp_turns": {
+  "line": "L044",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, in a dark cloak in falling snow turns round and sees that nobody is following him, shock slowly landing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He turns toward the camera, his face falls as he understands"
+ },
+ "loot": {
+  "line": "L045",
+  "prompt": "escaped slaves in ragged wool tunics and cloaks with captured mixed weapons heavy with stolen silver cups, fine cloaks and wine jars point back south toward rich green farmland, greedy excited faces. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They laugh and point back the other way, lifting silver cups"
+ },
+ "turn_south": {
+  "line": "L046",
+  "prompt": "Footprints of thousands in the snow curl round and go back the way they came, aerial view, blue evening light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "link3": {
+  "line": "L047",
+  "prompt": "Macro, a frosted heavy iron chain link snaps shut, ice splinters fly, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "edge_sea": {
+  "line": "L048",
+  "prompt": "Seen from behind at the edge of a high bare cliff, the grey winter sea far below, one torn wool cloak edge blowing into the frame, wild coast with no buildings. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "filmburn": {
+  "line": "L049",
+  "prompt": "A strip of old cinema film burning at one edge, glowing orange embers, black background, blank frames. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "senate": {
+  "line": "L050",
+  "prompt": "Empty curved rows of white marble and wooden benches in the ancient Roman Senate house, one old senator in a toga walks out, dust in the light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The old senator walks away between the empty benches, dust drifts"
+ },
+ "bustbase": {
+  "line": "L050",
+  "prompt": "The blank marble base of a Roman bust in a dark hall, dramatic side light, large smooth empty stone face. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "crassus": {
+  "line": "L051",
+  "prompt": "Marcus Crassus, about 43 Roman general, broad lined face, short receding brown hair, clean shaven, cold calculating eyes, bronze muscle armour and dark red cloak, stands among open chests of silver coins, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He slowly lets silver coins run through his fingers and looks up coldly"
+ },
+ "crassus_step": {
+  "line": "L051",
+  "prompt": "A Roman man in a white toga with a purple border steps forward alone on a marble floor while rows of senators look down, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "shields_grass": {
+  "line": "L052",
+  "prompt": "Abandoned tall oval Roman shields and spears lie scattered in wet grass, blurred running legs in the background, rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Soldiers run past in panic, a shield drops into the wet grass"
+ },
+ "crassus_angry": {
+  "line": "L052",
+  "prompt": "Marcus Crassus, about 43 Roman general, broad lined face, short receding brown hair, clean shaven, cold eyes, dark red cloak, stands in rain before rows of ashamed soldiers looking at the ground. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He walks slowly along the row, the soldiers look down"
+ },
+ "tens": {
+  "line": "L053",
+  "prompt": "High view of a parade ground at grey dawn, five hundred Roman soldiers without shields stand in perfect separate groups of ten, long shadows. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "lots_pot": {
+  "line": "L054",
+  "prompt": "Close on one young Roman soldier's shocked face as he looks at the small dark wooden lot in his open palm, grey dawn, other men step back from him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He opens his hand, sees the dark lot, his breath stops, the others step back"
+ },
+ "decim_backs": {
+  "line": "L054",
+  "prompt": "From behind, a whole Roman army stands in silence with heads down at grey dawn, one drum, one empty gap in each row. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "lots_cup": {
+  "line": "L055",
+  "prompt": "A wooden cup of small pale lots tipped over on a table, one single black lot among them, hard side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "march_red": {
+  "line": "L056",
+  "prompt": "A massive Roman army of Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red marches in step down a coastal road, dust and red cloaks, low camera. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They march past in step, the ground shakes, dust rises"
+ },
+ "retreat": {
+  "line": "L056",
+  "prompt": "escaped slaves in ragged wool tunics and cloaks with captured mixed weapons, carts and tired families hurry south along a winter mountain road, looking back over their shoulders. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "sicily": {
+  "line": "L057",
+  "prompt": "Sicily at dusk seen across dark water, wheat fields and a smoking Mount Etna, two small far fires glowing on the hills. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "spark": {
+  "line": "L058",
+  "prompt": "One small boat with a single burning torch crosses a black sea strait at night toward a dark island. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The small boat with the torch glides over the dark water"
+ },
+ "gullbeach": {
+  "line": "L059",
+  "prompt": "A totally empty grey beach with one gull and no ships, flat cold sea, wide. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "sail": {
+  "line": "L060",
+  "prompt": "A huge patched dark red ship sail fills the frame, ropes and wind, large empty cloth area, sea light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The sail fills with wind, ropes creak and pull"
+ },
+ "pirates": {
+  "line": "L060",
+  "prompt": "A fast low ancient pirate galley with a dark sail and rows of oars cuts through bright Mediterranean waves, rough bearded crew in eastern clothes. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The galley cuts through the waves toward the camera, oars pulling"
+ },
+ "deal": {
+  "line": "L061",
+  "prompt": "From behind, two cloaked men shake hands over an open chest of silver on a firelit beach at night, a dark galley waits in the shallows. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They clasp hands over the chest, firelight flickers, waves behind"
+ },
+ "pirate_face": {
+  "line": "L061",
+  "prompt": "A Cilician pirate captain, about 45, gold earring, oiled black beard, striped eastern headscarf, smiles a little too kindly in firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He smiles slowly and nods, eyes cold, fire flickers"
+ },
+ "b_feet": {
+  "line": "L062",
+  "prompt": "Close, bare cold feet on wet sand, foam sliding around them, winter light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Foam slides around the feet, toes curl from the cold"
+ },
+ "b_sleep": {
+  "line": "L062",
+  "prompt": "A small girl wrapped in a wool blanket sleeps against a leaning oval shield on a cold beach, her mother's hand on her hair. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The blanket moves with her breath, the mother strokes her hair, wind"
+ },
+ "b_strip": {
+  "line": "L062",
+  "prompt": "A strip of black winter water, Sicily a dark line on the other side with one small light, seen between two cloaked shoulders. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Water moves, cloaks blow at the edges of the frame, slow push between them"
+ },
+ "b_hope": {
+  "line": "L063",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, on the winter beach at dusk sees ships offshore, hope breaking over his tired face. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He breathes out and almost smiles, wind in his hair"
+ },
+ "b_boats": {
+  "line": "L063",
+  "prompt": "Several dark galleys wait offshore at dusk with lanterns lit, people on the beach gathering bundles and pointing in hope. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The galleys rock on the swell, people lift bundles and point"
+ },
+ "b_lantern": {
+  "line": "L064",
+  "prompt": "Black sea at night, one lantern glows on the stern of a leaving galley, nothing else. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The lantern slowly gets smaller as the ship moves away over black water"
+ },
+ "b_faces": {
+  "line": "SILENT2",
+  "prompt": "A row of men and women on a dark beach turn their faces to the sea one by one, hope dying, faint cold light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "One by one they turn their heads to the sea, nobody speaks"
+ },
+ "b_alone": {
+  "line": "SILENT2",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, stands on the dark beach at night staring out to sea, betrayal landing in his eyes, wind, faint moonlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He stares, blinks once, his face hardens, very slow push in"
+ },
+ "pl_pirates": {
+  "line": "L065",
+  "prompt": "Plutarch, the same old man as in the reference picture, grey beard, cream wool cloak, sits at a wooden desk with a papyrus scroll and an oil lamp at night, medium close, looks up into the camera, dark sea window behind him with one tiny light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "PL",
+  "motion": "He looks up from the scroll and speaks calmly to the camera, lamp flickers"
+ },
+ "army_sand": {
+  "line": "L066",
+  "prompt": "The whole rebel army small on a vast grey beach under a heavy sky, seen from high above, no ships anywhere. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The camera rises higher and higher, the crowd gets smaller, waves roll in"
+ },
+ "raft": {
+  "line": "L067",
+  "prompt": "A crude raft of beams and empty barrels tied with vines breaking apart in heavy open sea waves, men holding on, grey winter sky, sea to the horizon. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The raft breaks up in the waves, logs and barrels spin away"
+ },
+ "wall_build": {
+  "line": "L068",
+  "prompt": "Thousands of Roman soldiers dig a huge ditch and raise an earth wall with wooden stakes across a bare winter landscape from sea to sea, wide. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Soldiers dig and hammer stakes, earth flies, slow crane along the wall"
+ },
+ "wall_long": {
+  "line": "L069",
+  "prompt": "Aerial view of an endless ditch and palisade wall running over winter hills to the horizon, watch fires, snow clouds. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "trap": {
+  "line": "L070",
+  "prompt": "A trap of black iron bars closing over one small orange flame, dark background, macro. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "snowditch": {
+  "line": "L071",
+  "prompt": "Heavy snow falls at night on a dark ditch and wall, Roman sentries bend over a small fire. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Heavy snow falls, the sentries huddle, fire blows sideways"
+ },
+ "fill": {
+  "line": "L072",
+  "prompt": "Shadowy men carry branches and earth through driving snow at night and throw them into a deep ditch. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They throw branches into the ditch, snow drives across the frame"
+ },
+ "cross": {
+  "line": "L072",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, leads a white horse over a filled ditch in a night snowstorm, men slipping across behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He leads the horse across, snow drives past, men follow"
+ },
+ "horse_back": {
+  "line": "L073",
+  "prompt": "A black Roman war horse without a rider standing on an empty muddy field at dawn, seen from behind, mist, open hills. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The horse turns its head and looks back, breath steams"
+ },
+ "hoofprints": {
+  "line": "L074",
+  "prompt": "Macro of deep horseshoe-less hoof prints in wet mud filling with rain water, no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "pompey": {
+  "line": "L074",
+  "prompt": "Pompey, a Roman general about 34, round fleshy face, thick hair with a raised quiff, proud, bronze armour and purple cloak, rides ahead of a marching army. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "He rides toward the camera, chin up, cloak moving, army behind"
+ },
+ "splitcamp": {
+  "line": "L075",
+  "prompt": "A small separate camp of rebels by a lake at dawn with Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red closing in through the reeds, mist, very wide. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "shield_row": {
+  "line": "L076",
+  "prompt": "A field of fallen broken shields all facing the same way in evening mist, nobody visible, sombre. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "demand": {
+  "line": "L077",
+  "prompt": "A crowd of armed escaped slaves in ragged wool tunics and cloaks with captured mixed weapons blocks a road in front of a rider on a dark horse, weapons raised, shouting, seen from behind the rider. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They raise weapons and shout, the horse steps back"
+ },
+ "sp_road": {
+  "line": "L077",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, on a dark horse looks down at his own men blocking the road, he knows what it means. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He closes his eyes for a second, then nods slowly"
+ },
+ "crossroads": {
+  "line": "L078",
+  "prompt": "Two broken wooden signposts with blank boards at an empty crossroads under a dark sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "darkhorse": {
+  "line": "L079",
+  "prompt": "A dark horse is led by its bridle through grey morning mist past rows of waiting men with shields. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The horse is led through the mist, men watch, harness moves"
+ },
+ "h_bridle": {
+  "line": "L080",
+  "prompt": "Close, a leather bridle is handed from one rough hand to another, grey morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The bridle passes from hand to hand, leather creaks"
+ },
+ "h_breath": {
+  "line": "L080",
+  "prompt": "Close on a dark horse's nostrils and eye, its breath steaming in cold air. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The horse breathes out steam, its eye moves"
+ },
+ "h_line": {
+  "line": "L080",
+  "prompt": "A long line of silent rebel faces watching over the rims of their shields, cold grey light, women among them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Eyes move and follow, breath steams, nobody speaks"
+ },
+ "h_hand": {
+  "line": "SILENT3",
+  "prompt": "A scarred hand lies flat on a dark horse's neck, still, grey light, macro. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The hand rests still, the horse breathes slowly under it"
+ },
+ "h_sword": {
+  "line": "L081",
+  "prompt": "Close, a hand on a hilt draws a short sword from its sheath into grey light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The blade slides slowly out of the sheath, light runs along it"
+ },
+ "sp_speaks": {
+  "line": "L082",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, dust on his face, one hand on a dark horse's neck, faces his front rank and the camera, medium close, grey morning, army behind out of focus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He speaks calmly and firmly to the men in front of him, hand on the horse"
+ },
+ "h_fall": {
+  "line": "L083",
+  "prompt": "A leather bridle lies in wet grass, grey light, nothing else, still. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The bridle falls into the wet grass and lies still"
+ },
+ "h_crowd": {
+  "line": "L083",
+  "prompt": "escaped slaves in ragged wool tunics and cloaks with captured mixed weapons lower their eyes in silence in grey morning mist, one woman covers her mouth. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They lower their heads slowly"
+ },
+ "lone_charge": {
+  "line": "L084",
+  "prompt": "High aerial, one single man pushes into a huge wall of red oval Roman shields, dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The single figure drives into the shield wall, the ranks bend"
+ },
+ "sp_fight": {
+  "line": "L084",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, on foot with sword and shield fights through Roman soldiers, dust, fury, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "He pushes forward striking shields aside, dust and motion"
+ },
+ "purple": {
+  "line": "L085",
+  "prompt": "Between blurred helmets and shields, a Roman general in a dark red cloak on a horse, a few steps away, seen from ground level. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Soldiers close the gap in front of the general, dust"
+ },
+ "knee": {
+  "line": "L086",
+  "prompt": "Spartacus, the same man as in the reference picture, short dark curly hair, short dark beard, thin scar through his left eyebrow, down on one knee holds his shield up over his head, blows landing on it, dust, seen from below, no wounds shown. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": "SP",
+  "motion": "Blows hit the shield, he pushes it back up again"
+ },
+ "ring": {
+  "line": "L087",
+  "prompt": "Straight aerial, one lone man on foot in a small empty ring of ground in a sea of oval shields, closing in. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The ring of shields slowly closes round the lone man"
+ },
+ "field_end": {
+  "line": "L088",
+  "prompt": "A quiet battlefield at evening, broken shields in the grass, black birds landing, low golden mist, no bodies. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Birds land and lift off, mist drifts, slow glide"
+ },
+ "appian": {
+  "line": "L089",
+  "prompt": "The ancient Appian Way paved road at dusk from Rome to Capua, umbrella pines, small torches on both sides fading into the distance, distant silhouettes of posts, sombre and wide. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "old_spit": {
+  "line": "L090",
+  "prompt": "A rusted iron roasting spit lies in cold grey ashes of a ruined kitchen hearth, one beam of light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Ash drifts slowly, light moves over the rusted spit"
+ },
+ "chain_dark": {
+  "line": "L091",
+  "prompt": "A heavy iron chain of four big links lies on dark stone, all dull and dark, hard side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "pass_empty": {
+  "line": "L094",
+  "prompt": "An empty snowy mountain pass, wind blowing snow, nobody there, blue light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Wind blows snow over the empty pass"
+ },
+ "chain_break": {
+  "line": "L096",
+  "prompt": "A heavy iron chain falls and shatters on dark stone, pieces flying, dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "The chain hits the stone and bursts apart, slow motion"
+ },
+ "survivors": {
+  "line": "L097",
+  "prompt": "A few thousand tired survivors run north over open fields toward a line of Roman republican soldiers in mail shirts, plain bronze pot helmets with horsehair tails and tall oval curved shields painted dull red waiting on the horizon, wide. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "They run away from the camera, the line of soldiers waits"
+ },
+ "tablet": {
+  "line": "L098",
+  "prompt": "A Roman wax writing tablet in a wooden frame with smooth empty dark wax, a bronze stylus resting on it, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "busts": {
+  "line": "L099",
+  "prompt": "Two old Roman marble busts of generals turned away from each other on a dark shelf, an empty space between them, dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "caesar": {
+  "line": "L100",
+  "prompt": "A marble bust of Julius Caesar in black shadow, light just reaching half his face. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "Light slowly slides across the marble face"
+ },
+ "ring_chain": {
+  "line": "L101",
+  "prompt": "A gold Roman senator's ring caught in one link of a broken iron chain on dark stone, macro. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "gold_pass": {
+  "line": "L104",
+  "prompt": "A pile of gold cups and coins in the snow in front of an open bright mountain pass. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": null
+ },
+ "tease_sword": {
+  "line": "L105",
+  "prompt": "A long plain executioner sword half hidden under straw beside a pearl necklace, cold Tudor morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich ember orange and ash grey palette, deep clean blacks, sharp detail, historically accurate Roman Italy 73 BC, no stirrups, no text, no letters, no numbers, no watermark, no logo.",
+  "ref": null,
+  "motion": "A hand slides the sword under the straw, pearls glint"
+ }
+}
