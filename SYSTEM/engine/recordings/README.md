@@ -33,3 +33,6 @@ A transcript that matches the script proves nothing about a bad join. In Video 5
 3. `marks.py`: every spoken "again" in the raw recording that lies inside a kept piece or right after one.
 4. `joins.py`: words doubled at a join or inside a line, and words the script itself repeats across two lines (those stay; tell the editor).
 5. `alt.py`: other takes of a line with a wrong word.
+
+## Adobe Podcast
+Upload WAV, not MP3: an MP3 comes back as a 64 kbps MP3, a WAV comes back as a 48 kHz WAV with 0 ms delay. After `clean.py`, run `cleancheck.py`: it transcribes raw and cleaned sound and shows any word Adobe changed.
