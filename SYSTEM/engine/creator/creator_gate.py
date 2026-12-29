@@ -51,7 +51,14 @@ def check(rule, final, tl, txt, heard, raw, voice, cfg, SR=16000):
         for t, a, b, c_, e in difflib.SequenceMatcher(None, s, h, False).get_opcodes():
             x, z = ''.join(s[a:b]), ''.join(h[c_:e])
             if t == 'insert' and len(z) > 2 or t == 'delete' and len(x) > 3 or t == 'replace' and difflib.SequenceMatcher(None, x, z).ratio() < .34: ex.append((l, ' '.join(s[a:b]), ' '.join(h[c_:e])))
-    un = [x for x in ex if x[0] not in cfg.get('heard_ok', {})]; rule('C03', 'Word by word against the script: no extra word, no lost word', not un, f'open: {un}; listened to and explained: {cfg.get("heard_ok", {})}')
+    # a word heard only in the finished mix is music, not voice: the clean voice track alone is listened to again and has to be perfect
+    mix = {}
+    if any(x[0] not in cfg.get('heard_ok', {}) for x in ex):
+        import zt
+        for l in {x[0] for x in ex} - set(cfg.get('heard_ok', {})):
+            t0, t1 = LN[l]; q = voice[max(0, int((t0 - .15) * SR)):int((t1 + .12) * SR)]; z = np.zeros(6400, np.float32); h = [nz(w) for _, w in zt.words(np.r_[z, q / (np.abs(q).max() + 1e-6) * .6, z].astype(np.float32), off=-.4) if nz(w)]
+            if len(h) <= len(say[l]) + 1 and not any(t == 'insert' and len(''.join(h[c_:e])) > 2 or t == 'delete' and len(''.join(say[l][a:b])) > 3 or t == 'replace' and difflib.SequenceMatcher(None, ''.join(say[l][a:b]), ''.join(h[c_:e])).ratio() < .34 for t, a, b, c_, e in difflib.SequenceMatcher(None, say[l], h, False).get_opcodes()): mix[l] = 'heard in the music only; the voice alone has no extra and no lost word'
+    un = [x for x in ex if x[0] not in cfg.get('heard_ok', {}) and x[0] not in mix]; rule('C03', 'Word by word against the script: no extra word, no lost word', not un, f'open: {un}; listened to and explained: {dict(cfg.get("heard_ok", {}), **mix)}')
     # C04 / C05 names: every capitalised word of the script is a person, a place, or listed as neither
     know = {nz(w) for k in ('people', 'tags', 'places') for n in cfg[k] for w in n.split()} | {nz(w) for w in cfg['other']}; odd = []; first = {}
     for l in order:

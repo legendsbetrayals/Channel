@@ -116,3 +116,4 @@
   - "dont use thumbnail images in end screen cards, those shall be empty because you have to select those on youtube" -> C08.
   - "the thumbnail doesnt give a reason to click on it, can thumbail phrase be more better as 'The Real Spartacus" -> TH, and check 12 in `THUMBNAIL-CHECKS.md`.
   - "save all of these in your QA checks so that you dont make mistakes in next videos at all, it shall pass through QA strict checks first then comes to me" -> no copy goes to him before the gate shows 0 FAIL.
+  - "one adjustment in my face in thumbnail, isnt my attire look too formal ??" -> TH, check 13 in `THUMBNAIL-CHECKS.md` (casual clothes). Fixed version: "now thats awesome".

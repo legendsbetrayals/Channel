@@ -112,9 +112,9 @@ Same as TIMESTAMPS above, taken from the final edit. The "Vines" title on screen
 ```
 ## 12. THUMBNAILS
 ```text
-A "THE REAL / SPARTACUS": Spartacus lifts a golden mask off his face, the camp burning behind him. You hold a pouch of silver coins (camel coat).
-B "WHO SOLD / HIM OUT?": four hands reach around Spartacus with silver, a letter, a dagger and a chain. You hold a broken chain (dark brown leather, cream roll-neck).
-C "HIS OWN MEN / LEFT HIM": Spartacus in broken chains, his army walking away behind him. You hold a horseshoe (charcoal coat, wine-red sweater).
+A "THE REAL / SPARTACUS": Spartacus lifts a golden mask off his face, the camp burning behind him. You hold a pouch of silver coins (olive field jacket, black T-shirt).
+B "WHO SOLD / HIM OUT?": four hands reach around Spartacus with silver, a letter, a dagger and a chain. You hold a broken chain (worn brown leather jacket, dark grey T-shirt).
+C "HIS OWN MEN / LEFT HIM": Spartacus in broken chains, his army walking away behind him. You hold a horseshoe (denim jacket, wine-red T-shirt).
 Spartacus is the same face as in the video. Your side: a new portrait for each version, made from your My Face Pics pictures. Checked at 168 pixels: all words and faces read.
 ```
 ## 13. LAUNCH SHORT

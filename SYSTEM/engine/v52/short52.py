@@ -15,7 +15,7 @@ CLAP = next(e['t'] for e in TL['events'] if e['kind'] == 'clap'); JP = P.V + 'st
 SO = WL('L006', 'so')
 SEG = [(0., L('L002') - .10, [(0., 'face', 'L001', 0), M(G('L001', 2), 'waves', .5, .1)]),
        (L('L002') - .10, L('L004', 1) + .06, [M(L('L002') - .10, 'army_sand', .5), M(G('L002', 1), 'beach_wide', .35), (G('L002', 2), 'st', UP + 'b_sleep.jpg', .42), (G('L003', 0), 'st', UP + 'strait.jpg', .75), (G('L003', 0) + 2.4, 'st', UP + 'sicily.jpg', .5), M(G('L003', 1), 'ridge', .6), (G('L003', 2), 'st', UP + 'march_red.jpg', .5), M(G('L004', 0), 'emptysea', .62), M(G('L004', 1), 'deal', .5, .3)]),
-       (L('L063') - .05, L('L063', 1) + .15, [(L('L063') - .05, 'face', 'L063', 0), M(G('L063', 1), 'b_boats', .30), M(G('L063', 2), 'b_hope', .74), (G('L063', 3), 'st', UP + 'b_alone.jpg', .67)]),
+       (L('L063') - .05, L('L063', 1) + .15, [(L('L063') - .05, 'face', 'L063', 0), M(G('L063', 1), 'b_boats', .30), M(G('L063', 2), 'b_hope', .74), (WL('L063', 'thought'), 'st', UP + 'b_alone.jpg', .67)]),
        (SO - .06, L('L006', 1) + .15, [(SO - .06, 'face', 'L006', 0)])]
 C0 = {f'c{i}': 41. * i for i in range(22)}; END = 1.7; OFF = []; T = 0.
 for a, b, _ in SEG: OFF.append(T); T += b - a
