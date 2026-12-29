@@ -104,6 +104,15 @@ Schedule: the next free slot after Video 52, 11 pm Pakistan time, only after Has
 ```text
 Same as TIMESTAMPS above, taken from the final edit.
 ```
+## 12. THUMBNAILS
+```text
+A: anne-boleyn-the-sword-came-first-thumbnail-A.jpg   Anne in red, the hooded swordsman behind her; Hassan in a black leather jacket holds her broken pearl necklace
+B: anne-boleyn-who-set-her-up-thumbnail-B.jpg   Cromwell whispers to Henry behind Anne; Hassan in a navy bomber holds the sealed letter
+C: anne-boleyn-he-wanted-a-son-thumbnail-C.jpg   empty cradles behind Anne; Hassan in a tan jacket holds a tiny gold crown
+Character: Anne, because the viewer has to feel for the person the plan was made for.
+Hassan's portraits: made in Google Flow from the approved Video 52 portraits, then compared with My Face Pics (the Flow page had no way to attach the folder pictures from here).
+Checked at 168 px and 320 px: the words and the faces read. 1280x720, under 400 KB each. Built with SYSTEM/engine/v53/thumb.
+```
 ## 13. LAUNCH SHORT
 ```text
 File: anne-boleyn-short.mp4 | Title: Anne Boleyn: Who Sent for the Swordsman Before the Verdict? #Shorts
