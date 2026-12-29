@@ -6,6 +6,8 @@ This is the practical "how" for the rules in the two skills. **The skills are th
 - Approved style with measured numbers: [`BLUEPRINT-VIDEO-47.md`](BLUEPRINT-VIDEO-47.md). Newest additions, from Video 48: [`RETENTION-UPGRADES.md`](RETENTION-UPGRADES.md).
 - SEO and upload rules: [`skills/legends-betrayals-video-package/SKILL.md`](skills/legends-betrayals-video-package/SKILL.md).
 
+- **Must pass before Hassan sees anything:** [`CREATOR-CHECKS.md`](CREATOR-CHECKS.md) (his corrections of 29 Dec 2026; they win over older rules on voice, quotes, cards, captions, effects and end screen).
+
 Target: **one production day per video after recording**, right the first time, with no rebuilds (rules gate 14). Video 43 v4 is the reference for look, pace and sound.
 
 ---
