@@ -7,7 +7,7 @@ class Overlay:
 
 def render(segs, overlays, out, t_from=0.0, t_to=None, fps=FPS):
     total = segs[-1]['t0'] + segs[-1]['dur']; t_to = total if t_to is None else min(t_to, total)
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(fps), '-i', '-',
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(fps), '-i', '-',
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     n0, n1 = int(t_from * fps), int(t_to * fps); prev = None
     for n in range(n0, n1):
@@ -24,7 +24,7 @@ def render(segs, overlays, out, t_from=0.0, t_to=None, fps=FPS):
             if o.t0 <= t < o.t1: o.fn(t, fr)
         fr = grade(fr)
         if xf: prev = fr.copy()
-        p.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
+        p.stdin.write(cv2.cvtColor(np.clip(fr, 0, 255).astype(np.uint8), cv2.COLOR_BGR2RGB).tobytes())
         if t + 1 / fps >= seg['t0'] + seg['dur'] and hasattr(seg['shot'], 'close'): seg['shot'].close()
         prev = fr if not xf else prev
     p.stdin.close(); p.wait()

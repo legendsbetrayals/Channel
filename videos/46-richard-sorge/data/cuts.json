@@ -1,0 +1,885 @@
+{
+"L001": {
+"id": "L001",
+"src": "face",
+"text": "He told Stalin exactly when Hitler would attack. Stalin laughed.",
+"pieces": [
+[
+3.135,
+7.015
+],
+[
+7.21,
+8.62
+]
+]
+},
+"L008": {
+"id": "L008",
+"src": "face",
+"text": "He was right about Hitler. He may have helped save Moscow. So why did Stalin let him hang?",
+"pieces": [
+[
+18.12,
+24.705
+]
+]
+},
+"L016": {
+"id": "L016",
+"src": "face",
+"text": "A Soviet spy, with a Nazi Party card in his pocket. Remember that card.",
+"pieces": [
+[
+25.81,
+31.725
+]
+]
+},
+"L021": {
+"id": "L021",
+"src": "face",
+"text": "One man, listening to both of Stalin's enemies.",
+"pieces": [
+[
+34.615,
+38.065
+]
+]
+},
+"L032": {
+"id": "L032",
+"src": "face",
+"text": "That's what the boss thought of his best spy.",
+"pieces": [
+[
+39.5,
+43.15
+]
+]
+},
+"L046": {
+"id": "L046",
+"src": "face",
+"text": "If this was new to you, subscribe. The worst part is still coming.",
+"pieces": [
+[
+50.365,
+53.075
+],
+[
+53.125,
+55.355
+]
+]
+},
+"L049": {
+"id": "L049",
+"src": "face",
+"text": "One painter. A handful of names. And the whole ring starts to fall.",
+"pieces": [
+[
+56.615,
+59.28
+],
+[
+59.4,
+62.08
+]
+]
+},
+"L053": {
+"id": "L053",
+"src": "face",
+"text": "Seven weeks before Pearl Harbor, Japan had caught the most important spy in the country.",
+"pieces": [
+[
+63.945,
+70.135
+]
+]
+},
+"L062": {
+"id": "L062",
+"src": "face",
+"text": "That's the betrayal. Not by Japan. By the people he risked everything for.",
+"pieces": [
+[
+88.465,
+93.56
+]
+]
+},
+"L066": {
+"id": "L066",
+"src": "face",
+"text": "And from Moscow? Not one word.",
+"pieces": [
+[
+95.2,
+96.73
+],
+[
+96.985,
+98.225
+]
+]
+},
+"L075": {
+"id": "L075",
+"src": "face",
+"text": "The country he served said it had never heard of him. The woman who loved him never let him go.",
+"pieces": [
+[
+104.545,
+108.265
+],
+[
+108.495,
+111.875
+]
+]
+},
+"L077": {
+"id": "L077",
+"src": "face",
+"text": "So, the verdict.",
+"pieces": [
+[
+112.875,
+114.46
+]
+]
+},
+"L079": {
+"id": "L079",
+"src": "face",
+"text": "Stalin: cold, or just business? Tell me in the comments.",
+"pieces": [
+[
+122.485,
+125.43
+],
+[
+125.71,
+126.915
+]
+]
+},
+"L080": {
+"id": "L080",
+"src": "face",
+"text": "Next: a peasant girl who saved France, and the king who let them burn her.",
+"pieces": [
+[
+129.03,
+134.76
+]
+]
+},
+"L002": {
+"id": "L002",
+"src": "vo",
+"text": "Tokyo, May 1941. A German journalist sends Moscow a secret radio message.",
+"pieces": [
+[
+0.16,
+6.825
+]
+]
+},
+"L003": {
+"id": "L003",
+"src": "vo",
+"text": "Hitler will invade the Soviet Union in June, with around 170 divisions.",
+"pieces": [
+[
+7.25,
+12.84
+]
+]
+},
+"L004": {
+"id": "L004",
+"src": "vo",
+"text": "In Moscow, his warnings reach the very top.",
+"pieces": [
+[
+13.1,
+16.6
+]
+]
+},
+"L005": {
+"id": "L005",
+"src": "vo",
+"text": "And Stalin sneers at the man who sent them.",
+"pieces": [
+[
+16.7,
+20.56
+]
+]
+},
+"L006": {
+"id": "L006",
+"src": "vo",
+"text": "The spy's name was Richard Sorge.",
+"pieces": [
+[
+20.97,
+23.87
+]
+]
+},
+"L007": {
+"id": "L007",
+"src": "vo",
+"text": "Ian Fleming, the man who created James Bond, is said to have called him the most formidable spy in history.",
+"pieces": [
+[
+25.375,
+33.18
+]
+]
+},
+"L009": {
+"id": "L009",
+"src": "vo",
+"text": "Sorge had a German father and a Russian mother.",
+"pieces": [
+[
+33.6,
+37.34
+]
+]
+},
+"L010": {
+"id": "L010",
+"src": "vo",
+"text": "He fought for Germany in the First World War, was badly wounded, and came home a communist.",
+"pieces": [
+[
+37.665,
+44.495
+]
+]
+},
+"L011": {
+"id": "L011",
+"src": "vo",
+"text": "Soviet military intelligence recruited him, and in 1933 sent him to Tokyo.",
+"pieces": [
+[
+44.885,
+50.555
+]
+]
+},
+"L012": {
+"id": "L012",
+"src": "vo",
+"text": "His job: find out whether Japan would attack the Soviet Union.",
+"pieces": [
+[
+50.855,
+56.075
+]
+]
+},
+"L013": {
+"id": "L013",
+"src": "vo",
+"text": "His cover was perfect: a German newspaper correspondent.",
+"pieces": [
+[
+56.385,
+60.98
+]
+]
+},
+"L014": {
+"id": "L014",
+"src": "vo",
+"text": "He even joined the Nazi Party.",
+"pieces": [
+[
+61.34,
+63.8
+]
+]
+},
+"L015": {
+"id": "L015",
+"src": "vo",
+"text": "Soon the German embassy was asking him for advice.",
+"pieces": [
+[
+63.96,
+68.345
+]
+]
+},
+"L017": {
+"id": "L017",
+"src": "vo",
+"text": "In Tokyo he befriended a German officer, Eugen Ott.",
+"pieces": [
+[
+68.575,
+73.66
+]
+]
+},
+"L018": {
+"id": "L018",
+"src": "vo",
+"text": "Then Ott became Germany's ambassador to Japan.",
+"pieces": [
+[
+74.035,
+77.855
+]
+]
+},
+"L019": {
+"id": "L019",
+"src": "vo",
+"text": "Now Sorge had a desk inside the German embassy, and read its secret cables.",
+"pieces": [
+[
+78.245,
+85.395
+]
+]
+},
+"L020": {
+"id": "L020",
+"src": "vo",
+"text": "His Japanese ally, a journalist named Hotsumi Ozaki, had friends in the prime minister's circle.",
+"pieces": [
+[
+85.6,
+93.81
+]
+]
+},
+"L022": {
+"id": "L022",
+"src": "vo",
+"text": "By night, Sorge was a notorious drunk in Tokyo's bars.",
+"pieces": [
+[
+94.14,
+98.85
+]
+]
+},
+"L023": {
+"id": "L023",
+"src": "vo",
+"text": "In 1938 he crashed his motorbike, drunk, with secret notes in his pocket.",
+"pieces": [
+[
+99.09,
+105.81
+]
+]
+},
+"L024": {
+"id": "L024",
+"src": "vo",
+"text": "A member of his ring got the notes out of the hospital before the police found them.",
+"pieces": [
+[
+106.045,
+111.675
+]
+]
+},
+"L025": {
+"id": "L025",
+"src": "vo",
+"text": "Nobody suspects the drunk.",
+"pieces": [
+[
+112.025,
+114.105
+]
+]
+},
+"L026": {
+"id": "L026",
+"src": "vo",
+"text": "And his radio man, Max Clausen, sent his reports to Moscow from a hidden transmitter.",
+"pieces": [
+[
+114.325,
+121.365
+]
+]
+},
+"L027": {
+"id": "L027",
+"src": "vo",
+"text": "Japanese police picked up the coded signals, but never found where they came from.",
+"pieces": [
+[
+121.61,
+127.76
+]
+]
+},
+"L028": {
+"id": "L028",
+"src": "vo",
+"text": "In spring 1941, Sorge sent warning after warning: Germany was massing on the Soviet border.",
+"pieces": [
+[
+128.23,
+132.99
+],
+[
+133.58,
+136.845
+]
+]
+},
+"L029": {
+"id": "L029",
+"src": "vo",
+"text": "Stalin didn't believe him.",
+"pieces": [
+[
+137.29,
+139.155
+]
+]
+},
+"L030": {
+"id": "L030",
+"src": "vo",
+"text": "He thought warnings like these were British tricks to drag him into the war.",
+"pieces": [
+[
+139.44,
+144.15
+]
+]
+},
+"L033": {
+"id": "L033",
+"src": "vo",
+"text": "On June 22nd, 1941, more than three million German soldiers crossed the Soviet border.",
+"pieces": [
+[
+144.4,
+151.835
+]
+]
+},
+"L034": {
+"id": "L034",
+"src": "vo",
+"text": "Sorge had been right.",
+"pieces": [
+[
+152.43,
+154.025
+]
+]
+},
+"L035": {
+"id": "L035",
+"src": "vo",
+"text": "Now Moscow had one terrifying question for him.",
+"pieces": [
+[
+154.53,
+157.885
+]
+]
+},
+"L036": {
+"id": "L036",
+"src": "vo",
+"text": "Would Japan attack too, from the east?",
+"pieces": [
+[
+158.21,
+161.335
+]
+]
+},
+"L037": {
+"id": "L037",
+"src": "vo",
+"text": "If it did, the Soviet Union would be fighting two wars at once.",
+"pieces": [
+[
+161.825,
+166.69
+]
+]
+},
+"L038": {
+"id": "L038",
+"src": "vo",
+"text": "That's why Moscow kept huge armies waiting in Siberia, just in case.",
+"pieces": [
+[
+167.24,
+172.595
+]
+]
+},
+"L039": {
+"id": "L039",
+"src": "vo",
+"text": "Ozaki found the answer inside Japan's government.",
+"pieces": [
+[
+172.85,
+176.63
+]
+]
+},
+"L040": {
+"id": "L040",
+"src": "vo",
+"text": "In September 1941, Sorge sent the most important message of his life.",
+"pieces": [
+[
+176.965,
+182.665
+]
+]
+},
+"L042": {
+"id": "L042",
+"src": "vo",
+"text": "Japan would strike south instead.",
+"pieces": [
+[
+182.995,
+186.04
+]
+]
+},
+"L043": {
+"id": "L043",
+"src": "vo",
+"text": "That autumn, more Soviet divisions moved west from the Far East toward Moscow.",
+"pieces": [
+[
+186.355,
+192.53
+]
+]
+},
+"L044": {
+"id": "L044",
+"src": "vo",
+"text": "Many historians believe those reinforcements helped Moscow hold that winter. Some argue their role, and Sorge's, has been exaggerated.",
+"pieces": [
+[
+193.26,
+198.49
+],
+[
+198.82,
+203.255
+]
+]
+},
+"L045": {
+"id": "L045",
+"src": "vo",
+"text": "So twice, Sorge warned Moscow: once about what was coming, once about what wasn't.",
+"pieces": [
+[
+203.92,
+211.785
+]
+]
+},
+"L047": {
+"id": "L047",
+"src": "vo",
+"text": "But back in Tokyo that same autumn, the police were already pulling one thread.",
+"pieces": [
+[
+212.155,
+217.53
+]
+]
+},
+"L048": {
+"id": "L048",
+"src": "vo",
+"text": "They arrested an artist in the ring, and under interrogation he gave up names.",
+"pieces": [
+[
+218.245,
+224.165
+]
+]
+},
+"L050": {
+"id": "L050",
+"src": "vo",
+"text": "Then Ozaki was taken.",
+"pieces": [
+[
+224.72,
+226.8
+]
+]
+},
+"L051": {
+"id": "L051",
+"src": "vo",
+"text": "On October 18th, 1941, police came to Sorge's house.",
+"pieces": [
+[
+227.015,
+231.705
+]
+]
+},
+"L052": {
+"id": "L052",
+"src": "vo",
+"text": "In all, police arrested about thirty-five people.",
+"pieces": [
+[
+231.845,
+235.635
+]
+]
+},
+"L054": {
+"id": "L054",
+"src": "vo",
+"text": "At first, he denied everything. A week later, he confessed.",
+"pieces": [
+[
+235.845,
+240.68
+]
+]
+},
+"L055": {
+"id": "L055",
+"src": "vo",
+"text": "In prison, he wrote a long account of his whole spy career.",
+"pieces": [
+[
+240.86,
+245.5
+]
+]
+},
+"L056": {
+"id": "L056",
+"src": "vo",
+"text": "Now everything depended on Moscow.",
+"pieces": [
+[
+245.55,
+248.875
+]
+]
+},
+"L057": {
+"id": "L057",
+"src": "vo",
+"text": "According to a Japanese general's later account, Japan offered three times to trade Sorge.",
+"pieces": [
+[
+249.195,
+256.125
+]
+]
+},
+"L058": {
+"id": "L058",
+"src": "vo",
+"text": "Each time, the general said, Moscow gave the same answer.",
+"pieces": [
+[
+258.98,
+262.845
+]
+]
+},
+"L060": {
+"id": "L060",
+"src": "vo",
+"text": "No record of those offers has ever been found in Sorge's Soviet file.",
+"pieces": [
+[
+263.205,
+268.965
+]
+]
+},
+"L061": {
+"id": "L061",
+"src": "vo",
+"text": "The spy who warned Stalin about Hitler, and helped save Moscow, no longer existed.",
+"pieces": [
+[
+269.2,
+275.68
+]
+]
+},
+"L063": {
+"id": "L063",
+"src": "vo",
+"text": "He waited three years in Sugamo Prison.",
+"pieces": [
+[
+276.13,
+279.335
+]
+]
+},
+"L064": {
+"id": "L064",
+"src": "vo",
+"text": "On November 7th, 1944, he was hanged.",
+"pieces": [
+[
+279.635,
+283.73
+]
+]
+},
+"L065": {
+"id": "L065",
+"src": "vo",
+"text": "It was the anniversary of the Russian Revolution. Ozaki was hanged the same day.",
+"pieces": [
+[
+284.255,
+287.68
+],
+[
+287.985,
+290.44
+]
+]
+},
+"L067": {
+"id": "L067",
+"src": "vo",
+"text": "So why did Stalin let him hang?",
+"pieces": [
+[
+290.62,
+293.24
+]
+]
+},
+"L068": {
+"id": "L068",
+"src": "vo",
+"text": "Because Stalin had long suspected Sorge of working for the Nazis too.",
+"pieces": [
+[
+293.445,
+298.91
+]
+]
+},
+"L069": {
+"id": "L069",
+"src": "vo",
+"text": "Because a caught spy is no use to anyone.",
+"pieces": [
+[
+299.11,
+302.235
+]
+]
+},
+"L070": {
+"id": "L070",
+"src": "vo",
+"text": "And because to Moscow, he was never a man. He was a source.",
+"pieces": [
+[
+302.44,
+307.735
+]
+]
+},
+"L071": {
+"id": "L071",
+"src": "vo",
+"text": "But one person never let him go.",
+"pieces": [
+[
+308.02,
+310.415
+]
+]
+},
+"L072": {
+"id": "L072",
+"src": "vo",
+"text": "After the war, his Japanese partner, Hanako Ishii, searched for his body in a prison graveyard.",
+"pieces": [
+[
+310.775,
+317.755
+]
+]
+},
+"L073": {
+"id": "L073",
+"src": "vo",
+"text": "She identified him by his teeth, and gave him a proper grave in Tokyo.",
+"pieces": [
+[
+318.07,
+323.8
+]
+]
+},
+"L074": {
+"id": "L074",
+"src": "vo",
+"text": "And for more than fifty years, she wore a ring made from the gold of his teeth.",
+"pieces": [
+[
+324.05,
+330.58
+]
+]
+},
+"L076": {
+"id": "L076",
+"src": "vo",
+"text": "Twenty years after his death, Moscow finally named him a Hero of the Soviet Union.",
+"pieces": [
+[
+331.05,
+337.795
+]
+]
+},
+"L078": {
+"id": "L078",
+"src": "vo",
+"text": "On my Betrayal Index, Stalin's abandonment scores twenty-seven out of thirty, the highest so far.",
+"pieces": [
+[
+338.18,
+345.91
+]
+]
+}
+}

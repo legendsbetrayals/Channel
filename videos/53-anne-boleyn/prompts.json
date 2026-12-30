@@ -1,0 +1,1070 @@
+{
+ "ref_anne": {
+  "line": "REF",
+  "prompt": "Portrait of a Tudor queen aged about 33, based on the traditional portraits of Anne Boleyn: long oval face, dark almost black eyes, dark brown hair, high cheekbones, small mouth, long slender neck, black velvet gown with square neckline, black French hood edged with pearls, a short pearl necklace, plain dark background, looking at the camera, soft window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "ref_henry": {
+  "line": "REF",
+  "prompt": "Portrait of King Henry the Eighth aged 44 based on Holbein's portraits: broad heavy square face, small eyes, small mouth, short red-gold beard, flat black velvet cap with a white feather, wide padded shoulders, gold embroidered doublet, fur collar, plain dark background, looking at the camera. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "ref_cromwell": {
+  "line": "REF",
+  "prompt": "Portrait of Thomas Cromwell aged 50 based on Holbein's portrait: heavy pale clean-shaven face, small watchful eyes, thin lips, double chin, plain black cap, black gown with a dark fur collar, plain dark green background, soft window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "ref_kingston": {
+  "line": "REF",
+  "prompt": "Portrait of an old Tudor soldier aged 60, Constable of the Tower: weathered lined face, short grey beard, tired careful eyes, plain black cap, dark brown wool gown, a ring of iron keys on his belt, plain dark stone background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "ref_smeaton": {
+  "line": "REF",
+  "prompt": "Portrait of a young Tudor court musician aged 23: thin gentle face, curly light brown hair, clean-shaven, frightened grey eyes, plain dark green doublet with a white linen collar, plain dark background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "sword_case": {
+  "line": "L001",
+  "prompt": "Extreme close-up of a long straight double-edged French executioner's sword with a flat blunt end, half drawn from a dark leather case, candlelight running along the steel. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The long sword slides out of the leather case, light runs along the blade"
+ },
+ "tower_wide": {
+  "line": "L002",
+  "prompt": "The Tower of London in 1536 seen from the river at dawn, the square white keep and its outer walls, no bridge, mist on the Thames, ravens in the air. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Mist drifts across the river, ravens circle over the keep, slow push in"
+ },
+ "neck_window": {
+  "line": "L002",
+  "prompt": "From behind, a slim woman in a dark grey damask gown and black hood stands at a barred stone window, both hands rising to her own neck, cold morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Her hands slowly close round her own neck, her shoulders begin to shake with laughter"
+ },
+ "a_neck": {
+  "line": "L003",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in a dark grey damask gown and black gable hood, medium close shot at a dark barred window, one hand at her throat, almost smiling, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She speaks quietly, one hand touching her throat, and almost laughs"
+ },
+ "thrones_sun": {
+  "line": "L004",
+  "prompt": "Two gilded thrones side by side under a red striped canopy in bright spring sunlight at a Tudor tournament, banners flying, empty stands beyond. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Banners and canopy ripple in the wind, slow push toward the two thrones"
+ },
+ "christendom": {
+  "line": "L005",
+  "prompt": "A big hand-painted parchment map of Europe on a dark oak table, unlabelled, a deep crack splitting the island of Britain away from the rest, candlelight, seen from above. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The crack in the map widens slowly, dust falls into the gap"
+ },
+ "henry_stare": {
+  "line": "L005",
+  "prompt": "The man from the reference image, same face and red-gold beard, in gold and black velvet, close-up lit from one side by fire, cold unblinking stare. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_henry",
+  "motion": "He stares without blinking, firelight moves on his face, slow push in"
+ },
+ "chess_two": {
+  "line": "L006",
+  "prompt": "Macro of an old ivory and ebony chessboard, one white queen alone in the middle with a black king and a black bishop facing her, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "t_letter": {
+  "line": "T1",
+  "prompt": "Macro of a folded love letter on dark velvet, hot red wax dripping onto the fold, a brass seal waiting beside it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Red wax drips on the letter and the seal presses down"
+ },
+ "t_crown": {
+  "line": "T1",
+  "prompt": "Low angle, a jewelled gold crown held up by two hands in white gloves against black, light glinting off rubies. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The crown is lowered toward the camera, jewels flash"
+ },
+ "t_ribbon": {
+  "line": "T1",
+  "prompt": "A dark carved oak cradle by a tall window, one long rose-coloured ribbon hanging over the edge, dust in the light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The cradle rocks slowly and the ribbon sways"
+ },
+ "t_string": {
+  "line": "T1",
+  "prompt": "Extreme macro of lute strings over the carved rose of a lute, one string just snapping and curling into the air, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "A lute string snaps and whips upward, slow motion"
+ },
+ "t_handkerchief": {
+  "line": "T1",
+  "prompt": "A white lace handkerchief falling through sunlight over the sandy tilt yard, blurred jousting horses behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The white handkerchief falls slowly through the air, horses thunder past behind"
+ },
+ "t_barge": {
+  "line": "T1",
+  "prompt": "A dark Tudor rowing barge passes under a low black stone water gate with a raised iron portcullis, one lantern, black water. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The barge glides under the dark gate, the water ripples with lantern light"
+ },
+ "t_lords": {
+  "line": "T1",
+  "prompt": "A long curved row of stern Tudor lords in black and red robes rising from their benches, seen from below, torchlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The lords stand up one after another, robes moving"
+ },
+ "t_straw": {
+  "line": "T1",
+  "prompt": "Macro of golden straw on wooden boards, a thin line of bright sword steel hidden beneath. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Wind lifts the straw and the steel flashes"
+ },
+ "title_tower": {
+  "line": "TITLE",
+  "prompt": "A tall narrow Tower window at night from inside, a woman's dark silhouette in it, a long sword's reflection lying diagonally across the old glass, candle gold and red light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Slow push in on the window, the candle flickers, the reflection of the blade slides across the glass"
+ },
+ "ballroom": {
+  "line": "L007",
+  "prompt": "A Tudor great hall full of dancing courtiers by candlelight, seen from the floor, a young woman in crimson with a dark French hood turning in the middle, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The dancers turn, the woman in crimson spins, the camera glides with her"
+ },
+ "french_hood": {
+  "line": "L007",
+  "prompt": "Macro of a black French hood edged with pearls being set on dark hair by a maid's hands, mirror and candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "catherine": {
+  "line": "L008",
+  "prompt": "A dignified auburn-haired Spanish queen in her late forties, gable hood and dark gold gown, kneeling alone in a chapel, rosary in her hands, seen in profile. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Her lips move in prayer, candles flicker, slow push in"
+ },
+ "cradles": {
+  "line": "L008",
+  "prompt": "A long dark palace corridor with a row of empty oak cradles standing along the wall, each with a snuffed candle beside it, only the last candle burning. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The candles go out one after another down the corridor until one is left"
+ },
+ "letter_back": {
+  "line": "L009",
+  "prompt": "Macro of a woman's slim hand pushing a folded letter with a broken red royal seal back across a dark polished table. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Her hand slides the letter back across the table and withdraws"
+ },
+ "a_no": {
+  "line": "L009",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, younger, crimson gown and black French hood with pearls, half turned away from the camera, a cool amused look back over her shoulder, garden gallery at dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She looks back over her shoulder, faint smile, then turns away"
+ },
+ "riders_rome": {
+  "line": "L010",
+  "prompt": "A tired messenger on horseback on a mountain road at dusk, leather letter bag, distant domes and towers of old Renaissance Rome far below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The rider gallops down the road, cloak flying, dust behind"
+ },
+ "pope_desk": {
+  "line": "L010",
+  "prompt": "An old Renaissance pope's hand with a gold ring laid flat on a pile of sealed letters, red silk sleeve, refusing to open them, warm lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "key_bend": {
+  "line": "L011",
+  "prompt": "Macro of a large ornate golden papal key bending and cracking in the middle, sparks, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The golden key bends and snaps, fragments fly, slow motion"
+ },
+ "henry_head": {
+  "line": "L012",
+  "prompt": "The man from the reference image, same face and red-gold beard, seated high on a throne in a dark hall, bishops in white and black kneeling below him, seen from low angle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_henry",
+  "motion": "The bishops bow lower, the king slowly leans back"
+ },
+ "abbey_ruin": {
+  "line": "L012",
+  "prompt": "A great English abbey church being stripped, workmen taking lead off the roof, sky showing through the open vaults, pale morning light, monks walking away. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Lead sheets drop from the roof, dust rises, the monks walk away"
+ },
+ "more_candle": {
+  "line": "L013",
+  "prompt": "Redone: snuffed candle, open book with 16th-century riveted spectacles without side arms, man in black gown seen from the shoulders down in a stone cell. England 1535.",
+  "ref": null,
+  "motion": "The candle goes out and the smoke curls upward"
+ },
+ "crowning": {
+  "line": "L014",
+  "prompt": "From behind, a gold crown is lowered onto a woman's long loose dark hair in Westminster Abbey, purple velvet and ermine mantle, hundreds of candles. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The crown is lowered onto her dark hair, candles shimmer, slow rise"
+ },
+ "a_belly": {
+  "line": "L014",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, crowned, in white cloth of gold, one hand resting on her pregnant belly, proud and nervous, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She looks down at her belly and breathes in slowly"
+ },
+ "banner_down": {
+  "line": "L015",
+  "prompt": "A silent sunlit nursery, a dark oak cradle in front, servants behind quietly taking down a bright tournament banner. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Servants lower the banner behind the cradle, the cradle rocks gently"
+ },
+ "pearl_hand": {
+  "line": "L016",
+  "prompt": "Extreme macro of a newborn baby's tiny hand closing round one single white pearl, soft window light, white linen. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The tiny fingers slowly close round the pearl"
+ },
+ "henry_window": {
+  "line": "L017",
+  "prompt": "From behind, a huge broad-shouldered king in fur and velvet at a tall leaded window, a cradle out of focus in the foreground, cold blue light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He stands still, his head sinks a little, slow push past the cradle"
+ },
+ "tiltyard": {
+  "line": "L018",
+  "prompt": "A long wooden tilt barrier in a frosty empty Tudor tournament yard in January, grey sky, crows, broken lance in the mud. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Mist drifts over the empty yard, crows take off"
+ },
+ "horse_fall": {
+  "line": "L018",
+  "prompt": "A heavily armoured knight and his armoured horse crash down together in the frozen tilt yard, mud and splinters flying, no blood. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The horse and armoured rider crash down, mud and splinters fly, slow motion"
+ },
+ "funeral": {
+  "line": "L019",
+  "prompt": "A winter funeral procession of hooded mourners in black with torches carrying a black velvet draped coffin across flat snowy fields toward a great abbey. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The procession walks slowly, torches flicker, snow falls"
+ },
+ "closed_door": {
+  "line": "L019",
+  "prompt": "A dark palace corridor, a heavy closed bedroom door with warm light under it, two women hurrying out with white linen, faces turned away. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The women hurry past the camera, the door closes slowly"
+ },
+ "chapuys_write": {
+  "line": "L020",
+  "prompt": "A lean sharp-eyed ambassador in a black fur gown writes by candle at night, an elderly Savoyard man with a grey beard, looking over his shoulder. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He writes, stops and glances over his shoulder"
+ },
+ "whisper": {
+  "line": "L020",
+  "prompt": "Two courtiers in black velvet in a dark window recess, one whispering behind his hand into the other's ear, candle behind them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "One leans in and whispers, the other slowly turns his eyes to the camera"
+ },
+ "pearl_roll": {
+  "line": "L021",
+  "prompt": "Macro of a pearl necklace on dark wood with one pearl broken off and rolling away toward shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "One pearl drops and rolls away across the wood into shadow"
+ },
+ "jane_mirror": {
+  "line": "L022",
+  "prompt": "An old silvered Tudor mirror showing a dark-haired queen in a French hood seen from behind and, behind her, a pale quiet lady in a white gable hood with lowered eyes. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The pale lady behind slowly raises her eyes in the mirror"
+ },
+ "henry_jane": {
+  "line": "L022",
+  "prompt": "In a palace garden, a very broad king in gold and fur seen from behind offers his hand to a pale young lady in a gable hood, a dark-hooded woman watches from an upper window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "crom_enter": {
+  "line": "L023",
+  "prompt": "The man from the reference image, same heavy face, black cap and black fur gown, walks out of a dark doorway with a bundle of papers and a ring of keys at his belt, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_cromwell",
+  "motion": "He walks slowly toward the camera, keys swinging, papers under his arm"
+ },
+ "chess_face": {
+  "line": "L024",
+  "prompt": "Macro of an old chessboard, an ebony bishop and an ivory queen face to face on neighbouring squares, gold coins scattered around, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The black bishop slides one square toward the white queen"
+ },
+ "a_angry": {
+  "line": "L025",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in a crimson gown and French hood, leaning over a council table with one hand flat on the papers, furious, candlelight from below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She leans in and speaks sharply, eyes burning"
+ },
+ "crom_smile": {
+  "line": "L025",
+  "prompt": "The man from the reference image, same heavy face, half in shadow, the start of a thin cold smile, black cap. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_cromwell",
+  "motion": "A thin smile slowly forms, firelight moves on his face"
+ },
+ "candle_lit": {
+  "line": "L026",
+  "prompt": "A tall thick beeswax candle with nineteen thin grooves cut in it, being lit by a taper, dark table, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The taper touches the wick and the flame rises"
+ },
+ "charge_empty": {
+  "line": "L027",
+  "prompt": "A blank sheet of parchment on a dark desk, quill and ink pot, a black sleeve and hand resting beside it, waiting, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand picks up the quill and stops above the empty parchment"
+ },
+ "lute_body": {
+  "line": "L028",
+  "prompt": "Macro along the polished body of a Tudor lute lying in the dark, light sliding along the wood grain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Light glides slowly along the lute's polished wood"
+ },
+ "commission": {
+  "line": "L028",
+  "prompt": "A hand presses a great wax seal onto an official parchment with a dangling ribbon, dark office, candle, writing too blurred to read. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The seal presses down, wax bulges, the hand lifts away"
+ },
+ "smeaton_door": {
+  "line": "L029",
+  "prompt": "From behind, a slim young man with curly light brown hair and a lute case on his back stands before a tall dark house door opening for him, warm light inside, evening rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The tall door swings open and he steps inside"
+ },
+ "sm_hope": {
+  "line": "L029",
+  "prompt": "The young man from the reference image, same face, holding a lute, hopeful nervous smile in a rich panelled room, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_smeaton",
+  "motion": "He smiles nervously and bows his head"
+ },
+ "lute_floor": {
+  "line": "L030",
+  "prompt": "A lute lying on a bare stone floor, behind it a closed door with a line of light under it and the shadow of two feet. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The shadows under the door move, the light flickers"
+ },
+ "rope": {
+  "line": "L030",
+  "prompt": "Macro of a short knotted rope lying on a table beside a snuffed candle, one hand resting near it, dark room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "sm_break": {
+  "line": "L031",
+  "prompt": "The young man from the reference image, same face, hair wet with sweat, sitting on a stool in a dark room, eyes empty, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_smeaton",
+  "motion": "His head slowly sinks, his lips move once"
+ },
+ "plates_five": {
+  "line": "L032",
+  "prompt": "Five blank brass name plates on a dark wooden board in a row, only the first one lit by candle, no writing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "joust_wide": {
+  "line": "L033",
+  "prompt": "A Tudor tournament in May sunshine, two armoured knights charge each other along a wooden barrier, lances levelled, packed wooden stands with red and gold banners. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The two knights charge and their lances shatter, splinters fly"
+ },
+ "royal_box": {
+  "line": "L033",
+  "prompt": "A very broad king in gold and a dark-haired queen in crimson sit on thrones under a striped canopy, seen from behind, a tournament in the sun before them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The canopy flaps, the knights gallop past in front of them"
+ },
+ "throne_empty": {
+  "line": "L034",
+  "prompt": "A gilded throne just left empty under a striped canopy, a woman's slim hand reaching halfway toward it, sunlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The canopy flaps, her hand slowly draws back"
+ },
+ "a_gate": {
+  "line": "SILENT1",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in crimson and pearls, sitting under a striped canopy beside an empty throne, looking away toward a distant gate, her smile fading. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She keeps looking at the gate, the smile slowly leaves her face"
+ },
+ "one_dot": {
+  "line": "L035",
+  "prompt": "High wide shot of a large emptying Tudor tournament ground at evening, long shadows, one tiny woman in crimson alone in the royal stand. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The camera pulls slowly back and up from the lone figure"
+ },
+ "two_riders": {
+  "line": "L036",
+  "prompt": "From behind, two richly dressed Tudor riders side by side on a dusty road to London at evening, the broad one turning his head to the other. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The horses walk, the broad rider turns his head to the other"
+ },
+ "norris_stop": {
+  "line": "L037",
+  "prompt": "A bearded Tudor nobleman in his fifties in dark green velvet reins in his horse on a dusty road, one hand on his heart, shocked, evening light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He pulls the horse to a stop and shakes his head"
+ },
+ "norris_gate": {
+  "line": "L038",
+  "prompt": "Dawn, a nobleman seen from behind walks between two guards with halberds through a low stone gate of the Tower, mist. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The gate closes behind him"
+ },
+ "mist_river": {
+  "line": "L039",
+  "prompt": "The Thames at Greenwich in early May mist, a dark empty barge waiting at stone steps, red brick palace behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Mist slides over the water, the barge rocks slowly"
+ },
+ "norfolk_door": {
+  "line": "L039",
+  "prompt": "An old thin-faced Tudor duke with a hooked nose, clean-shaven, black cap, fur collar and gold chain, holding a white staff, stands in a doorway with guards behind him, stern. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He steps forward and raises the white staff"
+ },
+ "a_arrest": {
+  "line": "L039",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in a crimson gown and French hood, standing up from a dinner table, one hand on the cloth, seeing men at the door. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She slowly rises from the table, eyes on the door"
+ },
+ "staff": {
+  "line": "L040",
+  "prompt": "Macro of an old man's bony hand with rings closed round a tall white staff of office with a gold tip, black velvet and fur. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "barge_long": {
+  "line": "L041",
+  "prompt": "Long side view of a Tudor barge with eight oarsmen in dark livery rowing up the Thames in bright daylight, a small dark-hooded woman sitting very upright among guards, green banks with silent people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "One smooth unbroken move following the barge, the oars dip together, people on the bank turn their heads"
+ },
+ "bank_faces": {
+  "line": "L041",
+  "prompt": "A row of silent ordinary Tudor people on a riverbank, women in linen caps, men holding their hats, all watching something pass on the river. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "They turn their heads slowly together, following the boat"
+ },
+ "water_gate": {
+  "line": "L041",
+  "prompt": "From inside a barge looking forward, the huge dark stone river gate of the Tower of London coming closer, iron portcullis above, green water stains. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The boat glides toward and under the dark arch"
+ },
+ "kingston_write": {
+  "line": "L042",
+  "prompt": "The old man from the reference image, same lined face and grey beard, writing a letter at a small desk by an oil lamp in a stone room, listening. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_kingston",
+  "motion": "He writes, pauses to listen, and writes again"
+ },
+ "ink_glow": {
+  "line": "L043",
+  "prompt": "Macro of fresh black ink lines on parchment too blurred to read, the ink glowing warm gold and rising into the outline of a hooded woman. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The ink glows and lifts into the outline of a woman"
+ },
+ "a_dungeon": {
+  "line": "L044",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, dark cloak over a crimson gown, standing under a heavy stone arch in torchlight, turned to a man just out of frame, frightened but upright. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She stops, turns and asks a question, breath visible"
+ },
+ "royal_room": {
+  "line": "L045",
+  "prompt": "A rich royal bedchamber inside a stone castle, carved bed with red velvet curtains, a fresh fire, painted walls, and one barred window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The fire flickers, the camera drifts toward the barred window"
+ },
+ "a_kneel": {
+  "line": "L046",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, on her knees beside a carved bed with red velvet curtains, hands gripping the cover, eyes wet, firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She speaks toward the floor, her voice breaking"
+ },
+ "shake_back": {
+  "line": "L047",
+  "prompt": "From behind, a kneeling woman in a dark gown with her hood fallen back and dark hair loose, shoulders shaking, firelit room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Her shoulders shake, weeping or laughing, impossible to tell"
+ },
+ "ledge": {
+  "line": "SILENT2",
+  "prompt": "A woman's two slim hands on a stone window ledge, one candle burning, an old man with keys waiting blurred by the door. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The candle flame trembles, her fingers press the stone"
+ },
+ "candle_mid": {
+  "line": "L048",
+  "prompt": "The tall beeswax candle with cut grooves burned a third down, wax running, an old man's dark figure behind it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The flame burns past a groove and wax runs down"
+ },
+ "a_justice": {
+  "line": "L049",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, extreme close-up lit by a single candle, eyes full, waiting for an answer. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She asks one quiet question and waits, eyes not moving"
+ },
+ "k_answer": {
+  "line": "L050",
+  "prompt": "The old man from the reference image, same lined face and grey beard, standing by a heavy door, cap held in both hands, eyes lowered, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_kingston",
+  "motion": "He answers slowly without looking up, turning the cap in his hands"
+ },
+ "k_floor": {
+  "line": "L051",
+  "prompt": "The old man from the reference image, same lined face, close, looking down at the floor, shame in his eyes, lamp light rippling. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_kingston",
+  "motion": "He swallows and keeps looking at the floor"
+ },
+ "women_sew": {
+  "line": "L052",
+  "prompt": "Four stern Tudor ladies in dark gowns and gable hoods sew in the corner of a firelit stone chamber, all glancing sideways, listening. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Their needles stop and they glance up together"
+ },
+ "a_pace": {
+  "line": "L052",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, hair loose, in a grey gown, walking up and down a stone chamber at night, talking with her hands. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She paces and talks fast, wringing her hands"
+ },
+ "windowseat": {
+  "line": "L053",
+  "prompt": "A sunny palace window seat, a dark-haired queen in crimson and a bearded nobleman laughing together, one maid behind them not laughing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "They laugh, the maid behind slowly stops sewing"
+ },
+ "a_tease": {
+  "line": "L054",
+  "prompt": "Redone with picture a_gate as reference: the same woman on a cushioned window seat, crimson velvet gown, pearl-edged French hood, small teasing smile.",
+  "ref": "a_gate",
+  "motion": "She teases with a smile, then the smile stops as she hears her own words"
+ },
+ "letters_desk": {
+  "line": "L055",
+  "prompt": "A dark desk in lamplight, a black-sleeved heavy hand breaking the seal of a letter, a neat pile of opened letters beside it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand breaks the seal and unfolds the letter"
+ },
+ "thread_noose": {
+  "line": "L056",
+  "prompt": "Macro of a spool of blood-red thread unwinding itself into the shape of a noose on black velvet. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The red thread uncoils and draws into a loop"
+ },
+ "finger_date": {
+  "line": "L057",
+  "prompt": "Macro of a finger in a black sleeve stopping on a line of a long parchment list, writing too blurred to read, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The finger slides down the list and stops"
+ },
+ "calendar_wheel": {
+  "line": "L058",
+  "prompt": "An ornate brass Tudor astronomical clock face with moon and sun dials, no letters or numbers, turning in candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The brass rings turn and lock with a jerk"
+ },
+ "george": {
+  "line": "L058",
+  "prompt": "Redone: dark-haired bearded Tudor nobleman in black velvet led down a worn stone spiral stair by two guards in steel helmets and red coats, wall torch, no handrail. England 1536.",
+  "ref": null,
+  "motion": "He is pulled down the stairs and looks back once"
+ },
+ "five_cells": {
+  "line": "L058",
+  "prompt": "A dark Tower corridor with five heavy cell doors in a row, a thin line of light under each. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The lights under the doors go on one after another"
+ },
+ "indict": {
+  "line": "L059",
+  "prompt": "A very long parchment roll of an old legal charge with hanging seals unrolling across a dark table, handwriting blurred. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The parchment unrolls toward the camera"
+ },
+ "magnifier": {
+  "line": "L061",
+  "prompt": "An old brass-rimmed magnifying glass dropped on a parchment list, candle glare in the lens, writing blurred. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The magnifying glass drops and settles on the parchment"
+ },
+ "greenwich": {
+  "line": "L062",
+  "prompt": "The red brick riverside palace of Greenwich in October dusk, one lit upper window, autumn leaves, river in front. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Leaves blow across, the camera moves toward the lit window"
+ },
+ "a_bed": {
+  "line": "L062",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, pale and tired in a carved bed with white linen, a newborn wrapped beside her, morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She looks down at the baby and closes her eyes"
+ },
+ "empty_palace": {
+  "line": "L063",
+  "prompt": "A vast empty palace gallery, dust sheets, closed shutters, one beam of light, nobody there. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Slow glide through the empty gallery, dust in the light"
+ },
+ "red_column": {
+  "line": "L064",
+  "prompt": "A tall column of parchment slips pinned on black oak, most stamped with plain red wax marks, a few clean, no writing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Red wax marks slam down on the slips one after another"
+ },
+ "ink_close": {
+  "line": "L066",
+  "prompt": "Macro of a hand with a heavy ring slowly closing the lid of a silver ink bottle, a black sleeve, dark desk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand closes the ink bottle and withdraws into the dark"
+ },
+ "hall_doors": {
+  "line": "L067",
+  "prompt": "Huge iron-studded oak doors of a stone great hall opening, blinding light and a crowd inside. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The doors swing open and light floods out"
+ },
+ "cranmer": {
+  "line": "L067",
+  "prompt": "An English archbishop in his forties, clean-shaven, white rochet and black tippet, square black cap, hesitating with a quill above a letter, troubled, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He starts to write, stops, and looks up troubled"
+ },
+ "four_backs": {
+  "line": "L068",
+  "prompt": "From behind, four Tudor men in white shirts and dark doublets stand at a wooden bar in a packed courtroom, the youngest with his head bowed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The youngest man's head sinks lower, the crowd stirs"
+ },
+ "axe_turn": {
+  "line": "L068",
+  "prompt": "A ceremonial long-handled axe held upright by a guard, its blade turning toward the camera, torchlight, stone hall. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The guard turns the axe so the blade faces the camera"
+ },
+ "pawns_fall": {
+  "line": "L069",
+  "prompt": "Macro of a chessboard, four white pawns lying knocked over, the white queen standing alone, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Four pawns topple one after another around the queen"
+ },
+ "hall_above": {
+  "line": "L070",
+  "prompt": "High angle inside an immense medieval timber-roofed hall, wooden stands packed with two thousand people, one tiny woman in black crossing the empty floor. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The small figure walks across the floor, the crowd turns"
+ },
+ "a_trial": {
+  "line": "L070",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in a black velvet gown over crimson and a small feathered cap, walking into a crowded hall, head high. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She walks forward, head high, faces blurred behind her"
+ },
+ "lords_curve": {
+  "line": "L071",
+  "prompt": "Twenty-six Tudor lords in red robes seated in a curved row on raised benches, an old thin duke on a high chair in the middle under a canopy. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Slow push in toward the high seat, the lords watch in silence"
+ },
+ "a_deny": {
+  "line": "L072",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in black velvet, one hand raised to swear, calm and steady, huge dark hall behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She raises her hand and answers calmly"
+ },
+ "crowd_lean": {
+  "line": "L072",
+  "prompt": "Faces of Tudor townspeople packed in wooden stands, leaning toward each other, whispering, doubtful, torchlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "They lean together and whisper, eyes on the floor of the hall"
+ },
+ "lord_stands": {
+  "line": "L073",
+  "prompt": "One Tudor lord in a red robe rises from a dark bench, seen from low angle, face in shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He rises slowly and lowers his eyes"
+ },
+ "seats_red": {
+  "line": "L073",
+  "prompt": "A curved row of dark empty high-backed seats, each lit red one after another, black hall. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The seats light up red one after another"
+ },
+ "young_hands": {
+  "line": "L074",
+  "prompt": "Two young hands, a man's and a woman's, letting go of each other in golden sunlight in a garden. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hands slowly slip apart"
+ },
+ "glove_seat": {
+  "line": "L075",
+  "prompt": "An empty carved seat on a lords' bench, one leather glove left on it, blurred red robes either side. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Slow push in to the glove, robes shift at the edges"
+ },
+ "uncle_sentence": {
+  "line": "L076",
+  "prompt": "An old thin-faced Tudor duke with hooked nose and white staff on a high canopied chair, eyes wet but voice hard, holding a parchment. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He reads the sentence aloud, his jaw trembling"
+ },
+ "two_shadows": {
+  "line": "L076",
+  "prompt": "From behind, a hooded woman before a great stone wall, on it two huge shadows, one a flame, one a sword blade. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The two shadows grow on the wall and lean toward each other"
+ },
+ "george_trial": {
+  "line": "L077",
+  "prompt": "A dark-haired Tudor nobleman in black stands alone on a hall floor speaking with an open hand to the crowd, confident. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He speaks to the crowd with an open hand"
+ },
+ "coins": {
+  "line": "L077",
+  "prompt": "Macro of gold coins pushed across a wooden bench between two hands, blurred courtroom behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "A hand sweeps the coins off the bench"
+ },
+ "night_barge": {
+  "line": "L079",
+  "prompt": "A royal barge covered in lanterns on the Thames at night, musicians and laughing ladies, reflections of gold on black water. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The barge glides by, lanterns sway, people laugh"
+ },
+ "henry_laugh": {
+  "line": "L079",
+  "prompt": "The man from the reference image, same broad face and red-gold beard, laughing with a gold cup in his hand among lanterns at night. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_henry",
+  "motion": "He laughs and raises the cup"
+ },
+ "antlers": {
+  "line": "L080",
+  "prompt": "The huge shadow of a broad king in a feathered cap on a stone wall, with stag's antlers growing out of the shadow's head. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The antlers grow slowly out of the shadow"
+ },
+ "hats": {
+  "line": "L081",
+  "prompt": "Five Tudor velvet hats laid in a row on wet wooden planks in grey morning rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Rain falls on the hats, one feather trembles"
+ },
+ "tower_hill": {
+  "line": "L081",
+  "prompt": "A grassy hill outside the Tower of London at dawn with a wooden scaffold and a dense dark crowd, seen from far, grey rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Rain sweeps over the crowd, slow push in"
+ },
+ "lute_rain": {
+  "line": "L082",
+  "prompt": "A broken lute lying in wet grass, rain filling its cracked body. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Raindrops splash into the broken lute"
+ },
+ "sm_scaffold": {
+  "line": "L083",
+  "prompt": "The young man from the reference image, same face, open white shirt, hair wet, on a wooden scaffold in the rain, looking at nobody. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_smeaton",
+  "motion": "He speaks quietly to nobody, rain running down his face"
+ },
+ "a_glass": {
+  "line": "L084",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, her reflection in an old leaded window at night, one hand flat on the glass, horrified. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "Her hand presses on the glass, her breath fogs it"
+ },
+ "ring_off": {
+  "line": "L085",
+  "prompt": "Macro of a gold wedding ring rolling off the edge of an old parchment page, a line of ink struck through, blurred. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The ring rolls across the page and falls off the edge"
+ },
+ "courtiers_floor": {
+  "line": "L087",
+  "prompt": "Rows of Tudor courtiers in black and red velvet in a palace hall, every one of them looking down at the floor. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Nobody looks up, one man shifts his feet, slow track along the row"
+ },
+ "henry_sign": {
+  "line": "L088",
+  "prompt": "The man from the reference image, same broad face and red-gold beard, signing a parchment by candlelight, calm, almost bored. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_henry",
+  "motion": "He signs, puts the quill down and looks away"
+ },
+ "swordsman_road": {
+  "line": "L089",
+  "prompt": "A lone rider in a dark hooded cloak with a long narrow leather sword case across his back rides along a chalk cliff road above the sea at dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He rides along the cliff, cloak flying, sea behind"
+ },
+ "ship_channel": {
+  "line": "L089",
+  "prompt": "A small Tudor sailing ship crossing a rough grey English Channel, white cliffs ahead. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The ship pitches through the waves toward the cliffs"
+ },
+ "swordsman_wait": {
+  "line": "L090",
+  "prompt": "A hooded French swordsman in black, face hidden in shadow, sitting at an inn table by a candle, polishing a long sword. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He draws the cloth slowly along the blade"
+ },
+ "sword_table": {
+  "line": "L091",
+  "prompt": "The long French sword lying across an empty judge's table on a red cloth, a gavel-less bench, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "door_dawn": {
+  "line": "L092",
+  "prompt": "A heavy oak door in a stone wall opening on grey dawn light, a stair going down. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The door opens slowly and pale light spreads over the floor"
+ },
+ "last_mark": {
+  "line": "L093",
+  "prompt": "The tall beeswax candle burned down almost to nothing, only the last groove left, pool of wax, dawn light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The small flame trembles in the pool of wax"
+ },
+ "a_wait": {
+  "line": "L093",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, in a dark grey damask gown, sitting fully dressed on the edge of a bed at dawn, hands folded, waiting. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She breathes slowly and looks up at the door"
+ },
+ "sacrament": {
+  "line": "L094",
+  "prompt": "A silver plate with bread and a silver cup on a small altar in a dark stone chapel, two slim hands before it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Her hands join together, the chapel lamp sways"
+ },
+ "silver_plate": {
+  "line": "L095",
+  "prompt": "One small silver plate with a piece of white bread lit from above, everything else black. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "walk_out": {
+  "line": "L096",
+  "prompt": "From behind, a slim woman in a dark grey gown with a fur collar and four women in black walk toward a low scaffold and a silent crowd inside the Tower walls, pale morning. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "They walk slowly toward the crowd, gowns moving"
+ },
+ "crowd_green": {
+  "line": "L096",
+  "prompt": "A silent crowd of Tudor men and women on the green inside the Tower walls, all looking the same way, pale morning. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The crowd parts slowly, heads turn"
+ },
+ "a_speech_wide": {
+  "line": "L097",
+  "prompt": "Redone with picture a_gate as reference: the same woman in dark grey damask gown, fur collar and white cap speaking from a low black-draped scaffold, crowd heads in front, castle wall behind.",
+  "ref": "a_gate",
+  "motion": "She speaks over the heads of the crowd, wind in her gown"
+ },
+ "child_pearl": {
+  "line": "L098",
+  "prompt": "A two-year-old red-haired girl in a small Tudor gown and cap sitting on a floor in window light, looking at one pearl in her hand. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The little girl turns the pearl in her fingers"
+ },
+ "a_mercy": {
+  "line": "L099",
+  "prompt": "The woman from the reference image, same face, dark hair and dark eyes, close-up, white linen cap, fur collar, white sky, level voice, dry unreadable eyes, a shocked woman blurred behind her. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_anne",
+  "motion": "She speaks evenly, eyes fixed on somebody we cannot see"
+ },
+ "straw_boards": {
+  "line": "L100",
+  "prompt": "Empty wooden boards scattered with fresh straw, black cloth at the edges, pale morning light, no block. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Wind moves the straw over the boards"
+ },
+ "hem": {
+  "line": "L100",
+  "prompt": "Macro of the hem of a dark grey damask gown folding onto straw as a woman kneels. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hem sinks and folds on the straw"
+ },
+ "blindfold": {
+  "line": "L100",
+  "prompt": "From behind, a lady's trembling hands tie a white linen blindfold round a kneeling woman's capped head. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hands tie the knot and let go"
+ },
+ "prayer_hands": {
+  "line": "L101",
+  "prompt": "Macro of a woman's slim hands pressed together, dark grey sleeves with fur, wind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hands press together tighter"
+ },
+ "crowd_kneel": {
+  "line": "L101",
+  "prompt": "In a silent Tudor crowd an old woman in a linen cap kneels on the grass, others beginning to follow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "One woman kneels, then others kneel around her"
+ },
+ "crowd_backs": {
+  "line": "SILENT3",
+  "prompt": "From behind, a large Tudor crowd kneeling with bowed heads inside castle walls, one man in black still standing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Heads lower one by one, the standing man does not move"
+ },
+ "steel_straw": {
+  "line": "L102",
+  "prompt": "A gloved hand reaching into a thick heap of golden straw, a long line of sword steel inside. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand slowly parts the straw, the steel appears"
+ },
+ "turn_head": {
+  "line": "L103",
+  "prompt": "Side view of a kneeling upright woman in a white blindfold and white cap, face turning toward empty wooden steps, pale sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge. Edited: brick house and lamp posts removed.",
+  "ref": null,
+  "motion": "She turns her blindfolded head toward the empty steps"
+ },
+ "birds": {
+  "line": "L103",
+  "prompt": "Hundreds of black birds burst off the battlements of the white keep into a pale sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The birds burst into the air all at once"
+ },
+ "prayer_book": {
+  "line": "L104",
+  "prompt": "A tiny gilt prayer book lying closed on straw on empty boards, nobody near it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "Nothing moves but the straw, very slow push in"
+ },
+ "arrow_chest": {
+  "line": "L105",
+  "prompt": "A plain long old elm chest on stone chapel floor, four women's hands resting on its lid, black sleeves. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The four hands slowly close the lid"
+ },
+ "last_pearl": {
+  "line": "L105",
+  "prompt": "Macro of one last pearl falling into a dark wooden box. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The pearl falls and bounces once in the dark"
+ },
+ "candle_out": {
+  "line": "L106",
+  "prompt": "The burned-out candle stump, a thread of smoke rising against black. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The flame dies and smoke rises"
+ },
+ "two_chairs": {
+  "line": "L107",
+  "prompt": "Two high-backed chairs side by side in an empty dark council room, one large and gilded, one plain black. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "A door closes and the light leaves the room"
+ },
+ "jane_ring": {
+  "line": "L108",
+  "prompt": "Macro of a broad ringed hand sliding a gold ring onto a pale woman's finger, white sleeve. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The ring slides onto her finger"
+ },
+ "bishop_light": {
+  "line": "L109",
+  "prompt": "Macro of a black ebony chess bishop stepping out of shadow into candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The bishop slides forward into the light"
+ },
+ "crom_chapuys": {
+  "line": "L110",
+  "prompt": "The man from the reference image, same heavy face, black cap and fur gown, leaning in a window recess speaking low to a grey-bearded ambassador seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_cromwell",
+  "motion": "He leans closer and speaks with quiet pride"
+ },
+ "letter_stack": {
+  "line": "L111",
+  "prompt": "A tall stack of sealed letters on a black leather desk pad, red wax seals, lamp, a heavy hand laying one more on top. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand lays another letter on the stack"
+ },
+ "king_shadow": {
+  "line": "L112",
+  "prompt": "Macro of a chessboard, the long shadow of a black bishop stretching back across the squares to join a tall black king behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The shadow stretches slowly back to the king"
+ },
+ "three_objects": {
+  "line": "L113",
+  "prompt": "A long sword, a white staff of office and a great wax seal lying side by side before a black chess king, dark table. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": null
+ },
+ "red_paper": {
+  "line": "L114",
+  "prompt": "Macro of a broad ringed hand crushing a red-marked parchment. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The hand slowly crushes the parchment"
+ },
+ "king_alone": {
+  "line": "L115",
+  "prompt": "One tall black chess king alone on an empty board, casting one huge shadow on the wall. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The light moves and the shadow of the king grows"
+ },
+ "crom_fall": {
+  "line": "L116",
+  "prompt": "The man from the reference image, same heavy face, no cap, white shirt, in a dark stone cell writing a desperate letter, grey stubble. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": "ref_cromwell",
+  "motion": "He writes, stops, and covers his face"
+ },
+ "wedding_bells": {
+  "line": "L117",
+  "prompt": "Great bronze church bells swinging in a tower in July sun, flower garlands on the beam. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The bells swing hard, petals fall"
+ },
+ "edward": {
+  "line": "L118",
+  "prompt": "A pale fair-haired boy king of about fifteen, thin and sick, propped in a huge dark bed with a crown on the pillow beside him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "He coughs weakly and turns his face to the window"
+ },
+ "pearl_open": {
+  "line": "L119",
+  "prompt": "Macro of a child's small hand opening to show one single white pearl on the palm, golden light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The small hand slowly opens to show the pearl"
+ },
+ "elizabeth_back": {
+  "line": "L120",
+  "prompt": "From behind, Queen Elizabeth the First in a huge pearl-covered gown and lace ruff, red-gold hair, facing a bowing court full of candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The whole court bows, the pearls shimmer, slow push in"
+ },
+ "necklace": {
+  "line": "L121",
+  "prompt": "A repaired short pearl necklace on black velvet, all pearls in place, one glowing brighter. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The pearls gather and the light runs round the necklace"
+ },
+ "scale": {
+  "line": "L124",
+  "prompt": "An old brass scale, a black chess king in one pan and a black bishop in the other, tipping toward the king. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich Tudor black, candle gold and blood-red velvet palette, deep clean blacks, sharp detail, historically accurate England 1536, Tudor clothes, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+  "ref": null,
+  "motion": "The scale tips slowly toward the king"
+ },
+ "tease_attila": {
+  "line": "L125",
+  "prompt": "Redone: young Germanic bride of AD 453 weeping beside a low bed of furs in a dark wooden hall of the Huns, belted wool tunic, bronze brooch, linen veil, spilled silver cup. No Tudor clothes.",
+  "ref": null,
+  "motion": "She sobs under the veil, the torch flares"
+ }
+}

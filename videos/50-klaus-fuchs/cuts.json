@@ -1,0 +1,703 @@
+{
+"L001": {
+"id": "L001",
+"src": "face",
+"text": "He gave Stalin the atomic bomb, and the West couldn't prove it.",
+"pieces": [
+[
+3.395,
+7.975
+]
+]
+},
+"L008": {
+"id": "L008",
+"src": "face",
+"text": "They knew who he was. But their only proof was a secret they could never show a court. So how do you convict him?",
+"pieces": [
+[
+16.425,
+24.925
+]
+]
+},
+"L014": {
+"id": "L014",
+"src": "face",
+"text": "Remember that family. They come back at the end.",
+"pieces": [
+[
+26.82,
+30.25
+]
+]
+},
+"L020": {
+"id": "L020",
+"src": "face",
+"text": "He swore loyalty to Britain while he was already working for Moscow.",
+"pieces": [
+[
+32.565,
+37.575
+]
+]
+},
+"L026": {
+"id": "L026",
+"src": "face",
+"text": "The kindest favour in Los Alamos. And the same car carried the bomb's secrets.",
+"pieces": [
+[
+39.145,
+45.295
+]
+]
+},
+"L037": {
+"id": "L037",
+"src": "face",
+"text": "So MI5 needed something stranger than proof. They needed him to talk.",
+"pieces": [
+[
+46.005,
+52.49
+]
+]
+},
+"L042": {
+"id": "L042",
+"src": "face",
+"text": "There was no evidence they could use. So he became the evidence against himself.",
+"pieces": [
+[
+53.39,
+59.14
+]
+]
+},
+"L044": {
+"id": "L044",
+"src": "face",
+"text": "If this was new to you, subscribe. There's one more twist.",
+"pieces": [
+[
+61.605,
+66.455
+]
+]
+},
+"L048": {
+"id": "L048",
+"src": "face",
+"text": "One confession, and the whole American spy ring fell like dominoes.",
+"pieces": [
+[
+67.77,
+73.395
+]
+]
+},
+"L051": {
+"id": "L051",
+"src": "face",
+"text": "The couple he exposed went to the electric chair. He went home a scientist.",
+"pieces": [
+[
+74.71,
+80.43
+]
+]
+},
+"L059": {
+"id": "L059",
+"src": "face",
+"text": "Her husband forgave him. She never did.",
+"pieces": [
+[
+81.395,
+84.675
+]
+]
+},
+"L060": {
+"id": "L060",
+"src": "face",
+"text": "Genia never forgave him. Would you have? Tell me in the comments.",
+"pieces": [
+[
+85.47,
+90.195
+]
+]
+},
+"L061": {
+"id": "L061",
+"src": "face",
+"text": "So, the verdict.",
+"pieces": [
+[
+90.825,
+92.42
+]
+]
+},
+"L063": {
+"id": "L063",
+"src": "face",
+"text": "Next: ten spies who betrayed their own countries, and how every one was caught.",
+"pieces": [
+[
+93.87,
+99.95
+]
+]
+},
+"L002": {
+"id": "L002",
+"src": "vo",
+"text": "A steel tower on the steppe of Kazakhstan. August 29th, 1949, just before dawn.",
+"pieces": [
+[
+0.1,
+7.16
+]
+]
+},
+"L003": {
+"id": "L003",
+"src": "vo",
+"text": "The Soviet Union explodes its first atomic bomb.",
+"pieces": [
+[
+7.37,
+10.54
+]
+]
+},
+"L004": {
+"id": "L004",
+"src": "vo",
+"text": "American experts had thought Stalin was years away from it.",
+"pieces": [
+[
+10.73,
+15.45
+]
+]
+},
+"L005": {
+"id": "L005",
+"src": "vo",
+"text": "Within days, an American plane over the North Pacific picked up its radioactive dust.",
+"pieces": [
+[
+15.715,
+21.36
+]
+]
+},
+"L006": {
+"id": "L006",
+"src": "vo",
+"text": "Stalin had the bomb years early, and it was very close to a copy of the one dropped on Nagasaki.",
+"pieces": [
+[
+21.65,
+29.25
+]
+]
+},
+"L007": {
+"id": "L007",
+"src": "vo",
+"text": "Most of the design had come from one man: a quiet physicist named Klaus Fuchs.",
+"pieces": [
+[
+29.48,
+36.13
+]
+]
+},
+"L009": {
+"id": "L009",
+"src": "vo",
+"text": "Fuchs was a young German communist, and in 1933, when Hitler took power, he fled to Britain.",
+"pieces": [
+[
+36.34,
+42.76
+]
+]
+},
+"L010": {
+"id": "L010",
+"src": "vo",
+"text": "When war came, Britain locked him up as an enemy alien and shipped him to a camp in Canada.",
+"pieces": [
+[
+42.915,
+49.44
+]
+]
+},
+"L011": {
+"id": "L011",
+"src": "vo",
+"text": "Once he was freed, a famous physicist, Rudolf Peierls, brought him to Birmingham.",
+"pieces": [
+[
+49.685,
+56.845
+]
+]
+},
+"L012": {
+"id": "L012",
+"src": "vo",
+"text": "Peierls was working on a secret: Britain's atomic bomb project, code-named Tube Alloys.",
+"pieces": [
+[
+57.22,
+65.11
+]
+]
+},
+"L013": {
+"id": "L013",
+"src": "vo",
+"text": "He even let Fuchs live in his family home. His wife Genia mothered him like one of the family.",
+"pieces": [
+[
+65.34,
+73.32
+]
+]
+},
+"L015": {
+"id": "L015",
+"src": "vo",
+"text": "In 1941, Fuchs secretly offered Britain's bomb research to the Soviet Union.",
+"pieces": [
+[
+74.01,
+80.36
+]
+]
+},
+"L016": {
+"id": "L016",
+"src": "vo",
+"text": "His courier was a German woman living in an English village, Ursula Kuczynski, code name Sonya.",
+"pieces": [
+[
+80.495,
+88.615
+]
+]
+},
+"L017": {
+"id": "L017",
+"src": "vo",
+"text": "Years earlier, she had worked in China with another spy you may know: Richard Sorge.",
+"pieces": [
+[
+88.965,
+93.325
+],
+[
+93.61,
+95.06
+]
+]
+},
+"L018": {
+"id": "L018",
+"src": "vo",
+"text": "They met on country lanes near Banbury, and he passed her papers.",
+"pieces": [
+[
+95.295,
+101.1
+]
+]
+},
+"L019": {
+"id": "L019",
+"src": "vo",
+"text": "In 1942, he became a British citizen, and signed the Official Secrets Act.",
+"pieces": [
+[
+101.29,
+107.12
+]
+]
+},
+"L021": {
+"id": "L021",
+"src": "vo",
+"text": "In August 1944, the British team sent him to Los Alamos, the secret city in New Mexico where the bomb was built.",
+"pieces": [
+[
+107.4,
+116.06
+]
+]
+},
+"L022": {
+"id": "L022",
+"src": "vo",
+"text": "He worked on the hardest problem of all: implosion, the way to set off a plutonium bomb.",
+"pieces": [
+[
+116.37,
+123.355
+]
+]
+},
+"L023": {
+"id": "L023",
+"src": "vo",
+"text": "Colleagues knew him as quiet and kind, a good dancer, and a babysitter for their children.",
+"pieces": [
+[
+123.64,
+130.195
+]
+]
+},
+"L024": {
+"id": "L024",
+"src": "vo",
+"text": "He also had a car, and he lent it to his friend, the young physicist Richard Feynman.",
+"pieces": [
+[
+130.535,
+137.02
+]
+]
+},
+"L025": {
+"id": "L025",
+"src": "vo",
+"text": "Feynman's wife was dying of tuberculosis in a hospital in Albuquerque. Fuchs's car took him to see her.",
+"pieces": [
+[
+137.495,
+145.81
+]
+]
+},
+"L027": {
+"id": "L027",
+"src": "vo",
+"text": "In June 1945, Fuchs drove into Santa Fe and met a courier called Harry Gold, near a small bridge.",
+"pieces": [
+[
+145.91,
+155.035
+]
+]
+},
+"L028": {
+"id": "L028",
+"src": "vo",
+"text": "He handed over an envelope with the design of the plutonium bomb.",
+"pieces": [
+[
+155.275,
+159.735
+]
+]
+},
+"L029": {
+"id": "L029",
+"src": "vo",
+"text": "A month later, he watched the world's first atomic explosion in the desert.",
+"pieces": [
+[
+159.865,
+165.22
+]
+]
+},
+"L030": {
+"id": "L030",
+"src": "vo",
+"text": "Three weeks later, the same design destroyed Nagasaki.",
+"pieces": [
+[
+165.29,
+169.405
+]
+]
+},
+"L031": {
+"id": "L031",
+"src": "vo",
+"text": "After the war, Fuchs went home to Britain as head of theoretical physics at the new atomic centre at Harwell.",
+"pieces": [
+[
+169.785,
+178.565
+]
+]
+},
+"L032": {
+"id": "L032",
+"src": "vo",
+"text": "Then came the Soviet bomb, and American codebreakers cracked an old Soviet message.",
+"pieces": [
+[
+178.97,
+185.1
+]
+]
+},
+"L033": {
+"id": "L033",
+"src": "vo",
+"text": "It described a spy inside the British scientific team. The clues soon pointed to Fuchs.",
+"pieces": [
+[
+185.43,
+192.72
+]
+]
+},
+"L034": {
+"id": "L034",
+"src": "vo",
+"text": "But the codebreaking project, Venona, was one of the West's deepest secrets.",
+"pieces": [
+[
+192.865,
+198.69
+]
+]
+},
+"L035": {
+"id": "L035",
+"src": "vo",
+"text": "If they showed it in court, Moscow would learn its codes were broken.",
+"pieces": [
+[
+198.88,
+203.485
+]
+]
+},
+"L036": {
+"id": "L036",
+"src": "vo",
+"text": "They tapped his phone and opened his mail for months. He never slipped once.",
+"pieces": [
+[
+203.565,
+209.535
+]
+]
+},
+"L038": {
+"id": "L038",
+"src": "vo",
+"text": "Then Fuchs gave them an opening himself. His father had moved to communist East Germany, and Fuchs reported it to security.",
+"pieces": [
+[
+209.8,
+219.205
+]
+]
+},
+"L039": {
+"id": "L039",
+"src": "vo",
+"text": "MI5 sent its best interrogator, a former policeman called Jim Skardon.",
+"pieces": [
+[
+219.625,
+225.62
+]
+]
+},
+"L040": {
+"id": "L040",
+"src": "vo",
+"text": "Skardon didn't threaten him. He talked, calmly, for weeks, and let Fuchs worry.",
+"pieces": [
+[
+225.87,
+231.995
+]
+]
+},
+"L041": {
+"id": "L041",
+"src": "vo",
+"text": "Fuchs denied everything. Then in January 1950, he asked to meet Skardon again, and confessed.",
+"pieces": [
+[
+232.495,
+239.805
+]
+]
+},
+"L043": {
+"id": "L043",
+"src": "vo",
+"text": "His written statement was signed at the War Office on January 27th. He was arrested a week later.",
+"pieces": [
+[
+240.025,
+247.275
+],
+[
+247.56,
+247.83
+]
+]
+},
+"L045": {
+"id": "L045",
+"src": "vo",
+"text": "On March 1st, 1950, at the Old Bailey, his trial took less than two hours.",
+"pieces": [
+[
+248.3,
+254.63
+]
+]
+},
+"L046": {
+"id": "L046",
+"src": "vo",
+"text": "He got fourteen years, the maximum. It wasn't treason, because the Soviets had never been Britain's enemy.",
+"pieces": [
+[
+254.845,
+262.13
+]
+]
+},
+"L047": {
+"id": "L047",
+"src": "vo",
+"text": "His confession led the FBI to Harry Gold. Gold led them to others, and finally to Julius and Ethel Rosenberg.",
+"pieces": [
+[
+262.28,
+271.085
+]
+]
+},
+"L049": {
+"id": "L049",
+"src": "vo",
+"text": "The Rosenbergs were executed in 1953. Fuchs served nine years and was released.",
+"pieces": [
+[
+271.45,
+278.32
+]
+]
+},
+"L050": {
+"id": "L050",
+"src": "vo",
+"text": "He flew straight to East Germany, and became deputy director of its nuclear research institute.",
+"pieces": [
+[
+278.545,
+285.64
+]
+]
+},
+"L052": {
+"id": "L052",
+"src": "vo",
+"text": "So how do you convict a spy when your only proof is a secret you can never reveal? You don't. You wait for him to convict himself.",
+"pieces": [
+[
+285.67,
+296.36
+]
+]
+},
+"L053": {
+"id": "L053",
+"src": "vo",
+"text": "An envelope on a bridge.",
+"pieces": [
+[
+296.395,
+298.4
+]
+]
+},
+"L054": {
+"id": "L054",
+"src": "vo",
+"text": "A cable nobody could show.",
+"pieces": [
+[
+298.43,
+300.54
+]
+]
+},
+"L055": {
+"id": "L055",
+"src": "vo",
+"text": "And a friendly man who just kept talking.",
+"pieces": [
+[
+300.65,
+303.595
+]
+]
+},
+"L056": {
+"id": "L056",
+"src": "vo",
+"text": "But the deepest betrayal wasn't of a country.",
+"pieces": [
+[
+303.64,
+306.875
+]
+]
+},
+"L057": {
+"id": "L057",
+"src": "vo",
+"text": "Genia Peierls, the woman who had taken him into her home, never forgave him.",
+"pieces": [
+[
+307.21,
+312.86
+]
+]
+},
+"L058": {
+"id": "L058",
+"src": "vo",
+"text": "A friend remembered her saying: \"We don't betray our friends.\" Her husband visited Fuchs in prison. She refused to see him again.",
+"pieces": [
+[
+312.88,
+322.52
+]
+]
+},
+"L062": {
+"id": "L062",
+"src": "vo",
+"text": "On my Betrayal Index, Klaus Fuchs scores twenty-five out of thirty. He betrayed a country, his colleagues and the family that sheltered him.",
+"pieces": [
+[
+322.975,
+332.075
+]
+]
+}
+}

@@ -1,0 +1,944 @@
+{
+"cab_wide": {
+"line": "L005",
+"prompt": "A dark vault room, straight front view of an old heavy steel archive cabinet with large drawers, each with a brass handle and an empty blank brass label holder, two rows of five drawers, all closed, one lamp above, cold steel blue light with small warm brass highlights, wet concrete floor reflecting it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow dolly in toward the steel cabinet, the lamp light flickers once, dust drifts in the beam"
+},
+"cab_slam": {
+"line": "L001",
+"prompt": "Low angle close along the front of an old heavy steel archive cabinet with large drawers, each with a brass handle and an empty blank brass label holder, several long drawers are flying shut, motion blur, dust bursting from the gaps, cold steel blue light with small warm brass highlights. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The steel drawers slam shut one after another in a fast wave toward the camera, dust bursts out"
+},
+"cab_glide": {
+"line": "L048",
+"prompt": "Extreme side perspective along a very long row of steel archive drawers, all half open, warm light spills up out of every drawer into the cold blue dark, brass handles, shallow focus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "One smooth continuous glide sideways past the half open drawers, warm light passes over the lens"
+},
+"cab_thread": {
+"line": "L049",
+"prompt": "Macro shot, one bright red thread runs tight behind a row of closed steel drawers and glows in the narrow gaps between them, cold blue steel, brass handles. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The camera glides along the drawers while the red thread slides and pulls tight in the gaps"
+},
+"cab_snap": {
+"line": "L050",
+"prompt": "Macro shot, three red threads stretched extremely tight across cold blue steel drawers from handle to handle, dust jumps off them, dramatic side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"drw_open": {
+"line": "L012",
+"prompt": "Front close-up of one steel archive drawer rolled half open toward the camera, warm golden light glowing from inside it, the drawer is empty, brass handle, blank brass label holder, dark blue room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The heavy steel drawer rolls slowly open toward the camera and stops, warm light grows from inside"
+},
+"drw_one": {
+"line": "L082",
+"prompt": "One single closed steel archive drawer alone in a black wall, one narrow beam of light on it, the end of a red thread is caught shut in the edge of the drawer, brass handle, blank brass label holder. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"drw_two": {
+"line": "L082s",
+"prompt": "A steel archive drawer is almost completely closed, the last thin line of warm light escapes from the gap, the closed drawer next to it is lit by a cold moving light, silence, black surroundings. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The drawer closes very slowly by itself until the line of light is gone, the cold light moves to the next drawer and stays"
+},
+"drw_line": {
+"line": "L099",
+"prompt": "Dark close-up of the bottom of a steel cabinet, under the last drawer a thin line of warm light shows the outline of one more hidden drawer without any handle or label. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Almost still, the thin line of light under the cabinet slowly grows brighter, dust drifts"
+},
+"cab_all": {
+"line": "L091",
+"prompt": "Wide view of an old heavy steel archive cabinet with large drawers, each with a brass handle and an empty blank brass label holder, all ten drawers half open and glowing with warm light in the dark vault, red threads run between several of them like a web. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow push in, the drawers light up one by one, the red threads tremble"
+},
+"drw_thread8": {
+"line": "L028",
+"prompt": "A red thread comes out of a half open steel drawer and climbs straight up into total darkness, one beam of light, dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The red thread is pulled slowly upward out of the drawer into the dark"
+},
+"drw_fly": {
+"line": "L087",
+"prompt": "A red thread whips through the air in front of a dark wall of steel drawers, strong motion blur, tiny sparks of dust, cold blue light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1960s archive, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The red thread shoots across the wall of drawers and snaps tight"
+},
+"op_plane": {
+"line": "L002",
+"prompt": "A white and blue Soviet jet airliner lands on a wet runway at dusk, huge red sun behind bare trees, heat shimmer, long lens. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The airliner touches down, tyre smoke, slow long lens pan with it"
+},
+"op_steps": {
+"line": "L002",
+"prompt": "A man in a dark raincoat with a briefcase seen only from behind walks down the aircraft steps at dusk, two men in dark hats wait far below beside a black Volga sedan. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The man walks slowly down the steps toward the waiting black car, his coat moves in the wind"
+},
+"op_file": {
+"line": "L003",
+"prompt": "A thick grey file lies open on a desk in a dark office, the photo page shows only a black silhouette of a man, a red pencil lies across it, one green banker lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"op_chair": {
+"line": "L003",
+"prompt": "One empty wooden chair stands in a pool of light in the middle of a large dark interrogation room, a small bare table in front of it, cigarette smoke. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Very slow push in on the empty chair, smoke drifts through the light"
+},
+"tr_moto": {
+"line": "T1",
+"prompt": "A motorcycle skids and throws sparks on a rain soaked Tokyo street at night, paper lanterns, the rider in a leather coat seen from behind, motion blur. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1938, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The motorcycle slides sideways across the wet street, sparks and spray fly past the camera"
+},
+"tr_boot": {
+"line": "T1",
+"prompt": "Low angle view from inside a dark car boot looking up as the boot lid is slammed shut by two hands in gloves, the last light on the edges. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The boot lid slams down fast, black"
+},
+"tr_run": {
+"line": "T1",
+"prompt": "A general in a dark blue coat seen from behind runs down a steep wooded river bank toward a waiting rowing barge, morning mist, coat tails flying. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Hudson River 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He runs down the bank to the boat, mist swirls, handheld camera follows"
+},
+"tr_ship": {
+"line": "T1",
+"prompt": "A rusty cargo ship leaves a harbour at night in heavy rain, one man in a raincoat stands at the stern rail seen from behind, city lights on hills behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Beirut 1963, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The ship pulls slowly away, rain streaks through the harbour lights"
+},
+"tr_bridge": {
+"line": "T1",
+"prompt": "A black plastic bag wrapped with tape lies hidden under a small wooden footbridge in a wet winter wood, fallen leaves, flashlight beam. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "A flashlight beam slides over wet leaves and stops on the black bag"
+},
+"title": {
+"line": "TITLE",
+"prompt": "Ten people stand in one long line in a dark steel vault, seen only as black silhouettes from behind, coats and hats of different centuries from a tricorn hat to a modern suit, cold blue back light and fog, a single glowing red thread runs through all their hands, empty dark space above them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate mixed eras, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow push in, fog drifts, the red thread glows and pulls tight through their hands"
+},
+"ow_batt": {
+"line": "L006",
+"prompt": "A long wooden shelf of old glass and lead batteries in a dark workshop, blue sparks jump between two cables, brass and copper, empty dark space on the left. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1930s Wales, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Blue sparks jump between the cables, reflections run along the glass"
+},
+"ow_pub": {
+"line": "L006",
+"prompt": "The small thin man from the reference picture in a cheap brown suit and trilby counts bank notes at a pub table, greedy half smile, cigarette smoke, warm low lamp, close-up. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1938, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "owens",
+"motion": "He slowly counts the notes, looks up and smirks"
+},
+"ow_hamb": {
+"line": "L007",
+"prompt": "The small thin man from the reference picture in a raincoat shakes hands with a tall well dressed man seen from behind in a foggy harbour street with cranes. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Hamburg 1937, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "owens",
+"motion": null
+},
+"ow_lock": {
+"line": "L008",
+"prompt": "Two British detectives in long coats seen from behind push a small man in a trilby through the big iron door of a prison, rain, car headlights. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London September 1939, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They push him through the door, it swings shut, rain in the headlights"
+},
+"ow_morse": {
+"line": "L008",
+"prompt": "Macro shot, a thin hand taps a brass morse key on a bare prison cell table, a small radio transmitter with glowing valves, behind it the big shadow of a uniformed guard on the brick wall. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1939, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fingers tap the morse key fast, the valves glow, the guard shadow moves on the wall"
+},
+"ow_cell": {
+"line": "L008",
+"prompt": "The small thin man from the reference picture in shirt sleeves with headphones sits in a bare prison cell at a radio set and looks up nervously at a uniformed prison guard standing beside him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1939, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "owens",
+"motion": "He listens, swallows and glances up at the guard"
+},
+"ow_spies": {
+"line": "L009",
+"prompt": "A parachute with a man in a dark overall comes down at night over an English field, far away torches of waiting men already move through the hedges. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate England 1940, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The parachute drifts down, the torches run toward it"
+},
+"ow_lisbon": {
+"line": "L010",
+"prompt": "Night in Lisbon, wet cobbles, yellow tram light, a small man in a trilby seen from behind goes up steps to a cafe where a tall man waits in the shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Lisbon February 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He walks up the wet steps, the tram light slides across the walls"
+},
+"ow_doubt": {
+"line": "L010",
+"prompt": "The small thin man from the reference picture sits at a table under one hard lamp, sweating, both palms open as if swearing it is true, two men in suits seen from behind face him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "owens",
+"motion": "He pleads with open hands, sweat on his face, the men do not move"
+},
+"ow_moor": {
+"line": "L011",
+"prompt": "A huge grey granite prison on an empty moor in thick fog, one iron gate, a small man between two guards seen from behind walks toward it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Dartmoor 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They walk into the fog toward the gate, the gate begins to close"
+},
+"ow_two": {
+"line": "L012",
+"prompt": "The small thin man from the reference picture stands between two dark doors, one side of his face lit cold blue and the other side deep red, unreadable expression, extreme close-up. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "owens",
+"motion": null
+},
+"so_neon": {
+"line": "L013",
+"prompt": "Wet Ginza street in Tokyo at night, blurred neon light in puddles, a tall man in a belted trench coat and hat seen from behind walks away with a slight limp, empty dark space at the left. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1938, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He walks away with a limp through the rain, neon ripples in the puddles"
+},
+"so_face": {
+"line": "L013",
+"prompt": "The man from the reference picture in a trench coat lights a cigarette under a paper lantern in the rain, tired intelligent eyes, close-up. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "sorge",
+"motion": "The match flares, he looks past the camera, smoke and rain"
+},
+"so_desk": {
+"line": "L014",
+"prompt": "A dark embassy office at night, a typewriter, a hat on a stand, a small dark red party membership booklet without readable text on the green blotter, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1940, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"so_party": {
+"line": "L014",
+"prompt": "The man from the reference picture in a dark suit raises a champagne glass and laughs among diplomats in evening dress, his eyes stay cold. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1940, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "sorge",
+"motion": "He laughs with the guests, then the smile drops for a second"
+},
+"so_radio": {
+"line": "L016",
+"prompt": "A man seen from behind bends over a homemade radio transmitter in a small Japanese house at night, sliding paper doors, glowing valves, a map on the floor. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo spring 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "His hand taps the key, valves glow, a car light slides over the paper door"
+},
+"so_stalin": {
+"line": "L016",
+"prompt": "Close-up, a heavy hand with a thick blue pencil strikes hard through a sheet of paper on a dark desk, a pipe in an ashtray beside it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Kremlin 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The pencil scrapes hard across the page twice"
+},
+"so_tanks": {
+"line": "L017",
+"prompt": "Endless columns of German tanks and trucks cross a river border bridge at sunrise, dust and black smoke, aerial view. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 22 June 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The columns roll forward under the drone, smoke rises, planes pass over"
+},
+"so_arrest": {
+"line": "L018",
+"prompt": "The man from the reference picture in pyjamas and a dressing gown is held by both arms by two Japanese policemen in dark uniforms in his ruined study, calm bitter look. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo October 1941, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "sorge",
+"motion": "They pull him toward the door, he keeps looking at the camera"
+},
+"so_cellx": {
+"line": "L019",
+"prompt": "The man from the reference picture, thin and grey, sits on the floor of a small Japanese prison cell and looks up at a barred window, one beam of light, fading hope. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo 1944, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "sorge",
+"motion": "He slowly lowers his eyes from the light"
+},
+"so_dawn": {
+"line": "L020",
+"prompt": "The gate of a Japanese prison at dawn in November, one red maple leaf falls past it, frost, nobody there. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tokyo November 1944, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The single red leaf falls slowly past the closed gate"
+},
+"go_frost": {
+"line": "L021",
+"prompt": "A frosted car windscreen at night from inside, one wiper has cleared a dark arc, blurred red tail lights and birch trees outside. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Soviet Union 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The wiper drags once through the frost, red lights blur past"
+},
+"go_wall": {
+"line": "L022",
+"prompt": "East German workers seen from behind build a wall of grey blocks across a city street at dawn, a woman on the other side holds up a child, barbed wire. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Berlin August 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "A block is set down, mortar drips, the woman lifts the child higher"
+},
+"go_tanks": {
+"line": "L022",
+"prompt": "A Soviet tank grinds over tram lines in an old European city street, a crowd of young people with a flag blocks the way, smoke, a burning bus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Prague August 1968, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The tank pushes slowly forward, the crowd moves back, smoke blows across"
+},
+"go_park": {
+"line": "L023",
+"prompt": "A man in a grey 1980s suit seen only from behind and a tall Englishman in a tweed coat seen from behind sit side by side in the corner of a quiet Danish bar, blue winter light through the window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Copenhagen 1974, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"go_embassy": {
+"line": "L023",
+"prompt": "A man in a grey 1980s suit seen only from behind stands on top of a grand staircase in a London mansion, red carpet, chandeliers, his long shadow falls down the stairs. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow crane up the staircase, his shadow stretches down the steps"
+},
+"go_telegram": {
+"line": "L024",
+"prompt": "Close-up, two male hands hold a folded telegram strip over an office desk, the paper shakes slightly, cold window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London May 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hands tremble and slowly fold the paper"
+},
+"go_brandy": {
+"line": "L024",
+"prompt": "Macro shot, a small glass of brandy on a white tablecloth, a cloud spreads through the golden liquid, the shadow of a man behind it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The liquid turns slowly cloudy, the glass is lifted out of the frame"
+},
+"go_drug": {
+"line": "L024",
+"prompt": "First person view, a dacha dining room swims out of focus, two men in dark suits lean toward the camera, faces blurred, lamp light smears. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The view sways and blurs, the two men lean closer"
+},
+"go_bag": {
+"line": "L025",
+"prompt": "A man in a grey raincoat seen from behind stands on the corner of a wide Moscow avenue in front of a bread shop and holds one plain plastic shopping bag, blurred traffic, grey evening. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He stands completely still, traffic and people blur past him"
+},
+"go_baghand": {
+"line": "L025",
+"prompt": "Close-up, a tense male hand grips the handles of a plain plastic shopping bag, white knuckles, blurred traffic behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fingers tighten slowly on the bag"
+},
+"go_watch": {
+"line": "L025",
+"prompt": "A Moscow militia officer seen from behind and a black Volga with two dark figures watch a street corner from across a wide road in the rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"go_boot": {
+"line": "L026",
+"prompt": "Inside a dark car boot, a man curled up under a silver foil blanket seen from behind, one thin line of light runs along the lid. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Finnish border July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The line of light flickers as shadows pass, the foil moves with his breath"
+},
+"go_dogs": {
+"line": "L026",
+"prompt": "A Soviet border guard in green cap seen from behind holds two German shepherd dogs that sniff at the back of a dark blue Ford saloon car, barrier, pine forest. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Soviet Finnish border July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The dogs pull forward and sniff along the back of the car"
+},
+"go_nappy": {
+"line": "L027",
+"prompt": "A young mother seen from behind changes a baby on the closed boot lid of a dark blue saloon car, white folded cloth, two shepherd dogs turn their heads away, pine forest border post. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "She folds the cloth, the dogs turn away and walk off"
+},
+"go_free": {
+"line": "L026",
+"prompt": "A dark blue Ford saloon drives fast on an empty road through a bright pine forest, sunlight flashes between trees, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Finland July 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The car races away, sun flashes between the trees"
+},
+"pe_bench": {
+"line": "L029",
+"prompt": "A park bench on a boulevard in Moscow, golden autumn leaves, a small paper box of sweets stands alone on the bench, a pram blurred behind it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Leaves blow past the bench, the pram rolls through behind it"
+},
+"pe_give": {
+"line": "L029",
+"prompt": "The man from the reference picture in a civilian overcoat bends down smiling and offers a small box of sweets to a little child beside a young mother in a headscarf seen from behind, sunny park. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "penkovsky",
+"motion": "He bends down with a warm smile and holds out the box, the child reaches for it"
+},
+"pe_film": {
+"line": "L030",
+"prompt": "Macro shot, wrapped sweets in an open paper box, two fingers lift them away, tiny black film cassettes lie underneath. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fingers lift the sweets aside and uncover the film cassettes"
+},
+"pe_colonel": {
+"line": "L031",
+"prompt": "The man from the reference picture in a Soviet colonel uniform stands in a long ministry corridor, proud but tense, looks over his shoulder. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "penkovsky",
+"motion": "He slowly turns his head and looks over his shoulder"
+},
+"pe_volunteer": {
+"line": "L031",
+"prompt": "The man from the reference picture in an overcoat steps out of the dark on a bridge at night and presses an envelope into the hands of two frightened young tourists seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow August 1960, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "penkovsky",
+"motion": "He hurries toward them, pushes the envelope into their hands and looks around"
+},
+"pe_minox": {
+"line": "L032",
+"prompt": "Macro shot, two hands hold a tiny silver spy camera with a measuring chain above a typed military manual with a diagram of a rocket, desk lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1961, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The tiny camera clicks, a page turns, it clicks again"
+},
+"pe_missile": {
+"line": "L033",
+"prompt": "Long Soviet missiles under tarpaulins on trucks roll through a tropical palm forest at night, soldiers in civilian shirts seen from behind, headlights. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Cuba September 1962, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The missile truck rolls past, palm leaves whip against the tarpaulin"
+},
+"pe_u2": {
+"line": "L033",
+"prompt": "Analysts seen from behind bend with magnifiers over long strips of aerial photographs on a light table in a dark room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington October 1962, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "A magnifier slides over the photo strip and stops"
+},
+"pe_follow": {
+"line": "L034",
+"prompt": "Long lens view through a window from high above, the man from the reference picture on a street in Moscow, a man with a camera in the dark foreground seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow autumn 1962, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "penkovsky",
+"motion": null
+},
+"pe_phone": {
+"line": "L035",
+"prompt": "A black telephone alone on a dark wooden desk at night, its cord runs off into total darkness, one weak lamp, cold blue window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow November 1962, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The phone trembles as it rings, slow push in"
+},
+"pe_agent": {
+"line": "L036",
+"prompt": "A man in a dressing gown seen from behind stands in a dark flat with a telephone receiver at his ear, frozen, the Kremlin lights far outside the window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow November 1962, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He slowly lowers the receiver and stares out of the window"
+},
+"pe_trial": {
+"line": "L037",
+"prompt": "The man from the reference picture in a dark suit and tie stands in the wooden dock of a huge bright Soviet courtroom, pale, jaw tight, two guards behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1963, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "penkovsky",
+"motion": "He stands still, swallows, camera flashes hit his face"
+},
+"pe_end": {
+"line": "L037",
+"prompt": "A long unlit prison corridor, one steel door at the end stands open, a thin line of light on the floor goes out. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow May 1963, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The light at the end of the corridor slowly goes out"
+},
+"ar_gate": {
+"line": "L038",
+"prompt": "A massive wooden fort gate on a rocky height above a wide river, storm light, torches in the wind, empty dark space across the wood. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate West Point 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Torches flare in the wind, the gate creaks slowly open"
+},
+"ar_face": {
+"line": "L038",
+"prompt": "The man from the reference picture as an American general in a dark blue coat with buff facings and gold epaulettes, hard blue eyes, candle light from one side, close-up. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "arnold",
+"motion": "The candle flickers over his hard face, his jaw tightens"
+},
+"ar_sara": {
+"line": "L039",
+"prompt": "A general on a dark horse leads American soldiers in a wild charge through gun smoke toward a wooden redoubt, seen from behind, autumn forest. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Saratoga October 1777, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He charges forward on horseback, muzzle flashes, smoke rolls over the men"
+},
+"ar_fall": {
+"line": "L039",
+"prompt": "A horse goes down in the smoke, a man in a blue coat lies trapped with his leg under it, soldiers run to him, wide shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Saratoga October 1777, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The horse falls, soldiers run in through the smoke"
+},
+"ar_bitter": {
+"line": "L040",
+"prompt": "The man from the reference picture as an American general sits alone at a table covered with unpaid bills, his stiff leg on a stool, bitter angry stare at a candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Philadelphia 1779, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "arnold",
+"motion": "He crushes a paper in his fist and stares into the candle"
+},
+"ar_letter": {
+"line": "L040",
+"prompt": "Close-up, a hand with lace cuff writes a letter with a quill by candle light, a second small coded sheet beside it, red wax. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The quill scratches fast across the paper, the candle flutters"
+},
+"ar_west": {
+"line": "L041",
+"prompt": "Aerial view of a stone and earth fort high above a sharp bend of a wide river between dark wooded mountains, a great iron chain across the water, sunset. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate West Point 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow aerial push toward the fort, light moves over the river"
+},
+"ar_andre": {
+"line": "L042",
+"prompt": "Three rough armed militiamen stop a young elegant rider in a plain dark coat on a forest road, one holds the horse, morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate New York September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They grab the reins, the horse rears back"
+},
+"ar_boot": {
+"line": "L042",
+"prompt": "Macro shot, a rough hand pulls folded papers out of a white stocking above a riding boot, torch light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand slowly pulls the folded papers out of the stocking"
+},
+"ar_break": {
+"line": "L043",
+"prompt": "The man from the reference picture as an American general at a breakfast table reads a small note, all colour gone from his face, two officers seen from behind keep eating. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Hudson River September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "arnold",
+"motion": "He reads, freezes, then slowly stands up"
+},
+"ar_barge": {
+"line": "L043",
+"prompt": "A barge with rowers pulls hard across a misty wide river toward a black British warship, a general in a blue coat stands in the stern and looks back. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Hudson River September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The oars pull hard, mist rolls, the warship grows closer"
+},
+"wa_papers": {
+"line": "L044",
+"prompt": "George Washington, tall, white tied back hair, blue and buff general uniform, stands by a tall window and unfolds a creased paper that was folded very small, late light, his face from the side. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "washington",
+"motion": "He unfolds the paper slowly, his hand stops"
+},
+"wa_talk": {
+"line": "L045",
+"prompt": "George Washington, white tied back hair, blue and buff general uniform, medium close-up at a tall window, papers in his hand, turned toward an officer at the edge of the frame seen from behind, deep hurt and controlled anger in his eyes. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate September 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "washington",
+"motion": "He turns from the window toward the officer and speaks one short sentence, controlled anger, then falls silent"
+},
+"ar_hang": {
+"line": "L047",
+"prompt": "A hill at noon, a tall bare gallows as a silhouette against a grey sky, ranks of soldiers in blue seen from behind stand silent, a drum in front. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Tappan October 1780, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Almost still, flags move, a slow drummer beats once"
+},
+"ar_red": {
+"line": "L047",
+"prompt": "The man from the reference picture in the red coat of a British general walks alone through a London hall while elegant people turn their backs to him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1782, no text, no letters, no numbers, no watermark, no logo.",
+"ref": "arnold",
+"motion": "He walks forward, people turn away one after another"
+},
+"fu_flash": {
+"line": "L052",
+"prompt": "A gigantic orange and white fireball rises over a black desert before dawn, tiny steel tower silhouettes in front, the sky lights up violet. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate New Mexico July 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fireball grows and rolls upward, a shock ring races over the desert"
+},
+"fu_early": {
+"line": "L052",
+"prompt": "A huge glow rises over an endless flat steppe behind a line of Soviet officers in long coats seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Kazakhstan August 1949, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The light grows, coats blow in the shock wind"
+},
+"fu_lab": {
+"line": "L053",
+"prompt": "A slim man with thinning brown hair, round glasses and a brown tweed jacket, seen only from behind writes at a blackboard full of chalk circles in a wooden desert laboratory at night, one lamp, stars in the window. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Los Alamos 1944, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He writes quickly, chalk dust falls through the lamp light"
+},
+"fu_mesa": {
+"line": "L053",
+"prompt": "A secret town of wooden barracks behind barbed wire on a high red desert mesa at night, one window lit, huge starry sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Los Alamos 1944, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"fu_shadow": {
+"line": "L054",
+"prompt": "The long shadows of two men on a sunlit adobe wall at dusk, one shadow passes a flat envelope to the other. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Santa Fe 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The two shadows meet, the envelope passes from hand to hand, they part"
+},
+"fu_sonya": {
+"line": "L055",
+"prompt": "A woman in a simple summer dress seen from behind pushes a bicycle with a wicker basket along an English country lane, a man in tweed walks beside her seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate England 1942, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They walk slowly side by side along the lane, leaves move"
+},
+"fu_china": {
+"line": "L055",
+"prompt": "A woman in a light coat and hat and a tall man in a trench coat, both seen from behind, stand on a balcony above a night street with rickshaws and lanterns in the rain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Shanghai 1931, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Rickshaws pass below, rain falls through the lantern light"
+},
+"fu_code": {
+"line": "L056",
+"prompt": "Rows of young women in 1940s clothes seen from behind bend over sheets of numbers at long tables under green lamps. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1949, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow track along the tables, pencils move, smoke drifts"
+},
+"fu_shutter": {
+"line": "L056",
+"prompt": "A heavy steel security shutter comes down in a dark archive corridor, the last light on the floor. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1949, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The shutter drops and slams, dust jumps"
+},
+"fu_chairs": {
+"line": "L057",
+"prompt": "A plain small office with two empty wooden chairs that face each other, rain on the window, one lamp, pipe smoke. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate England January 1950, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow push in between the two chairs, smoke drifts"
+},
+"fu_talk": {
+"line": "L058",
+"prompt": "A slim man with thinning brown hair, round glasses and a brown tweed jacket, seen only from behind sits bent forward on a chair, opposite him a man with a pipe as a dark silhouette waits patiently, grey window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate England January 1950, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The man with the pipe waits, the other slowly lowers his head"
+},
+"mo_static": {
+"line": "L059",
+"prompt": "Macro shot of a small shortwave radio at night in a dark apartment, its dial glows green, a pencil and blank squared paper beside it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1998, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The dial light flickers, a hand turns the knob slowly"
+},
+"mo_base": {
+"line": "L059",
+"prompt": "A woman with short dark hair and a dark business suit, seen only from behind, walks with a badge lanyard through the glass doors of a huge modern military intelligence building, soldiers pass. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "She walks in, the glass doors close behind her"
+},
+"mo_crown": {
+"line": "L060",
+"prompt": "A folded paper crown stands on an office desk with a computer monitor of the 1990s at night, its long shadow on the wall, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"mo_brief": {
+"line": "L060",
+"prompt": "A woman with short dark hair and a dark business suit, seen only from behind, stands at the head of a long table and points at a large map of a long narrow Caribbean island, generals listen seen from the side in shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "She points at the map, the men around the table lean in"
+},
+"mo_memo": {
+"line": "L061",
+"prompt": "A woman with short dark hair and a dark business suit, seen only from behind, sits in a grey office cubicle and stares without moving at a stack of secret folders with red borders, light of the monitor around her. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow push in on her back, pages flicker in the monitor light"
+},
+"mo_type": {
+"line": "L061",
+"prompt": "Close-up, a woman hands type fast on an old laptop in a dark apartment kitchen, only the screen lights them, curtains closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1997, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fingers type fast, the screen light flickers on them"
+},
+"mo_ring": {
+"line": "L063",
+"prompt": "American federal agents in dark jackets seen from behind run up the stairs of a Miami apartment block at dawn, palm trees, blue police light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Miami September 1998, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They run up the stairs, police lights sweep the wall"
+},
+"mo_dinner": {
+"line": "L063",
+"prompt": "A family holiday dinner table seen from high above, candles, food, many hands, one empty looking chair lit by one hard light from above, no faces. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate USA 1998, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Hands move, then stop, the light on one chair grows brighter"
+},
+"mo_receipt": {
+"line": "L064",
+"prompt": "Macro shot, a long shop receipt curls on a dark desk, the print is blurred and unreadable, a black marker lies across it, evidence bag. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"mo_search": {
+"line": "L065",
+"prompt": "A gloved agent hand lifts an old laptop out from under a bed in a dark tidy apartment, flashlight beam. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand pulls the laptop slowly into the flashlight beam"
+},
+"mo_arrest": {
+"line": "L066",
+"prompt": "A woman with short dark hair and a dark business suit, seen only from behind, is led by two agents in suits down a long bright office corridor, her hands behind her back, a colleague drops a folder. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington September 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They walk away down the corridor, papers fall slowly"
+},
+"mo_empty": {
+"line": "L066",
+"prompt": "An empty office desk in the evening, a flattened paper crown lies on it, a chair pushed back, an American flag outside the window at half mast. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington September 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"ph_smoke": {
+"line": "L067",
+"prompt": "Curling cigarette smoke fills a dark London gentlemen club room, leather armchairs, a glass of whisky on a side table, one green lamp, empty dark space in the middle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1940s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Smoke curls slowly through the lamp light"
+},
+"ph_club": {
+"line": "L067",
+"prompt": "An elegant man in a grey tweed suit with neatly combed dark hair, seen only from behind, sits in a leather armchair in a London club, older gentlemen in dark suits raise their glasses to him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They raise their glasses, he lifts his whisky"
+},
+"ph_five": {
+"line": "L068",
+"prompt": "Five young men in long black student gowns seen from behind walk across the misty court of an old English college, bell tower, golden dawn. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Cambridge 1934, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The five walk away side by side into the mist"
+},
+"ph_boss": {
+"line": "L069",
+"prompt": "An elegant man in a grey tweed suit with neatly combed dark hair, seen only from behind, sits at a big desk in a dark office, a wall map of Europe and Russia behind the desk, stacks of secret files, blackout curtain. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1944, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Slow push in over his shoulder toward the map"
+},
+"ph_istan": {
+"line": "L070",
+"prompt": "A nervous man in a dark coat and hat seen from behind hurries up steps to a consulate gate, minarets and the Bosphorus at dusk. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Istanbul August 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He hurries up the steps and looks back over his shoulder, face hidden by the hat"
+},
+"ph_blot": {
+"line": "L070",
+"prompt": "Close-up, a sealed brown diplomatic envelope lies on a green blotter in a pool of lamp light, a male hand in tweed reaches for it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand draws the envelope slowly toward itself"
+},
+"ph_phone": {
+"line": "L071",
+"prompt": "Close-up, a male hand presses a black telephone receiver down on its cradle, a brass clock out of focus behind it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate London 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand presses the ringing phone down and holds it, the clock ticks"
+},
+"ph_stretch": {
+"line": "L072",
+"prompt": "A figure completely wrapped in white bandages on a stretcher is carried across a wet airfield at dusk to a waiting Soviet propeller plane, wide shot, men in long coats. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Istanbul September 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "They carry the stretcher quickly to the plane, propellers spin up"
+},
+"ph_plane": {
+"line": "L072",
+"prompt": "An old twin engine propeller plane disappears into black clouds over a dark sea, its last light blinks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate September 1945, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The plane flies into the cloud, its light goes out"
+},
+"ph_beirut": {
+"line": "L073",
+"prompt": "An elegant man in a grey tweed suit with neatly combed dark hair, seen only from behind, stands at the open balcony door of a Beirut apartment, ceiling fan, sea light, another man sits with a tea cup in the shadow behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Beirut January 1963, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The fan turns slowly, the curtain moves, nobody speaks"
+},
+"ph_gone": {
+"line": "L074",
+"prompt": "An empty Beirut apartment room at night in a storm, the balcony door bangs open, curtains fly, two whisky glasses on the table, one still full. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Beirut January 1963, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Curtains fly in the storm, the door bangs, rain blows in"
+},
+"ha_bridge": {
+"line": "L075",
+"prompt": "A small wet wooden footbridge in a dark suburban park at night, thin fog, one far street lamp, empty dark space above. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Fog drifts over the bridge, drops fall from the rail"
+},
+"ha_book": {
+"line": "L075",
+"prompt": "Close-up, an old hardcover book with a plain dark cover lies open under a desk lamp, young male hands hold it, a red thread is the bookmark. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1970s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"ha_badge": {
+"line": "L076",
+"prompt": "Close-up, a gold federal agent badge on a leather belt beside a holster, dark suit, office light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"ha_tape": {
+"line": "L076",
+"prompt": "A tall man in a dark suit and long dark coat, seen only from behind, kneels under a small wooden footbridge at night and pushes a black plastic parcel into the gap, flashlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He pushes the parcel into the gap and looks around, face in the dark"
+},
+"ha_diam": {
+"line": "L077",
+"prompt": "Macro shot, small cut diamonds pour from a tiny pouch onto black velvet, beside them bundles of used hundred dollar bills. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The diamonds pour and bounce in slow motion"
+},
+"ha_lamps": {
+"line": "L078",
+"prompt": "Three framed portraits as empty black silhouettes hang on a dark concrete wall, each under its own small lamp, two of the lamps are out. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "One lamp goes out, then a second, the third keeps burning"
+},
+"ha_mirror": {
+"line": "L079",
+"prompt": "A tall man in a dark suit and long dark coat, seen only from behind, sits at a desk with towers of files in a dark office at night, a tall dark window in front of him gives back only a black shape. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1990s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He slowly turns a page, his black reflection does the same"
+},
+"ha_wrong": {
+"line": "L080",
+"prompt": "A lonely man in a suburban house seen from behind through the window at night, two dark cars with men inside wait on the street. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1999, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "A car headlight goes on, the man closes the curtain"
+},
+"ha_deal": {
+"line": "L080",
+"prompt": "A thick brown parcel is pushed across a hotel room table by a gloved hand, a metal case full of dollar bills on the other side, curtains closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 2000, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The parcel slides across the table and stops"
+},
+"ha_dust": {
+"line": "L081",
+"prompt": "Macro shot, a forensic brush dusts black powder over a black plastic bag, a clear fingerprint appears under blue light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate FBI laboratory 2000, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The brush sweeps and the fingerprint slowly appears"
+},
+"ha_caught": {
+"line": "L081",
+"prompt": "A tall man in a dark suit and long dark coat, seen only from behind, stands with raised hands on a suburban street at dusk beside a silver car, armed agents in dark jackets run in from both sides. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia February 2001, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Agents run in from both sides, red and blue light"
+},
+"am_hall": {
+"line": "L083",
+"prompt": "A middle aged man in a rumpled grey suit with thin combed hair, seen only from behind, walks alone down a very long white marble hall of a government headquarters, his shadow far too long. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He walks away down the hall, his steps echo, lights go out behind him"
+},
+"am_bills": {
+"line": "L084",
+"prompt": "A kitchen table covered with unpaid bills and an empty bottle, a man hand rubs the edge of a credit card, night, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "A bill slides off the pile, the hand crushes it"
+},
+"am_cash": {
+"line": "L084",
+"prompt": "Close-up, bundles of fifty dollar bills land on a pile of unpaid bills in an open briefcase, hard light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Bundles of money drop one after another into the case"
+},
+"am_lunch": {
+"line": "L085",
+"prompt": "Low view under a restaurant table with a white cloth, a hand pushes a heavy plastic shopping bag full of papers toward the polished shoes of another man. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington June 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The bag is pushed slowly across the floor from one man to the other"
+},
+"am_list": {
+"line": "L085",
+"prompt": "A tall stack of secret paper files is dropped on a dark table, dust and loose pages fly up, green lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The stack lands hard, pages slide off"
+},
+"am_ten": {
+"line": "L086",
+"prompt": "Ten small green lamps on an old radio operations wall in a dark room, seven are already out, an empty operator chair in front. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate CIA station 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The green lamps go out one after another until the room is dark"
+},
+"am_snow": {
+"line": "L086",
+"prompt": "Ten rows of footprints lead through fresh snow into a dark prison yard and stop, nobody there, one lamp, wide high view. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Moscow winter 1986, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Snow falls slowly and begins to cover the footprints"
+},
+"am_sold": {
+"line": "L088",
+"prompt": "A chess king is laid down on a board by a hand in a grey suit sleeve, bank notes under the board, cold side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand tips the king over, it rolls and stops"
+},
+"am_jag": {
+"line": "L089",
+"prompt": "A shiny dark red Jaguar sedan parks in front of a large new suburban house at sunset, a man in a suit seen from behind locks it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia 1989, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He locks the car and walks to the house, light slides over the paint"
+},
+"am_dates": {
+"line": "L090",
+"prompt": "Close-up, a woman hand lays a lunch receipt beside a bank slip on a light table in a dark office, both unreadable, red pencil. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate CIA 1992, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The two papers slide together until their edges meet"
+},
+"am_arrest": {
+"line": "L089",
+"prompt": "A middle aged man in a rumpled grey suit with thin combed hair, seen only from behind, stands against a dark red Jaguar on a suburban street, hands on the roof, agents in dark jackets around him, winter morning. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Virginia February 1994, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Agents close in and pull his hands behind his back"
+},
+"fi_dc": {
+"line": "L092",
+"prompt": "A jet airliner descends over a river and white marble monuments at golden evening light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The plane glides down over the river"
+},
+"bs_room": {
+"line": "L093",
+"prompt": "A quiet wood panelled meeting room with one table and two chairs, a reel tape recorder on the table, venetian blind stripes, a man in a brown suit seen from behind sits down. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He pulls out the chair and sits down slowly"
+},
+"bs_hands1": {
+"line": "L093",
+"prompt": "Close-up, the hands of a man in a brown suit settle on a polished wooden table, slightly nervous, a wedding ring, stripes of light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hands settle on the table, one thumb moves"
+},
+"bs_tape": {
+"line": "L093",
+"prompt": "Macro shot, the reels of a tape recorder begin to turn on a wooden table, a small red light, shallow focus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The reels turn slowly, the red light glows"
+},
+"bs_hands2": {
+"line": "L094",
+"prompt": "Close-up, two very still hands in grey suit sleeves lie folded on a wooden table, a sharp pencil on blank paper beside them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Almost completely still, only the light changes"
+},
+"bs_over": {
+"line": "L094",
+"prompt": "Over the shoulder of a man in a brown suit in the foreground, across the table another man in a grey suit sits with his face completely lost in shadow, stripes of light on his chest. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Very slow push in toward the shadowed man"
+},
+"bs_glass": {
+"line": "L094",
+"prompt": "Macro shot, a glass of water stands exactly in the middle of a dark wooden table between two men, their dark shapes distorted in the glass. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The water surface trembles very slightly"
+},
+"bs_relax": {
+"line": "L095",
+"prompt": "A man in a brown suit seen from behind leans back in his chair, his shoulders relaxed, warm window light, the other man out of focus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "His shoulders drop and he leans back"
+},
+"bs_push": {
+"line": "L095",
+"prompt": "Close-up, a hand in a grey suit sleeve pushes a glass of water gently across the table toward the camera. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand slides the glass slowly toward the camera and lets go"
+},
+"bs_silent": {
+"line": "BSs",
+"prompt": "Side view, wide and symmetrical, two men as dark silhouettes sit at a table facing each other, one glass of water between them, a turning tape machine, one window with blinds. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "Nobody moves, only the tape turns and dust drifts, extremely slow push in"
+},
+"bs_empty": {
+"line": "L096",
+"prompt": "The same kind of quiet meeting room, one empty wooden chair on the far side of the table in a hard pool of light, everything else black. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Washington 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The light snaps harder on the empty chair, slow push in"
+},
+"bs_two": {
+"line": "L097",
+"prompt": "Two empty wooden chairs face each other in the dark, a single red thread is tied tight from one to the other, one beam of light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1980s, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The red thread trembles, slow push in"
+},
+"fi_cal": {
+"line": "L098",
+"prompt": "Macro shot, two pages of an old desk calendar lie apart in a pool of light on a dark desk, the gap between them glows red, blurred unreadable print. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": null
+},
+"fi_eleven": {
+"line": "L099",
+"prompt": "A man as a black silhouette stands at the very end of a dark archive corridor of steel drawers, one lamp behind him, face not visible. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate 1985, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "He stands still, then the lamp goes out"
+},
+"fi_spart": {
+"line": "L103",
+"prompt": "A long iron kitchen spit glows red in a Roman kitchen fire, a scarred hand closes around it, sparks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, rich colour, deep clean blacks, sharp detail, historically accurate Capua 73 BC, no text, no letters, no numbers, no watermark, no logo.",
+"ref": null,
+"motion": "The hand pulls the glowing spit out of the fire, sparks fly"
+}
+}

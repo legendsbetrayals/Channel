@@ -1,0 +1,30 @@
+"""sounds that are not in the bank, made from physics-like synthesis and the bank's own recordings"""
+import numpy as np, soundfile as sf
+SR = 48000; D = '/home/claude/v41/eng/sfx/'; r = np.random.RandomState(52)
+def bp(n, a, b): f = np.fft.rfftfreq(n, 1 / SR); return np.fft.irfft(np.fft.rfft(r.randn(n)) * np.exp(-np.maximum(0, np.log2(np.maximum(f, 1) / b)) ** 2 * 6 - np.maximum(0, np.log2(a / np.maximum(f, 1))) ** 2 * 6), n)
+def clink(f0, dec, d=.9, bright=1.):
+    n = int(d * SR); t = np.arange(n) / SR; y = sum(a * np.sin(2 * np.pi * f0 * q * (1 + r.uniform(-.01, .01)) * t + r.uniform(0, 6)) * np.exp(-t / (dec / (1 + k * .5))) for k, (q, a) in enumerate(((1, 1), (2.32, .8), (2.76, .6 * bright), (4.1, .6 * bright), (5.43, .4 * bright), (8.2, .25 * bright)))); return y + bp(n, 1500, 7000) / 3 * np.exp(-t / .006) + .8 * np.sin(2 * np.pi * 150 * t) * np.exp(-t / .03)
+def lay(d, hits): y = np.zeros(int(d * SR)); [y.__setitem__(slice(int(t * SR), int(t * SR) + len(a)), y[int(t * SR):int(t * SR) + len(a)] + a[:len(y[int(t * SR):int(t * SR) + len(a)])] * g) for t, a, g in hits]; return y
+def room(y, d=.5, g=.22): n = int(d * SR); ir = bp(n, 200, 5000) * np.exp(-np.arange(n) / SR / (d / 5)); ir /= np.sqrt((ir ** 2).sum()); m = len(y) + n; return y + g * np.fft.irfft(np.fft.rfft(y, m) * np.fft.rfft(ir, m), m)[:len(y)]
+def save(n, y): f = int(.02 * SR); y = y.copy(); y[-f:] *= np.linspace(1, 0, f); y = y / np.abs(y).max() * .9; sf.write(D + n + '.wav', np.stack([y, np.roll(y, 14) * .97], 1), SR)
+def get(n): a, s = sf.read(D + n + '.wav', always_2d=True); a = a.mean(1); a = np.interp(np.arange(int(len(a) * SR / s)) * s / SR, np.arange(len(a)), a) if s != SR else a; return a / np.abs(a).max()
+save('chain', room(lay(1.5, [(0.02 + .075 * i + r.uniform(-.02, .02), clink(r.uniform(620, 1150), r.uniform(.04, .1), .5), r.uniform(.3, .8)) for i in range(11)] + [(.86, clink(480, .16), 1.3)])))
+save('link', room(lay(1.2, [(.0, clink(520, .22), 1.2), (.028, clink(760, .12), .8), (.11, clink(930, .07), .35)]), .8, .3))
+save('chain_low', room(lay(1.1, [(0.02 + .13 * i + r.uniform(-.03, .03), clink(r.uniform(560, 900), .06, .5, .5), r.uniform(.3, .7)) for i in range(6)])))
+save('anvil', room(lay(2., [(0, clink(1050, .45, 1.4), 1.), (.62, clink(1035, .4, 1.3), .7), (1.24, clink(1058, .4, .75), .9)]), .7, .3))
+n = int(1.0 * SR); t = np.arange(n) / SR; save('snort', bp(n, 180, 2600) * np.exp(-((t - .28) / .2) ** 2) * (1 + .8 * np.sin(2 * np.pi * 23 * t) * (t > .2)))
+cr = lambda f, d: (lambda t: ((np.cumsum(f + 25 * np.sin(2 * np.pi * 1.7 * t) + 8 * r.randn(len(t)).cumsum() / 200) / SR % 1) - .5) * np.sin(np.pi * t / d) ** 2)(np.arange(int(d * SR)) / SR)
+def lp(y, a, b): f = np.fft.rfftfreq(len(y), 1 / SR); return np.fft.irfft(np.fft.rfft(y) * ((f > a) & (f < b)), len(y))
+sp = get('splash'); save('oars', lay(3., [(0, lp(cr(70, .6), 200, 2200), .5), (.45, lp(sp, 150, 4000), .7), (1.5, lp(cr(64, .6), 200, 2200), .5), (1.95, lp(sp, 150, 3500), .6)]))
+save('rope', lp(cr(48, 1.1), 250, 3000)); q = lambda: bp(int(.3 * SR), 300, 5200) * np.sin(np.pi * np.arange(int(.3 * SR)) / (.3 * SR)) ** .6
+save('dig', lay(1.6, [(0, q(), .5), (.42, get('steps')[:int(.4 * SR)], .9), (.8, q(), .45), (1.2, get('steps')[int(.6 * SR):int(1. * SR)], .9)]))
+c = get('f_clash'); save('swordring', room(lay(1.6, [(0, bp(int(.35 * SR), 2500, 9000) * np.linspace(0, 1, int(.35 * SR)) ** 1.5, .25), (.3, clink(2100, .3, 1.2, .6), .7)]), .6, .25))
+# an ancient battle: shouting, steel, shields and horses only (the bank's f_battle comes from the musket age)
+L_ = 14.; y = lay(L_, [(0, np.tile(lp(get('walla'), 120, 3500), 1)[int(4 * SR):int(18 * SR)], .5)] + [(t, get('f_warcry')[int(r.uniform(0, 3) * SR):][:int(4 * SR)] * np.hanning(int(4 * SR)), r.uniform(.25, .45)) for t in np.arange(0, 11, 2.4)] + [(r.uniform(0, 13), get('f_clash') * r.uniform(.5, 1), r.uniform(.25, .6)) for _ in range(20)] + [(r.uniform(0, 13), clink(r.uniform(1500, 2600), .12, .5), r.uniform(.1, .25)) for _ in range(26)] + [(r.uniform(0, 13), lp(get('hit'), 60, 900)[:int(.5 * SR)], r.uniform(.2, .45)) for _ in range(18)] + [(5.2, get('f_neigh'), .3), (11., get('f_neigh'), .25)])
+save('sw_battle', room(y, .6, .2))
+
+# heavy moments: wet splash on the lens, blade through air, a blow
+t = np.arange(int(1.1 * SR)) / SR; wet = lp(get('splash'), 250, 3800)[:len(t)]; wet = np.r_[wet, np.zeros(len(t) - len(wet))]
+save('splat', room(lay(1.1, [(0, bp(int(.16 * SR), 300, 3200) * np.exp(-np.arange(int(.16 * SR)) / SR / .035), 1.0), (0, np.sin(2 * np.pi * 78 * t * (1 - .25 * t)) * np.exp(-t / .09), .9), (.03, wet * np.exp(-t / .30), .8)] + [(.12 + .07 * i + r.uniform(0, .05), bp(int(.05 * SR), 700, 3600) * np.exp(-np.arange(int(.05 * SR)) / SR / .012), r.uniform(.12, .3)) for i in range(9)]), .4, .15))
+n = int(.30 * SR); w = np.arange(n) / n; save('slash', room(lay(1., [(0, bp(n, 1800, 8000) * np.sin(np.pi * w) ** 2, .45), (.09, clink(2500, .22, .8, .7), .55), (.10, bp(int(.12 * SR), 400, 2600) * np.exp(-np.arange(int(.12 * SR)) / SR / .03), .5)]), .5, .2))
+save('blowhit', room(lay(.9, [(0, np.sin(2 * np.pi * 62 * t * (1 - .2 * t)) * np.exp(-t / .14), 1.), (0, lp(get('hit'), 40, 1500)[:int(.6 * SR)], .7), (0, bp(int(.06 * SR), 200, 1500) * np.exp(-np.arange(int(.06 * SR)) / SR / .015), .5)]), .5, .2))

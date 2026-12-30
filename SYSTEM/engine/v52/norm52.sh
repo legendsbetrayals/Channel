@@ -1,0 +1,1 @@
+cd /home/claude/v52; ls cl/*.mp4 | xargs -P 1 -I{} sh -c 'b=$(basename {} .mp4); ffmpeg -nostdin -v error -y -i {} -an -vf "crop=iw*.97:ih*.97,setpts=N/30/TB,scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,unsharp=5:5:0.5:5:5:0" -r 30 -c:v libx264 -crf 14 -preset veryfast -threads 2 -pix_fmt yuv420p clips/$b.mp4'; echo done

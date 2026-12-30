@@ -1,0 +1,742 @@
+{
+"L001": {
+"id": "L001",
+"src": "face",
+"text": "She took her husband's throne. Eight days later, he was dead.",
+"pieces": [
+[
+3.275,
+7.72
+]
+]
+},
+"L007": {
+"id": "L007",
+"src": "face",
+"text": "Catherine became Catherine the Great. But did she have her own husband killed?",
+"pieces": [
+[
+24.875,
+30.73
+]
+]
+},
+"L012": {
+"id": "L012",
+"src": "face",
+"text": "He played at war. She was studying how to rule.",
+"pieces": [
+[
+33.1,
+36.97
+]
+]
+},
+"L020": {
+"id": "L020",
+"src": "face",
+"text": "Imagine being a Russian soldier. Your friends died to beat Prussia, and your emperor gives it all back.",
+"pieces": [
+[
+38.67,
+46.045
+]
+]
+},
+"L024": {
+"id": "L024",
+"src": "face",
+"text": "So she had a choice: wait to be removed, or move first.",
+"pieces": [
+[
+48.035,
+52.745
+]
+]
+},
+"L031": {
+"id": "L031",
+"src": "face",
+"text": "No battle. No blood. A whole empire changed hands in about a day.",
+"pieces": [
+[
+53.66,
+58.705
+]
+]
+},
+"L040": {
+"id": "L040",
+"src": "face",
+"text": "The one letter that could answer the question, and nobody can prove it's real.",
+"pieces": [
+[
+60.005,
+65.215
+]
+]
+},
+"L046": {
+"id": "L046",
+"src": "face",
+"text": "She took his crown. Now his name was coming to take it back.",
+"pieces": [
+[
+66.675,
+71.315
+]
+]
+},
+"L048": {
+"id": "L048",
+"src": "face",
+"text": "One man in this story was still alive, and still carrying a secret. Subscribe, and stay for him.",
+"pieces": [
+[
+72.475,
+77.035
+],
+[
+77.22,
+79.235
+]
+]
+},
+"L053": {
+"id": "L053",
+"src": "face",
+"text": "Side by side forever, by order of their son.",
+"pieces": [
+[
+80.59,
+84.06
+]
+]
+},
+"L060": {
+"id": "L060",
+"src": "face",
+"text": "Paul never charged him. He just made him carry the crown, in front of everyone.",
+"pieces": [
+[
+85.635,
+91.32
+]
+]
+},
+"L061": {
+"id": "L061",
+"src": "face",
+"text": "So who killed Peter: Catherine's order, Orlov on his own, or a drunken fight gone wrong? Tell me in the comments.",
+"pieces": [
+[
+101.605,
+103.525
+],
+[
+103.71,
+105.135
+],
+[
+105.245,
+106.8
+],
+[
+106.875,
+109.18
+],
+[
+109.39,
+110.635
+]
+]
+},
+"L062": {
+"id": "L062",
+"src": "face",
+"text": "So, the verdict.",
+"pieces": [
+[
+111.83,
+113.315
+]
+]
+},
+"L064": {
+"id": "L064",
+"src": "face",
+"text": "Next: the quiet scientist who gave Stalin the atomic bomb, and the friends he betrayed.",
+"pieces": [
+[
+115.54,
+121.46
+]
+]
+},
+"L002": {
+"id": "L002",
+"src": "vo",
+"text": "July 1762. A country house outside Saint Petersburg, guarded by soldiers.",
+"pieces": [
+[
+0.025,
+6.005
+]
+]
+},
+"L003": {
+"id": "L003",
+"src": "vo",
+"text": "Inside is a prisoner who, eight days ago, was the Emperor of Russia.",
+"pieces": [
+[
+6.285,
+10.75
+]
+]
+},
+"L004": {
+"id": "L004",
+"src": "vo",
+"text": "Then the guards send a message to the capital: the prisoner is dead.",
+"pieces": [
+[
+11.08,
+15.335
+]
+]
+},
+"L005": {
+"id": "L005",
+"src": "vo",
+"text": "The official cause was a sudden attack of colic.",
+"pieces": [
+[
+15.715,
+19.005
+]
+]
+},
+"L006": {
+"id": "L006",
+"src": "vo",
+"text": "The woman who signed that announcement had taken his throne. She was his wife.",
+"pieces": [
+[
+19.265,
+22.94
+],
+[
+23.235,
+24.865
+]
+]
+},
+"L008": {
+"id": "L008",
+"src": "vo",
+"text": "She was born a minor German princess called Sophie, and in 1745, at sixteen, she married the heir to Russia's throne.",
+"pieces": [
+[
+25.09,
+35.125
+]
+]
+},
+"L009": {
+"id": "L009",
+"src": "vo",
+"text": "He was Peter, a grandson of Peter the Great, raised in Germany.",
+"pieces": [
+[
+35.315,
+39.885
+]
+]
+},
+"L010": {
+"id": "L010",
+"src": "vo",
+"text": "He drilled toy soldiers, worshipped the King of Prussia, and barely spoke Russian.",
+"pieces": [
+[
+40.435,
+45.88
+]
+]
+},
+"L011": {
+"id": "L011",
+"src": "vo",
+"text": "She learned the language, joined the Orthodox Church, and read everything she could find.",
+"pieces": [
+[
+46.26,
+52.015
+]
+]
+},
+"L013": {
+"id": "L013",
+"src": "vo",
+"text": "The marriage was cold for seventeen years. They lived apart and took lovers.",
+"pieces": [
+[
+52.5,
+57.57
+]
+]
+},
+"L014": {
+"id": "L014",
+"src": "vo",
+"text": "Hers was a guards officer called Grigory Orlov. His brothers were soldiers too.",
+"pieces": [
+[
+57.81,
+64.1
+]
+]
+},
+"L015": {
+"id": "L015",
+"src": "vo",
+"text": "On Christmas Day 1761, Empress Elizabeth died, and Peter became Emperor Peter the Third.",
+"pieces": [
+[
+64.24,
+71.475
+]
+]
+},
+"L016": {
+"id": "L016",
+"src": "vo",
+"text": "In April 1762, she secretly gave birth to Orlov's son, and hid it from her husband.",
+"pieces": [
+[
+71.88,
+78.77
+]
+]
+},
+"L017": {
+"id": "L017",
+"src": "vo",
+"text": "Russia was winning a war against Prussia. Russian soldiers had even entered Berlin.",
+"pieces": [
+[
+79.1,
+85.565
+]
+]
+},
+"L018": {
+"id": "L018",
+"src": "vo",
+"text": "Peter made peace with his hero, Frederick the Great, and handed back everything Russia had won.",
+"pieces": [
+[
+86.01,
+89.64
+],
+[
+90.075,
+92.96
+]
+]
+},
+"L019": {
+"id": "L019",
+"src": "vo",
+"text": "He dressed the guards in Prussian-style uniforms and planned a new war against Denmark, for his family's old duchy.",
+"pieces": [
+[
+93.38,
+101.565
+]
+]
+},
+"L021": {
+"id": "L021",
+"src": "vo",
+"text": "At a palace banquet, Peter shouted at Catherine across the table and called her a fool, in front of the court.",
+"pieces": [
+[
+102.24,
+109.545
+]
+]
+},
+"L022": {
+"id": "L022",
+"src": "vo",
+"text": "People said he planned to divorce her, lock her in a convent, and marry his mistress.",
+"pieces": [
+[
+110.1,
+116.29
+]
+]
+},
+"L023": {
+"id": "L023",
+"src": "vo",
+"text": "Peter was thirty-four. He had ruled for barely six months, and he had turned the army against him.",
+"pieces": [
+[
+116.785,
+122.95
+]
+]
+},
+"L025": {
+"id": "L025",
+"src": "vo",
+"text": "On June 27th, one of the plotters, a Captain Passek, was arrested.",
+"pieces": [
+[
+123.165,
+128.57
+]
+]
+},
+"L026": {
+"id": "L026",
+"src": "vo",
+"text": "The Orlovs feared the plot was exposed, so they moved that night.",
+"pieces": [
+[
+128.895,
+133.405
+]
+]
+},
+"L027": {
+"id": "L027",
+"src": "vo",
+"text": "At dawn, Alexei Orlov woke Catherine at Peterhof and told her: \"Everything is ready for you to be proclaimed.\"",
+"pieces": [
+[
+133.705,
+142.23
+]
+]
+},
+"L028": {
+"id": "L028",
+"src": "vo",
+"text": "By morning, the Izmailovsky Guards were kneeling to her and calling her empress.",
+"pieces": [
+[
+142.57,
+148.62
+]
+]
+},
+"L029": {
+"id": "L029",
+"src": "vo",
+"text": "She put on a guards' uniform and led thousands of soldiers out on horseback to face her husband.",
+"pieces": [
+[
+148.76,
+155.78
+]
+]
+},
+"L030": {
+"id": "L030",
+"src": "vo",
+"text": "Peter was at his palace at Oranienbaum. He did not fight. He signed his abdication.",
+"pieces": [
+[
+156.305,
+163.235
+]
+]
+},
+"L032": {
+"id": "L032",
+"src": "vo",
+"text": "He was taken to Ropsha, a country house, and guarded by Alexei Orlov.",
+"pieces": [
+[
+163.705,
+169.36
+]
+]
+},
+"L033": {
+"id": "L033",
+"src": "vo",
+"text": "From Ropsha, Orlov wrote to Catherine. Two of his letters still survive in his own hand.",
+"pieces": [
+[
+169.87,
+176.42
+]
+]
+},
+"L034": {
+"id": "L034",
+"src": "vo",
+"text": "One calls Peter \"our freak\", and says he is very ill.",
+"pieces": [
+[
+176.78,
+181.62
+]
+]
+},
+"L035": {
+"id": "L035",
+"src": "vo",
+"text": "On July 6th, eight days after the coup, Peter was dead.",
+"pieces": [
+[
+181.71,
+186.23
+]
+]
+},
+"L036": {
+"id": "L036",
+"src": "vo",
+"text": "And there is a third letter, the one that seems to confess.",
+"pieces": [
+[
+186.745,
+190.45
+]
+]
+},
+"L037": {
+"id": "L037",
+"src": "vo",
+"text": "It says Peter started a fight at dinner with one of his guards. Before they could pull them apart, he was dead.",
+"pieces": [
+[
+190.68,
+198.75
+]
+]
+},
+"L038": {
+"id": "L038",
+"src": "vo",
+"text": "It begs her forgiveness. And it never says she gave an order.",
+"pieces": [
+[
+199.11,
+203.715
+]
+]
+},
+"L039": {
+"id": "L039",
+"src": "vo",
+"text": "But nobody has ever seen the original. The only copy came from Count Rostopchin, a courtier of her son's, decades later. Some historians doubt it.",
+"pieces": [
+[
+204.065,
+207.045
+],
+[
+207.65,
+216.505
+]
+]
+},
+"L041": {
+"id": "L041",
+"src": "vo",
+"text": "Catherine ruled, and ruled hard. But ten years later, Russia heard a rumour: Peter the Third was alive.",
+"pieces": [
+[
+217.125,
+222.57
+],
+[
+222.81,
+224.9
+]
+]
+},
+"L042": {
+"id": "L042",
+"src": "vo",
+"text": "A Cossack named Yemelyan Pugachev announced that he was Peter, and that he had escaped death.",
+"pieces": [
+[
+225.255,
+232.415
+]
+]
+},
+"L043": {
+"id": "L043",
+"src": "vo",
+"text": "He promised the serfs their freedom, and tens of thousands followed him.",
+"pieces": [
+[
+233.02,
+237.59
+]
+]
+},
+"L044": {
+"id": "L044",
+"src": "vo",
+"text": "He set up his own court, and his commanders took the names of Catherine's great nobles.",
+"pieces": [
+[
+238.18,
+243.135
+]
+]
+},
+"L045": {
+"id": "L045",
+"src": "vo",
+"text": "His rebels took towns along the Volga.",
+"pieces": [
+[
+243.61,
+246.27
+]
+]
+},
+"L047": {
+"id": "L047",
+"src": "vo",
+"text": "In 1774, his own Cossacks handed him over. In January 1775, he was executed in Moscow.",
+"pieces": [
+[
+246.59,
+254.495
+]
+]
+},
+"L049": {
+"id": "L049",
+"src": "vo",
+"text": "Catherine reigned for thirty-four years and expanded the empire. She died in November 1796.",
+"pieces": [
+[
+254.96,
+262.09
+]
+]
+},
+"L050": {
+"id": "L050",
+"src": "vo",
+"text": "Her son Paul became emperor, and Paul had always honoured the father he barely knew.",
+"pieces": [
+[
+262.27,
+268.845
+]
+]
+},
+"L051": {
+"id": "L051",
+"src": "vo",
+"text": "Within days, Paul had his father's body dug up from its monastery grave.",
+"pieces": [
+[
+269.335,
+274.595
+]
+]
+},
+"L052": {
+"id": "L052",
+"src": "vo",
+"text": "He had Peter's coffin crowned, set it beside his mother's, then buried them side by side.",
+"pieces": [
+[
+274.96,
+280.915
+]
+]
+},
+"L054": {
+"id": "L054",
+"src": "vo",
+"text": "So did Catherine order her husband's death?",
+"pieces": [
+[
+281.23,
+284.355
+]
+]
+},
+"L055": {
+"id": "L055",
+"src": "vo",
+"text": "She gave the prisoner to the men who had overthrown him.",
+"pieces": [
+[
+284.785,
+288.69
+]
+]
+},
+"L056": {
+"id": "L056",
+"src": "vo",
+"text": "The only confession clears her, and survives only as a copy.",
+"pieces": [
+[
+288.91,
+293.085
+]
+]
+},
+"L057": {
+"id": "L057",
+"src": "vo",
+"text": "And her son made sure no one forgot the killing.",
+"pieces": [
+[
+293.575,
+296.97
+]
+]
+},
+"L058": {
+"id": "L058",
+"src": "vo",
+"text": "Because in that funeral procession, Paul gave one old man a job.",
+"pieces": [
+[
+297.28,
+302.48
+]
+]
+},
+"L059": {
+"id": "L059",
+"src": "vo",
+"text": "Alexei Orlov, the man who guarded Peter at Ropsha, was made to walk behind the coffin carrying the dead emperor's crown.",
+"pieces": [
+[
+302.755,
+311.83
+]
+]
+},
+"L063": {
+"id": "L063",
+"src": "vo",
+"text": "On my Betrayal Index, Catherine scores twenty-two out of thirty. She took his throne. But no one has ever proved she ordered his death.",
+"pieces": [
+[
+312.155,
+320.92
+]
+]
+}
+}
