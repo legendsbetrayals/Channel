@@ -1,11 +1,12 @@
 # Thumbnail checks (every thumbnail must pass ALL before approval)
+**First read `SYSTEM/THUMBNAIL-METHOD.md`: the full way the two approved sets were made. Make the thumbnails with it, then test them here. Where an older check differs, the higher number wins.**
 Tool: Google Flow, Nano Banana 2.1, x4 per prompt. Regenerate until one passes.
 Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still) + the story character still.
 
 1. FACE IDENTITY: looks exactly like Hassan - round full face, fair wheatish skin, black hair slicked back with short sides, thick clear crystal transparent glasses.
 2. MOUSTACHE/BEARD: moustache THIN, light and sparse (never thick/dense); short dark goatee on chin; only light stubble on cheeks.
-3. EXPRESSION: lively and expressive (sly half-smile, raised eyebrow, shock, curiosity) - never stern, angry or blank.
-4. TEXT: exact words, correct spelling, no extra or gibberish text anywhere; line 1 white, punch line bright yellow, top-left, heavy wide sans-serif; never covers a face.
+3. EXPRESSION (his side): calm, serious, a steady look into the lens, as in the two approved sets. Never blank, never a grin.
+4. TEXT: exact words, correct spelling, no extra or gibberish text anywhere; card colours as in check 11, top-left, heavy wide sans-serif; never covers a face.
 5. STORY: the main character matches the video still; the scene reads in 1 second; historically right (no wrong-era objects, no swastikas, no gore).
 6. QUALITY: hands have 5 fingers, no melted objects, no warped faces, sharp at phone size.
 7. LAYOUT: bottom-right corner free for the timestamp; Hassan big and clear on the right.
@@ -15,7 +16,7 @@ Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still)
 11. TWO-CARD STYLE (his pick, 23 Dec 2026; replaces the text colours in check 4): first words white on a red card, punch word bigger in black on a yellow card, slightly tilted, behind the heads, every letter readable, cards end before the torn paper. Keep it clean: do not enlarge cards or faces until they crowd each other.
 12. A REASON TO CLICK (29 Dec 2026): the phrase promises a secret or asks who did it ("THE REAL SPARTACUS", "WHO SOLD HIM OUT?") and the picture shows that secret. A phrase that only describes the scene ("NO HORSE / NO ESCAPE") fails.
 13. CASUAL CLOTHES (Hassan, 29 Dec 2026: "isnt my attire look too formal ??"; the casual version: "now thats awesome"): he wears a plain T-shirt under an open worn jacket (field, leather, denim, bomber). No coat, blazer, roll-neck, sweater or shirt and tie. A different jacket and colour on each version. The face stays pixel for pixel the approved one: change only the clothes.
-14. ONE HUGE EMOTION (Hassan, 30 Dec 2026: "the thumbnail is not convincing that much"): one story face about half the picture height, at the most extreme true moment of the video (laughing in tears with the swordsman behind her), looking at the viewer, with the threat visible in the same picture. A calm portrait beside an object fails. The phrase asks the question that face raises.
+14. ONE HUGE FACE, ONE CONTROLLED EMOTION (Hassan, 30 Dec 2026: the laughing version was "not convincing that much"; the quiet, tearful version: "awesome"): one story face about half the picture height, looking into the lens, wet eyes, one tear, quiet dread, with the threat visible in the same picture. A calm portrait beside an object fails; an exaggerated laugh or scream fails.
 15. EXTRA CARE, EVERY VIDEO (Hassan, 30 Dec 2026: "i want you to pay extra attention from now on to thumbnail bcz it is very important"). The thumbnail gets its own work step, never a quick last job:
     - look at the six best-performing thumbnails on the topic (vidIQ outliers) and at the Spartacus set (his "now thats awesome") first;
     - write at least three different ideas, each ONE symbol that tells the betrayal without words (Spartacus: the mask lifted, the hands with the bribe and the dagger). A portrait with an object beside it is not an idea;
