@@ -18,9 +18,9 @@ anne-boleyn-short.mp4
 ```
 ## 4. THUMBNAIL TEXT
 ```text
-A: WHY DID / SHE LAUGH?   B: HE CHOSE / THE SWORD   C: ENGAGED / NEXT DAY
-Other options: THE SWORD / CAME FIRST | WHO SET / HER UP? | HE WANTED / A SON | 19 DAYS / LEFT | A LITTLE / NECK | THE DATES / WERE WRONG
-Gap: the title asks why he turned on her; A shows a woman laughing and crying in front of the man with the sword, and makes you ask why. It is true: Kingston wrote that she laughed heartily (video 0:11 to 0:20).
+A: LOVED HER / TO DEATH   B: WHO WANTED / HER DEAD?   C: ALREADY / GUILTY
+Other options: WHY DID / SHE LAUGH? | HE CHOSE / THE SWORD | ENGAGED / NEXT DAY | THE SWORD / CAME FIRST | WHO SET / HER UP? | HE WANTED / A SON | 19 DAYS / LEFT | A LITTLE / NECK | THE DATES / WERE WRONG
+Gap: the title asks why he turned on her; A shows him holding her with love and the sword at the same moment, and makes you ask how both can be true.
 ```
 ## 5. KEYWORDS
 ```text
@@ -106,10 +106,10 @@ Same as TIMESTAMPS above, taken from the final edit.
 ```
 ## 12. THUMBNAILS
 ```text
-A: anne-boleyn-why-did-she-laugh-thumbnail-A.jpg   Anne laughs through tears, her hand at her throat, the hooded swordsman behind her; Hassan in a black leather jacket holds her broken pearl necklace
-B: anne-boleyn-he-chose-the-sword-thumbnail-B.jpg   Henry holds the sword and smiles, Anne watches him; Hassan in a navy bomber holds the sealed letter
-C: anne-boleyn-engaged-next-day-thumbnail-C.jpg   Anne in tears while Henry puts a ring on Jane Seymour's finger; Hassan in a tan jacket holds a small gold crown (betrothed on 20 May, the day after the execution, video 13:24)
-Version 2, 30 Dec 2026: remade after Hassan's note that the first set was not convincing.
+A: anne-boleyn-loved-her-to-death-thumbnail-A.jpg   Henry smiles and holds Anne, the sword behind her back; Hassan in a black leather jacket holds her broken pearl necklace
+B: anne-boleyn-who-wanted-her-dead-thumbnail-B.jpg   hands take her crown, point at her, hold the sealed paper and the sword; Hassan in a tan jacket holds a small gold crown
+C: anne-boleyn-already-guilty-thumbnail-C.jpg   her frightened eye reflected in a huge sword blade; Hassan in a navy bomber holds the sealed letter
+Third set, 30 Dec 2026, after Hassan asked for better ones. Older sets are in thumbs-v2/old and the first delivery.
 Character: Anne, because the viewer has to feel for the person the plan was made for.
 Hassan's portraits: made in Google Flow from the approved Video 52 portraits, then compared with My Face Pics (the Flow page had no way to attach the folder pictures from here).
 Checked at 168 px: the words and the faces read. 1280x720, under 400 KB each. Built with SYSTEM/engine/v53/thumb.
