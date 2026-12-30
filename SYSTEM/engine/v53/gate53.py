@@ -1,5 +1,5 @@
 """QA gate for Video 53: measures the FINAL file. gate53.py final.mp4 -> gate-report.md, exit 1 on any FAIL. Needs timeline.json + au/levels.npz from make53.py --audio"""
-import sys, json, re, subprocess, difflib, collections, numpy as np, cv2
+import soundfile as sf, sys, json, re, subprocess, difflib, collections, numpy as np, cv2
 from concurrent.futures import ThreadPoolExecutor
 sys.path[:0] = ['/home/claude/le2', '/home/claude/v53/code']
 V = '/home/claude/v53/'; F = sys.argv[1]; TL = json.load(open(V + 'timeline.json')); S, EV, LN, T = TL['segs'], TL['events'], TL['lines'], TL['total']; R = []; END = T - 15.02
@@ -112,6 +112,10 @@ bh = LN['L104'][0] - PRE['L104']; hs = (m2[:len(v2)] ** 2 + z['f'][:len(v2)] ** 
 sil = {l: round(LN[l][1] - LN[l][0], 1) for l in ('~gate', '~ledge', '~backs')}; q = [l for l in ('L073', 'L102', 'L104', 'L122')]; mp = {l: round(lvl(m2, LN[l][0] - .25, LN[l][0] - .05), 1) for l in q}; rule('T01', 'Three silent slow shots of 3.5 to 6 s, and the music is gone just before the hardest lines', all(3.5 <= v <= 6 for v in sil.values()) and max(mp.values()) < -24, f'silent shots {sil}; music {mp}')
 got = min(difflib.SequenceMatcher(None, ''.join(nz(w) for w in PL.TXT[l].split()), ''.join(nz(w) for _, w in hear(l))).ratio() for l in VOICE); rule('T02', 'Anne, Kingston and Smeaton say their words in full, labelled AI VOICE', got >= .9 and 'AI VOICE' in open(V + 'code/scenes53.py').read(), f'heard {got:.2f}')
 BS = [[s for s in S if a - .1 <= s['t0'] < b - .05] for a, b in ((LN['L043'][0], LN['L051'][1]), (LN['L100'][0], LN['L104'][1] + .9))]; rule('T03', 'Two big scenes (shall I die without justice, the sword): 25 to 50 s, 8 to 12 shots each, no explainer, map or meter inside', all(25 <= sum(s['dur'] for s in q) <= 50 and 8 <= len(q) <= 14 and all(s['kind'] not in ('Ex', 'Map50') for s in q) for q in BS), f"{[(round(sum(s['dur'] for s in q), 1), len(q)) for q in BS]}")
+# ---- Hassan, 30 Dec 2026: every full-screen effect is heard, not only seen
+he = [e for e in EV if e['kind'].startswith('hero:') or e['kind'] == 'fx:blood']; hs, _s = sf.read(V + 'au/stem_hero.wav'); vs_, _s = sf.read(V + 'au/stem_voice.wav'); rr = lambda a: float(20 * np.log10(np.sqrt((a ** 2).mean()) + 1e-9)); vr = rr(vs_[np.abs(vs_).max(1) > .02]); hl = {}
+for e in he: i = int(e['t'] * _s); w = _s // 10; hl[f"{e['kind'].split(':')[1]} {e['t']:.1f}"] = round(max(rr(hs[i + j * w // 2:i + j * w // 2 + w]) for j in range(14)) - vr, 1)
+bl = [k for k in hl if k.startswith('blood')]; rule('E01', 'Every blood splash has its own splash sound, about as loud as the voice (within 6 dB)', len(bl) >= 4 and all(hl[k] > -6 for k in bl), str({k: hl[k] for k in bl})); rest = {k: v for k, v in hl.items() if k not in bl}; rule('E02', 'At least five other big moments have their own full-screen effect, each one heard (never under -11 dB of the voice)', len({k.split()[0] for k in rest}) >= 5 and all(v > -11 for v in rest.values()), str(rest))
 # ---- Hassan's corrections of 29 Dec 2026, the same checks for every video
 sys.path.insert(0, '/home/claude/repo/SYSTEM/engine/creator'); from creator_gate import check; from creator53 import CFG
 if __import__('os').environ.get('HD'): json.dump({l: [w for _, w in HEARD[l]] for l in HEARD}, open('/tmp/heard.json', 'w'))

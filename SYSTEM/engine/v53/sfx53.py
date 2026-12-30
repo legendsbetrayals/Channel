@@ -40,3 +40,20 @@ save('lute', room(lay(2.6, [(0, pluck(196), .8), (.10, pluck(293.7), .7), (.20, 
 save('lute_snap', room(lay(1.6, [(0, bp(int(.06 * SR), 900, 6500) * np.exp(-np.arange(int(.06 * SR)) / SR / .012), 1.), (0, pluck(147, 1.4, .3), .8), (.02, pluck(233, 1.2, .3), .5), (.05, pluck(311, 1., .3), .4)]), .7, .3))
 n = int(1.6 * SR); u = np.arange(n) / SR; save('fizz', bp(n, 1800, 9000) * np.minimum(1, u / .01) * np.exp(-u / .38) + .35 * bp(n, 200, 900) * np.exp(-u / .12))
 n = int(2.2 * SR); u = np.arange(n) / SR; save('rain_hit', (bp(n, 900, 7000) + .5 * bp(n, 200, 900)) * np.minimum(1, u / .5) * np.exp(-np.maximum(0, u - 1.2) / .5))
+
+# hero effects (Hassan, 30 Dec 2026): real recordings (Epidemic Sound), loud enough to be heard over everything
+def rec(p): a, s = sf.read(p, always_2d=True); a = a.mean(1); return np.interp(np.arange(int(len(a) * SR / s)) * s / SR, np.arange(len(a)), a)
+import os
+_DL = '/home/claude/v53/sfxdl/'
+if os.path.exists(_DL + 'splash1.wav'):
+    c_ = lambda a, b, y, fo=.08: (lambda z: z * np.r_[np.ones(len(z) - int(fo * SR)), np.linspace(1, 0, int(fo * SR))])(y[int(a * SR):int(b * SR)].copy()); nz = lambda y: y / np.abs(y).max()
+    s1, s2, rp = nz(rec(_DL + 'splash1.wav')), nz(rec(_DL + 'splash2.wav')), nz(rec(_DL + 'rip.wav')); thud = lambda f, d: (lambda t: np.sin(2 * np.pi * f * t * (1 - .25 * t)) * np.exp(-t / d))(np.arange(int(.6 * SR)) / SR)
+    o2 = int(np.argmax(np.abs(s2) > .15)); s2 = s2[max(0, o2 - 200):]
+    save('blood', lay(2.2, [(0, c_(0, .9, s2), 1.), (.02, c_(3.50, 4.3, s1), .8), (.10, c_(1.1, 2.6, s1, .4), .75), (0, thud(70, .10), .5)]))
+    save('mud', lay(1.6, [(0, lp(c_(0, .9, s2), 30, 2600), 1.), (.04, lp(get('splash'), 80, 3000), .8), (0, thud(55, .16), .9)]))
+    save('inkspl', lay(1.9, [(0, c_(3.50, 4.3, s1), .9), (.05, lp(get('splash'), 150, 6000), .7), (.25, c_(1.5, 2.6, s1, .5), .45)]))
+    save('riphero', lay(1.6, [(0, c_(1.95, 3.35, rp, .15), 1.), (0, c_(.25, .5, rp), .8), (1.15, thud(60, .12), .7)]))
+    f_ = nz(get('f_fire')); n = int(1.9 * SR); w = np.arange(n) / n; save('burnhero', lay(1.9, [(0, nz(bp(n, 120, 1400) * np.minimum(1, w / .12) * np.exp(-w * 2.6)), 1.), (0, c_(1.05, 2.9, f_, .5), .8), (.0, thud(48, .3), .5)]))
+    save('freeze', lay(2., [(0, c_(.05, 1.6, nz(get('ice')), .6), .9), (.15, clink(3100, .5, 1.4), .25), (.5, clink(3900, .4, 1.2), .18)]))
+    save('shatter', lay(2., [(0, nz(get('f_glass')), 1.), (.03, c_(0, 1.2, nz(get('glass')), .4), .8), (.12, clink(2700, .3), .3), (.3, clink(3600, .25), .22), (.46, clink(3150, .2), .15), (0, thud(65, .12), .5)]))
+    save('goldhero', room(lay(2.4, [(.0 + .055 * i, clink(f, .55, 1.6), .5 - .02 * i) for i, f in enumerate((1047, 1319, 1568, 2093, 2637, 3136))] + [(0, thud(82, .35), .7)]), .9, .35))

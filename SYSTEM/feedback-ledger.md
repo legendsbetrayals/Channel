@@ -117,3 +117,7 @@
   - "the thumbnail doesnt give a reason to click on it, can thumbail phrase be more better as 'The Real Spartacus" -> TH, and check 12 in `THUMBNAIL-CHECKS.md`.
   - "save all of these in your QA checks so that you dont make mistakes in next videos at all, it shall pass through QA strict checks first then comes to me" -> no copy goes to him before the gate shows 0 FAIL.
   - "one adjustment in my face in thumbnail, isnt my attire look too formal ??" -> TH, check 13 in `THUMBNAIL-CHECKS.md` (casual clothes). Fixed version: "now thats awesome".
+- Hassan, 30 Dec 2026 (Video 53, first final): "the video was really good, just a few suggestions" ->
+  - "which ai video model you used ?? it looked th epixel were so much broken, cant you use 1080p unlimited model if any for heavy shots ??" -> C12.
+  - "the blood splashing coming on screen for killing screen is perfect but it should also be coming with blood splashing SFX. and you have used this as literally, you can use this kind of shots for other events as well not killing & blood but can be more events that can use more creative effects like this as well." -> C10, C11.
+  - "the thumbnail is not convincing that much" -> check 14 in `THUMBNAIL-CHECKS.md`.

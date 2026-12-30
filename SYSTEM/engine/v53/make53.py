@@ -5,10 +5,14 @@ import plan53 as P
 from plan53 import W, H, FPS, ramp, eout, ease, CT, V
 import render as RN
 from render import Overlay, render, all_events, sfx, place, SR
+from scipy.ndimage import uniform_filter1d
+def load(p, ch=2): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).reshape(-1, ch)
 segs, speech, lines, total = P.build(); ov = []
 RN.SFXMAP.update({'flip': ('f_telegraph', .55), 'projector': ('counter', .22), 'slam': ('slam', .5), 'gallop': ('f_horses', .5), 'cheer': ('cheer', .5), 'hush': ('f_wind', .055), 'steps_run': ('steps', .7), 'volley': ('f_volley', .5), 'coins': ('coins', .5), 'chess': ('chess', .5), 'data': ('data', .3), 'thud': ('slam', .45), 'heartbeat': ('heart', .28), 'gunshot': ('boom2', .5), 'whoosh2': ('whoosh2', .35), 'marker': ('f_marker', .45), 'glow': ('data', .3), 'steps': ('steps', .5), 'jet': ('whoosh1', .5), 'stamp': ('f_stamp', .6), 'paper_pin': ('f_paper', .5), 'string': ('slide', .35), 'door': ('f_door', .6), 'cage': ('cage', .5), 'paper': ('f_paper', .5), 'drawer_in': ('f_slam', .55), 'drawer_out': ('slide', .45), 'drawer_soft': ('cage', .22), 'click_off': ('click', .7), 'glass_soft': ('glass', .10), 'drum': ('f_drum', .6), 'steps_soft': ('steps', .25)})
 RN.SFXMAP.update({'splat': ('splat', .62), 'slash': ('slash', .5), 'blowhit': ('blowhit', .5), 'subdrop': ('subdrop', .5)}); RN.SFXMAP.update({'chain_in': ('chain', .5), 'link_snap': ('link', .6), 'chain_soft': ('chain_low', .3), 'rustle': ('f_paper', .35), 'rope': ('rope', .4), 'pebble': ('click', .5), 'oars': ('oars', .5), 'sticks': ('chess', .5), 'blow': ('f_wind', .35), 'dig': ('dig', .5), 'gate': ('f_door', .55), 'hammer': ('anvil', .4), 'horn': ('f_horn', .4), 'march': ('steps', .55), 'knife': ('swordring', .45), 'sword': ('swordring', .5), 'cart': ('door', .4), 'horse': ('snort', .5), 'splash': ('splash', .5), 'shield_hit': ('slam', .45), 'wood_thud': ('hit', .4), 'fire_on': ('f_fire', .45), 'f_clash': ('f_clash', .45), 'f_horn': ('f_horn', .4), 'f_warcry': ('f_warcry', .45), 'f_neigh': ('f_neigh', .45), 'f_slam': ('f_slam', .5), 'f_wind': ('f_wind', .35), 'bell': ('bells', .3), 'walla': ('walla', .35), 'waves': ('waves', .4), 'flag': ('flag', .4), 'quill': ('quill', .4)})
 RN.SFXMAP.update({'crow': ('crows', .4), 'fizz': ('fizz', .4), 'lute': ('lute', .42), 'lute_snap': ('lute_snap', .5), 'pearl': ('pearl', .5), 'pearl_snap': ('pearl_snap', .55), 'rain_on': ('rain_hit', .3), 'slide': ('slide', .45), 'swordring': ('swordring', .45)})
+HERO = {'blood': .95, 'mud': .9, 'inkspl': .85, 'riphero': 1.4, 'burnhero': .85, 'freeze': .8, 'shatter': .9, 'goldhero': .75}      # sound of a full-screen effect: about as loud as his voice in a gap, 9 dB under it while he speaks
+RN.SFXMAP.update({k: (k, v) for k, v in HERO.items()})
 S = {}
 for s in segs: S.setdefault(s['lid'], []).append(s)
 at = lambda l, w, n=1: lines[l][0] + P.T_(l, 0)(w, n)
@@ -73,24 +77,49 @@ def still_beat(l):
 import fx53 as FXS
 def fx(*a): ov.append(Overlay(max(0, a[2]), a[3], a[0], a[1], 'fx'))
 end_ = lambda l: lines[l][1]
+_VS = {}
+def we(l, w, n=1):
+    """the moment a word has really ended in his recording (first 70 ms of quiet after it): a splash lands there, so the word and the splash are both heard"""
+    x = next(q for q in speech if q['id'] == l and not q.get('clap')); a = _VS.get(l)
+    if a is None: a = _VS[l] = np.abs(load(P.apath(l))[:, 0])
+    t = P.T_(l, 0)(w, n); h = int(.01 * SR); e = uniform_filter1d(a[:len(a) // h * h].reshape(-1, h).max(1), 3); th = np.percentile(e, 95) * .10
+    nx = min([q[0] for q in P.WT[l] if q[0] > t + .1] + [x['e']]); lo, hi = int((t + .22) * 100), min(len(e), int((nx + .35) * 100)); q = e[lo:hi] < th; best, run, end = 0, 0, hi
+    for i, v in enumerate(np.r_[q, False]):                    # the longest quiet stretch between this word and the next one
+        if v: run += 1
+        else:
+            if run > best: best, end = run, lo + i - run
+            run = 0
+    return lines[l][0] + min(end / 100, x['e']) + .015
+def HE(l, w, *f, off=0., n=1, e=None):
+    t = we(l, w, n) + off; e = e or max(q['t0'] + q['dur'] for q in S[l]) + .9
+    for g in f: a = g(t); fx(a[0], a[1], a[2], min(a[3], e))
 def HV(l, w, *f, off=0., n=1):
     t = at(l, w, n) + off
     e = max(q['t0'] + q['dur'] for q in S[l])                                  # an effect ends with the pictures of its own line
     for g in f: a = g(t); fx(a[0], a[1], a[2], min(a[3], e))
 rd = lambda k=.62, d=1.1: (lambda t: FXS.red(t, d, k)); bd = lambda s, b=1., h=1.15: (lambda t: FXS.blood(t, s, b, h)); sl = lambda sg=1: (lambda t: FXS.slash(t, sg)); sh = lambda k=22: (lambda t: FXS.shake(t, k)); dr = lambda l, e=0.: (lambda t: FXS.dread(t, end_(l) + e)); dn = lambda l: (lambda t: FXS.drain(t, end_(l)))
-HV('L013', 'executed', rd(.6, 1.2), bd(3, 1.), sh(22))
+HE('L013', 'executed', rd(.6, 1.2), bd(3, 1.), sh(22))
 HV('L025', 'head', rd(.5, 1.0), sl(1), sh(16))
 HV('L065', 'kill', rd(.5, 1.0), dr('L065'))
 HV('L068', 'condemned', rd(.5, 1.0), sh(16))
 for q_, k_ in ((1, .5), (2, .6), (3, .75)): HV('L073', 'Guilty', rd(k_, .95), sh(14 + 6 * q_), n=q_)
 HV('L076', 'blade', sl(1), rd(.5, 1.1), sh(18))
-HV('L081', 'executed', rd(.7, 1.3), bd(5, 1.1), sh(26))
+HE('L081', 'Hill', rd(.7, 1.3), bd(5, 1.1), sh(26))
 HV('L104', 'And', sl(-1), rd(.8, 1.5), bd(8, 1.15, .9), sh(28), off=-.5)
 HV('L105', 'chest', dn('L105'))
-HV('L059', 'kill', rd(.4, .9)); HV('L117', 'executed', rd(.5, 1.), bd(17, .7))
-HV('L116', 'treason', rd(.5, 1.1), bd(9, .8), sh(16))
+HV('L059', 'kill', rd(.4, .9)); HE('L117', 'executed', rd(.5, 1.), bd(17, .7))
+HE('L116', 'treason', rd(.5, 1.1), bd(9, .8), sh(16))
 HV('L118', 'dead', dn('L118'))
 HV('L123', 'swordsman', rd(.5, 1.0), sh(16))
+CRASH = ('fall', 1)
+# big moments that are not killings (Hassan, 30 Dec 2026: "can be more events that can use more creative effects like this as well")
+_hc = P.Clip('henry_stare', 1.2); fx(*FXS.tear(we('L005', 'two') - .32, next(q['t0'] for q in S['L005'] if getattr(q['shot'], 'n', '') == 'henry_stare'), lambda u: _hc.frame(0.)))                                                   # he split his own country in two: the picture is ripped in two
+HE('L018', CRASH[0], lambda t: FXS.lens(t, (52, 74, 104), 12, 1.1, 1.0, 'mud', .5), sh(26), n=CRASH[1])          # the horse comes down: mud on the lens
+fx(*(lambda q: (q[0], q[1], q[2], q[3]))(FXS.frost(lines['L035'][0] + .1, max(q['t0'] + q['dur'] for q in S['L035']))))      # she never saw him again: everything freezes
+HE('L064', 'true', lambda t: FXS.shatter(t, .22, .50, 9), e=S['L064'][-1]['t0'] + S['L064'][-1]['dur'])                                  # the charges fall to pieces
+fx(*FXS.burn(at('L076', 'fire') - .12, at('L076', 'blade') - .10))                          # she would die by fire ...
+fx(*(lambda q, e: (q[0], q[1], q[2], min(q[3], e)))(FXS.shatter(at('L085', 'valid') + .06, .20, .60), S['L085'][-1]['t0'] + S['L085'][-1]['dur']))                                              # the marriage is declared void: it breaks like glass
+HE('L120', 'First', lambda t: FXS.gold(t))                                                 # the girl nobody wanted: Elizabeth the First
 for l in ('L073', 'L104'):
     if P.BEAT.get(l, 0) - P.PRE.get(l, 0) > .3: still_beat(l)
 # scene sounds: every moving clip and living still has the sound of its place (name, gain, clip length)
@@ -110,7 +139,6 @@ def synth(kind, d):
     return y / np.abs(y).max()
 def scene_sound(s):
     sh = s['shot']; n = getattr(sh, 'n', None); return SCN.get(n) if isinstance(n, str) else None
-def load(p, ch=2): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).reshape(-1, ch)
 MD = V + 'mus/'
 G_ = lambda n: MD + n + '.mp3'
 MUSIC = [(0., G_('phantom'), 1.), ('TRAILER', G_('rightstuff'), 1.), ('#L007', G_('dagger'), 1.), (lines['L012'][0], G_('tyrants'), 1.), ('#L018', G_('arc'), 1.), (lines['L022'][0], G_('fool'), 1.), ('#L028', G_('ticking'), 1.), (lines['L031'][0], G_('hide'), 1.), ('%dread', G_('mortus'), 1.), ('#L039', G_('lastmarch'), 1.), (lines['L043'][0], G_('hour'), 1.), (lines['L052'][0], G_('notgame'), 1.), ('#L058', G_('brains'), 1.), ('%shock', G_('deadlock'), 1.), ('#L067', G_('ruin'), 1.), ('%betray', G_('notime'), 1.), ('#L079', G_('gamebegins'), 1.), (lines['L081'][0], G_('noheroes'), 1.), (lines['L085'][0], G_('ira'), 1.), ('%truth', G_('launch'), 1.), ('#L093', G_('savedme'), 1.), ('%grief', G_('vertical'), 1.), (lines['L107'][0], G_('element'), 1.), (lines['L113'][0], G_('awaken'), 1.), (lines['L116'][0], G_('alpha'), 1.), ('%justice', G_('typee'), 1.), (lines['L123'][0], G_('replicants'), 1.)]
@@ -175,7 +203,7 @@ def audio(out):
     if CINE: import cinevoice; voice = cinevoice.cine(voice, CINE, [(clap_t(l) - .10, clap_t(l) + .70) for l in ('L001', 'L122')]).astype(np.float32)
     voice += chars
     ev = all_events(segs, ov); miss = sorted({e['sfx'] for e in ev if e['sfx'] not in RN.SFXMAP and e['sfx'] != 'cine'}); assert not miss, miss
-    cine = np.zeros((n, 2), np.float32); LV = {'c_hheavy': .25, 'c_hdeep': .22, 'c_hrev': .21, 'braam': .17, 'boom1': .16}
+    cine = np.zeros((n, 2), np.float32); hero = np.zeros((n, 2), np.float32); LV = {'c_hheavy': .25, 'c_hdeep': .22, 'c_hrev': .21, 'braam': .17, 'boom1': .16}
     for e in ev:
         if e['sfx'] == 'cine':
             kind, names = e['kind'].split(':')
@@ -184,7 +212,9 @@ def audio(out):
                     nm, pk = RISE[x]; h = next(q[2] for q in P.SWELL if q[2] > e['t']); d = h - max(0, e['t']); a = sfx(nm)[int((pk - d) * SR):int((pk + .12) * SR)].copy(); f = int(d * .7 * SR); a[:f] *= (np.linspace(0, 1, f)[:, None] ** 1.6).astype(np.float32); f = int(.12 * SR); a[-f:] *= np.linspace(1, 0, f)[:, None]; place(cine, a / (np.abs(a).max() + 1e-6), h - d, .14)
                 else: a = sfx(x); o = np.argmax(np.abs(a).max(1) > .35); o = max(0, o - int(.01 * SR)); a = a[o:o + int(5 * SR)].copy(); a[:240] *= np.linspace(0, 1, 240)[:, None]; place(cine, a / (np.abs(a).max() + 1e-6), e['t'], LV[x])
             continue
-        nm, g = RN.SFXMAP[e['sfx']]; a = RN.sfx_cut(nm, e.get('dur')); place(fxb, a / (rms(a[:int(.25 * SR)]) * 9 + .35), max(0, e['t']), g)
+        nm, g = RN.SFXMAP[e['sfx']]
+        if nm in HERO: a = sfx(nm).copy(); place(hero, a / (float(uniform_filter1d((a ** 2).mean(1), int(.08 * SR)).max()) ** .5 + 1e-6) * R0 * 1.5 * g, e['t'], 1.); continue
+        a = RN.sfx_cut(nm, e.get('dur')); place(fxb, a / (rms(a[:int(.25 * SR)]) * 9 + .35), max(0, e['t']), g)
     nsc = 0
     for s in segs:
         q = scene_sound(s)
@@ -213,6 +243,8 @@ def audio(out):
     T = np.arange(n) / hop - .5; gf = np.where(np.interp(T, np.arange(len(Lv)), np.ones(len(Lv))) > 0, np.interp(T, np.arange(len(Lv)), np.minimum(1, Lw * 10 ** (-19 / 20) / (Lf + 1e-6))), 1); g1 = 1 - sp * (1 - gf); fx *= g1[:, None].astype(np.float32); am *= calm(g1)[:, None]  # background sound of a scene: one calm level, it never jumps up in a small gap
     spw = smooth(sp, .5); cine *= (10 ** (-17 * spw / 20)).astype(np.float32)[:, None]; fx += cine
     Lb, Lv = lv(fx + am + mus), lv(voice); ref = np.percentile(Lv[sp[hop // 2::hop][:len(Lv)] > .6], 85); nd = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * 10 ** (-13 / 20) / (np.maximum.reduce([np.roll(Lb, q) for q in (-1, 0, 1)]) + 1e-6)), 1); nd = np.minimum.reduce([np.roll(nd, q) for q in (-2, -1, 0, 1, 2)]); gl = np.interp(T, np.arange(len(nd)), nd)[:, None].astype(np.float32); fx *= gl; fx *= approach(n); am *= calm(gl[:, 0])[:, None]; fx += am; q = np.maximum(.75, nd); q = uniform_filter1d(uniform_filter1d(np.minimum.reduce([np.roll(q, k) for k in range(-6, 7)]), 13), 13); mus *= np.interp(T, np.arange(len(q)), q)[:, None].astype(np.float32)   # effects are held under every word; the music may only lean back 2.5 dB, slowly, so it never pumps
+    MG_ = np.full(len(Lv), 10 ** (-9.5 / 20)); [MG_.__setitem__(slice(int(e['t'] * 20) - 1, int(e['t'] * 20) + 9), 10 ** (-6.3 / 20)) for e in ev if e['sfx'] in ('mud', 'riphero')]      # the hit itself may come a little closer to the voice
+    Lh = lv(hero); Lhm = np.maximum.reduce([np.roll(Lh, q) for q in (-1, 0, 1)]); gh = np.where(Lv > ref * 10 ** (-17 / 20), np.minimum(1, Lv * MG_ / (Lhm + 1e-6)), 1); gh = np.minimum.reduce([np.roll(gh, q) for q in (-1, 0, 1)]); hero *= np.interp(T, np.arange(len(gh)), gh)[:, None].astype(np.float32); fx += hero; sf.write(V + 'au/stem_hero.wav', hero, SR, subtype='PCM_24')
     mix = voice + fx + mus; w = V + 'au/'; sf.write(w + 'stem_voice.wav', voice, SR, subtype='PCM_24'); sf.write(w + 'stem_amb.wav', am, SR, subtype='PCM_24'); sf.write(w + 'stem_fx.wav', fx, SR, subtype='PCM_24'); sf.write(w + 'mix_raw.wav', mix, SR, subtype='FLOAT'); np.savez_compressed(w + 'levels.npz', v=Lv, f=lv(fx), m=lv(mus), sp=sp[::hop], mg=mg[::hop], hole=hole[::hop], c=lv(cine), a=lv(am))
     o = subprocess.run(['ffmpeg', '-i', w + 'mix_raw.wav', '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(o[o.rfind('I:') + 2:].split()[0]); g = -13.1 - I
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w + 'mix_raw.wav', '-af', f'volume={g}dB,aresample=192000,alimiter=limit=0.74:level=false:attack=1.5:release=60,aresample=48000', '-c:a', 'pcm_s24le', out])
