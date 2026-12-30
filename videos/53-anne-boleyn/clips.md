@@ -1,4 +1,4 @@
-# Video 53: moving clips (started 29 Dec 2026, 57 planned)
+# Video 53: moving clips (started 29 Dec 2026, 57 planned: 49 made, the 8 talking quote clips dropped)
 5 s each, 1920x1088, 24 fps, Artlist Seedance 1.0 Pro Fast, Unlimited, 0 credits. Named after their picture in `stills/`; script lines are in `prompts.json`. Checked on six frames each; watch at full size before the edit. A thin black edge line on some clips needs a 1 to 2 % crop.
 
 - a_neck, thrones_sun, henry_stare: whole clip is fine.
@@ -29,6 +29,15 @@
 - kingston_write: use 2 to 5 s (he bends down and writes; his mouth moves slightly before that).
 - crowd_kneel, tower_hill, birds: whole clip is fine.
 - steel_straw: use 0 to 3 s (the straw is pulled off the blade).
+- henry_sign: use 0–4 s (he looks away at the end).
+- crom_fall: use whole clip.
+- elizabeth_back: use whole clip (the court rises from a bow).
+- tower_wide: use whole clip.
+- a_wait: use whole clip.
+- t_crown: use whole clip.
+- george: use whole clip.
+- turn_head: use whole clip (blindfolded, she turns her head).
+- tease_attila: use whole clip (next-video tease).
 - axe_turn: use 0 to 1.7 s (the blade turns; later it becomes a different axe). Frame it closer on the axe, because his collar clasp looks a little like a zip.
 
 ## Character quotes: cinematic pictures, never a talking clip
@@ -48,3 +57,6 @@ Every picture below has a closed mouth. Move the camera and the light (deep para
 | L099 | Anne | a_mercy | very slow push, near silence |
 
 The a_neck clip was made with her speaking: do not use it under the quote. The 8 other talking clips are not made.
+
+## Version 2 clips (30 Dec 2026, Kling 2.5 Turbo Pro, in clips-v2/)
+horse_fall, joust_wide, ballroom, swordsman_road, george, hall_above, walk_out, crowd_kneel, tower_hill, t_handkerchief, birds, crowning, elizabeth_back, a_trial replace the Seedance ones. All are clean from start to end, except: joust_wide best 0 to 2.5 s (then a splinter cloud), swordsman_road best 0 to 4 s, horse_fall from 0.9 s. Crowds, horses and fast motion always go to Kling, Seedance only for close-ups.

@@ -406,7 +406,7 @@ SC = {
  'L015': [(0, P_('banner_down', BK('girl', "It's ", 'a girl'), sfx='flag'))],
  'L016': [(0, P_('pearl_hand', BK('Elizabeth', "Anne's daughter: ", 'Elizabeth'), sfx='pearl', focus=(.45, .5)))],
  'L017': [(0, D_('henry_window', .62, .4, 1.8, sfx='hush')), ('for', Kstat('Rome, for a son. ', 'He got a girl.', bg=bgp('henry_window'), dim=.22, size=120))],
- 'L018': [('everything', 'CONT'), ('everything', Xjan), ('Henry', M_('horse_fall', PLC('Greenwich', 'On the Thames, near London'), st=.05, sfx='f_neigh'))],
+ 'L018': [('everything', 'CONT'), ('everything', Xjan), ('Henry', M_('horse_fall', PLC('Greenwich', 'On the Thames, near London'), st=.9, sfx='f_neigh'))],
  'L019': [(0, P_('funeral', PLC('Peterborough', 'England, 29 January 1536'), sfx='bell', mv='truck_left')), ('Anne', P_('closed_door', BK('lost', 'The same day: ', 'a lost baby'), sfx='door')), ('It', D_('closed_door', .72, .5, 1.8, sfx='hush'))],
  'L020': [(0, CARD('chapuys', .3, "THE EMPEROR'S AMBASSADOR", 'Eustace ', 'Chapuys', [('secret', 'HIS LETTERS TELL US MUCH OF THIS')], 'UNKNOWN ARTIST, ' + WC, cy=.1)), ('Henry', P_('whisper', BK('confidence', 'In ', 'confidence'), sfx='hush')), ("he'd", P_('chapuys_write', sfx='quill')), ('marriage', Kstat('Tricked by ', 'witchcraft?', bg=bgp('whisper'), dim=.22))],
  'L021': [(0, FA('L021', L, [('same', 1, 'THE REPORT IS DATED', 'the same day', Y)])), ('If', P_('pearl_roll', sfx='pearl', focus=(.7, .55))), ('already', FA('L021', RT, [('already', 1, 'WAS HE ALREADY', 'looking for a way out?', RED)], 'red', PRL(1, 'out'), [('out', 'motif:pearl', 'pearl')]))],

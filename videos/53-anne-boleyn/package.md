@@ -18,9 +18,9 @@ anne-boleyn-short.mp4
 ```
 ## 4. THUMBNAIL TEXT
 ```text
-A: THE SWORD / CAME FIRST   B: WHO SET / HER UP?   C: HE WANTED / A SON
-Other options: 19 DAYS / LEFT | A LITTLE / NECK | THE DATES / WERE WRONG
-Gap: the title asks why he turned on her; A says the sword was on its way before the verdict and makes you ask who sent for it.
+A: WHY DID / SHE LAUGH?   B: HE CHOSE / THE SWORD   C: ENGAGED / NEXT DAY
+Other options: THE SWORD / CAME FIRST | WHO SET / HER UP? | HE WANTED / A SON | 19 DAYS / LEFT | A LITTLE / NECK | THE DATES / WERE WRONG
+Gap: the title asks why he turned on her; A shows a woman laughing and crying in front of the man with the sword, and makes you ask why. It is true: Kingston wrote that she laughed heartily (video 0:11 to 0:20).
 ```
 ## 5. KEYWORDS
 ```text
@@ -65,7 +65,7 @@ Note: historians still argue about how much of this was Cromwell and how much wa
 Credits:
 Music & Sound Effects: Epidemic Sound
 Portraits (public domain, via Wikimedia Commons): Hans Holbein the Younger (Henry VIII, Thomas More, Thomas Cromwell, Jane Seymour, the Duke of Norfolk), Lucas Horenbout (Catherine of Aragon), the Hever Castle portrait of Anne Boleyn, the Armada Portrait of Elizabeth I, Eustace Chapuys
-Visuals: Powered by AI (Google Flow: Nano Banana; Seedance via Artlist). The words of Anne, Kingston and Smeaton come from period sources, shortened, and are spoken by AI voices.
+Visuals: Powered by AI (Google Flow: Nano Banana; Kling and Seedance via Artlist). The words of Anne, Kingston and Smeaton come from period sources, shortened, and are spoken by AI voices.
 Stories: Powered by Historical Records
 
 Subscribe to Legends & Betrayals for cinematic deep dives into the plots, betrayals, and dark ambition that shaped human history.
@@ -106,12 +106,13 @@ Same as TIMESTAMPS above, taken from the final edit.
 ```
 ## 12. THUMBNAILS
 ```text
-A: anne-boleyn-the-sword-came-first-thumbnail-A.jpg   Anne in red, the hooded swordsman behind her; Hassan in a black leather jacket holds her broken pearl necklace
-B: anne-boleyn-who-set-her-up-thumbnail-B.jpg   Cromwell whispers to Henry behind Anne; Hassan in a navy bomber holds the sealed letter
-C: anne-boleyn-he-wanted-a-son-thumbnail-C.jpg   empty cradles behind Anne; Hassan in a tan jacket holds a tiny gold crown
+A: anne-boleyn-why-did-she-laugh-thumbnail-A.jpg   Anne laughs through tears, her hand at her throat, the hooded swordsman behind her; Hassan in a black leather jacket holds her broken pearl necklace
+B: anne-boleyn-he-chose-the-sword-thumbnail-B.jpg   Henry holds the sword and smiles, Anne watches him; Hassan in a navy bomber holds the sealed letter
+C: anne-boleyn-engaged-next-day-thumbnail-C.jpg   Anne in tears while Henry puts a ring on Jane Seymour's finger; Hassan in a tan jacket holds a small gold crown (betrothed on 20 May, the day after the execution, video 13:24)
+Version 2, 30 Dec 2026: remade after Hassan's note that the first set was not convincing.
 Character: Anne, because the viewer has to feel for the person the plan was made for.
 Hassan's portraits: made in Google Flow from the approved Video 52 portraits, then compared with My Face Pics (the Flow page had no way to attach the folder pictures from here).
-Checked at 168 px and 320 px: the words and the faces read. 1280x720, under 400 KB each. Built with SYSTEM/engine/v53/thumb.
+Checked at 168 px: the words and the faces read. 1280x720, under 400 KB each. Built with SYSTEM/engine/v53/thumb.
 ```
 ## 13. LAUNCH SHORT
 ```text
