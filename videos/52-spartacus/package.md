@@ -120,6 +120,13 @@ Spartacus is the same face as in the video. Your side: a new portrait for each v
 ## 13. LAUNCH SHORT
 ```text
 File: spartacus-short.mp4 | Title: Spartacus: He Beat Rome With Kitchen Knives. Who Betrayed Him? #Shorts   (vidIQ 90)
-Description: Spartacus paid for ships to save his people. What happened on that beach? Full story on the channel. #Spartacus #AncientRome #Shorts
+Description: Spartacus paid for ships to save his people. What happened on that beach? Full story: https://youtu.be/p6g2h3O7QqY The ancient writer Plutarch tells how the gladiator who beat Rome was left behind by the Cilician pirates. Spartacus history, told in under a minute. #Spartacus #AncientRome #Shorts
 Related video: this one. Same day as the video.
+```
+## 14. UPLOADED (30 Dec 2026)
+```text
+Video: https://youtu.be/p6g2h3O7QqY, scheduled Sat 23 Jan 2027, 11 pm PKT
+Short: https://youtube.com/shorts/mpw3BEikiNE, scheduled Sat 23 Jan 2027, 11:30 pm PKT
+After it is public: pin the comment, set the Short's related video, start Test & Compare with B and C.
+Studio has no "Documentary" type under Education, so the type stays at None.
 ```
