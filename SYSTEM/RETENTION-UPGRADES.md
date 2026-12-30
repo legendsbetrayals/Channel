@@ -13,7 +13,7 @@ These come on top of `BLUEPRINT-VIDEO-47.md`. The claps, the story pauses, the s
 ## Five upgrades, fitted to each story
 1. **One big question** planted in the opening, reminded once or twice, answered only near the end.
 2. **A visual motif of its own** for reveals, with its own sound. Never the same motif in the next video.
-3. **One long unbroken sequence** of 8 to 15 s that follows one thing through the story, with something new at least every 3 s.
+3. **One long unbroken sequence** of 8 to 15 s that follows one thing through the story, with something new at least every 3 s. From Video 54 on it is one of at least five signature scenes: [`SIGNATURE-SCENES.md`](SIGNATURE-SCENES.md).
 4. **A rising meter** (danger, trust or time) that returns in every chapter and never drops before the betrayal. It shows mood, so it is never labelled as a measured fact.
 5. **Near silence before the biggest betrayal:** 1 to 2 s, once per video, then the hit.
 

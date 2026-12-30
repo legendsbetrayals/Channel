@@ -121,3 +121,6 @@
   - "which ai video model you used ?? it looked th epixel were so much broken, cant you use 1080p unlimited model if any for heavy shots ??" -> C12.
   - "the blood splashing coming on screen for killing screen is perfect but it should also be coming with blood splashing SFX. and you have used this as literally, you can use this kind of shots for other events as well not killing & blood but can be more events that can use more creative effects like this as well." -> C10, C11.
   - "the thumbnail is not convincing that much" -> check 14 in `THUMBNAIL-CHECKS.md`.
+- Hassan, 30 Dec 2026, for all future videos (start: "yes okay start using it from video 54") ->
+  - "new creative effects at all big moments with proper SFX must" -> C11.
+  - "you added one best effect in spartacus video when there was people doing down on ladder they made and ladder coming down and changing in to new scenes, this was an awesome effect, now dont take it literally but generalluy [...] more than 3 to 4 times in the video one shall be must in start of vdieo" -> C13, `SIGNATURE-SCENES.md`.

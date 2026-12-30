@@ -9,7 +9,8 @@ cfg (written new for each video, every name in the script must be sorted into on
    quotes  lines spoken by a character          still_ok = clips checked by eye: no face talking
    quiet   [(first line, last line)] of the big scenes, which carry no labels
    echo    {line+line: reason} a name repeated on purpose by the script          heard_ok {line: what a second listening showed}
-   boxes   end screen boxes (x, y, w, h) in 2560x1440"""
+   boxes   end screen boxes (x, y, w, h) in 2560x1440
+   video   number of the video; from 54 on also: signature = {name: how the object carries the viewer}, fx_stem and voice_stem = paths of the two sound stems"""
 import re, subprocess, difflib, numpy as np, cv2
 HEAVY = r"\b(kill(?!s? each)\w*|blood\w*|crucif\w*|stab\w*|slaughter\w*|cut down|beaten to death|execut\w*|murder\w*|behead\w*|massacre\w*|hanged|shot dead|died there)\b"
 nz = lambda w: re.sub('[^a-z0-9]', '', w.lower().replace("'s", ''))
@@ -93,3 +94,30 @@ def check(rule, final, tl, txt, heard, raw, voice, cfg, SR=16000):
     # C09 captions all the way
     ct = sorted([0.] + [e['t'] for e in EV if e['kind'].split(':')[0] in ('text', 'keyword', 'place', 'person', 'label', 'face_caption', 'tag', 'kicker', 'map_kicker', 'chapter_text', 'counter', 'person_chip', 'said', 'fact', 'text_in', 'title', 'mark')] + [T - 15]); g = max((b - a, a) for a, b in zip(ct, ct[1:]))
     rule('C09', 'Words on screen all the way through: never more than 15 s without a caption, name or label (a big scene up to 32 s)', g[0] <= 32 and sum(b - a > 15 and not any(LN[u][0] - 4 < b and a < LN[v][1] for u, v in cfg.get('quiet', [])) for a, b in zip(ct, ct[1:])) <= 2, f'{len(ct)} caption moments, longest wait {g[0]:.1f}s at {g[1]:.0f}s; waits over 15 s: {[(round(a), round(b - a)) for a, b in zip(ct, ct[1:]) if b - a > 15]}')
+    # C13 signature scenes (Hassan, 30 Dec 2026, from Video 54 on): see SYSTEM/SIGNATURE-SCENES.md
+    if cfg.get('video', 0) >= 54: signature(rule, final, tl, cfg)
+    else: print('C13 signature scenes: from Video 54 on (cfg video =', cfg.get('video'), ')')
+def jumps(final, t0, d):
+    """how far one frame is from the next inside a move: a cut stands out, a camera move does not. returns the largest jump against the typical one, and its size"""
+    p = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t0 + .12:.3f}', '-i', final, '-t', f'{d - .24:.3f}', '-vf', 'scale=96:54,format=gray', '-f', 'rawvideo', '-'], capture_output=True).stdout; f = np.frombuffer(p, np.uint8).reshape(-1, 54, 96).astype(np.float32); q = np.abs(np.diff(f, axis=0)).mean((1, 2)); return float(q.max() / (np.median(q) + 1.)), float(q.max())
+def signature(rule, final, tl, cfg, need=5):
+    import json, os, soundfile as sf
+    book = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'signature_used.json'); used = {k: v for k, v in json.load(open(book)).items() if v != cfg['video']}
+    EV, S, END = tl['events'], tl['segs'], tl['total'] - 15; bad, got = [], []; a, sr = sf.read(cfg['fx_stem']); v, _ = sf.read(cfg['voice_stem']); rms = lambda x: float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)); V = rms(v[np.abs(v).max(1) > .02]); w = sr // 10
+    for e in sorted((e for e in EV if e['kind'].startswith('sig:')), key=lambda e: e['t']):
+        n = e['kind'][4:]; s = next(s for s in S if s['t0'] - .05 <= e['t'] < s['t0'] + s['dur']); t0, d = s['t0'], s['dur']; q = [x for x in EV if t0 - .05 <= x['t'] < t0 + d and x['kind'].startswith(('sig:', 'sigev:'))]
+        lev = [max(rms(a[int(x['t'] * sr) + j * w:int(x['t'] * sr) + (j + 1) * w]) for j in range(6)) - V for x in q]; j, size = jumps(final, t0, d); why = []
+        if not 3 <= d <= 15: why.append(f'{d:.1f} s long, 3 to 15 allowed')
+        if len({x['sfx'] for x in q}) < 3: why.append('fewer than three different sounds of its own')
+        if min(lev) < -24: why.append(f'a sound nobody hears ({min(lev):.0f} dB against the voice)')
+        if j > 8 and size > 9: why.append(f'a cut inside (jump {j:.1f})')
+        if not cfg.get('signature', {}).get(n): why.append('its idea is not written down')
+        if n in used: why.append(f'already used in Video {used[n]}')
+        got.append((n, round(t0), round(d, 1), round(min(lev)), round(j, 1))); bad += [(n, x) for x in why]
+    names, t = [g[0] for g in got], [g[1] for g in got]; miss = []
+    if len(names) < need: miss.append(f'{len(names)} scenes, {need} needed')
+    if len(set(names)) < len(names): miss.append('one is used twice')
+    if not t or t[0] > 40: miss.append('none in the opening (first 40 s)')
+    if any(b - c < 45 for c, b in zip(t, t[1:])): miss.append('two closer than 45 s')
+    if [k for k in range(4) if not any(END * k / 4 <= x < END * (k + 1) / 4 for x in t)]: miss.append('a quarter of the video has none')
+    rule('C13', 'Signature scenes: at least five, one in the opening, one in every quarter, each new for this video, without a cut and with its own sounds', not bad and not miss, f'(name, second, length, quietest sound, largest jump): {got}; missing: {miss}; wrong: {bad}')
