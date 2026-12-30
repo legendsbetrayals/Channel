@@ -124,3 +124,6 @@
 - Hassan, 30 Dec 2026, for all future videos (start: "yes okay start using it from video 54") ->
   - "new creative effects at all big moments with proper SFX must" -> C11.
   - "you added one best effect in spartacus video when there was people doing down on ladder they made and ladder coming down and changing in to new scenes, this was an awesome effect, now dont take it literally but generalluy [...] more than 3 to 4 times in the video one shall be must in start of vdieo" -> C13, `SIGNATURE-SCENES.md`.
+- Hassan, 30 Dec 2026 (Video 53, version 2): "yes now this video is perfect and it is good to go, just 2 things" ->
+  - "can you do thumbnail any more better ?? i want you to pay extra attention from now on to thumbnail bcz it is very important" -> check 15 in `THUMBNAIL-CHECKS.md`.
+  - "save this rule with you to always use good quality clips or enhance them as you did there" -> C12.

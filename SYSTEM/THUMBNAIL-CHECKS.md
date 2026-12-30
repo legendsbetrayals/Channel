@@ -16,3 +16,10 @@ Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still)
 12. A REASON TO CLICK (29 Dec 2026): the phrase promises a secret or asks who did it ("THE REAL SPARTACUS", "WHO SOLD HIM OUT?") and the picture shows that secret. A phrase that only describes the scene ("NO HORSE / NO ESCAPE") fails.
 13. CASUAL CLOTHES (Hassan, 29 Dec 2026: "isnt my attire look too formal ??"; the casual version: "now thats awesome"): he wears a plain T-shirt under an open worn jacket (field, leather, denim, bomber). No coat, blazer, roll-neck, sweater or shirt and tie. A different jacket and colour on each version. The face stays pixel for pixel the approved one: change only the clothes.
 14. ONE HUGE EMOTION (Hassan, 30 Dec 2026: "the thumbnail is not convincing that much"): one story face about half the picture height, at the most extreme true moment of the video (laughing in tears with the swordsman behind her), looking at the viewer, with the threat visible in the same picture. A calm portrait beside an object fails. The phrase asks the question that face raises.
+15. EXTRA CARE, EVERY VIDEO (Hassan, 30 Dec 2026: "i want you to pay extra attention from now on to thumbnail bcz it is very important"). The thumbnail gets its own work step, never a quick last job:
+    - look at the six best-performing thumbnails on the topic (vidIQ outliers) and at the Spartacus set (his "now thats awesome") first;
+    - write at least three different ideas, each ONE symbol that tells the betrayal without words (Spartacus: the mask lifted, the hands with the bribe and the dagger). A portrait with an object beside it is not an idea;
+    - make at least two takes of each idea and keep the best;
+    - the face is intense and controlled. An exaggerated laugh or scream looks fake and fails;
+    - cards large, top-left like the Spartacus set, readable at 168 pixels;
+    - put the three beside the Spartacus set. If they look weaker, make them again before he sees them.
