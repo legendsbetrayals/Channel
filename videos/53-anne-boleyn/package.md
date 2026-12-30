@@ -120,3 +120,10 @@ File: anne-boleyn-short.mp4 | Title: Anne Boleyn: Who Sent for the Swordsman Bef
 Description: She was found guilty on 15 May 1536. So why was the swordsman probably already on his way? Full story on the channel. #AnneBoleyn #HenryVIII #Shorts
 Related video: this one.
 ```
+## 14. UPLOADED (30 Dec 2026)
+```text
+Video: https://youtu.be/pxHSKrVTecs   scheduled Sun 24 Jan 2027, 11:00 pm Karachi
+Short: https://youtube.com/shorts/TSCp0wB77BY   scheduled Sun 24 Jan 2027, 11:30 pm Karachi, checks: no issues
+End screen: Cleopatra (left), Catherine the Great (right), subscribe
+After it is public: Related video on the Short, pinned comment, thumbnails B and C into Test & Compare
+```
