@@ -23,3 +23,5 @@ Refs every time: hassan-face-close-1 + hassan-face-2 (+ this video's face still)
     - the face is intense and controlled. An exaggerated laugh or scream looks fake and fails;
     - cards large, top-left like the Spartacus set, readable at 168 pixels;
     - put the three beside the Spartacus set. If they look weaker, make them again before he sees them.
+
+**Approved models:** Spartacus (Video 52, "now thats awesome") and Anne Boleyn third set (Video 53, 30 Dec 2026, "Now these are awesome thumbnails"). What the approved Anne set changed from the rejected ones: one clear symbol of the betrayal in every picture (hidden sword, crown taken away, eye in the blade), a controlled tearful face instead of an exaggerated one, big two-colour text, dark clean background. Start the next video's thumbnails from these.
