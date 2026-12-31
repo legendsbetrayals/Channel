@@ -1,0 +1,1076 @@
+{
+"ref_attila": {
+"line": "REF",
+"prompt": "Portrait of a Hunnic king aged about 47: short and broad-chested, large head, swarthy weathered skin, small deep-set dark eyes, flat nose, thin beard flecked with grey, dark hair tied back, very plain clean dark brown wool and fur-edged coat with no jewels at all, plain dark timber background, looking at the camera, quiet and unreadable, firelight from the left. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_priscus": {
+"line": "REF",
+"prompt": "Portrait of a Greek scholar and diplomat aged about 35 in the late Roman empire: thin intelligent face, short dark curly hair, short neat beard, curious slightly nervous brown eyes, cream wool tunic and dark blue cloak pinned at the shoulder with a simple bronze brooch, wax writing tablet under his arm, plain dark background, soft lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_edeco": {
+"line": "REF",
+"prompt": "Portrait of a Hunnic nobleman and royal bodyguard aged about 40: lean hard face, long dark moustache, scar through one eyebrow, high cheekbones, iron segmented helmet with a fur rim, dark leather lamellar armour, half of the face in deep shadow, plain dark background, looking at the camera. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_chrys": {
+"line": "REF",
+"prompt": "Portrait of a powerful late Roman court official, a eunuch aged about 45: smooth pale beardless full face, soft cold smile, heavy eyelids, hair cut short in a fringe, white silk robe with purple and gold embroidered panels, many rings, plain dark gold background, lamp light from below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_interp": {
+"line": "REF",
+"prompt": "Portrait of a late Roman interpreter aged about 42: round sweating face, thinning brown hair, short beard, darting pale eyes, plain green travelling tunic and brown cloak, plain dark background, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_theo": {
+"line": "REF",
+"prompt": "Portrait of a weak late Roman emperor aged about 48: gentle oval clean-shaven face, tired large eyes, brown hair in a fringe, gold diadem with pearls hanging at the temples, purple robe pinned with a huge jewelled brooch, plain dark gold background, looking at the camera. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_orestes": {
+"line": "REF",
+"prompt": "Portrait of a Roman secretary aged about 30 serving a Hunnic king: sharp clean-shaven Roman face, dark eyes, short black hair, fur-lined steppe coat over a white Roman tunic, plain dark background, calm and proud, firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_ildico": {
+"line": "REF",
+"prompt": "Portrait of a young bride aged about 23: fair skin, long golden-brown braids, grey eyes, a sheer blood-red silk veil over her hair and half her face, heavy gold and garnet brooches, dark timber background, frightened and still, candlelight from the right. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_honoria": {
+"line": "REF",
+"prompt": "Portrait of a late Roman princess aged about 31: proud oval face, dark hair in a high braided crown hairstyle with a string of pearls, pearl earrings, deep purple silk robe with gold border, plain dark marble background, defiant eyes, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ref_marcian": {
+"line": "REF",
+"prompt": "Portrait of an old Roman soldier emperor aged about 60: square weathered face, short grey hair, grey stubble, hard steady eyes, gold diadem, purple military cloak over a scale cuirass, plain dark background, cold side light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"door_burst": {
+"line": "L001",
+"prompt": "A heavy carved wooden door bursting inward toward the camera, splinters and dust flying, three Hunnic guards in fur and leather behind it lit by white winter daylight, seen from inside a dark timber bedroom. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The door bursts open toward the camera, splinters fly, guards rush in"
+},
+"hall_snow": {
+"line": "L002",
+"prompt": "A great royal hall of carved and polished wooden planks and round log towers on the flat Hungarian plain in melting snow, late morning, felt tents behind it, two Hunnic guards standing too still at its closed door, horses tied by a rail, thin smoke, wide shot. Steppe nomad architecture, plain low roof, no crossed gable beams, no dragon heads. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Smoke drifts, a horse shifts its weight, snow drips from the roof, slow push in to the closed door",
+"remake": 1
+},
+"guards_wait": {
+"line": "L002",
+"prompt": "Close-up of two Hunnic guards in fur-rimmed iron helmets looking sideways at each other in cold daylight, worried, a carved wooden door out of focus behind them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"feast_floor": {
+"line": "L003",
+"prompt": "Morning after a feast in a timber hall: overturned gold goblets, spilled wine, wilted flowers and bones on a wooden floor, one low beam of cold light, no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"fist_door": {
+"line": "L003",
+"prompt": "Close-up from the side, a big fist in a leather cuff knocking hard on a dark carved wooden door, dust jumping in the light, a narrow crack of darkness between two planks right in the centre of the picture. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The fist pounds the door three times, dust jumps out of the carvings"
+},
+"door_crack": {
+"line": "L003",
+"prompt": "Extreme close-up straight on of dark carved oak door planks filling the whole frame, one tall narrow almond-shaped gap between two planks exactly in the centre, warm candle glow and a piece of red silk visible deep inside the gap. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"bed_foot": {
+"line": "L004",
+"prompt": "A dark timber royal bedroom seen from the foot of a large curtained bed with red silk hangings, a man lying on his back under furs, face hidden in shadow, one broad hand hanging over the edge, a wide dark wine-red stain on the white linen pillow, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"hand_edge": {
+"line": "L004",
+"prompt": "Macro of a broad still hand hanging over the edge of a bed, plain cuff, no ring, white linen with a dark red stain behind it out of focus, cold window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"veil_bride": {
+"line": "L005",
+"prompt": "A young woman sitting on the floor beside a curtained bed, completely covered by a long blood-red silk veil, head bowed, seen from the side, dust in one beam of morning light, dark timber room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Her shoulders shake as she weeps under the red veil, dust floats in the light"
+},
+"veil_close": {
+"line": "L005",
+"prompt": "Close-up of a bowed head under a translucent blood-red silk veil, only the outline of a young woman's face, one tear stain spreading on the silk, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"t_cavalry": {
+"line": "T1",
+"prompt": "Hunnic horse archers pouring over a grassy hill toward the camera at sunset, dust, dozens of riders in fur and leather with short bows. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The riders pour over the hill toward the camera, dust rises, horses gallop at full speed"
+},
+"t_wall": {
+"line": "T1",
+"prompt": "A huge late Roman stone city wall with striped brick bands collapsing in an earthquake at night, towers cracking, dust clouds, tiny figures with torches. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The tower cracks and collapses, a wall of dust rolls toward the camera"
+},
+"t_gold": {
+"line": "T1",
+"prompt": "Macro of rough gold bars dropping onto an iron scale pan, sparks of light, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Gold bars drop onto the scale pan and it slams down"
+},
+"t_ring": {
+"line": "T1",
+"prompt": "Macro of a small open cedar box with a single gold ring on red silk, candle glint, a woman's fingers just letting go of the lid. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The lid opens and candlelight runs round the ring"
+},
+"t_whisper": {
+"line": "T1",
+"prompt": "Extreme close-up of a smooth pale man's mouth hidden behind a jewelled hand beside another man's ear at a dark dinner table, gold lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The jewelled hand closes in, the lamp flame trembles"
+},
+"t_bag": {
+"line": "T1",
+"prompt": "Macro of hands in the dark tying a heavy leather bag of coins under a brown travelling cloak, a gold coin showing at the mouth. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The hands pull the cord tight and the cloak closes over the bag"
+},
+"t_cup": {
+"line": "T1",
+"prompt": "A plain wooden cup being raised in a crowded firelit feast, gold goblets blurred around it, wine splashing over the rim. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The wooden cup is raised and wine splashes over the rim, slow motion"
+},
+"t_veil": {
+"line": "T1",
+"prompt": "A blood-red silk veil lifting away from the camera in slow motion in a dark timber room, candle flames behind it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The red veil lifts and floats up out of the frame"
+},
+"title_throne": {
+"line": "TITLE",
+"prompt": "From behind, the broad dark silhouette of a Hunnic king sitting on a plain carved wooden seat, facing a huge fire in a dark timber hall, a long blood-red veil lying on the steps, the lower third of the picture dark and empty. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The fire flares, embers rise, the red veil stirs on the steps, slow push in"
+},
+"ch_scale": {
+"line": "L007",
+"prompt": "An iron merchant's scale in a dark treasury, gold coins raining into the left pan, the right pan empty, shafts of light, dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Gold coins rain into the pan and it sinks, the empty pan rises"
+},
+"g_treasury": {
+"line": "L008",
+"prompt": "Looking down a tall vaulted late Roman treasury with golden mosaics, a waterfall of gold coins pouring down the middle from top to bottom, dark edges. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The gold coins pour down like a waterfall"
+},
+"g_river": {
+"line": "L008",
+"prompt": "Seen from high above at night, a wide dark river between forest banks, a glowing stream of gold coins flowing across it from top to bottom, mist at the edges. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"g_chest": {
+"line": "L008",
+"prompt": "Seen from above at night, a Hunnic camp of round felt tents, a stream of gold coins falling into one open wooden chest in the middle, torchlight, dark edges. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"gold_heap": {
+"line": "L009",
+"prompt": "A dark stone floor with a neat heap of gold coins and small gold bars at the left, the rest of the picture empty and dark, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"horde_ride": {
+"line": "L010",
+"prompt": "Low angle, Hunnic cavalry charging through a shallow river at dawn, water exploding under the hooves, a burning Balkan town far behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The cavalry charges through the river toward the camera, water explodes under the hooves"
+},
+"city_burn": {
+"line": "L010",
+"prompt": "A late Roman walled city in the Balkans at night, burning, its lights going out one by one, seen from a dark hill with a single rider in silhouette. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The fires spread and smoke rolls over the walls, the rider's horse shifts"
+},
+"bells_stop": {
+"line": "L010",
+"prompt": "A hanging bronze church bell in a broken stone tower, smoke outside, rope cut and swinging, late Roman town burning below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"jewel_monster": {
+"line": "L012",
+"prompt": "An exaggerated legend: a giant barbarian king covered in heavy gold, jewels and skulls on a towering golden throne, theatrical red light, like an old nightmare painting. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"tablet_hand": {
+"line": "L012",
+"prompt": "Macro of a man's hand pressing a bronze stylus into a dark wax writing tablet by lamplight, a blue cloak edge, blurred feast behind, no readable marks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The stylus moves slowly across the wax, the lamp flickers"
+},
+"priscus_door": {
+"line": "L012",
+"prompt": "The man from the reference image, same face, in a blue cloak, standing small at the threshold of a great timber hall, looking up at the polished beams, warm firelight inside, a clear blue summer evening and green grass outside, no snow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_priscus",
+"motion": null
+},
+"f_gate": {
+"line": "L013",
+"prompt": "Wide view of the inside of a tall polished-timber royal hall, carved pillars, two spear guards by an open door on the left, a long feast table begins and runs out of the picture to the right, torches, seen side-on at table height. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"f_singers": {
+"line": "L013",
+"prompt": "Side-on view at table height along a long feast table in a polished-timber hall: two old singers with a lyre and noble guests in fur and silk behind the table, torches, the table runs out of the picture left and right. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"f_plates": {
+"line": "L013",
+"prompt": "Side-on view at table height along a long feast table: many gold plates and silver goblets shining, hands of guests, torches behind, the table runs out of the picture left and right. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"f_cup": {
+"line": "L013",
+"prompt": "Side-on view at table height, the quiet end of a long feast table in a timber hall: one plain wooden cup and one plain wooden plate alone on bare wood, behind them a broad man in a plain dark coat sitting in shadow, his face not visible. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"priscus_table": {
+"line": "L014",
+"prompt": "The man from the reference image, same face, sitting at the far end of a feast table in the firelight, lips closed, his eyes fixed on something across the hall, a silver goblet untouched in front of him, medium close shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_priscus",
+"motion": null
+},
+"cup_macro": {
+"line": "L014",
+"prompt": "Macro of a plain turned wooden cup standing between two shining gold goblets on a dark table, firelight, shallow focus on the wooden cup. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"attila_plain": {
+"line": "L015",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, in a plain clean dark coat, sitting on a wooden couch above his feasting guests, not smiling, medium shot, firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": "He watches without a smile, firelight moves over his face, slow push in"
+},
+"jester": {
+"line": "L015",
+"prompt": "A feast in a timber hall: guests in fur and silk roar with laughter around a jester in ragged motley, seen from behind the still, broad dark shape of the king who does not move. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The guests rock with laughter, the dark figure in front stays completely still"
+},
+"son_head": {
+"line": "L015",
+"prompt": "From behind, a broad man in a plain dark coat gently rests his big hand on the head of a small boy with dark hair who stands beside his seat, warm firelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The hand strokes the boy's hair once and rests, firelight flickers"
+},
+"oracle": {
+"line": "L016",
+"prompt": "An old steppe prophet in furs bends over cracked sheep bones in a glowing fire bowl, smoke curling upward, dark tent. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Smoke curls up from the cracking bones, the old man leans closer"
+},
+"boy_shadow": {
+"line": "L016",
+"prompt": "The shadow of a small boy on a felt tent wall growing into the shadow of a crowned man, firelight, smoke. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"knife_plate": {
+"line": "L018",
+"prompt": "Macro of a polished gold plate on a dark table, the reflection of a dagger blade sliding across it, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The reflection of a blade slides slowly across the gold plate"
+},
+"ch_riders": {
+"line": "L019",
+"prompt": "Seen from high above, a small party of riders with pack horses crossing a wide steppe of tall yellow grass in a line at dusk, long shadows, large empty dark area at the bottom. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The riders move slowly along the path, grass ripples in waves, slow drift"
+},
+"priscus_ride": {
+"line": "L019",
+"prompt": "The man from the reference image, same face, in a blue travelling cloak riding a brown horse in tall grass, looking around with curiosity, other riders behind him out of focus, evening light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_priscus",
+"motion": null
+},
+"city_gate": {
+"line": "L020",
+"prompt": "A lone Hunnic rider in furs passes under a gigantic late Roman city gate with golden doors and striped stone walls, Constantinople, morning haze, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The rider passes slowly under the golden gate, banners move, pigeons fly up"
+},
+"gold_ceiling": {
+"line": "L021",
+"prompt": "Looking straight up at a glittering gold mosaic ceiling in a late Roman palace, hanging lamps, light rippling over the gold. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Lamplight ripples across the gold mosaic, slow rotation of the view"
+},
+"edeco_stare": {
+"line": "L021",
+"prompt": "The man from the reference image, same face, without his helmet, long dark hair, looking up in wonder at golden light that shines on his face, marble columns behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_edeco",
+"motion": null
+},
+"jewel_hand": {
+"line": "L021",
+"prompt": "A jewelled pale hand resting on a purple curtain at a palace doorway, a white silk sleeve, the watcher's face hidden in shadow, golden hall beyond. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The jewelled hand slowly draws the curtain aside"
+},
+"dinner_three": {
+"line": "L022",
+"prompt": "A private late Roman dinner at night with exactly the three men from the reference images, same faces: on the left the smooth pale official with short black hair in a dark red cloak, on the right the Hunnic warrior with a long black moustache in dark leather, between them the balding interpreter with a short grey beard in a plain green tunic. They sit around a small table with one lamp and silver cups, lips closed, seen through a dark doorway. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_chrys + ref_interp + ref_edeco",
+"motion": "The lamp flame wavers, the pale man pours wine, slow push through the doorway",
+"remake": 1
+},
+"chrys_lean": {
+"line": "L023",
+"prompt": "The man from the reference image, same face, leaning over a small lamp-lit marble table toward the camera, smiling softly, lips closed, rings glinting, behind him a dark late Roman palace room in Constantinople with marble columns, gold mosaic and a purple curtain, no tent. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_chrys",
+"motion": "He leans closer into the lamplight, his smile fades to a cold stare"
+},
+"two_cups": {
+"line": "L023",
+"prompt": "Two silver wine cups and one oil lamp on a small dark table, two men's hands very close to each other, nothing else visible. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"door_guard": {
+"line": "L024",
+"prompt": "The man from the reference image, same face, in helmet and armour standing guard alone at night before a dark carved wooden door, torch on the wall, his hand on his sword. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_edeco",
+"motion": null
+},
+"knife_bread": {
+"line": "L025",
+"prompt": "A pale jewelled hand lays a small dagger on a dark table beside a loaf of bread, one lamp, deep shadows. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The jewelled hand slowly lays the dagger beside the bread and draws back"
+},
+"chrys_cold": {
+"line": "L025",
+"prompt": "The man from the reference image, same face, extreme close-up, half the face in black shadow, lips closed, cold unblinking eyes, a tiny lamp reflected in each eye. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_chrys",
+"motion": null
+},
+"hero_night": {
+"line": "%shock",
+"prompt": "A lone Hunnic rider seen from behind on a hill at night above the vast lamplit walls and harbour of late Roman Constantinople, storm clouds, distant lightning. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Clouds roll, lightning glows far away, the rider's cloak moves, slow push in"
+},
+"purses": {
+"line": "L027",
+"prompt": "A heap of gold coins on a dark table divided into a row of eight small leather purses, one large leather bag beside them, lamp light, seen from above. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Hands push gold coins into small leather purses"
+},
+"envoys_bags": {
+"line": "L028",
+"prompt": "A line of nervous returning envoys emptying their saddlebags onto a rug before a broad seated man seen only from behind, coins and silks spilling, tent light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The envoys turn out their saddlebags one after another, coins and silk spill on the rug"
+},
+"attila_count": {
+"line": "L028",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, holding up one single gold coin between two fingers and studying it, his face half lit, dark tent. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"emperor_seal": {
+"line": "L029",
+"prompt": "A hand with a purple sleeve and heavy rings presses a gold signet into dark red wax on a rolled parchment, macro, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The ring presses into the wax and lifts away, light glints"
+},
+"riders_grass": {
+"line": "L030",
+"prompt": "A party of late Roman and Hunnic riders in tall grass at golden hour, one man in a blue cloak in the middle smiling at the view while the two men beside him exchange a dark look. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The riders move through the tall grass, the two men glance at each other"
+},
+"camp_fires": {
+"line": "L031",
+"prompt": "Hundreds of small campfires on a dark steppe plain at night, one round tent glowing from inside in the middle, stars. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"tent_wait": {
+"line": "~wait",
+"prompt": "Five late Roman riders waiting on horseback in the wind outside one huge closed felt tent on the steppe, grey evening, long silence, wide shot from behind them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Their cloaks and the tent canvas move in the wind, horses shift, nobody comes out"
+},
+"ch_tent": {
+"line": "L032",
+"prompt": "The wall of a huge felt tent lit from inside at night, the giant still shadow of a broad seated man on it, guards standing small outside, dark empty ground below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The lamp inside flickers, the giant shadow stays completely still, canvas breathes in the wind"
+},
+"attila_rage": {
+"line": "L033",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, standing up suddenly out of the dark, jaw clenched, lips pressed shut, burning eyes, the lamp flaring beside him, low angle, dark tent. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": "He rises into the light, the lamp flares, his eyes burn, his mouth stays closed"
+},
+"interp_fear": {
+"line": "L033",
+"prompt": "The man from the reference image, same face, in a green tunic, close-up, sweat on his face, wide frightened eyes, lips pressed together, a dark tent behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": null
+},
+"stake_birds": {
+"line": "L033",
+"prompt": "A row of tall empty sharpened wooden stakes on a bare hill at dusk, black crows circling and sitting on them, no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The crows take off and circle over the empty stakes"
+},
+"edeco_kneel": {
+"line": "L034",
+"prompt": "The man from the reference image, same face, long black moustache, helmet off, kneeling on one knee on a rug before a broad seated man in a plain fur coat seen only from behind, a small open clay oil lamp with a bare flame, no glass anywhere on the ground between them, dark felt tent, a confession. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_edeco",
+"motion": "He bows his head slowly, the lamp flickers"
+},
+"hero_two": {
+"line": "%betray",
+"prompt": "Exactly two men, nobody else, in a huge dark felt tent at night. On the left the warrior from the second reference image, helmet off, kneeling with bowed head. On the right the king from the first reference image in his plain dark brown fur-edged coat, no crown and no jewels, seated on a low wooden seat, watching him. Seen from far away between tent poles, a small open clay oil lamp with a bare flame, no glass anywhere, on the ground between them, golden smoke in the light, strong rim light on both. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila + ref_edeco",
+"motion": null,
+"remake": 1
+},
+"veil_fold": {
+"line": "L036",
+"prompt": "Heavy folds of blood-red silk filling the whole frame, lit from the side, deep shadows between three large folds. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"market_shut": {
+"line": "L037",
+"prompt": "An empty steppe market at dusk: slaves' chains, saddles and bales covered with cloth, a Hunnic guard with crossed arms in front, a single basket of bread left open. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"interp_leave": {
+"line": "L037",
+"prompt": "From behind, a man in a brown cloak rides away alone across the steppe toward the sunset while Hunnic guards on foot watch him go, wide shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The rider moves away toward the sunset, the guards stand still and watch"
+},
+"trap_grass": {
+"line": "L037",
+"prompt": "Macro of an old iron spring trap hidden in tall grass with one gold coin lying in the middle of it, evening light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"bag_cut": {
+"line": "L039",
+"prompt": "One single bulging old brown leather bag tied with a cord, a few gold coins visible at its mouth, hanging from the cord, centred, the whole bag visible, plain flat light grey background, studio light, no shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"w_road": {
+"line": "L039",
+"prompt": "A straight Roman stone road leaving a great walled city at sunrise, seen from horse height, empty, the middle of the picture calm. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"w_river": {
+"line": "L039",
+"prompt": "A wide grey river crossing seen from a wooden log boat at midday, reeds and mist, empty, the middle of the picture calm. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"w_steppe": {
+"line": "L039",
+"prompt": "An endless steppe with a far Hunnic tent camp under a dark red evening sky, seen from horse height, empty, the middle of the picture calm. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"b_flap": {
+"line": "L040",
+"prompt": "From inside a dark felt tent, the heavy tent flap falls shut behind the man from the reference image, same balding head and grey beard, brown cloak over a green tunic, and his teenage son with light brown hair in a beige tunic, the last strip of daylight narrowing behind them, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": "The heavy flap falls shut and the strip of daylight disappears",
+"remake": 1
+},
+"b_knot": {
+"line": "L040",
+"prompt": "Macro of a knife point cutting the cord of a bulging leather bag, rough warrior hands, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"b_spill": {
+"line": "L040",
+"prompt": "Low macro at rug level, a torrent of gold coins pours out of a leather bag onto a dark patterned rug toward the camera, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Gold coins pour out onto the rug and roll toward the camera"
+},
+"b_shadow": {
+"line": "L041",
+"prompt": "The large calm shadow of a seated broad man on a felt tent wall, gold coins glinting on the rug below. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"b_coin": {
+"line": "L041",
+"prompt": "Extreme macro of one gold coin spinning on its edge on a dark rug, lamp light, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The coin spins slower and slower and falls flat"
+},
+"b_throat": {
+"line": "L042",
+"prompt": "The man from the reference image, same face, extreme close-up of his throat and lower face, sweat running down, lips closed, collar of a green tunic, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": null
+},
+"b_son": {
+"line": "L042",
+"prompt": "Close-up of a teenage late Roman boy with light brown hair in a plain beige tunic looking up, worried, at his father beside him, the man from the reference image, same face, plain dark green tunic and brown cloak, warm lamp light, dark felt tent, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": null,
+"remake": 1
+},
+"b_silence": {
+"line": "~silence",
+"prompt": "Wide shot inside a dark felt tent: a pile of gold coins on a rug in the lamplight; on one side the man from the reference image, same balding head and grey beard, green tunic and brown cloak, stands close together with his frightened teenage son with light brown hair in a beige tunic; on the other side the dark seated shape of a king, nobody moves, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": "The lamp flame trembles, smoke drifts, nobody moves",
+"remake": 1
+},
+"b_rise": {
+"line": "L043",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, plain dark brown wool coat with fur edge, risen to his feet behind a small open clay oil lamp with a bare flame, no glass anywhere, towering, mouth closed, furious eyes looking down into the camera, the whole dark felt tent behind him, very low angle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"b_eyes": {
+"line": "L043",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, extreme close-up of the eyes only, firelight burning in them, sweat on the brow, black shadows. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"b_fist": {
+"line": "L043",
+"prompt": "Macro of a broad fist closing around gold coins on a rug, coins squeezing out between the fingers, lamp light, a fallen wooden cup beside it. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"b_shadows": {
+"line": "L044",
+"prompt": "Only shadows on a lamplit felt tent wall: the shadow of a tall man in a cloak, and beside it the smaller shadow of a slim teenage boy with short hair in a short tunic, and one long straight thin shadow of a sword falling between them. No women. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The thin straight shadow lowers slowly between the two shadows, the lamp flickers",
+"remake": 1
+},
+"b_knees": {
+"line": "L045",
+"prompt": "From behind, a man in a green tunic sinks to his knees on a rug covered with gold coins, his hands covering his face, dark tent, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "He sinks to his knees and covers his face"
+},
+"b_hand": {
+"line": "L045",
+"prompt": "Close-up from behind: the hand of a teenage boy rests on the shoulder of his kneeling father, the man from the reference image in his plain dark green wool tunic, his bowed balding head seen from behind, one oil lamp, dark felt tent. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": null,
+"remake": 1
+},
+"throne_bag": {
+"line": "L046",
+"prompt": "A golden late Roman throne room with marble floor: a lone envoy in a fur-lined coat stands with an empty leather bag hanging from a cord round his neck, facing a distant emperor on a throne between guards, wide symmetrical shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "He walks slowly forward, the empty bag swings on his chest, courtiers turn their heads"
+},
+"bag_neck": {
+"line": "L046",
+"prompt": "The man from the reference image, same face, with an empty old leather bag hanging on a cord round his neck, standing in a golden palace, calm and proud, lips closed, medium close shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_orestes",
+"motion": null
+},
+"emperor_face": {
+"line": "L046",
+"prompt": "The man from the reference image, same face, on his throne, close-up, shocked and ashamed, lips closed, pearls trembling at his temples, gold light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_theo",
+"motion": "His eyes drop slowly in shame, the pearls tremble"
+},
+"emperor_rings": {
+"line": "L047",
+"prompt": "Macro of an emperor's ringed hands gripping the golden arms of a throne, knuckles white, purple sleeves. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"attila_seat": {
+"line": "L048",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, sitting on a plain carved wooden seat facing the camera straight on, symmetrical, lips closed, still as stone, two torches, dark timber hall, medium wide shot. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"emperor_listen": {
+"line": "L048",
+"prompt": "The man from the reference image, same face, seen small and alone on a huge golden throne from high above, courtiers in shadow all around him looking at him, marble floor. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_theo",
+"motion": null
+},
+"attila_close": {
+"line": "L048",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, close-up, one side lit by fire and one side cold blue, lips closed, the smallest hint of contempt in his eyes. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"chain_crown": {
+"line": "L049",
+"prompt": "A golden late Roman imperial diadem with pearls lying on a marble floor, fastened to a heavy iron slave chain, one hard beam of light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"emperor_kneel": {
+"line": "L049",
+"prompt": "The reflection in a polished marble floor of an emperor on his throne, upside down, a drop of water breaking the reflection into rings. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Rings spread through the reflection and break it apart"
+},
+"bag_two": {
+"line": "L050",
+"prompt": "Two leather bags of gold side by side on a dark rug, a broad hand resting on the second one, lamp light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"boy_runs": {
+"line": "L050",
+"prompt": "A teenage boy with light brown hair in a plain beige tunic, seen from behind, runs across a sunlit steppe camp into the open arms of his father, the man from the reference image, same balding head and grey beard, green tunic, felt tents and dust. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_interp",
+"motion": "The boy runs into his father's arms and they hold each other",
+"remake": 1
+},
+"bag_empty": {
+"line": "L052",
+"prompt": "One plain old brown leather drawstring pouch, empty and sagging, hanging still from an iron hook on a stone pillar in a huge dark golden late Roman throne hall at night, one shaft of moonlight. A simple ancient money bag with a rope, no buckles, no pockets, no strap, not a modern satchel. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The empty bag turns slowly in the moonlight",
+"remake": 1
+},
+"ch_ring": {
+"line": "L053",
+"prompt": "Macro of a gold ring standing in an open cedar jewel box lined with red silk, dark empty space below and around it, candle flames behind out of focus. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The ring turns slowly, candle light runs around the gold"
+},
+"honoria_window": {
+"line": "L054",
+"prompt": "The woman from the reference image, same face, standing at a tall barred marble window in a palace in Ravenna at dusk, holding a small gold ring, looking out, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_honoria",
+"motion": "She turns the ring in her fingers and looks out, the curtain moves"
+},
+"honoria_push": {
+"line": "L054",
+"prompt": "A late Roman princess in purple seen from behind, led by two stern court ladies toward an old bald senator waiting in a marble hall, she leans back against their hands. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ring_big": {
+"line": "L056",
+"prompt": "Extreme close-up of a plain gold ring standing upright and seen exactly from the front, a perfect large circle in the centre of the picture, black background all around, through the empty ring only darkness. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"attila_ring": {
+"line": "L055",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, holding a tiny gold ring up to the firelight between finger and thumb, one eyebrow raised, lips closed, close-up. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"army_dawn": {
+"line": "L056",
+"prompt": "An enormous Hunnic army on a foggy plain at dawn, thousands of riders in silhouette under dragon-tail windsock standards, red sun behind them, central composition. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The army moves forward through the fog, standards ripple, horses breathe steam"
+},
+"shieldwall": {
+"line": "L056",
+"prompt": "Late Roman and Gothic soldiers with round and oval painted shields crash into charging Hunnic riders, mud, spears, dust, low angle in the middle of the line, no blood. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The charge crashes into the shields, dust and mud fly, spears shake"
+},
+"field_after": {
+"line": "L056",
+"prompt": "A vast battlefield in France at red dusk, broken spears and round shields in trampled grass, a riderless horse, crows, no bodies visible. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The riderless horse walks slowly through the grass, smoke drifts"
+},
+"pope_meets": {
+"line": "L057",
+"prompt": "A small old bishop in white robes on a grey mule with two monks faces an immense Hunnic army across a shallow river in northern Italy, very wide shot, hazy sun. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The mule walks slowly forward, the army's standards move in the wind"
+},
+"hunger_camp": {
+"line": "L057",
+"prompt": "A Hunnic camp in hot summer haze: sick exhausted warriors lying in the shade of wagons, empty cooking pots, thin horses. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"marcian_stop": {
+"line": "L058",
+"prompt": "The man from the reference image, same face, in a marble hall, pushing a chest of gold shut with one hand, looking at the camera, lips closed, hard cold light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_marcian",
+"motion": "He pushes the lid of the gold chest shut"
+},
+"scale_crash": {
+"line": "L058",
+"prompt": "An iron scale crashing down on a stone floor, the last gold coins flying off its empty pan, dark treasury. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The scale falls and crashes on the stone, coins fly"
+},
+"ch_wedding": {
+"line": "L061",
+"prompt": "A blood-red silk wedding veil carried by the wind through a firelit night feast, petals and sparks in the air, wooden hall behind, dark empty lower third. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The red veil floats through the night, petals and sparks swirl"
+},
+"ildico_look": {
+"line": "L061",
+"prompt": "A wedding feast at night in a timber hall. The young woman from the first reference image, same face, under a sheer red wedding veil at the feast table, sharp and brightly lit, eyes lowered, lips closed, candles. Beside her, slightly out of focus, sits the king from the second reference image, same face, plain dark fur-edged coat, looking at her. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_ildico + ref_attila",
+"motion": null
+},
+"ildico_braid": {
+"line": "L062",
+"prompt": "Side view close-up of a young bride's golden-brown braid under a red veil, her eyes lowered, her hands tightly folded, candlelight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "She lowers her eyes further, her fingers tighten, the veil moves softly"
+},
+"burnt_village": {
+"line": "L062",
+"prompt": "The burnt remains of a small Germanic timber village at grey dawn, one red cloth caught on a black post, no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"feast_wild": {
+"line": "L063",
+"prompt": "A wild wedding feast in a great timber hall at night, warriors dancing and drinking around a fire, seen from the king's table over a wooden cup. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Warriors dance and drink around the fire, sparks fly up"
+},
+"cup_fill": {
+"line": "L063",
+"prompt": "Macro of dark red wine being poured into a plain wooden cup until it overflows, firelight, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The wine rises and runs over the rim of the wooden cup"
+},
+"wine_top": {
+"line": "L063",
+"prompt": "Looking straight down into a round wooden cup filled with dark red wine, the wine surface a perfect circle in the centre of the picture, dark wooden table around it, a small firelight reflection. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"bed_night": {
+"line": "L063",
+"prompt": "A dark timber bedroom at night, red silk bed curtains, a broad man lying on his back asleep in deep shadow, one last candle burning down, seen from above the foot of the bed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"door_night": {
+"line": "~door",
+"prompt": "A closed carved wooden bedroom door at the end of a timber corridor at night, one dying torch on the wall, petals on the floor, nobody there, symmetrical. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"cup_spill": {
+"line": "L064",
+"prompt": "A plain wooden cup lying on its side on dark floorboards, a pool of dark red wine spreading toward the camera, cold morning light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The red wine spreads slowly over the boards toward the camera"
+},
+"ch_scales": {
+"line": "L066",
+"prompt": "Three old iron scales standing in a row on a long dark table, all empty, one hard beam of light from above, dark empty lower third. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The three scales sway and settle, dust falls through the light"
+},
+"page_lamp": {
+"line": "L066",
+"prompt": "A late Roman chronicler's desk at night: a hand turns a large parchment page by an oil lamp, ink pot and quill, no readable writing. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The page turns slowly, the lamp flickers"
+},
+"chron_desk": {
+"line": "L067",
+"prompt": "An old late Roman official with a short white beard and dark robe sits writing at a desk by one oil lamp, lips closed, cold eyes on the page, a long red silk curtain behind him. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"veil_knife": {
+"line": "L067",
+"prompt": "The dark silhouette of a woman behind a blood-red silk curtain lit from behind, a slim blade in her raised hand, seen only as a shadow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The silhouette moves slowly behind the red silk, the cloth ripples"
+},
+"blade_macro": {
+"line": "L067",
+"prompt": "Macro of a slim steel dagger lying on folded red silk, a single dark drop at its tip, one candle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"door_men": {
+"line": "L068",
+"prompt": "Seen from inside a dark bedroom, four Hunnic warriors with long black hair and fur-trimmed iron helmets stand in a broken wooden doorway staring in, white daylight behind them, faces frozen in shock, lips closed. No knitted caps. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null,
+"remake": 1
+},
+"cut_hair": {
+"line": "L069",
+"prompt": "Mourning Hunnic warriors kneeling in a circle in the snow, cutting off locks of their own long hair with knives, faces streaked with ash and dark red lines, grey light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "They cut locks of their hair, hair falls on the snow, heads bow"
+},
+"bride_alone": {
+"line": "L069",
+"prompt": "A veiled bride in red sits alone and untouched in the middle of a timber hall while a wide circle of armed warriors stands around her at a distance, seen from above. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"const_night": {
+"line": "L070",
+"prompt": "The great land walls of Constantinople at night with towers and torches, a dark sea behind, cold blue light with small gold lights. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Torches flicker along the walls, clouds move fast over the towers"
+},
+"erased_page": {
+"line": "L071",
+"prompt": "Macro of an old parchment page being scraped with a small knife, brown ink dust, a faint older line of writing glowing underneath, unreadable marks. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The knife scrapes the parchment and a faint older line glows through"
+},
+"marcian_shadow": {
+"line": "L071",
+"prompt": "The man from the reference image, same face, standing half hidden behind a marble column at night, one eye in the light, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_marcian",
+"motion": null
+},
+"marcian_sleep": {
+"line": "L073",
+"prompt": "An old grey-haired emperor's hand lying open on a purple blanket, blue moonlight, a dream-like mist rising from it into the shape of a great curved bow. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Blue mist rises slowly above the sleeping hand"
+},
+"bow_snap": {
+"line": "L073",
+"prompt": "A great Hunnic composite bow snapping in the middle in cold blue light, splinters and string whipping, black background. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The bow bends, snaps in the middle, splinters fly, slow motion"
+},
+"bed_alone": {
+"line": "L074",
+"prompt": "An empty bed with red curtains and a dark stain on the pillow, one narrow beam of light on it, everything else black. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"attila_sleep": {
+"line": "L075",
+"prompt": "The man from the reference image, same face and thin grey-flecked beard, asleep on his back on a fur-covered bed, eyes closed, mouth closed, a thin dark line under one nostril, candlelight, side view, dark room. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_attila",
+"motion": null
+},
+"drip": {
+"line": "L075",
+"prompt": "Extreme macro of one dark red drop falling onto white linen, the stain spreading, cold light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The drop falls and the stain spreads through the linen"
+},
+"cups_row": {
+"line": "L076",
+"prompt": "A long row of empty plain wooden cups lying and standing on a dark table, red wine stains, stretching into the distance, one lamp. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"riders_gather": {
+"line": "L078",
+"prompt": "Dozens of Hunnic riders gather silently at dusk outside a tall silk tent on the plain, torches, seen from behind. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Riders arrive and gather, torches flicker, horses lower their heads"
+},
+"ch_funeral": {
+"line": "L079",
+"prompt": "Seen from high above at dusk, a ring of Hunnic horsemen galloping in a circle around a pale silk tent on a dark plain, torches leave trails of light, dark empty lower third. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The horsemen gallop in a circle around the tent, torches trail light"
+},
+"silk_tent": {
+"line": "L079",
+"prompt": "Inside a pale silk tent on the steppe, a body lies in state far away under a golden cloth among candles, shadows of galloping riders passing on the silk walls. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The shadows of riders pass across the silk walls, candles flicker"
+},
+"dirge_face": {
+"line": "L080",
+"prompt": "Two old Hunnic warriors with ash and tear streaks on scarred faces sit still on horseback in firelight, lips closed, looking into the flames, sparks rising. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"dirge_fire": {
+"line": "L080",
+"prompt": "A huge funeral bonfire at night on the steppe with black silhouettes of riders in front of it, sparks rising into the stars. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"hero_grief": {
+"line": "%grief",
+"prompt": "A single riderless horse with a plain saddle stands beside a dying fire on an endless plain at blue dawn, one red veil caught on the saddle. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Smoke drifts, the horse lowers its head, the red veil moves"
+},
+"whisper_men": {
+"line": "L081",
+"prompt": "Two Hunnic nobles whispering behind a hand at the edge of a firelit funeral crowd, other faces turning toward them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "One man whispers behind his hand, heads turn toward them"
+},
+"c_iron": {
+"line": "L082",
+"prompt": "Looking straight down into a deep earth grave at night by torchlight, one massive closed black iron coffin exactly in the centre filling half the picture. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"c_silver": {
+"line": "L082",
+"prompt": "Looking straight down at a shining silver coffin exactly in the centre, lying inside an open black iron coffin, torchlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"c_gold": {
+"line": "L082",
+"prompt": "Looking straight down at a glowing solid gold coffin exactly in the centre, lying inside an open silver coffin, torchlight. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"diggers": {
+"line": "L082",
+"prompt": "Four gravediggers with wooden spades walking back from the plain at night, a line of dark archers waiting on the ridge above them, torches, no blood. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The diggers walk, the archers on the ridge raise their bows"
+},
+"grass_grave": {
+"line": "L082",
+"prompt": "An endless empty grass plain under a full moon, wind in the grass, no marker and no people. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Wind moves through the endless grass in waves"
+},
+"sons_fight": {
+"line": "L083",
+"prompt": "Three young Hunnic princes with drawn swords face each other over a map on a table in a dark tent, one torch, the table cracking between them. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "They circle the table with drawn swords, the torch flares"
+},
+"empire_dust": {
+"line": "L083",
+"prompt": "A carved wooden throne on a windy plain crumbling into dust and blowing away, red evening sky. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The throne crumbles into dust and blows away in the wind"
+},
+"ch_crown": {
+"line": "L085",
+"prompt": "A small golden crown lying on cold marble steps in an empty late Roman throne hall in Ravenna, dust in one beam of light, dark empty lower third. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Dust drifts through the beam of light, slow push toward the small crown"
+},
+"boy_throne": {
+"line": "L086",
+"prompt": "A slim boy of about fifteen in an oversized purple robe and golden crown sits on a huge marble throne in Ravenna, his father in armour standing behind him, seen from far away. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The boy shifts nervously on the huge throne, the father's hand rests on the seat"
+},
+"odoacer_take": {
+"line": "L087",
+"prompt": "A tall bearded soldier-king in iron helmet and fur cloak lifts a golden crown away from the bowed head of a boy in purple, marble hall, side view, solemn. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "He slowly lifts the crown away from the boy's bowed head"
+},
+"crown_float": {
+"line": "%end",
+"prompt": "Macro of a golden crown held in a rough armoured hand against black, light sliding along the gold. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The armoured hand turns the crown slowly, light slides along the gold"
+},
+"helmet_boy": {
+"line": "L088",
+"prompt": "An iron segmented Hunnic helmet with a fur rim hanging on a wooden peg in a tent, a boy's hand reaching up to take it down, warm light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The boy's hand lifts the helmet down from the peg"
+},
+"odoacer_face": {
+"line": "L088",
+"prompt": "Portrait of the soldier-king from the reference image, exactly the same man with the same long brown beard, the same plain rounded iron helmet with cheek guards and the same thick fur cloak over scale armour. Now he faces the camera, head and shoulders, hard eyes, lips closed, dark marble palace hall behind him, cold window light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_odoacer",
+"motion": null
+},
+"wine_answer": {
+"line": "L091",
+"prompt": "A plain wooden cup standing alone on a dark table, one last red drop running down its side, one hard beam of light. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "The last drop of wine runs slowly down the side of the cup"
+},
+"chrys_end": {
+"line": "L091",
+"prompt": "The man from the reference image, same face, alone in a dark golden palace corridor at night, holding a lamp, looking back over his shoulder, lips closed. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": "ref_chrys",
+"motion": null
+},
+"tease_boudica": {
+"line": "L093",
+"prompt": "A tall woman warrior with wild red hair in a torn blue-green cloak seen from behind on a hill, a Roman town burning below at night. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": "Her cloak and hair blow in the wind, the town burns below, sparks rise"
+},
+"hall_bg": {
+"line": "FACE",
+"prompt": "The empty inside of a dark carved timber royal hall at night, a low fire glowing far back on the left, hanging red silk, felt rugs and wooden pillars, no people, eye level, calm and dark in the centre. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"veil_floor": {
+"line": "END",
+"prompt": "A long blood-red silk veil lying on dark wooden floorboards, a few gold coins on it, soft low light, wide, calm. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"ref": null,
+"motion": null
+},
+"ai_romulus": {
+"line": "L086",
+"motion": null,
+"ref": null,
+"prompt": "Portrait of a boy of about fifteen, the last western Roman emperor, short brown hair, a golden late Roman diadem slightly too big for him, purple robe, sad proud eyes looking into the camera, lips closed, dark marble hall behind him, head and shoulders in the centre of the frame. Colour, 16:9 widescreen, cinematic photorealistic film still, dramatic light, steppe-dusk blue, blood-red silk and Byzantine gold palette, deep clean blacks, sharp detail, historically accurate around the year 450, late Roman and Hunnic clothing, no medieval plate armour, no Vikings, no modern objects, no text, no letters, no numbers, no watermark, no logo, picture fills the whole frame edge to edge.",
+"remake": 1
+}
+}
