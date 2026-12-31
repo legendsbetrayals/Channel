@@ -471,6 +471,19 @@ def Xfather(d, F):
         put(fr, photo(V + 'arch/ai_odoacer.jpg', 420, 470, .1, ''), 1440, 500, ramp(t, a, .25), 2); mono(fr, 'ODOACER', 1440, 830, 60, WH, ramp(t, a + .1, .25), 'c', 4); mono(fr, 'THE SOLDIER', 1440, 888, 38, Y, ramp(t, a + .2, .25), 'c', 3)
         if t > b: k = eback(ramp(t, b, .35)); mono(fr, '?', 960, 565, max(20, int(200 * k)), RED, 1, 'c', 0)
     return Ex(d, fn, [(.05, 'label:Edeco', 'paper_pin'), (a, 'label:Odoacer', 'paper_pin'), (a + .15, 'line', 'string'), (b, 'mark:?', 'thud')], bgp('helmet_boy'), .18)
+def Xprophet(d, F):
+    """the family line of the prophecy comes back: the empire falls as promised, then the boy falls too"""
+    a = F('fall') - .1; b = F('not') - .05; c_ = F('rescue') - .05
+    def fn(fr, t):
+        CT.kicker(fr, 'THE PROPHECY', W / 2, 84, t, 0); P0 = (W // 2, 340); N_ = [(430, 760), (960, 760), (1490, 760)]
+        for i, (x, y) in enumerate(N_): cv2.line(fr, P0, (x, y), (80, 110, 130), 5, cv2.LINE_AA)
+        put(fr, photo(V + 'arch/ai_attila.jpg', 250, 250, .1, ''), P0[0], P0[1], ramp(t, 0, .2), 0)
+        for i, (x, y) in enumerate(N_):
+            boy = i == 2; h = c_ + .1 if boy else a + i * .12; f = clamp((t - h) / .7); yy = y + 520 * f * f; c = (RED[::-1] if t > b else Y[::-1]) if boy else (132, 126, 118); sc = .74 if boy else 1.
+            if yy < H + 200: cv2.circle(fr, (x, int(yy - 60 * sc)), int(48 * sc), c, -1, cv2.LINE_AA); cv2.ellipse(fr, (x, int(yy + 92 * sc)), (int(92 * sc), int(96 * sc)), 0, 180, 360, c, -1, cv2.LINE_AA)
+        if t > a: mono(fr, 'THE FALL', 695, 985, 54, WH, ramp(t, a, .2), 'c', 4); tick(fr, 695, 770, ramp(t, a + .15, .3), s=2.)
+        if t > b: mono(fr, 'THE RESCUE', 1490, 985, 54, RED, ramp(t, b, .2), 'c', 4); cross(fr, 1490, 770, 70, ramp(t, c_ + .2, .3))
+    return Ex(d, fn, [(.05, 'names', 'string'), (a, 'mark:THE FALL', 'thud'), (b, 'mark:THE RESCUE', 'glow'), (c_ + .2, 'drop', 'stamp')], bgp('oracle'), .16)
 SC = {
  'L001': [(0, FA('L001', L, [('door', 1, 'THEY BROKE DOWN', 'the door', Y), ('dead', 1, 'THE GROOM WAS', 'dead', RED), ('crying', 1, 'THE BRIDE WAS', 'crying', Y)], 'red')), (6.05, M_('door_burst', st=.05, sfx='door'))],
  'L002': [(0, Mhome), ('early', P_('hall_snow', TG_(.84, 'EARLY 453 AD', .3), PLC("Attila's hall", 'Somewhere in what is now Hungary'), sfx='f_wind')), ("It's", P_('guards_wait', sfx='horse')), ('Attila', CARD('ai_attila', .35, 'KING OF THE HUNS', '', 'Attila', [('come', 'HE HAS NOT COME OUT')], AIC, cy=.05, col=RED))],
@@ -554,7 +567,7 @@ SC = {
  'L080': [(0, P_('dirge_face', SAY((0, 'He fell, ', 'not by wound of the foe,')), AV('THE FUNERAL SONG', 'AS JORDANES WROTE IT', 'ai_dirge'), focus=(.65, .35), sfx='fire_on')), ('nor', M_('dirge_fire', SAY((0, 'nor by ', 'treachery of friends.')), AV('THE FUNERAL SONG', 'AS JORDANES WROTE IT', 'ai_dirge'), sfx='fire_on'))],
  'L081': [(0, Kstat('Not by the ', 'treachery of friends', bg=bgp('dirge_fire'), dim=.30, size=122)), ('Perhaps', P_('whisper_men', BK('whispers', 'They had heard ', 'whispers'), sfx='walla')), ('You', D_('whisper_men', .56, .42, 1.8, BK('deny', "You don't ", 'deny a murder'), sfx='hush')), ('unless', D_('whisper_men', .22, .42, 1.8, BK('talking', 'Unless somebody ', 'is talking', off=-.3), sfx='hush'))],
  'L082': [(0, Scoffin), ('men', M_('diggers', sfx='dig')), ('so', P_('grass_grave', BK('ever', 'The grave: ', 'never found', off=-.3), sfx='f_wind', mv='dolly_out'))],
- 'L083': [(0, D_('boy_shadow', .72, .38, 1.5, BK('right', 'He was right about ', 'the fall'), sfx='fire_on')), ('His', M_('sons_fight', BK('fought', 'His sons ', 'fought'), sfx='sword')), ('subject', M_('empire_dust', sfx='blow')), ('Within', lambda d, F: Msons(d, F))],
+ 'L083': [(0, Xprophet), ('His', M_('sons_fight', BK('fought', 'His sons ', 'fought'), sfx='sword')), ('subject', M_('empire_dust', sfx='blow')), ('Within', lambda d, F: Msons(d, F))],
  'L084': [(0, FA('L084', L, [('survived', 1, 'HE SURVIVED', 'Rome and assassins', Y)], 'cold')), ('Then', FA('L084', RT, [('own', 1, 'TORN DOWN BY', 'his own sons', RED)], 'cold', PIC('empire_dust', 'tore'), [('tore', 'photo', 'paper_pin')]))],
  'L085': [(0, D_('bag_neck', .5, .35, 1.4, CHP('ai_orestes', 'ORESTES', 'THE SECRETARY'), sfx='hush')), ('with', D_('throne_bag', .37, .62, 2.0, BK('bag', 'The man with ', 'the bag'), sfx='rope'))],
  'L086': [(0, P_('ch_crown', TG_(.84, 'THE YEAR 475', .2), PLC('Ravenna', 'Italy'), sfx='pearl')), ('own', P_('boy_throne', BK('boy', 'His own ', 'boy'), sfx='horn')), ('That', CARD('ai_romulus', .3, 'ORESTES HAD A SON', 'Romulus ', 'Augustulus', [('last', 'THE LAST WESTERN EMPEROR')], 'AI PICTURE', cy=.3))],
