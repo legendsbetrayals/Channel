@@ -96,7 +96,7 @@ def lens(t0, col, seed, big, hold, snd, dark=.4):
         if u < 0 or u > hold + .6: return
         c, a = splat(seed, big); k = min(1, .45 + u / .07); g = 1 - ease(max(0, (u - hold) / .6)); z = 1.12 - .12 * eout(min(1, u / .10)); M = np.float32([[z, 0, W / 2 * (1 - z)], [0, z, H / 2 * (1 - z) + 22 * max(0, u - .1)]]); a = cv2.warpAffine(a, M, (W, H))[..., None] * k * g * .95; sh = np.clip(cv2.warpAffine(c, M, (W, H)).max(2, keepdims=True) / 150, dark, 1.25); fr[:] = fr * (1 - a) + c0 * sh * a
     return fn, [(t0, 'hero:' + snd, snd)], t0 - .01, t0 + hold + .62
-def frost(t0, t1):
+def frost(t0, t1, hole=None):
     """ice grows over the glass from the edges: feathers of frost, cold blue light"""
     yy, xx = np.mgrid[:H, :W].astype(np.float32); r = np.random.RandomState(12); m = np.zeros((H, W), np.uint8)
     def fern(x, y, a, L, k):
@@ -105,6 +105,8 @@ def frost(t0, t1):
             x2, y2 = x + 9 * math.cos(a), y + 9 * math.sin(a); cv2.line(m, (int(x * 8), int(y * 8)), (int(x2 * 8), int(y2 * 8)), int(150 + 105 * r.rand()), max(1, int(3 * (1 - i / n) * (.5 if k else 1)) + 1), cv2.LINE_AA, 3); x, y = x2, y2; a += r.normal(0, .035)
             if k < 2 and i > 1 and i % 2 == 0: [fern(x, y, a + s * r.uniform(.7, 1.0), (L - i * 9) * r.uniform(.28, .42), k + 1) for s in (-1, 1)]
     for _ in range(58): s = r.randint(4); q = r.rand(); x, y = ((q * W, -5), (q * W, H + 5), (-5, q * H), (W + 5, q * H))[s]; fern(x, y, math.atan2(H / 2 - y, W / 2 - x) + r.normal(0, .5), r.uniform(200, 480), 0)
+    if hole: m = (m * (1 - cv2.GaussianBlur((((xx / W - hole[0]) / hole[2]) ** 2 + ((yy / H - hole[1]) / hole[3]) ** 2 < 1).astype(np.float32), (0, 0), 24))).astype(np.uint8)      # the face stays free of ice
+    if hole: m[int(.02 * H):int(.24 * H), :int(.40 * W)] = (m[int(.02 * H):int(.24 * H), :int(.40 * W)] * .12).astype(np.uint8)      # nor the name chip
     f = m.astype(np.float32) / 255; hz = cv2.GaussianBlur(f, (0, 0), 14); D = np.maximum(np.abs(xx - W / 2) / (W / 2), np.abs(yy - H / 2) / (H / 2)) + cv2.resize(r.rand(14, 24).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC) * .16
     def fn(t, fr):
         if not t0 <= t <= t1: return

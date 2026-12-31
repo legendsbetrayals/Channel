@@ -126,7 +126,7 @@ fx(*FXS.liquid(at('L075', 'drowned') - .55, max(end_('L075'), s1('L075', 'drip')
 HE('L082', 'killed', rd(.65, 1.2), bd(5, 1.05), sh(24)); HE('L082', 'nobody', lambda t: FXS.lens(t, (30, 44, 62), 12, 1.1, .8, 'mud', .5))      # then earth over the lens
 HV('L083', 'apart', sh(26))
 HV('L087', 'crown', lambda t: FXS.gold(t), sh(16))
-HV('L091', 'coldest', rd(.3, .8)); fx(*FXS.frost(at('L091', 'coldest'), s1('L091', 'chrys_end')))
+HV('L091', 'coldest', rd(.3, .8)); fx(*FXS.frost(at('L091', 'coldest'), s1('L091', 'chrys_end'), (.545, .27, .15, .30)))
 embers(s0('L080', 'dirge_fire'), s1('L080', 'dirge_fire')); embers(s0('L083', 'empire_dust'), s1('L083', 'empire_dust')); embers(at('L093', 'burns') - .2, s1('L093', 'tease_boudica')); HV('L093', 'burns', rd(.45, .9))
 still_beat('L046')
 HV('L006', 'killed', rd(.45, .9), sh(14)); HV('L019', 'murder', rd(.45, .9), sh(16)); HV('L026', 'murder', rd(.5, 1.0), sl(1)); HV('L030', 'murderers', rd(.3, .8)); HV('L035', 'kill', rd(.35, .8))

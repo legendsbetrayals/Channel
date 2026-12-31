@@ -228,9 +228,21 @@ def cutbag():
     if not os.path.exists(p):
         im = cv2.imread(bgp('bag_cut')); h, w = im.shape[:2]; m = np.full((h, w), cv2.GC_BGD, np.uint8); m[int(.05 * h):int(.93 * h), int(.32 * w):int(.68 * w)] = cv2.GC_PR_BGD; bg = cv2.GaussianBlur(im, (0, 0), 3).astype(np.float32); ref = bg[:, int(.05 * w):int(.2 * w)].mean((0, 1)); d = np.abs(bg - ref).max(2); m[(d > 34) & (m == cv2.GC_PR_BGD)] = cv2.GC_PR_FGD; sm = cv2.resize(im, None, fx=.5, fy=.5); mm = cv2.resize(m, (sm.shape[1], sm.shape[0]), interpolation=cv2.INTER_NEAREST); cv2.grabCut(sm, mm, None, np.zeros((1, 65)), np.zeros((1, 65)), 5, cv2.GC_INIT_WITH_MASK); a = ((mm == 1) | (mm == 3)).astype(np.uint8) * 255; n, lb, st, _ = cv2.connectedComponentsWithStats(a); k = 1 + np.argmax(st[1:, 4]); a = (lb == k).astype(np.uint8) * 255; a = cv2.GaussianBlur(cv2.erode(cv2.resize(a, (w, h), interpolation=cv2.INTER_CUBIC), np.ones((5, 5))), (0, 0), 1.6); ys, xs = np.where(a > 40); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max(); cv2.imwrite(p, np.dstack([im, a])[y0:y1, x0:x1])
     return p
+def hangbag():
+    """the bag on two long cords that run out of the top of the frame, so it hangs right in front of the lens"""
+    p = V + 'arch/bag_hang.png'
+    if not os.path.exists(p):
+        b = cv2.imread(cutbag(), -1); k = 1000 / b.shape[0]; b = cv2.resize(b, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); w = b.shape[1] + 80; o = np.zeros((2400, w, 4), np.float32); r = np.random.RandomState(3); cx = w / 2
+        for x0, x1, th in ((cx - 34, cx - 60, 17), (cx + 30, cx + 66, 17)):
+            for y in range(0, 1690):
+                u = y / 1690; x = x0 + (x1 - x0) * u ** 2 + 3 * math.sin(y / 260); xs = np.arange(int(x) - th, int(x) + th + 1); q = (xs - x) / th; sh = np.sqrt(np.clip(1 - q * q, 0, 1)) * (.62 + .38 * np.sin((y + q * 26) / 7.5)); a = np.clip((1 - np.abs(q)) * 6, 0, 1)
+                for c, v in enumerate((52, 84, 116)): o[y, xs, c] = v * (.35 + .8 * sh)
+                o[y, xs, 3] = np.maximum(o[y, xs, 3], a * 255)
+        m = b[..., 3:] / 255.; q = o[1400:2400, 40:40 + b.shape[1]]; q[..., :3] = q[..., :3] * (1 - m) + b[..., :3] * m; q[..., 3:] = np.maximum(q[..., 3:], b[..., 3:]); cv2.imwrite(p, np.clip(o, 0, 255).astype(np.uint8))
+    return p
 def Sbag(d, F):
     """the bag of gold hangs in front of us while the whole road to Attila goes by behind it"""
-    s = F('son'); b = F('bag'); return SG.Carry(d, [bgp('w_road'), bgp('w_river'), bgp('w_steppe')], [d * .34, d * .68], cutbag(), [(0, .5, -.30, .52, 14), (.45, .5, .47, .56, -8), (d * .33, .46, .45, .58, 7), (d * .5, .52, .46, .60, -8), (d * .67, .48, .45, .62, 7), (d * .85, .5, .46, .68, -4), (d, .5, .47, .74, 2)], 'bag_road', [(.1, 'rope', 'rope'), (.5, 'coins', 'coins'), (d * .34, 'river', 'waves'), (d * .5, 'coins2', 'coins'), (d * .68, 'steppe', 'gallop'), (d * .9, 'heavy', 'wood_thud')], 'whoosh_soft', 1.0, (30, 120, 230))
+    return SG.Carry(d, [bgp('w_road'), bgp('w_river'), bgp('w_steppe')], [d * .34, d * .68], hangbag(), [(0, .69, -.75, 1.62, 5), (.5, .69, .19, 1.62, -4), (d * .2, .68, .17, 1.62, 3), (d * .36, .69, .18, 1.64, -3), (d * .52, .68, .17, 1.66, 3), (d * .68, .69, .18, 1.68, -3), (d * .85, .68, .17, 1.70, 2), (d, .685, .18, 1.74, -1)], 'bag_road', [(.1, 'rope', 'rope'), (.5, 'coins', 'coins'), (d * .34, 'river', 'waves'), (d * .5, 'coins2', 'coins'), (d * .68, 'steppe', 'gallop'), (d * .9, 'heavy', 'wood_thud')], 'whoosh_soft', 1.0, (30, 120, 230))
 class RingIn(SG.Through):
     def frame(s, t): fr = SG.Through.frame(s, t); return fr
 def Sring(d, F): b = min(d - .9, F('invaded') + .15); return RingIn(d, [bgp('ring_big'), bgp('army_dawn')], [(.25, b, .4975, .455, .222)], 'ring_war', [(.2, 'ring', 'pearl'), (max(.4, b - 1.3), 'pull', 'whoosh_soft'), (b - .35, 'horn', 'f_horn'), (b + .1, 'army', 'gallop')], 'glow', glow=(30, 130, 250))
@@ -335,10 +347,17 @@ def Mbalkan(d, F):
     def fn(o, t, S):
         for i, (ll, _) in enumerate(C_):
             x, y = S(ll)[0]; u = t - a - i * st; on = u < .15
-            g = np.zeros((H // 4, W // 4), np.float32); cv2.circle(g, (int(x / 4), int(y / 4)), 16 if on else 24, 1., -1); g = cv2.resize(cv2.GaussianBlur(g, (0, 0), 7), (W, H))[..., None]; o += g * (np.float32([90, 180, 230]) if on else np.float32([10, 60, 255]) * (.6 + .4 * math.sin(t * 19 + i * 2)) * math.exp(-max(0, u) * .5)) ; cv2.circle(o, (int(x), int(y)), 13, (120, 220, 255) if on else (16, 16, 20), -1, cv2.LINE_AA); cv2.circle(o, (int(x), int(y)), 14, (230, 230, 230) if on else (40, 50, 220), 3, cv2.LINE_AA); mono(o, C_[i][1], x + (-20 if i == 1 else 0), y - 34 if i != 1 else y + 62, 34, WH if on else (255, 205, 190), 1, 'c', 2)
+            g = np.zeros((H // 4, W // 4), np.float32); cv2.circle(g, (int(x / 4), int(y / 4)), 16 if on else 24, 1., -1); g = cv2.resize(cv2.GaussianBlur(g, (0, 0), 7), (W, H))[..., None]; o += g * (np.float32([90, 180, 230]) if on else np.float32([10, 60, 255]) * (.6 + .4 * math.sin(t * 19 + i * 2)) * math.exp(-max(0, u) * .5)) ; cv2.circle(o, (int(x), int(y)), 13, (120, 220, 255) if on else (16, 16, 20), -1, cv2.LINE_AA); cv2.circle(o, (int(x), int(y)), 14, (230, 230, 230) if on else (40, 50, 220), 3, cv2.LINE_AA); mono(o, C_[i][1], x + (0, -34, 0, 0, 34)[i], y + (-34, 12, 66, -34, 12)[i], 34, WH if on else (255, 205, 190), 1, 'crccl'[i], 2)
     return Map50(d, 'huns', [(0, 23.5, 44.2, 20, 5), (d, 24.6, 42.8, 14, 12)], {'HUN': .02}, labels=[LS('THE BALKANS', (21.4, 41.0), .15, kind='country', col='yellow'), dict(text='CONSTANTINOPLE', ll=CON, t=.2, kind='city', off=(-60, 90), col='yellow')], arrows=[dict(pts=[(21.2, 45.4), (21.9, 43.9), (23.2, 43.0), (24.6, 42.5), (26.8, 41.9), (28.0, 41.4)], t=.1, d=max(1., d - .6), col='red', w=30), dict(pts=[(25.5, 45.2), (27.0, 44.0), (27.6, 42.6)], t=.6, d=max(.9, d - 1.2), col='red', w=22)], ev=[(a + i * st + .15, 'city_falls', 'hit' if i % 2 else 'fire_on') for i in range(5)] + [(.1, 'hooves', 'gallop')], fn=fn)
 def Mride(d, F): (p, l), (q, m) = pin('Attila', HUN_, .05, (-90, -80), 'red', "ATTILA'S HALL"), pin('Constantinople', CON, max(.6, F('Constantinople') - .2), (-90, 90), 'yellow'); return Map50(d, 'huns', [(0, 21.5, 45.6, 18, 4), (d, 25, 43.8, 22, 9)], {'HUN': .02, 'ERE': .1}, pins=[p, q], labels=[l, m], dots=[dict(pts=[HUN_, (21.6, 44.3), SER, PHI, (27, 41.7), CON], t=.25, d=max(1., d - .5), col='yellow')])
 def bagtok(o, x, y, s=.12): spr(o, cv2.imread(cutbag(), -1).astype(np.float32), x, y - 40, s, 0)
+def edtok(o, x, y, r=74, c_={}):
+    if not c_:
+        i = cv2.imread(AR + 'ai_edeco.jpg'); h, w = i.shape[:2]; k = .62 * h; cx, cy = EDC[0] * w, EDC[1] * h; q = i[max(0, int(cy - k / 2)):int(cy + k / 2), int(cx - k / 2):int(cx + k / 2)]; q = cv2.resize(q, (2 * r, 2 * r), interpolation=cv2.INTER_AREA); m = np.zeros((2 * r, 2 * r), np.uint8); cv2.circle(m, (r, r), r - 5, 255, -1, cv2.LINE_AA); g = np.zeros((2 * r, 2 * r, 4), np.uint8); cv2.circle(g, (r, r), r - 3, (20, 200, 255, 255), 6, cv2.LINE_AA); a = m[..., None] / 255.; b = np.dstack([q * a, m]); ra = g[..., 3:] / 255.; b = b * (1 - ra) + g * ra; c_['i'] = b.astype(np.float32)
+    b = c_['i']; x0, y0 = int(x - r), int(y - r); X0, Y0, X1, Y1 = max(0, x0), max(0, y0), min(W, x0 + 2 * r), min(H, y0 + 2 * r)
+    if X1 > X0 and Y1 > Y0: q = b[Y0 - y0:Y1 - y0, X0 - x0:X1 - x0]; a = q[..., 3:] / 255.; o[Y0:Y1, X0:X1] = o[Y0:Y1, X0:X1] * (1 - a) + q[..., :3] * a
+    mono(o, 'EDECO', x, y + r + 44, 34, WH, 1, 'c', 3)
+EDC = (.5, .42)
 ROAD = [CON, (27, 41.7), PHI, SER, (21.6, 44.3), HUN_]
 def Mwait(d, F):
     """the gold stays behind in Constantinople; its road is only a dotted plan"""
@@ -350,7 +369,7 @@ def Mrew(d, F):
     from map54 import bez
     q = bez(ROAD, 200)
     def fn(o, t, S):
-        u = ease(clamp(t / max(.6, d - .5))); i = int(u * 199); x, y = S(q[i])[0]; bagtok(o, x, y, .13)
+        u = ease(clamp(t / max(.6, d - .5))); i = int(u * 199); x, y = S(q[i])[0]; edtok(o, x, y)
         for k in range(3): yy = int((t * 900 + k * 390) % (H + 80)) - 40; a, b = max(0, yy), min(H, yy + 26); o[a:b] = np.roll(o[a:b], int(40 * math.sin(t * 50 + k)), 1) * 1.15
         mono(o, '<< REWIND', W - 90, 110, 52, WH, 1 if (t * 3) % 1 < .7 else .25, 'r', 5)
     return Map50(d, 'huns', [(0, 26.6, 42.6, 13, 6), (d, 21.4, 45.6, 13, 10)], {'HUN': .02}, labels=[dict(text='CONSTANTINOPLE', ll=CON, t=.02, kind='city', off=(-60, 90), col='yellow'), dict(text="ATTILA'S HALL", ll=HUN_, t=.3, kind='city', off=(80, -80), col='red')], fn=fn, ev=[(0., 'rewind', 'rewind')])
@@ -490,7 +509,7 @@ SC = {
  'L003': [(0, P_('feast_floor', BK('married', 'Married ', 'again'), sfx='cup')), ('His', M_('fist_door', sfx='knock')), ('nobody', Sdoor)],
  'L004': [('There', 'CONT'), ('There', P_('hand_edge', BK('wound', 'Not one ', 'wound'), focus=(.55, .6), sfx='hush'))],
  'L005': [(0, M_('veil_bride', sfx='cloth')), ('under', P_('veil_close', sfx='hush', focus=(.5, .4)))],
- 'L006': [(0, FA('L006', L, [('wound', 1, 'THERE IS', 'no wound', Y), ('witness', 1, 'ONLY ONE', 'witness', Y)])), ('And', FA('L006', RT, [('empire', 1, 'AND AN EMPIRE THAT HAD', 'already tried', RED)], 'red', PBAG('empire'), [('empire', 'bag', 'coins')])), ('So', FA('L006', L, [('killed', 1, 'SO', 'who killed Attila?', RED)], 'red', PBOARD('who'), [('who', 'motif:veil', 'cloth')], ('killed',)))],
+ 'L006': [(0, FA('L006', L, [('wound', 1, 'THERE IS', 'no wound', Y), ('witness', 1, 'ONLY ONE', 'witness', Y)], 'warm', PIC('veil_close', 'witness'), [('witness', 'photo', 'paper_pin')])), ('And', FA('L006', RT, [('empire', 1, 'AND AN EMPIRE THAT HAD', 'already tried', RED)], 'red', PBAG('empire'), [('empire', 'bag', 'coins')])), ('So', FA('L006', L, [('killed', 1, 'SO', 'who killed Attila?', RED)], 'red', PBOARD('who'), [('who', 'motif:veil', 'cloth')], ('killed',)))],
  'L007': [('dead', 'CONT'), ('dead', P_('gold_heap', BK('follow', 'Follow ', 'the gold'), sfx='coins', focus=(.3, .5)))],
  'L008': [(0, Msplit), ('and', Sgold)],
  'L009': [(0, Cnt('GOLD PAID TO ATTILA, EVERY YEAR', 350, 'POUNDS OF GOLD', 'three', bg=bgp('t_gold'), dim=.24, dc=.8)), ('Attila', Cnt('ATTILA DOUBLES IT', 700, 'POUNDS OF GOLD', 'doubled', bg=bgp('t_gold'), dim=.24, dc=.55, start=350))],
@@ -499,26 +518,26 @@ SC = {
  'L012': [(0, P_('jewel_monster', TG(.3, 'THE LEGEND', 'red'), BK('covered', 'Covered ', 'in jewels'), sfx='fire_on')), ('But', P_('tablet_hand', BK('witness', 'We have ', 'a witness'), sfx='quill')), ('Greek', CARD('ai_priscus', 'Priscus', 'GREEK DIPLOMAT', '', 'Priscus', [(.25, 'HE WROTE IT ALL DOWN')], 'AI PICTURE', cy=.05)), ('who', Sfeast)],
  'L013': None,
  'L014': [(0, P_('priscus_table', SAY((0, 'His cup was ', 'of wood,')), AV('PRISCUS', 'HE WAS THERE', 'ai_priscus'), focus=(.4, .4), sfx='hush')), ('while', P_('cup_macro', SAY((0, 'while to the guests were given ', ''), ('goblets', '', 'goblets of gold and silver.')), AV('PRISCUS', 'HE WAS THERE', 'ai_priscus'), sfx='wood_thud'))],
- 'L015': [(0, P_('attila_plain', BK('plain', 'His clothes: ', 'plain'), sfx='cloth')), ('and', M_('jester', BK('laugh', 'He did not ', 'laugh'), sfx='cheer')), ('softened', D_('son_head', .72, .45, 1.45, sfx='hush')), ('youngest', P_('son_head', BK('youngest', 'His youngest ', 'son'), sfx='lute', mv='dolly_out'))],
+ 'L015': [(0, M_('attila_plain', BK('plain', 'His clothes: ', 'plain'), sfx='cloth')), ('and', M_('jester', BK('laugh', 'He did not ', 'laugh'), sfx='cheer')), ('softened', D_('son_head', .72, .45, 1.45, sfx='hush')), ('youngest', P_('son_head', BK('youngest', 'His youngest ', 'son'), sfx='lute', mv='dolly_out'))],
  'L016': [(0, P_('oracle', BK('prophet', 'A ', 'prophecy'), sfx='fire_on')), ('this', Xboy)],
  'L017': [(0, FA('L017', L, [('gold', 1, 'HE COULD HAVE HAD', 'gold', Y)])), ('and', FA('L017', RT, [('see', 1, 'HE LET THEM ALL SEE', 'the wood', Y)], 'warm', PCUP('see'), [('see', 'cup', 'wood_thud')], ('wood',)))],
  'L018': [(0, P_('knife_plate', sfx='knife')), ('kill', D_('knife_plate', .42, .62, 1.8, BK('kill', 'How do you ', 'kill him?', off=-.1), sfx='swordring'))],
- 'L019': [('normal', 'CONT'), ('normal', P_('priscus_ride', BK('normal', 'Just a normal ', 'trip'), sfx='horse')), ('He', Kstat('He was the cover ', 'for a murder', bg=bgp('riders_grass'), dim=.24, size=126))],
+ 'L019': [('normal', 'CONT'), ('normal', P_('priscus_ride', BK('normal', 'Just a normal ', 'trip'), sfx='horse', focus=(.5, 0.))), ('He', Kstat('He was the cover ', 'for a murder', bg=bgp('riders_grass'), dim=.24, size=126))],
  'L020': [(0, Mride), ('One', M_('city_gate', PLC('Constantinople', 'Istanbul, Turkey today'), sfx='gate')), ('guards', CARD('ai_edeco', 'Edeco', "ATTILA'S OWN BODYGUARD", '', 'Edeco', [('envoy', 'SENT TO THE PALACE AS ENVOY')], 'AI PICTURE', cy=.05))],
  'L021': [(0, P_('edeco_stare', sfx='steps_soft')), ('gold', P_('gold_ceiling', BK('gold', 'Everything was ', 'gold'), sfx='glow', mv='crane_up')), ('most', M_('jewel_hand', BK('noticed', 'Somebody ', 'noticed'), sfx='cloth'))],
  'L022': [(0, CARD('ai_chrys', .45, 'RULES FROM THE SHADOWS', '', 'Chrysaphius', [('eunuch', 'A EUNUCH AT THE PALACE'), ('had', "HE HAS THE EMPEROR'S EAR")], 'AI PICTURE', cy=.05, col=RED)), ('He', M_('dinner_three', BK('alone', 'Come to dinner, ', 'alone'), sfx='cup')), ('except', D_('dinner_three', .50, .50, 2.1, TG('interpreter', 'THE INTERPRETER', 'yellow', -.1), sfx='hush'))],
- 'L023': [(0, P_('chrys_lean', BK('live', 'You could ', 'live like this'), sfx='hush')), ('Do', P_('two_cups', BK('guard', 'Do you guard ', 'his door?'), sfx='cup'))],
+ 'L023': [(0, M_('chrys_lean', BK('live', 'You could ', 'live like this'), sfx='hush')), ('Do', P_('two_cups', BK('guard', 'Do you guard ', 'his door?'), sfx='cup'))],
  'L024': [(0, P_('door_guard', sfx='steps_soft')), ('We', Xnights)],
  'L025': [(0, P_('chrys_cold', BK('kill', '', 'Kill him.', off=.0), sfx='hush')), ('Come', P_('knife_bread', BK('rich', 'Rich ', 'for life'), sfx='knife'))],
  'L026': [(0, FA('L026', L, [('hired', 1, 'ROME HAD JUST HIRED', 'his bodyguard', RED)], 'red', PIC('knife_bread', 'bodyguard'), [('bodyguard', 'photo', 'paper_pin')], ('murder',))), ('While', FA('L026', RT, [('discussing', 1, 'WHILE IT WAS', 'talking peace', Y)], 'red'))],
  'L027': [(0, P_('purses', BK('agreed', 'He ', 'agreed'), sfx='coins', mv='dolly_out')), ('fifty', Cnt('THE PRICE OF A KING', 50, 'POUNDS OF GOLD', 'fifty', bg=bgp('purses'), dim=.22, dc=.7)), ('to', D_('purses', .52, .72, 1.7, BK('share', 'To share ', 'with his men'), sfx='coins'))],
- 'L028': [(0, M_('envoys_bags', sfx='rustle')), ('Attila', P_('attila_count', BK('asked', 'He always ', 'asked'), sfx='pearl')), ('presents', D_('envoys_bags', .38, .72, 1.9, BK('how', 'Who paid you, ', 'and how much?'), sfx='coins'))],
+ 'L028': [(0, M_('envoys_bags', sfx='rustle')), ('Attila', P_('attila_count', BK('asked', 'He always ', 'asked'), sfx='pearl')), ('presents', D_('envoys_bags', .48, .74, 1.9, BK('how', 'Who paid you, ', 'and how much?'), sfx='cloth'))],
  'L029': [(0, Mwait), ('and', CARD('ai_theo', 'Theodosius', 'THE EMPEROR HIMSELF', 'Theodosius ', 'the Second', [], 'AI PICTURE', cy=.05)), ('approved', P_('emperor_seal', BK('approved', 'He ', 'approved it'), sfx='stamp'))],
  'L030': [(0, M_('riders_grass', TG(.3, 'PRISCUS, IN BLUE'), BK('murderers', 'Riding with ', 'the murderers'), sfx='horse')), ('Nobody', D_('riders_grass', .50, .34, 2.0, BK('told', 'Nobody ', 'told him'), sfx='hush'))],
  'L031': [(0, P_('camp_fires', BK('handful', 'Only ', 'a handful knew'), sfx='drum', mv='dolly_in'))],
  'L032': [('And', 'CONT'), ('And', D_('ch_tent', .50, .52, 1.75, BK('wrong', 'Something ', 'was wrong'), sfx='heartbeat'))],
- 'L033': [(0, P_('attila_rage', sfx='roar')), ('in', P_('interp_fear', BK('everyone', 'In front ', 'of everyone'), CHP('ai_interp', 'THE INTERPRETER', "HE WAS AT THAT DINNER"), sfx='hush')), ("I'd", M_('stake_birds', BK('birds', 'He would feed him ', 'to the birds'), sfx='crow')), ('he', D_('stake_birds', .22, .30, 1.8, BK('envoys', 'If envoys ', "weren't protected"), sfx='f_wind'))],
- 'L034': [(0, Kstat('He ', 'knew.', bg=bgp('b_shadow'), dim=.30, size=260, hit='boom')), ('As', Mrew), ('told', P_('edeco_kneel', BK('everything', 'He told him ', 'everything', off=-.1), sfx='hush'))],
+ 'L033': [(0, M_('attila_rage', sfx='roar')), ('in', P_('interp_fear', BK('everyone', 'In front ', 'of everyone'), CHP('ai_interp', 'THE INTERPRETER', "HE WAS AT THAT DINNER"), sfx='hush')), ("I'd", M_('stake_birds', BK('birds', 'He would feed him ', 'to the birds'), sfx='crow')), ('he', D_('stake_birds', .22, .30, 1.8, BK('envoys', 'If envoys ', "weren't protected"), sfx='f_wind'))],
+ 'L034': [(0, Kstat('He ', 'knew.', bg=bgp('b_shadow'), dim=.30, size=260, hit='boom')), ('As', Mrew), ('told', M_('edeco_kneel', BK('everything', 'He told him ', 'everything', off=-.1), sfx='hush'))],
  'L035': [(0, FA('L035', L, [('offered', 1, 'HE WAS OFFERED', 'a fortune', Y)], 'warm', PBAG('fortune'), [('fortune', 'bag', 'coins')])), ('had', FA('L035', RT, [('given', 1, 'AND HE GAVE', 'the plot away', RED)], 'red', punch=('given',)))],
  'L036': [(0, P_('veil_fold', BK("don't", 'We ', "don't know why"), sfx='cloth')), ('Maybe', Xfolds)],
  'L037': [(0, P_('market_shut', BK('kill', 'He did not ', 'kill anyone'), sfx='f_wind')), ('could', Xlaw), ('Then', M_('interp_leave', sfx='horse')), ('back', P_('trap_grass', BK('gold', 'Go and ', 'fetch the gold', off=-.2), sfx='cage'))],
@@ -527,13 +546,13 @@ SC = {
  'L040': [(0, M_('b_flap', sfx='cloth')), ('They', P_('b_knot', sfx='knife')), ('tip', M_('b_spill', sfx='coins'))],
  'L041': [(0, P_('b_shadow', sfx='hush', focus=(.6, .45))), ('asks', P_('b_coin', sfx='pearl'))],
  'L042': [(0, P_('b_throat', sfx='hush')), (('For', 2), P_('b_son', sfx='horse', focus=(.35, .4)))],
- 'L043': [(0, P_('b_rise', SAY((0, 'You will escape justice ', 'no longer')), sfx='cup')), ('with', P_('b_eyes', SAY((0, '', 'with your tricks!')), sfx='hush'))],
+ 'L043': [(0, P_('b_rise', SAY((0, 'You will escape justice ', 'no longer')), sfx='cup', focus=(.5, 0.))), ('with', P_('b_eyes', SAY((0, '', 'with your tricks!')), sfx='hush'))],
  'L044': [(0, P_('b_fist', sfx='coins')), ('Talk', P_('b_shadows', sfx='sword', focus=(.45, .4)))],
  'L045': [(0, M_('b_knees', sfx='rustle')), ('everything', P_('b_hand', sfx='hush'))],
- 'L046': [(0, M_('throne_bag', PLC('Constantinople', "The emperor's palace, Istanbul today"), sfx='steps')), ('with', P_('bag_neck', BK('same', 'The same ', 'bag'), sfx='rope')), ('Roman', CARD('ai_orestes', 'Orestes', "ATTILA'S ROMAN SECRETARY", '', 'Orestes', [], 'AI PICTURE', cy=.05)), ('Do', P_('emperor_face', BK('recognise', 'Do you ', 'recognise this?'), sfx='hush'))],
+ 'L046': [(0, M_('throne_bag', PLC('Constantinople', "The emperor's palace, Istanbul today"), sfx='steps')), ('with', P_('bag_neck', BK('same', 'The same ', 'bag'), sfx='rope')), ('Roman', CARD('ai_orestes', 'Orestes', "ATTILA'S ROMAN SECRETARY", '', 'Orestes', [], 'AI PICTURE', cy=.05)), ('Do', M_('emperor_face', BK('recognise', 'Do you ', 'recognise this?'), sfx='hush'))],
  'L047': [(0, P_('emperor_rings', sfx='steps_soft')), ('Attila', D_('emperor_rings', .42, .42, 1.7, sfx='hush'))],
  'L048': [(0, P_('attila_seat', SAY((0, 'Theodosius is the son of ', 'a nobly born father.'), (('So'), 'So ', 'am I.')), AV('ATTILA', 'HIS MESSAGE'), focus=(.5, .4), sfx='hush')), ('I', P_('emperor_listen', SAY((0, 'I have preserved ', 'my noble lineage,')), AV('ATTILA', 'HIS MESSAGE'), mv='dolly_out', sfx='hush')), ('but', P_('attila_close', SAY((0, 'but Theodosius ', 'has not.')), AV('ATTILA', 'HIS MESSAGE'), sfx='drum'))],
- 'L049': [(0, P_('emperor_kneel', BK('tribute', 'He ', 'pays me'), sfx='hush', mv='truck_left')), ("he's", P_('chain_crown', BK('slave', 'So he is ', 'my slave'), sfx='chain_in')), ('slave', D_('emperor_kneel', .5, .62, 1.7, BK('plot', "A slave shouldn't ", 'plot'), sfx='hush'))],
+ 'L049': [(0, P_('emperor_kneel', BK('tribute', 'He ', 'pays me'), sfx='hush', mv='truck_left')), ("he's", P_('chain_crown', BK('slave', 'So he is ', 'my slave'), sfx='chain_in')), ('slave', D_('emperor_kneel', .5, .44, 1.7, BK('plot', "A slave shouldn't ", 'plot'), sfx='hush'))],
  'L050': [(0, P_('bag_two', BK('buy', 'He ', 'bought his life', off=.2), sfx='coins')), ('life', M_('boy_runs', sfx='steps_run')), ('another', Cnt('HE PAYS AGAIN', 50, 'MORE POUNDS OF GOLD', 'fifty', bg=bgp('bag_two'), dim=.24, dc=.6))],
  'L051': [(0, FA('L051', L, [('never', 1, 'HE NEVER DREW', 'his sword', Y)])), ('just', FA('L051', RT, [('own', 1, 'HE SENT HIM BACK', 'his own bag', RED)], 'red', PBAG('own'), [('own', 'bag', 'rope')]))],
  'L052': [(0, P_('bag_empty', BK('missed', 'They ', 'missed'), sfx='rope')), ('But', D_('bag_empty', .66, .45, 1.7, BK('enemies', 'More ', 'enemies'), sfx='door'))],
@@ -542,7 +561,7 @@ SC = {
  'L055': [(0, P_('attila_ring', BK('proposal', 'To him: ', 'a proposal'), sfx='pearl')), ('As', Mhalf)],
  'L056': [(0, Sring), ('plain', Mfrance), ('and', M_('shieldwall', BK('together', 'Romans and Goths ', 'together'), sfx='f_clash')), ('one', D_('shieldwall', .32, .52, 1.6, BK('bloodiest', 'One of the ', 'bloodiest'), sfx='f_warcry'))],
  'L057': [(0, Mitaly), ('Pope', M_('pope_meets', TG_(.84, 'POPE LEO THE FIRST', .2), PLC('Northern Italy', 'The river Mincio'), sfx='bell')), ('and', D_('pope_meets', .72, .45, 1.6, BK('turned', 'He ', 'turned back'), sfx='gallop')), ('Hunger', M_('hunger_camp', BK('disease', 'Hunger and ', 'disease', off=-.3), sfx='f_wind'))],
- 'L058': [(0, withev(Kstat('A new ', 'emperor', bg=bgp('const_night'), dim=.30, kick='CONSTANTINOPLE, 450'), (.12, 'place:Constantinople', 'pin'))), ('tough', CARD('ai_marcian', 'Marcian', 'THE NEW EMPEROR', '', 'Marcian', [(.4, 'A TOUGH OLD SOLDIER')], 'AI PICTURE', cy=.05)), ('He', P_('marcian_stop', BK('stopped', 'He ', 'stopped paying'), sfx='slam')), ('All', M_('scale_crash', BK('All', '', 'All of it.', off=.0), sfx='slam'))],
+ 'L058': [(0, withev(Kstat('A new ', 'emperor', bg=bgp('const_night'), dim=.30, kick='CONSTANTINOPLE, 450'), (.12, 'place:Constantinople', 'pin'))), ('tough', CARD('ai_marcian', 'Marcian', 'THE NEW EMPEROR', '', 'Marcian', [(.4, 'A TOUGH OLD SOLDIER')], 'AI PICTURE', cy=.05)), ('He', M_('marcian_stop', BK('stopped', 'He ', 'stopped paying'), sfx='slam', focus=(.5, 0.))), ('All', M_('scale_crash', BK('All', '', 'All of it.', off=.0), sfx='slam'))],
  'L059': [(0, FA('L059', L, [('threatened', 1, 'HE WOULD COME BACK AND', 'destroy him', RED)], 'red')), ('That', FA('L059', RT, [('453', 1, 'THE PLAN FOR', 'this year', Y)], 'red', PDATE('453'), [('453', 'page', 'paper_pin'), (('453', 1, .2), 'ring', 'marker')]))],
  'L060': [(0, D_('t_veil', .5, .3, 1.3, BK(.1, 'What ', 'stopped him?'), sfx='cloth'))],
  'L061': [('She', 'CONT'), ('She', P_('ildico_look', BK('beautiful', 'Young and ', 'beautiful'), sfx='cloth')), ('and', CARD('ai_ildico', 'Ildico', 'THE BRIDE', '', 'Ildico', [], 'AI PICTURE', cy=.05, col=RED))],
@@ -563,19 +582,19 @@ SC = {
  'L076': [(0, Bscale(2, 'vein', 0, 1., lcup, 'SUSPECT THREE: HIS OWN BODY')), ('after', P_('cups_row', BK('drinking', 'Years of ', 'heavy drinking', off=-.3), sfx='cup')), ('Either', Kstat('Either way: ', 'no killer', bg=bgp('cups_row'), dim=.24))],
  'L077': [(0, FA('L077', L, [('historians', 1, 'WHAT MOST HISTORIANS SAY', 'no murder', Y)])), ('man', FA('L077', RT, [('Rome', 1, 'THE MAN', "Rome couldn't kill", Y), ('wedding', 1, 'KILLED BY HIS OWN', 'wedding wine', RED)], 'red', PCUP('finished', True), [('finished', 'cup', 'wood_thud'), ('wedding', 'drop', 'drip')]))],
  'L078': [(0, M_('riders_gather', sfx='horse')), ('men', D_('riders_gather', .42, .40, 1.6, BK('murder', 'Why mention ', 'murder?'), sfx='drum'))],
- 'L079': [('circled', 'CONT'), ('circled', P_('silk_tent', sfx='gallop', focus=(.5, .5)))],
+ 'L079': [('circled', 'CONT'), ('circled', M_('silk_tent', sfx='gallop', focus=(.5, .5)))],
  'L080': [(0, P_('dirge_face', SAY((0, 'He fell, ', 'not by wound of the foe,')), AV('THE FUNERAL SONG', 'AS JORDANES WROTE IT', 'ai_dirge'), focus=(.65, .35), sfx='fire_on')), ('nor', M_('dirge_fire', SAY((0, 'nor by ', 'treachery of friends.')), AV('THE FUNERAL SONG', 'AS JORDANES WROTE IT', 'ai_dirge'), sfx='fire_on'))],
  'L081': [(0, Kstat('Not by the ', 'treachery of friends', bg=bgp('dirge_fire'), dim=.30, size=122)), ('Perhaps', P_('whisper_men', BK('whispers', 'They had heard ', 'whispers'), sfx='walla')), ('You', D_('whisper_men', .56, .42, 1.8, BK('deny', "You don't ", 'deny a murder'), sfx='hush')), ('unless', D_('whisper_men', .22, .42, 1.8, BK('talking', 'Unless somebody ', 'is talking', off=-.3), sfx='hush'))],
  'L082': [(0, Scoffin), ('men', M_('diggers', sfx='dig')), ('so', P_('grass_grave', BK('ever', 'The grave: ', 'never found', off=-.3), sfx='f_wind', mv='dolly_out'))],
  'L083': [(0, Xprophet), ('His', M_('sons_fight', BK('fought', 'His sons ', 'fought'), sfx='sword')), ('subject', M_('empire_dust', sfx='blow')), ('Within', lambda d, F: Msons(d, F))],
  'L084': [(0, FA('L084', L, [('survived', 1, 'HE SURVIVED', 'Rome and assassins', Y)], 'cold')), ('Then', FA('L084', RT, [('own', 1, 'TORN DOWN BY', 'his own sons', RED)], 'cold', PIC('empire_dust', 'tore'), [('tore', 'photo', 'paper_pin')]))],
- 'L085': [(0, D_('bag_neck', .5, .35, 1.4, CHP('ai_orestes', 'ORESTES', 'THE SECRETARY'), sfx='hush')), ('with', D_('throne_bag', .37, .62, 2.0, BK('bag', 'The man with ', 'the bag'), sfx='rope'))],
+ 'L085': [(0, D_('bag_neck', .5, .35, 1.4, CHP('ai_orestes', 'ORESTES', 'THE SECRETARY'), sfx='hush')), ('with', D_('bag_neck', .49, .64, 2.3, BK('bag', 'The man with ', 'the bag'), sfx='rope'))],
  'L086': [(0, P_('ch_crown', TG_(.84, 'THE YEAR 475', .2), PLC('Ravenna', 'Italy'), sfx='pearl')), ('own', P_('boy_throne', BK('boy', 'His own ', 'boy'), sfx='horn')), ('That', CARD('ai_romulus', .3, 'ORESTES HAD A SON', 'Romulus ', 'Augustulus', [('last', 'THE LAST WESTERN EMPEROR')], 'AI PICTURE', cy=.3))],
  'L087': [(0, M_('odoacer_take', TG_(.84, 'THE YEAR 476', .15), sfx='steps')), ('soldier', CARD('ai_odoacer', .1, 'A SOLDIER', '', 'Odoacer', [('Odoacer', 'HE COMES FOR THE CROWN')], 'AI PICTURE', cy=.05)), ('took', D_('odoacer_take', .56, .42, 1.55, BK('crown', "The boy's ", 'crown', off=-.1), sfx='slam'))],
  'L088': [(0, P_('helmet_boy', TG('bodyguard', "EDECO'S HELMET"), sfx='cage')), ('Many', Xfather), ('Others', Kstat('Others ', 'doubt it', bg=bgp('helmet_boy'), dim=.26))],
  'L089': [(0, FA('L089', L, [('buy', 1, 'ROME TRIED TO', 'buy a bodyguard', Y)], 'warm', PBAG('bag'), [('bag', 'bag', 'coins')])), ('later', FA('L089', RT, [('son', 1, 'AND THEN', "that bodyguard's son", RED), ('finished', 1, 'MAY HAVE FINISHED', 'the empire', RED)], 'red', PIC('crown_float', 'finished'), [('finished', 'photo', 'paper_pin')], ('son',)))],
  'L090': [(0, FA('L090', L, [('verdict', 1, 'SO,', 'the verdict', Y)], punch=('verdict',)))],
- 'L091': [(0, P_('ch_scales', BK('killed', 'Who killed ', 'Attila?'), sfx='cage')), ('say', P_('wine_answer', BK('wine', 'I say: ', 'the wine', off=-.2), sfx='drip')), ('But', P_('chrys_end', BK('coldest', 'The coldest ', 'betrayal'), sfx='hush')), ('It', Xindex)],
+ 'L091': [(0, P_('ch_scales', BK('killed', 'Who killed ', 'Attila?'), sfx='cage')), ('say', P_('wine_answer', BK('wine', 'I say: ', 'the wine', off=-.2), sfx='drip')), ('But', P_('chrys_end', BK('coldest', 'The coldest ', 'betrayal'), CHP('ai_chrys', 'CHRYSAPHIUS', 'THE EUNUCH'), sfx='hush')), ('It', Xindex)],
  'L092': [(0, FA('L092', L, [('bride', 1, 'YOU MIGHT SAY', 'the bride', Y), ('empire', 1, 'OR MAYBE', 'the empire', Y)], 'warm', PBOARD('bride'), [('bride', 'scales', 'cage')])), ('Tell', FA('L092', RT, [('wrong', 1, 'TELL ME IN THE COMMENTS', "why I'm wrong", Y)], punch=('wrong',)))],
  'L093': [(0, FA('L093', L, [('queen', 1, 'NEXT: ROME WHIPS', 'a queen', Y)], 'red')), ('She', M_('tease_boudica', BK('cities', 'She burns ', 'three cities', off=-.2), sfx='fire_on')), ('Boudica', FA('L093', RT, [('Boudica', 1, 'NEXT', 'Boudica', RED)], 'red', punch=('Boudica',)))],
 }

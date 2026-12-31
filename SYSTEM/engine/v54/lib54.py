@@ -116,7 +116,7 @@ def Place(t0, name, sub, x=64, y=150):
         if k > 0: r = max(2, int(20 * k)); cv2.fillPoly(fr, [np.int32([[cx - r + 2, cy + 7], [cx + r - 2, cy + 7], [cx, cy + int(2.2 * r)]])], RED[::-1], cv2.LINE_AA); cv2.circle(fr, (cx, cy), r, RED[::-1], -1, cv2.LINE_AA); cv2.circle(fr, (cx, cy), max(1, r // 3), (255, 255, 255), -1, cv2.LINE_AA)
         text(fr, [(name, 'serif', WH)], 92, x + 92, y, t, t0 + .08, 'l'); mono(fr, sub.upper(), x + 96, y + 56, 36, Y, ramp(t, t0 + .3, .3), 'l', 3)
     return f, [(t0, 'place:' + name, 'pin'), (t0 + .3, 'place_sub', 'type_short')]
-CHX = {'ai_orestes': .66, 'ai_odoacer': .62}
+CHX = {'ai_orestes': .66, 'ai_odoacer': .515}
 def Chip(t0, img, name, sub, x=150, y=150):
     """who is speaking: a round portrait with the name and what they are"""
     c_ = {}

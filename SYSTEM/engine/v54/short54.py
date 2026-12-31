@@ -80,7 +80,7 @@ def frame(t):
     if nt is not None: im, p, bs, ad = CT.word('ATTILA, 453 AD', 'inter', 100, Y); u = eout(nt / .15); fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]; CT.over(fr, im, W / 2 - ad / 2 - p, 420 - bs + (1 - u) * 24, u)
     if vo is not None:
         fr[:420] *= np.linspace(.45, 1, 420, dtype=np.float32)[:, None, None]
-        for tx, y, z, c in (('MARCELLINUS WROTE:', 360, 74, Y), ('6TH CENTURY. AI VOICE', 425, 40, WH)): im, p, bs, ad = CT.word(tx, 'inter', z, c); CT.over(fr, im, W / 2 - ad / 2 - p, y - bs, eout(vo / .15))
+        for tx, y, z, c in (('MARCELLINUS WROTE:', 1000, 74, Y), ('6TH CENTURY. AI VOICE', 1062, 40, WH)): im, p, bs, ad = CT.word(tx, 'inter', z, c); CT.over(fr, im, W / 2 - ad / 2 - p, y - bs, eout(vo / .15))
     g = next((q for q in CAP if q[0] - .02 <= t < q[1]), None)
     if g:
         ws = [(w.upper(), Y if ''.join(ch for ch in w.lower() if ch.isalnum()) in KEY else WH) for w in g[2]]; ws = [(w.replace('FAVOUR', 'FAVOR'), c) for w, c in ws]; sz = 112
