@@ -72,7 +72,7 @@ class Carry(Sig):
     def __init__(s, d, pics, times, obj, path_, name='carry', ev=(), sfx='whoosh_soft', wave=.9, glow=(60, 170, 255)): Sig.__init__(s, d, name, ev, sfx); s.p, s.t, s.o, s.f, s.wave, s.glow = pics, times, obj, path(path_), wave, np.float32(glow)
     def frame(s, t):
         if s.w is None: s.w = [load(p, W + 120, H + 68) for p in s.p]; r = np.random.RandomState(5); s.no = cv2.resize(r.rand(14, 24).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC); s.yy, s.xx = np.mgrid[:H, :W].astype(np.float32); s.o = cv2.imread(s.o, -1) if isinstance(s.o, str) else s.o
-        x, y, z, an = map(float, s.f(t)); X, Y = x * W, y * H; px, py = int(60 - 50 * (x - .5) * 2 * .8), int(34 - 24 * (y - .5) * 2); cut = lambda im: im[py:py + H, px:px + W]; i = sum(t >= q for q in s.t); fr = cut(s.w[max(0, i - 1)]) if i else cut(s.w[0]); fr = fr.copy()
+        x, y, z, an = map(float, s.f(t)); X, Y = x * W, y * H; px, py = int(np.clip(60 - 80 * (x - .5), 0, 120)), int(np.clip(34 - 48 * (y - .5), 0, 68)); cut = lambda im: im[py:py + H, px:px + W]; i = sum(t >= q for q in s.t); fr = cut(s.w[max(0, i - 1)]) if i else cut(s.w[0]); fr = fr.copy()
         if i:
             u = min(1, (t - s.t[i - 1]) / s.wave)
             if u < 1: R = 2300 * u ** 1.4; m = np.clip((R - np.hypot(s.xx - X, s.yy - Y) + (s.no - .5) * 260) / 110, 0, 1)[..., None]; fr = fr * (1 - m) + cut(s.w[i]) * m + s.glow * (m * (1 - m) * 4) * .55
