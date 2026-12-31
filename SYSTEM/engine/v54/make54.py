@@ -114,9 +114,9 @@ HV('L034', 'knew', rd(.4, .8), sh(24))
 HV('L040', 'tip', lambda t: FXS.gold(t, 1.8, (.5, .62)))                                                              # the gold runs out over the rug
 _a = lines['L043'][0]; fx(*FXS.red(_a - .06, 1.0, .5)); fx(*FXS.shake(_a - .06, 22)); fx(*FXS.burn(s0('L043', 'b_eyes') + .1, s1('L043', 'b_eyes')))      # his anger after the silence
 HV('L044', 'dies', rd(.65, 1.2), sh(18)); fx(*FXS.dread(at('L044', 'dies'), s1('L044', 'b_shadows')))
-fx(*FXS.crack(at('L049', 'slave') + .30, end_('L049')))      # slave: the marble world of the emperor cracks
+fx(*FXS.crack(at('L049', 'slave') + .30, end_('L049'), c=(.78, .60), keep=[(.44, .10), (.60, .10), (.62, .34), (.655, .70), (.70, 1.), (.20, 1.), (.24, .72), (.29, .42), (.42, .32)]))      # slave: the marble world of the emperor cracks
 fx(*FXS.arrows(s0('L056', 'shieldwall') + .15, 2.3))
-fx(*FXS.frost(at('L058', 'stopped') + .05, at('L058', 'All') + .02)); HV('L058', 'All', sh(26))                        # the gold is frozen
+fx(*FXS.frost(at('L058', 'stopped') + .05, at('L058', 'All') + .02, (.51, .22, .12, .27))); HV('L058', 'All', sh(26))                        # the gold is frozen
 HE('L064', 'dead', lambda t: FXS.lens(t, (38, 10, 88), 14, 1.25, .9, 'winewash', .55), rd(.45, 1.1))                   # wine over the lens
 _v = seg('L067', 'veil_knife'); _w = _v['shot']; fx(*FXS.tear(_v['t0'] - .50, _v['t0'], lambda u: _w.frame(0.), 11))      # the veil is ripped away
 HV('L067', 'stabbed', rd(.7, 1.3), sl(1), sh(26)); HE('L067', 'stabbed', bd(8, 1.1))
@@ -126,7 +126,7 @@ fx(*FXS.liquid(at('L075', 'drowned') - .55, max(end_('L075'), s1('L075', 'drip')
 HE('L082', 'killed', rd(.65, 1.2), bd(5, 1.05), sh(24)); HE('L082', 'nobody', lambda t: FXS.lens(t, (30, 44, 62), 12, 1.1, .8, 'mud', .5))      # then earth over the lens
 HV('L083', 'apart', sh(26))
 HV('L087', 'crown', lambda t: FXS.gold(t), sh(16))
-HV('L091', 'coldest', rd(.3, .8)); fx(*FXS.frost(at('L091', 'coldest'), s1('L091', 'chrys_end'), (.545, .27, .15, .30)))
+HV('L091', 'coldest', rd(.3, .8)); fx(*FXS.frost(at('L091', 'coldest'), s1('L091', 'chrys_end'), (.545, .27, .15, .30, 'chip')))
 embers(s0('L080', 'dirge_fire'), s1('L080', 'dirge_fire')); embers(s0('L083', 'empire_dust'), s1('L083', 'empire_dust')); embers(at('L093', 'burns') - .2, s1('L093', 'tease_boudica')); HV('L093', 'burns', rd(.45, .9))
 still_beat('L046')
 HV('L006', 'killed', rd(.45, .9), sh(14)); HV('L019', 'murder', rd(.45, .9), sh(16)); HV('L026', 'murder', rd(.5, 1.0), sl(1)); HV('L030', 'murderers', rd(.3, .8)); HV('L035', 'kill', rd(.35, .8))

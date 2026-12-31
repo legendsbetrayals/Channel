@@ -106,7 +106,7 @@ def frost(t0, t1, hole=None):
             if k < 2 and i > 1 and i % 2 == 0: [fern(x, y, a + s * r.uniform(.7, 1.0), (L - i * 9) * r.uniform(.28, .42), k + 1) for s in (-1, 1)]
     for _ in range(58): s = r.randint(4); q = r.rand(); x, y = ((q * W, -5), (q * W, H + 5), (-5, q * H), (W + 5, q * H))[s]; fern(x, y, math.atan2(H / 2 - y, W / 2 - x) + r.normal(0, .5), r.uniform(200, 480), 0)
     if hole: m = (m * (1 - cv2.GaussianBlur((((xx / W - hole[0]) / hole[2]) ** 2 + ((yy / H - hole[1]) / hole[3]) ** 2 < 1).astype(np.float32), (0, 0), 24))).astype(np.uint8)      # the face stays free of ice
-    if hole: m[int(.02 * H):int(.24 * H), :int(.40 * W)] = (m[int(.02 * H):int(.24 * H), :int(.40 * W)] * .12).astype(np.uint8)      # nor the name chip
+    if hole and len(hole) > 4: m[int(.02 * H):int(.24 * H), :int(.40 * W)] = (m[int(.02 * H):int(.24 * H), :int(.40 * W)] * .12).astype(np.uint8)      # nor the name chip
     f = m.astype(np.float32) / 255; hz = cv2.GaussianBlur(f, (0, 0), 14); D = np.maximum(np.abs(xx - W / 2) / (W / 2), np.abs(yy - H / 2) / (H / 2)) + cv2.resize(r.rand(14, 24).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC) * .16
     def fn(t, fr):
         if not t0 <= t <= t1: return
@@ -185,7 +185,7 @@ def arrows(t0, d=2.0, seed=8):
             cv2.line(m, q(0), q(L), 255, max(2, int(3 * z)), cv2.LINE_AA, 3); cv2.fillPoly(m, [np.int32([q(-16 * z), q(4 * z, 6 * z), q(4 * z, -6 * z)])], 255, cv2.LINE_AA, 3); [cv2.line(m, q(L - 4 * z), q(L + 14 * z, s * 8 * z), 255, max(1, int(2 * z)), cv2.LINE_AA, 3) for s in (-1, 1)]
         for m, b, k in ((far, .8, .88), (near, 4.5, .92)): f = cv2.GaussianBlur(m, (0, 0), b).astype(np.float32)[..., None] / 255 * k; fr[:] = fr * (1 - f) + np.float32([14, 16, 20]) * f; fr += np.clip(np.roll(f, (-4, 0), (0, 1)) - f, 0, 1) * np.float32([120, 160, 190]) * .8
     return fn, [(t0, 'hero:arrows', 'arrowstorm')], t0 - .01, t0 + d
-def crack(t0, t1, seed=3, c=(.5, .42)):
+def crack(t0, t1, seed=3, c=(.5, .42), keep=None):
     """stone cracks run across the picture from one point, with a thin light in them; the marble throne world of the emperor splits"""
     r = np.random.RandomState(seed); br = []
     def grow(x, y, a, L, k, st):
@@ -194,6 +194,7 @@ def crack(t0, t1, seed=3, c=(.5, .42)):
             b = a + r.uniform(-.75, .75); a += r.normal(0, .10); x, y = x + 26 * math.cos(b), y + 26 * math.sin(b); p.append((x, y))
             if k < 2 and r.rand() < .10: grow(x, y, a + r.choice([-1, 1]) * r.uniform(.5, 1.1), (L - i * 26) * .55, k + 1, st + i * .012)
         br.append((np.float32(p), 6.5 - 2.2 * k, st))
+    if keep is not None: K = np.ones((H, W), np.float32); cv2.fillPoly(K, [np.int32(np.float32(keep) * [W, H])], 0.); K = cv2.GaussianBlur(K, (0, 0), 7)      # the person stands in front of the cracks
     for a in np.linspace(0, 6.283, 9)[:-1]: grow(W * c[0], H * c[1], a + r.uniform(-.3, .3), r.uniform(700, 1250), 0, 0.)
     def fn(t, fr):
         u = t - t0
@@ -202,6 +203,7 @@ def crack(t0, t1, seed=3, c=(.5, .42)):
         for p, w, st in br:
             n = int(np.clip((u - st) / .30, 0, 1) * (len(p) - 1))
             if n > 0: [cv2.line(m, tuple(np.int32(p[i] * 8)), tuple(np.int32(p[i + 1] * 8)), 255, max(1, int(w * (1 - .7 * i / len(p)) + .5)), cv2.LINE_AA, 3) for i in range(n)]
+        if keep is not None: m = (m * K).astype(np.uint8)
         f = m.astype(np.float32)[..., None] / 255; hi = np.roll(np.roll(f, 3, 0), 2, 1); sh = cv2.GaussianBlur(m, (0, 0), 9).astype(np.float32)[..., None] / 255; fr[:] = fr * (1 - .5 * sh * k); fr += np.float32([90, 170, 235]) * np.clip(hi - f, 0, 1) * k + np.float32([30, 95, 190]) * sh * k * (.8 + .2 * math.sin(u * 9)); fr[:] = fr * (1 - .94 * f * k) + np.float32([8, 8, 10]) * f * k; fr += 40 * math.exp(-u / .05)
     return fn, [(t0, 'hero:crack', 'stonehit')], t0 - .01, t1
 def liquid(t0, t1, top=.40, col=(14, 8, 96)):
