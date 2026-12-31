@@ -37,7 +37,14 @@ How did Attila the Hun die? You will hear what the ancient writers really say, w
 
 --------------------------------------------------
 TIMESTAMPS:
-@@TS@@
+0:00 Who Killed Attila the Hun?
+0:53 The Gold Rome Paid Attila
+2:22 The Plot: Fifty Pounds of Gold
+4:02 The Bodyguard's Choice
+6:32 Honoria's Ring and the War of 451
+7:35 The Wedding Night
+8:10 The Three Suspects
+9:53 The Funeral Song and the Fall of Rome
 --------------------------------------------------
 WATCH NEXT:
 Cleopatra: https://youtu.be/F0sDwomDHn0
@@ -99,7 +106,9 @@ Same as TIMESTAMPS above, taken from the final edit.
 ```
 ## 12. THUMBNAILS
 ```text
-@@TH@@
+A (recommended): "PAID TO / KILL HIM". Attila looks at you; behind him his own bodyguard lifts a dagger over a bag of Roman gold.
+B: "SHE SAW / WHO DID IT?" A strange hand lifts the bride's red veil; behind her the dead king's arm hangs from the bed.
+C: "HIS LAST / DRINK" Attila holds out his wooden cup; a skull looks back from the wine.
 ```
 ## 13. LAUNCH SHORT
 ```text
